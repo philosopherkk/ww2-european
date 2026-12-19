@@ -2091,7 +2091,136 @@ export const hezekiahReform: EraEvent = {
   ],
 };
 
+export const harran609: EraEvent = {
+  id: 'harran_609',
+  date: '-609',
+  precision: 'year',
+  title: 'Harran serves as the last capital of the Neo-Assyrian Empire',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The Wikipedia record places Harran as the final capital of the Neo-Assyrian Empire for 612–609 and prints no single year for the transfer; the year used here closes that range, and the 1911 Britannica gives no Assyrian capital date at all, printing instead the road junction and the moon-temple.',
+  mapNote: 'Harran in upper Mesopotamia sits where the road from Damascus joins the highway between Nineveh and Carchemish; the site served as the last Assyrian seat, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Nineveh had fallen, and the Assyrian king carried the broken empire south to the road junction.',
+      what: 'Harran served as the final capital of the Neo-Assyrian Empire for a few years after 612.',
+      consequence: 'With Harran the Assyrian state ended, and the moon-city passed to newer powers.',
+    },
+    secondary: {
+      cause: 'The empire collapsed between Babylon and Media after 612, and the last Assyrian king held the remnant of the state at Harran, the town the Wikipedia record calls the final capital for 612–609.',
+      what: 'The town stood where the road from Damascus joins the highway between Nineveh and Carchemish, and the 1911 Britannica gives it considerable military and commercial value from that position; its moon-temple of Sin had been rebuilt by kings including Assur-bani-pal and Nabonidus, and many Mesopotamian rulers consulted and renovated it.',
+      consequence: 'The last capital held only a few years; the 1911 Britannica records the town later as a ruin and the seat of a sect called the Haranite Sabaeans, its old commerce gone with the empire.',
+    },
+    university: {
+      cause: 'Harran is rare among Assyrian seats: it is attested as a strategic position as early as the time of Tiglath Pileser I, about 1100 BC, restored by Sargon II, and only at the very end raised to capital rank, which is why the moon-city outlived every empire that tried to hold it, and kept its name on the road.',
+      what: 'The Wikipedia record says Harran briefly served as the final capital of the Neo-Assyrian Empire, 612–609, while the 1911 Britannica prints the older layers: Terah halting there after leaving Ur, the road junction of some military and commercial value, the chief home of the moon-god Sin with a temple rebuilt by Assur-bani-pal and Nabonidus, and the odoriferous gum among its specialties.',
+      consequence: 'After the empire ended the town kept its name and its moon-cult long enough to be noted as the seat of the Haranite Sabaeans; the 1911 Britannica saw it wholly in ruins by the period of Arab ascendancy, the last capital of Assyria remembered only as a road junction and a ruined moon-city on the highway.',
+    },
+  },
+  story: {
+    cause: 'Nineveh had fallen. The king ran south with what remained.',
+    what: 'Harran took the crown. The road met there.',
+    consequence: 'The empire ended at Harran. The moon-city stayed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Harran', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const damascus732: EraEvent = {
+  id: 'damascus_732',
+  date: '-732',
+  precision: 'year',
+  title: 'Tiglath-Pileser III reduces Damascus',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Damascus', 'Assyria'],
+  figures: [],
+  note: 'The 1911 Britannica dates the reduction to 732 and names Rezon (Raṣun, Rezin) as king at the time; the Wikipedia record ties the subjugation to the wide-scale campaign of Tiglath-Pileser III quelling revolts throughout Syria, with a later revolt in 727 put down by Assyrian forces.',
+  mapNote: 'Damascus is the Aramean kingdom that Tiglath-Pileser III reduced in 732, the city on the desert road that kept its name through every power that followed; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Rezin of Damascus joined the revolt against Assyria, and Ahaz of Judah bought help from Tiglath-Pileser instead.',
+      what: 'Tiglath-Pileser invaded Syria and in 732 reduced Damascus, ending the independent Aramean kingdom.',
+      consequence: 'The city became an Assyrian provincial centre and kept the spice and incense trade.',
+    },
+    secondary: {
+      cause: 'In 734 Ahaz became king of Judah, and Rezin, the king of Damascus, came up against him while the Edomites and the Philistines revolted; Ahaz sent gifts to Tiglath-Pileser III and asked for protection.',
+      what: 'The 1911 Britannica says Tiglath-Pileser invaded Syria and in 732 succeeded in reducing Damascus; the Wikipedia record adds that after the wide-scale campaign of quelling revolts throughout Syria, Damascus became subjugated by Assyrian rule, with stability and the benefit of the spice and incense trade with Arabia following.',
+      consequence: 'Nothing more is heard of Damascus for a long period except the abortive rising under Sargon in 720, after which the city served the empire as a provincial centre on the trade roads.',
+    },
+    university: {
+      cause: 'Damascus carries one of the oldest city claims in the region, and the 1911 Britannica notes the popular belief that it is the oldest city in the world still inhabited, a belief it says has much to recommend it; the Assyrian records make the city the hinge of western politics from Hazael through Rezin to the provincial age.',
+      what: 'The Wikipedia record says that in 727 a revolt took place in the city but was put down by Assyrian forces, after Tiglath-Pileser III had quelled revolts throughout Syria and Damascus became subjugated; the 1911 Britannica prints the same sequence for 732, names Rezon (Raṣun, Rezin) as the king at the time, and records David’s earlier expedition against the city, which garrisoned it.',
+      consequence: 'The reduction ended the independent Aramean kingdom and fixed the city inside the Assyrian system, yet Damascus kept its population, its trades, and its name under every later power, from Sargon’s rising in 720 to the Roman and Arab periods the 1911 Britannica goes on to describe, long after the kingdom was gone from the map.',
+    },
+  },
+  story: {
+    cause: 'Rezin rose against Assyria. Ahaz called the king.',
+    what: 'Tiglath-Pileser came with his army. Damascus fell in 732.',
+    consequence: 'The kingdom ended. The old city lived on.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Damascus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Damascus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const athaliah841: EraEvent = {
+  id: 'athaliah_841',
+  date: '-841',
+  precision: 'year',
+  title: 'Athaliah seizes the throne of Judah',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'The Wikipedia infobox gives the reign as c. 841–835 BC with queen-mother tenure c. 842–841; the year used here opens the reign, and the 1911 Britannica prints the same arc from 2 Kings and Chronicles without dates.',
+  mapNote: 'Jerusalem is the city where Athaliah seized the throne of Judah and where Jehoiada crowned Joash in the temple; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Ahaziah of Judah died after Jehu’s massacre, and Athaliah, his mother, moved against the royal children.',
+      what: 'She seized the throne of Judah, killed the claimants, and reigned as queen for six years.',
+      consequence: 'The hidden Joash was crowned by Jehoiada, and Athaliah was killed outside the temple.',
+    },
+    secondary: {
+      cause: 'Jehu killed Jezebel and the rest of Athaliah’s extended family, and upon hearing of Ahaziah’s death she seized the throne of Judah and killed all possible claimants to the throne, including the sons of Ahaziah.',
+      what: 'One infant escaped the purge: Joash, son of Ahaziah and Zibiah, was concealed in the temple by his aunt Jehosheba, wife of the priest Jehoiada, and raised in secret; the 1911 Britannica says the sole survivor was concealed there, and that they raised the revolution in favour of Joash.',
+      consequence: 'Six years later Jehoiada crowned Joash king in Solomon’s temple; Athaliah was killed by the captains outside the temple under Jehoiada’s orders, and the house of Omri lost Judah with it.',
+    },
+    university: {
+      cause: 'Athaliah is the only queen regnant the records give Judah, and her story sits at the hinge of two dynastic collapses: the house of Omri in Israel under Jehu, and the house of David in Judah, whose heir alone survives to the throne, which is why the later books read her reign as the near-end of David’s line.',
+      what: 'The Wikipedia record says Athaliah, of the house of Omri, seized the throne on Ahaziah’s death, killed the claimants, and used her power to establish the Baalist cult in Judah; the 1911 Britannica prints the same story from 2 Kings and Chronicles, adds the concealment of Joash by Jehosheba and the priest Jehoida, and notes that the story later became the subject of a tragedy by Racine and was treated by Handel and Mendelssohn.',
+      consequence: 'The purge ended with Athaliah’s death outside the temple and the coronation of the boy Joash, and the Davidic line held Judah through the reigns that followed; the 1911 Britannica’s note on the story’s afterlife shows how far the six-year reign travelled, from the books of Kings to the stage and the oratorio of later ages.',
+    },
+  },
+  story: {
+    cause: 'The royal family fell. One child was hidden.',
+    what: 'Athaliah took the throne. Joash grew in the temple.',
+    consequence: 'The priest crowned the boy. The queen died.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Athaliah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Athaliah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
+  harran609,
+  damascus732,
+  athaliah841,
   solomonTemple,
   jehu842,
   hezekiahReform,
@@ -2458,7 +2587,84 @@ const hezekiahReformPlace: EraLine = {
   ],
 };
 
+/**
+ * Harran's last-capital year (-609), pinned at the road junction: the final
+ * Assyrian seat. The coordinate reuses the cached Nominatim row for the
+ * Harran district of Şanlıurfa.
+ */
+const harran609Place: EraLine = {
+  id: 'harran_609_place',
+  name: 'Harran',
+  from: '-609',
+  to: '-609',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Harran served as the final capital of the Neo-Assyrian Empire after the fall of Nineveh, on the road junction between Damascus and the upper highway.',
+  waypoints: [{ name: 'Harran', lat: 36.8710059, lng: 39.0251364 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Harran', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Damascus reduced (-732), pinned at the Aramean capital: the hinge of western
+ * politics. The coordinate reuses the cached Nominatim city row for Damascus.
+ */
+const damascus732Place: EraLine = {
+  id: 'damascus_732_place',
+  name: 'Damascus',
+  from: '-732',
+  to: '-732',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Tiglath-Pileser III reduced Damascus in 732, ending the independent Aramean kingdom and fixing the city inside the Assyrian system.',
+  waypoints: [{ name: 'Damascus', lat: 33.5130695, lng: 36.3095814 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Damascus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Damascus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Athaliah's usurpation (-841), pinned at Jerusalem: the temple where Joash
+ * was hidden and crowned. The coordinate reuses the Jerusalem row already
+ * shipped by this chapter.
+ */
+const athaliah841Place: EraLine = {
+  id: 'athaliah_841_place',
+  name: 'Jerusalem',
+  from: '-841',
+  to: '-841',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Athaliah seized the throne of Judah after Jehu’s massacre, and six years later Joash was crowned in the temple by the priest Jehoiada.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Athaliah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Athaliah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  harran609Place,
+  damascus732Place,
+  athaliah841Place,
   solomonTemplePlace,
   jehu842Place,
   hezekiahReformPlace,
@@ -2536,4 +2742,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
   { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },
   { lineId: 'hezekiah_reform_place', eventId: 'hezekiah_reform', at: 0 },
+  { lineId: 'harran_609_place', eventId: 'harran_609', at: 0 },
+  { lineId: 'damascus_732_place', eventId: 'damascus_732', at: 0 },
+  { lineId: 'athaliah_841_place', eventId: 'athaliah_841', at: 0 },
 ];
