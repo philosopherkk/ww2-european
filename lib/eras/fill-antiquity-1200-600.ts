@@ -828,6 +828,49 @@ export const taharqaMemphis669: EraEvent = {
   },
 };
 
+export const ashkelon604: EraEvent = {
+  id: 'ashkelon_604',
+  date: '-604',
+  precision: 'year',
+  title: 'Nebuchadnezzar captures Ashkelon',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Babylonia', 'Ashkelon'],
+  figures: ['nebuchadnezzar_ii'],
+  note: "Wikipedia prints the name Ascalon and dates the conquest to 604 BC: the Babylonian Chronicle records the city’s king captured and taken to Babylon, the city plundered and levelled to the ground, with modern excavation confirming destruction at this horizon. The archived Britannica life prints Ashkelon and places expeditions in Syria and Palestine from June to December of 604, with the submission of local states including Judah. The two names are the same coastal city. The map reuses the cached Nominatim town row for Ashkelon, the same coordinates the high-medieval Ascalon pin uses.",
+  mapNote:
+    'Ashkelon is the great port city on the Mediterranean coast that Nebuchadnezzar captured in 604 BC; the point marks its modern site in Israel.',
+  levels: {
+    primary: {
+      cause: 'Egypt had been broken at Carchemish, and Babylonian power now pressed on the coast. Ashkelon, a great port city, stood in the way.',
+      what: 'In 604 BC Nebuchadnezzar marched into the Levant and captured Ashkelon. The chronicle says the city’s king was taken to Babylon, and the city itself was plundered and levelled.',
+      consequence: 'The coastal cities submitted, and further Babylonian campaigns followed in the three succeeding years.',
+    },
+    secondary: {
+      cause: "Nebuchadnezzar had defeated the Egyptian army at Carchemish in 605 BC and taken the throne of Babylon in the same season. His father Nabopolassar’s death opened the reign, and the Levantine states, Judah among them, submitted and paid tribute, while the great port cities of the coast still held out.",
+      what: 'The Babylonian Chronicle records that in 604 BC Nebuchadnezzar campaigned in the Levant and conquered Ascalon, whose king was captured and taken to Babylon while the city was plundered and levelled to the ground. The campaign followed oaths of fealty from the rulers of Phoenicia, and excavation has confirmed that the city was destroyed at this point.',
+      consequence: 'The fall of Ashkelon opened the Levantine coast to Babylon. The submission of the local states, Judah among them, is recorded for the same season, and further campaigns to extend Babylonian control followed in the three succeeding years.',
+    },
+    university: {
+      cause: 'The Babylonian Chronicle preserves brief accounts of Nebuchadnezzar’s military activities in his first eleven years as king, and the entry for 604 BC is the fullest notice of his early Levantine policy. Egypt had been broken at Carchemish the year before, and the rulers of the coast had sworn fealty, but the great port cities remained the weak point of Babylonian control, and the chronicle’s account of the siege of an unnamed city shows how much of this reign rests on fragmentary stones.',
+      what: 'The chronicle says that in 604 BC Nebuchadnezzar campaigned in the Levant and conquered Ashkelon, whose king was captured and taken to Babylon while the city was plundered and levelled to the ground; modern excavation at the site has confirmed destruction at this horizon. The archived Britannica life places the expedition between June and December of 604, records the submission of the local states, Judah among them, and names the capture of the city. The campaign followed oaths of fealty from the rulers of Phoenicia.',
+      consequence: 'The fall of the port turned the Levantine shore over to Babylonian control, and the fate of its king, captured and carried to Babylon, became a standing image of the young reign. The chronicle’s brief entry for 604 anchors the modern chronology of Nebuchadnezzar’s early wars, from the fealty of Phoenicia to the clash with Egypt in 601 BC, when the Babylonian army suffered heavy losses and some vassals, Judah among them, slipped away.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Babylon had beaten Egypt at Carchemish. The coast now looked to the new king.',
+    what: 'In 604 BC Nebuchadnezzar took Ashkelon. Its king was carried off to Babylon.',
+    consequence: 'The coastal cities submitted. Babylon held the road to Egypt.',
+  },
+};
+
 export const babylon648: EraEvent = {
   id: 'babylon_648',
   date: '-648',
@@ -1184,6 +1227,26 @@ const taharqaMemphis669Place: EraLine = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+};
+
+const ashkelon604Place: EraLine = {
+  id: 'ashkelon_604_place',
+  name: 'Ashkelon',
+  from: '-604',
+  to: '-604',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylonia',
+  summary:
+    'Nebuchadnezzar captured Ashkelon in 604 BC; its king was taken to Babylon and the city was plundered.',
+  waypoints: [{ name: 'Ashkelon', lat: 31.673851, lng: 34.5752428 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
   ],
 };
 
@@ -2458,6 +2521,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   memphis671,
   taharqaMemphis690,
   taharqaMemphis669,
+  ashkelon604,
   thebes663,
   susa647,
   babylon648,
@@ -2908,6 +2972,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   memphis671Place,
   taharqaMemphis690Place,
   taharqaMemphis669Place,
+  ashkelon604Place,
   thebes663Place,
   susa647Place,
   babylon648Place,
@@ -2951,6 +3016,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
   { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
+  { lineId: 'ashkelon_604_place', eventId: 'ashkelon_604', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
   { lineId: 'babylon_648_place', eventId: 'babylon_648', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
