@@ -1839,7 +1839,136 @@ export const nabonidus556: EraEvent = {
   ],
 };
 
+export const gyges680: EraEvent = {
+  id: 'gyges_680',
+  date: '-680',
+  precision: 'year',
+  title: 'Gyges seizes the Lydian throne and founds the Mermnad dynasty',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Lydia'],
+  figures: [],
+  note: 'Wikipedia places the reign at c. 680–644 BC; the 1911 Britannica prints Geizer’s 687–652 and Winckler’s 690–657, and says the Assyrian inscriptions show the Lydian chronology of Herodotus about twenty years in excess. The accession year used here sits at the head of the tighter modern pair, and no source prints a year for the founding of the dynasty as a separate act.',
+  mapNote: 'Sardis in Lydia is the seat of the Mermnad dynasty Gyges founded; the citadel mound at Sart still carries the capital’s remains, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Gyges fell from the Lydian king’s favour and feared the punishment that awaited him.',
+      what: 'He seized the throne, won Delphi’s backing, and founded the Mermnad dynasty at Sardis.',
+      consequence: 'Lydia became a military power under a new royal line that ruled for generations.',
+    },
+    secondary: {
+      cause: 'Gyges rose during the turmoil after the Cimmerian invasions, and the oracle of Apollo at Delphi confirmed his kingship immediately after he seized the throne, which he sealed with lavish offerings of gold and silver.',
+      what: 'He attacked the Ionian cities of Miletus, Smyrna, and Colophon to fill the power vacuum, could not take Miletus, and made peace with the city instead, while the Troad was conquered and Colophon captured from the Greeks.',
+      consequence: 'The consolidations made Lydia a military power, and in his later years Gyges sent an embassy to Assur-bani-pal at Nineveh, hoping for help against the barbarians who had overrun Asia Minor.',
+    },
+    university: {
+      cause: 'The documentation for Gyges is unusually rich for early Lydia: Greek tradition preserves the rise and the legends around it, the Assyrian annals name a Gu(g)gu king of Luddi whom scholars identify with him, and Delphi kept his dedications into the classical age, where Herodotus still saw most of the silver at Delphi coming from them.',
+      what: 'The 1911 Britannica prints two modern reign pairs, 687–652 and 690–657, and notes that the chronology of the Lydian kings given by Herodotus runs about twenty years long against the Assyrian records; the Wikipedia record places the reign at c. 680–644. Gyges attacked Miletus, Smyrna, and Colophon, held the Troad, and in his later years sent an embassy to Assur-bani-pal at Nineveh for help against the invaders.',
+      consequence: 'In 644 BC the Cimmerians returned under their king Lygdamis, Sardis was sacked, and Gyges was killed; Assyrian records blamed his defeat on his decision to act independently from Assyria, and the dynasty he founded nevertheless outlasted him by generations, carrying Lydia to the height of wealth and power that later Greek tradition remembered for centuries.',
+    },
+  },
+  story: {
+    cause: 'A favourite fell from the king’s grace. The throne looked empty.',
+    what: 'Gyges seized it. Delphi said he should rule.',
+    consequence: 'Lydia grew strong under his line. Sardis kept his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gyges_of_Lydia', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gyges',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const omriSamaria: EraEvent = {
+  id: 'omri_samaria',
+  date: '-880',
+  precision: 'year',
+  title: 'Omri makes Samaria the capital of Israel',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: [],
+  note: 'Neither source prints a year for the building, and the middle of the reign 885–874 BC on the Wikipedia record is used; the 1911 Britannica calls Omri the first great king of Israel after the separation of the two kingdoms and records the purchase of Samaria, which became the capital of his dynasty.',
+  mapNote: 'Samaria in the hill country of Israel is the city Omri built and made his capital; the site keeps the remains of the omrid capital, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'After years of rivalry the northern kingdom needed a stable capital, and Omri held the throne alone.',
+      what: 'He built Samaria and established it as his capital, the seat of the House of Omri.',
+      consequence: 'The city carried the northern kingdom’s royal power for generations, and Assyria remembered the land as the house of Omri.',
+    },
+    secondary: {
+      cause: 'Omri was elected king by the army at Gibbethon after Zimri’s short and violent reign, and after fresh disturbance and rivalry with Tibni ben Ginath he remained in sole possession of the throne of Israel.',
+      what: 'The biblical compiler records briefly his purchase of Samaria, which became the capital of his dynasty; the 1911 Britannica adds that the inscription of Mesha throws welcome light upon his conquest of Moab, and that the land continued to be known to the Assyrians as the house of Omri down to the time of Sargon.',
+      consequence: 'Israel under Omri and his son Ahab held a strong position in the region, and the reputation of the dynasty outlived the biblical narrative’s silence about other actions of his reign.',
+    },
+    university: {
+      cause: 'The record for Omri is thin in the Bible itself and full elsewhere: the Mesha inscription speaks of his conquest of Moab, the Assyrians kept calling the land the house of Omri down to the time of Sargon, and the capital he chose outlived the dynasty, so a king the compiler treats briefly stands at the head of a remembered line.',
+      what: 'The Wikipedia record gives the reign as 885–874 BC and credits Omri with the construction of Samaria and establishing it as his capital, while calling him a successful military campaigner who extended the northern kingdom of Israel. The 1911 Britannica prints the same arc: election at Gibbethon, the fall of Zimri, the defeat of Tibni, the purchase of Samaria, and the Moabite inscription as later confirmation.',
+      consequence: 'Samaria remained the capital of the northern kingdom after Omri, and the house name outlived both the city’s royal age and the kingdom itself when Assyria ended it; that persistence is how a king the Bible treats briefly kept his place in later memory, in the Assyrian records, and in the history of the land he had extended.',
+    },
+  },
+  story: {
+    cause: 'The army chose a new king. The old capital was not enough.',
+    what: 'Omri built a new city. He called it Samaria.',
+    consequence: 'Kings ruled from there for ages. Assyria knew his house.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Omri',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const hezekiahTunnel: EraEvent = {
+  id: 'hezekiah_tunnel',
+  date: '-701',
+  precision: 'year',
+  title: 'Hezekiah’s tunnel brings water into Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'Neither source prints a construction year; the Wikipedia record ties the tunnel to Jerusalem’s preparation for the impending siege by the Assyrians under Sennacherib, and the 1911 Britannica fixes the crisis of 701 BC as the earliest date that could safely be chosen in the reign, so 701 BC is used.',
+  mapNote: 'Jerusalem in Judah is the city whose water supply the tunnel secured, drawing from the spring of Shiloam to the pool within the city; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'Jerusalem faced a siege, and the water outside the walls could fall into enemy hands.',
+      what: 'Hezekiah cut a tunnel through the rock and brought the water of Shiloam into the city, safely inside the walls.',
+      consequence: 'The supply held through the crisis, and the tunnel’s inscription still records the two teams that met in the middle.',
+    },
+    secondary: {
+      cause: 'Sennacherib had come to the throne in 705, vassal kings plotted across the west, and Judah was drawn into a general rising; the Assyrian king turned against Hezekiah, who had imprisoned Padi, its vassal king of Ekron.',
+      what: 'The biblical text says the waters of Shiloam were gathered by the aqueduct into the pool; the Wikipedia record adds that by diverting the waters of the Gihon, Hezekiah prevented the enemy forces under Sennacherib from gaining access to water, while the Siloam inscription says the tunnel was carved out of the living rock by two teams, one starting at each end and then meeting in the middle.',
+      consequence: 'The tunnel kept its place in memory as a work of Hezekiah, and the 1911 Britannica notes the common belief that he constructed the conduit of Siloam, famous for its Hebrew inscription.',
+    },
+    university: {
+      cause: 'The tunnel sits at the meeting point of text and stone: the Bible describes a water works in Hezekiah’s reign, the Siloam inscription commemorates the carving, and the channel itself can still be measured by anyone who walks it today, with the engineers managing to convey the water from the spring to the pool across a very slight gradient.',
+      what: 'The engineering is recorded by the channel itself: according to the Siloam inscription, the tunnel was carved out of the living rock by two teams, one starting at each end of the tunnel and then meeting in the middle, with several directional errors made during its construction. The 1911 Britannica, cautious about the biblical chronology, fixes the crisis of 701 BC as the earliest safe date in Hezekiah’s reign and treats the securing of a good water supply for Jerusalem as part of his preparations before the invasion.',
+      consequence: 'Scholarship has weighed the dating and the older Canaanite channel, and recent work has discredited the idea that the tunnel was formed by natural processes; the conduit of Siloam remains famous for its Hebrew inscription, and the city’s water story still tells of a siege met with engineering rather than with surrender, and of a king who moved his people’s water inside the walls.',
+    },
+  },
+  story: {
+    cause: 'An army came against the city. The water stood outside.',
+    what: 'Hezekiah cut a tunnel through rock. The water ran inside.',
+    consequence: 'Jerusalem held. The stone still tells the story.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah%27s_tunnel', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
+  gyges680,
+  omriSamaria,
+  hezekiahTunnel,
   qarqar853,
   babylon689,
   babylon626,
@@ -2052,7 +2181,83 @@ const nabonidus556Place: EraLine = {
   ],
 };
 
+/**
+ * Gyges' Sardis (-680), pinned at the citadel mound: the Mermnad seat. The
+ * coordinate reuses the cached Nominatim row for Sardis, Sart, Salihli.
+ */
+const gyges680Place: EraLine = {
+  id: 'gyges_680_place',
+  name: 'Sardis',
+  from: '-680',
+  to: '-680',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lydia',
+  summary:
+    'Gyges seized the Lydian throne and founded the Mermnad dynasty with Sardis as its seat, the citadel city on the Hermus plain.',
+  waypoints: [{ name: 'Sardis', lat: 38.4884501, lng: 28.0401682 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gyges_of_Lydia', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gyges',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Omri's Samaria (-880), pinned at the hill-country capital: the omrid seat.
+ * The coordinate reuses the Samaria row already shipped by this chapter.
+ */
+const omriSamariaPlace: EraLine = {
+  id: 'omri_samaria_place',
+  name: 'Samaria',
+  from: '-880',
+  to: '-880',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Omri built Samaria and established it as his capital, the seat of the House of Omri in the northern kingdom of Israel.',
+  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Omri',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Hezekiah's tunnel (-701), pinned at Jerusalem: the city the water works
+ * served. The coordinate reuses the Jerusalem row already shipped by the
+ * siege and reform lines of this chapter.
+ */
+const hezekiahTunnelPlace: EraLine = {
+  id: 'hezekiah_tunnel_place',
+  name: 'Jerusalem',
+  from: '-701',
+  to: '-701',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Hezekiah’s tunnel brought the water of Shiloam inside the walls of Jerusalem ahead of the Assyrian siege under Sennacherib.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah%27s_tunnel', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  gyges680Place,
+  omriSamariaPlace,
+  hezekiahTunnelPlace,
   olympia776Place,
   elamKassitePlace,
   megiddo609Place,
@@ -2118,4 +2323,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 1 },
   { lineId: 'solon_594_place', eventId: 'solon_594', at: 0 },
   { lineId: 'nabonidus_556_place', eventId: 'nabonidus_556', at: 0 },
+  { lineId: 'gyges_680_place', eventId: 'gyges_680', at: 0 },
+  { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 0 },
+  { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
 ];
