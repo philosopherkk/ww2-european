@@ -2568,6 +2568,123 @@ export const telepinuEdict: EraEvent = {
   ],
 };
 
+export const amarnaLetters: EraEvent = {
+  id: 'amarna_letters',
+  date: '-1350',
+  precision: 'year',
+  title: 'The Amarna letters bind Egypt to the great kings of Asia',
+  kind: 'diplomacy',
+  fronts: ['africa', 'asia'],
+  countries: ['Egypt', 'Babylon', 'Assyria', 'Mitanni'],
+  figures: ['akhenaten'],
+  note: 'The Wikipedia article counts more than three hundred diplomatic tablets, most of them in Akkadian cuneiform, with correspondence from the reigns of Amenhotep III and Akhenaten, and names Tushratta of Mitanni, Abdi-Heba of Jerusalem and Rib-Hadda of Byblos among the writers. The archived World History Encyclopedia article on Hatti dates the whole run to at most thirty years, from ca. 1365 to 1335. The card uses c. 1350 BC, a round year inside that shared window; the archive spans reigns rather than a single season.',
+  mapNote: 'The point marks Amarna in Egypt, the ruined city where the clay tablets of the correspondence were stored and later dug out; it is the same ground the earlier Akhenaten card pins.',
+  levels: {
+    primary: {
+      cause: 'Egypt kept a wide correspondence, and foreign kings wrote to Pharaoh for gold, grain and soldiers.',
+      what: 'The Amarna letters are over three hundred clay tablets of state correspondence, written in cuneiform rather than Egyptian.',
+      consequence: 'The bundle carries the voices of Babylonia, Assyria, Mitanni and the city kings of Canaan in one archive.',
+    },
+    secondary: {
+      cause: 'The diplomacy of the fourteenth century before the common era ran through correspondence between the Egyptian court and the ruling houses of Babylonia, Assyria and Mitanni, together with the city kings of Syria and Canaan, who looked to Pharaoh for grain, gold and troops when raiders pressed their borders.',
+      what: 'The Wikipedia article counts more than three hundred diplomatic letters among the tablets, most of them in Akkadian, the language of diplomacy then, with one long letter in Hurrian. The archived World History Encyclopedia dates the whole run to at most thirty years, from about 1365 to 1335, and names Mitanni, Babylonia, Assyria and Hatti among the correspondents.',
+      consequence: 'Rib-Hadda of Byblos pleaded for military help in over fifty-eight letters; Abdi-Heba of Jerusalem wrote against the raiders at his city; Tushratta of Mitanni appears among the writers the tablets name. The bundle shows a society of great kings addressing one another as brothers.',
+    },
+    university: {
+      cause: 'Before the tablets surfaced, the diplomacy of the Late Bronze Age was known mostly from the monuments of Egypt and from the debts, marriages and truces kings recorded there; the correspondence itself, stored as state papers at Akhetaten, preserved the actual voices of the other courts, including the complaints of vassals whose cities were being harried from across the frontier.',
+      what: 'The Wikipedia article prints the make of the archive: over 300 diplomatic letters, the remainder literary and educational school tablets; most written in a variety of Akkadian sometimes called Canaanite-Akkadian, with one long letter, EA 24, in a late dialect of Hurrian. The archived World History Encyclopedia prints the frame: correspondence between the Egyptian pharaoh and the kings of Mitanni, Babylonia, Assyria and Hatti, covering at most thirty years from ca. 1365 to 1335, most of it in Babylonian, with two letters in Hittite and one each in Hurrian and Assyrian.',
+      consequence: 'The tablets name the players the older histories had left anonymous: Tushratta of Mitanni, Labaya of Shechem, Abdi-Heba of Jerusalem and Rib-Hadda of Byblos, who in over 58 letters pleaded for Egyptian military help. Local diggers found the tablets around 1887 in the ruined city of Amarna and sold them into the antiquities market; the archive now anchors the diplomacy of the age, from the gold complaints of the Kassite kings to the pressure on the Canaanite coast.',
+    },
+  },
+  story: {
+    cause: 'Egypt and the great kings of Asia kept in touch by letter. Their clerks wrote the drafts on clay.',
+    what: 'Clay tablets from Amarna carry the diplomacy of the age. Over three hundred letters link Pharaoh to the great kings.',
+    consequence: 'The archive slept at Amarna until diggers found it. The letters now speak from museum cases.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Amarna_letters', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const hammurabiEshnunna1762: EraEvent = {
+  id: 'hammurabi_eshnunna_1762',
+  date: '-1762',
+  precision: 'year',
+  title: 'Hammurabi occupies Eshnunna in his thirty-first year',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Babylon', 'Eshnunna'],
+  figures: ['hammurabi'],
+  note: 'The Wikipedia article on Eshnunna prints the occupation in 1762 BC, in Year 31 of Hammurabi of Babylon, and says the Babylonians returned the titular deity of Assur, which Eshnunna had taken when it captured that city. The Wikipedia life of Hammurabi places the move just after the Elamite troops withdrew from Eshnunna. The archived World History Encyclopedia sequences the same conquests — Mari, then Ashur, then Eshnunna — and prints that by 1755 BCE Hammurabi ruled all of Mesopotamia. The card uses 1762, the year the Eshnunna record prints.',
+  mapNote: 'The point marks Eshnunna in the Diyala valley of Iraq, the city-state Hammurabi occupied in his thirty-first year; the ground the Elamite wars of the same reign also touch.',
+  levels: {
+    primary: {
+      cause: 'Elamite troops had pressed toward Babylon, and Eshnunna stood in the way of both powers.',
+      what: 'In 1762 BC, in the thirty-first year of his reign, Hammurabi occupied the city of Eshnunna.',
+      consequence: 'Babylon returned the chief god of Assur to that city, which Eshnunna had earlier taken.',
+    },
+    secondary: {
+      cause: 'The kingdom of Elam, with its heartland in the south-west of what is now Iran, moved to expand into the Mesopotamian plain and struck first at Eshnunna; Babylon and its allies in Mari and the north repelled the Elamites with difficulty, and the invaders withdrew from the city.',
+      what: 'The Wikipedia article on Eshnunna prints the year-name: in 1762 BC, in Year 31 of Hammurabi of Babylon, the Babylonians occupied the city, and Hammurabi returned the titular deity of Assur, which Eshnunna had removed when it captured Assur. The life of Hammurabi adds that, in the wake of the Elamite withdrawal, he sought to bring Eshnunna under his control.',
+      consequence: 'The archived World History Encyclopedia prints the same run of conquests from another angle: from Mari, Hammurabi marched on Ashur, took the region of Assyria and finally Eshnunna, so that by 1755 BCE he ruled all of Mesopotamia. The occupation closed the road east.',
+    },
+    university: {
+      cause: 'Eshnunna, a Sumerian city of the Diyala valley under the god Tishpak, had long balanced between Elam and Babylon; its kings had married into Elam, and its later kings fought both ways. When Elam moved to seize the trade routes of the plain, the balance broke: the alliance of Hammurabi with Mari pressed the Elamites back, and the year-names of his court recorded the withdrawal of the Elamite troops from Eshnunna.',
+      what: 'The record the Wikipedia article prints is a year-name: the year Hammurabi took Eshnunna, in Year 31, when the Babylonians occupied the city and returned the titular deity of Assur, which Eshnunna had carried off when it captured Assur. The same article prints the diplomacy around the move: a Mari letter shows Hammurabi weighing whether to annex Eshnunna outright or install a local king, and the archived World History Encyclopedia prints the later frame, the march from Mari through Ashur to Eshnunna, by which 1755 BCE all Mesopotamia answered to Babylon.',
+      consequence: 'The fate of Silli-Sin, the last king the Eshnunna record names, is unknown; the city passed into the Babylonian kingdom that now reached from the lower rivers toward the upper. The god of Assur, returned to its shrine, marked the transfer of lordship from the Diyala kingdom to Babylon, and the conquest set the frame for the wars that followed.',
+    },
+  },
+  story: {
+    cause: 'Elam had pressed into the east. Eshnunna stood between the invaders and Babylon.',
+    what: 'In his thirty-first year Hammurabi moved on Eshnunna. The Babylonians occupied the city.',
+    consequence: 'He sent the god of Assur home. Eshnunna had taken it when it seized that city.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eshnunna', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const hammurabiAccession1792: EraEvent = {
+  id: 'hammurabi_accession_1792',
+  date: '-1792',
+  precision: 'year',
+  title: 'Hammurabi takes the throne of Babylon',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: ['hammurabi'],
+  note: 'Wikipedia prints the reign as c. 1792 to c. 1750 BC and says Hammurabi was preceded by his father, Sin-muballit; its dating section places the middle chronology at 1792 to 1750 BC. The archived World History Encyclopedia prints the same span, reigned 1792-1750 BCE, and says Hammurabi assumed the throne from his father, Sin-Muballit; its Babylon article says the prince ascended upon the abdication of his father. The shorter World History timeline prints 1795 BCE for the start of the reign. The card uses 1792, the year the Wikipedia record and the longer World History account both print.',
+  mapNote: 'The point marks Babylon on the Euphrates in Iraq, the seat Hammurabi ruled from after his father abdicated; the same ground the sack-of-Babylon cards pin.',
+  levels: {
+    primary: {
+      cause: 'The Amorite king of Babylon had a son who would inherit, and the throne changed hands.',
+      what: 'Hammurabi became king of Babylon in 1792 BC, succeeding his father Sin-Muballit.',
+      consequence: 'The new reign began with a small kingdom surrounded by older rival powers.',
+    },
+    secondary: {
+      cause: 'The city of Babylon, under the Amorite dynasty, had grown under Sin-Muballit with public works but had not expanded the kingdom or competed with the rival city of Larsa; the succession therefore handed Hammurabi a throne whose reach stopped at the walls of its own city.',
+      what: 'The Wikipedia article prints the reign as c. 1792 to c. 1750 BC and names Sin-muballit as predecessor; its dating section prints the middle chronology, 1792 to 1750 BC. The archived World History Encyclopedia prints the same span and says Hammurabi assumed the throne from his father; its Babylon article adds that he ascended upon the abdication of his father.',
+      consequence: 'From that throne Hammurabi later conquered the kingdoms of Larsa, Eshnunna and Mari, bringing almost all of Mesopotamia under Babylonian rule; the accession year is the starting point the chronologies reckon from.',
+    },
+    university: {
+      cause: 'The Amorite family that ruled Babylon traced its rise to the years before 1984 BC, when its members already held the throne; Sin-Muballit, the fifth king, completed public works but could not expand the kingdom or compete with Larsa. The middle chronology, which the Wikipedia dating section calls generally the most accurate, places the accession at 1792 BC, against high and low reckonings of 1848 and 1728 BC.',
+      what: 'The Wikipedia article prints the king as the sixth of the First Dynasty of Babylon, reigning from c. 1792 BC to c. 1750 BC, preceded by his father Sin-muballit; a map caption prints the Babylonian territory upon his ascension at c. 1792 BC. The archived World History Encyclopedia prints the same reign, 1792-1750 BCE, and the manner of it: the obscure Amorite prince ascended the throne upon the abdication of his father, King Sin-Muballit, and fairly quickly transformed the city into one of the most powerful in Mesopotamia.',
+      consequence: 'The shorter World History timeline prints 1795 BCE for the start of the reign and dates the walls of Babylon to c. 1792; the divergence is a chronology question, not a question of the event. What every account shares is the transfer itself: a father abdicating, a son taking the throne of Babylon, and a kingdom that within two decades would answer to one king from the lower rivers to the middle Euphrates.',
+    },
+  },
+  story: {
+    cause: 'Sin-Muballit ruled Babylon, but the kingdom stayed small. It could not expand against its rivals.',
+    what: 'Hammurabi ascended the throne when his father abdicated. The middle reckoning dates it 1792 BC.',
+    consequence: 'Rivals in Larsa, Eshnunna and Mari soon felt his hand. The kingdom began to push outward.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/babylon/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -2607,6 +2724,9 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   burnaBuriashEgypt,
   zimriLimMari,
   telepinuEdict,
+  amarnaLetters,
+  hammurabiEshnunna1762,
+  hammurabiAccession1792,
 ];
 
 export const anitta: EraFigure = {
@@ -2790,6 +2910,54 @@ const telepinuEdictPlace: EraLine = {
   ],
 };
 
+const amarnaLettersPlace: EraLine = {
+  id: 'amarna_letters_place',
+  name: 'Amarna',
+  from: '-1350',
+  to: '-1350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'The Amarna letters, a clay archive of state correspondence, are marked by a single point at Amarna in Egypt, the ruined city where the tablets were stored.',
+  waypoints: [{ name: 'Amarna', lat: 27.659703, lng: 30.9039095 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Amarna_letters', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const hammurabiEshnunnaPlace: EraLine = {
+  id: 'hammurabi_eshnunna_place',
+  name: 'Eshnunna',
+  from: '-1762',
+  to: '-1762',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Hammurabi occupied Eshnunna in his thirty-first year; the point marks the Diyala city-state in what is now Iraq.',
+  waypoints: [{ name: 'Eshnunna', lat: 33.4854617, lng: 44.7286194 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eshnunna', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const hammurabiAccessionPlace: EraLine = {
+  id: 'hammurabi_accession_place',
+  name: 'Babylon',
+  from: '-1792',
+  to: '-1792',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Hammurabi took the throne of Babylon in 1792 BC; the single point marks the city of the Amorite dynasty on the Euphrates.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/babylon/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2825,6 +2993,9 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   burnaBuriashEgyptPlace,
   zimriLimMariPlace,
   telepinuEdictPlace,
+  amarnaLettersPlace,
+  hammurabiEshnunnaPlace,
+  hammurabiAccessionPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2867,4 +3038,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'burna_buriash_egypt_place', eventId: 'burna_buriash_egypt', at: 0 },
   { lineId: 'zimri_lim_mari_place', eventId: 'zimri_lim_mari', at: 0 },
   { lineId: 'telipinu_edict_place', eventId: 'telipinu_edict', at: 0 },
+  { lineId: 'amarna_letters_place', eventId: 'amarna_letters', at: 0 },
+  { lineId: 'hammurabi_eshnunna_place', eventId: 'hammurabi_eshnunna_1762', at: 0 },
+  { lineId: 'hammurabi_accession_place', eventId: 'hammurabi_accession_1792', at: 0 },
 ];
