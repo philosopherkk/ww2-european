@@ -1850,6 +1850,62 @@ const edictOfMilan313Place: EraLine = {
   ],
 };
 
+export const constantineDeath337: EraEvent = {
+  id: 'constantine_death_337',
+  date: '0337',
+  precision: 'year',
+  title: 'Constantine the Great dies and is buried at Constantinople',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'The two records print the same year for the death but only one prints the day. The 1911 Britannica article on Constantine (emperors) says that in 337 war broke out with Persia, that Constantine was taken ill while preparing to lead his army in person, and that after a vain trial of the baths at Helenopolis he died at Ancyrona, a suburb of Nicomedia, on the 22nd of May, having been baptised by Eusebius shortly before; it adds that he was buried in the church of the Apostles at Constantinople and that his sons assumed the title of Augustus together on the 9th of September that year. The Wikipedia article on Constantius II says that in early 337 Constantius hurried to Constantinople when his father was near death, that after Constantine died he buried him with lavish ceremony in the Church of the Holy Apostles, and that soon afterwards the army massacred Constantine’s relatives, killing two uncles and seven cousins. The day is printed by the 1911 record only, so the date is kept to the year.',
+  mapNote: 'The point marks the site of Constantinople, modern Istanbul, where Constantine the Great was buried in the church of the Apostles after his death in 337.',
+  levels: {
+    primary: {
+      cause: 'Constantine had ruled the empire for more than thirty years, and illness came upon him in his last year.',
+      what: 'In 337 Constantine the Great died. He was buried at Constantinople in the church of the Apostles.',
+      consequence: 'His three sons took over the empire between them, and the army soon killed many of his relatives.',
+    },
+    secondary: {
+      cause: 'Constantine had been acclaimed by the army at Eboracum in 306 after his father died, and he held the supreme government ever since, celebrating his thirtieth year as emperor in 335.',
+      what: 'The 1911 record says that war with Persia broke out in 337 and that Constantine prepared to lead his army in person, but illness overtook him before the campaign. He died after a vain trial of the baths at Helenopolis, and Wikipedia says that Constantius hurried to Constantinople when his father was near death and buried him with lavish ceremony in the Church of the Holy Apostles.',
+      consequence: 'The empire passed to his three sons, who assumed the title of Augustus in the same year and met the following year at Viminiacum to divide the provinces. Soon afterwards the army massacred Constantine’s relatives, killing two uncles and seven cousins, including Hannibalianus and Dalmatius, and leaving the three brothers in possession.',
+    },
+    university: {
+      cause: 'Constantine I, known as the Great, was born at Naissus and was acclaimed Augustus at Eboracum on the 25th of July 306, when the army saluted him on the death of his father Constantius. He retained the supreme government through the ending of the tetrarchy, and in 335 celebrated his tricennalia. In 337 Shapur II of Persia asserted his claim to the provinces conquered by Diocletian, and war broke out.',
+      what: 'Illness overtook him before the campaign could begin. The 1911 record places the death at Ancyrona, a suburb of Nicomedia, on the 22nd of May 337, after the baths at Helenopolis had been tried in vain, and says that Christian baptism came from the hands of Eusebius shortly before the end. The Wikipedia account relates that the son Constantius hurried to Constantinople in early 337 on news of his father’s failing health, and that the burial followed with lavish ceremony in the Church of the Holy Apostles, the 1911 record naming the church of the Apostles at Constantinople as the resting place.',
+      consequence: 'The succession was settled but not bloodlessly. The 1911 record prints that on the 9th of September that year the three sons assumed the title of Augustus together, and that a meeting at Viminiacum in 338 arranged the distribution of the empire: Britain, Spain and the Gauls to the eldest, Pontus, Asia, the East and Egypt to Constantius, and Africa, Pannonia and the Italies to Constans, with Macedonia, Dalmatia and Thrace added to his share. The Wikipedia account adds that the soldiers killed the kindred of the emperor, two uncles and seven cousins among them, and left the three brothers ruling.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantius_II', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Constantine ruled for a very long time. He grew old and fell ill.',
+    what: 'The emperor died in 337. His sons gave him burial in the city of Constantinople.',
+    consequence: 'The three brothers now ruled everything. Some of his family were killed.',
+  },
+};
+
+const constantineDeath337Place: EraLine = {
+  id: 'constantine_death_337_place',
+  name: 'Constantinople',
+  from: '0337',
+  to: '0337',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantius',
+  summary:
+    'After Constantine the Great died in 337, his son Constantius buried him at Constantinople in the church of the Apostles.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantius_II', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1880,6 +1936,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   diocletianAbdication305,
   constantinople330,
   edictOfMilan313,
+  constantineDeath337,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1924,6 +1981,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   diocletianAbdication305Place,
   constantinople330Place,
   edictOfMilan313Place,
+  constantineDeath337Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1951,5 +2009,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
   { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
   { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
+  { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
   ...pollentia402Links,
 ];
