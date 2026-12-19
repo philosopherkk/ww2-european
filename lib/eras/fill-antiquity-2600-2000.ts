@@ -1570,6 +1570,48 @@ export const shuSinWall: EraEvent = {
   },
 };
 
+export const sumerianRenaissance: EraEvent = {
+  id: 'sumerian_renaissance',
+  date: '-2050',
+  precision: 'year',
+  title: 'The Sumerian Renaissance flourishes under the dynasty of Ur',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: [],
+  note: 'Both sources print the span of the dynasty as about 2112 to 2004 BC and use the label Sumerian Renaissance for the age; the year used here is a mid-period shelf date, since the flourishing is spread across the reigns of the dynasty rather than fixed to one. The dynasty history adds that the label also covers the dynasty of Gudea of Lagash, which ended with the beginning of Ur III.',
+  mapNote: 'The point sits at Ur, the royal city the survey names as reaching its height in this age; the dynasty’s schools and archives belonged to the whole kingdom, but Ur gave the age its capital.',
+  levels: {
+    primary: {
+      cause: 'The dynasty of Ur held the south after the Gutian collapse, and its kings turned conquest into administration and literature.',
+      what: 'Sumerian replaced Akkadian at the centre of court and school, scribes copied old texts, and the number of written documents multiplied across the kingdom.',
+      consequence: 'Later ages named the age the Sumerian Renaissance, and the document flood still gives historians their fullest picture of early Ur.',
+    },
+    secondary: {
+      cause: 'The third dynasty of Ur ruled from about 2112 to 2004 BC, and its kings, administrators, and scholars worked primarily in Sumerian. The language the Akkadian empire had carried at the centre was now the language of the south’s own courts, and the dynasty gave it a second flowering after the old Sumerian city-states.',
+      what: 'The dynasty history names the age the Neo-Sumerian period or the Sumerian Renaissance, and the survey of Ur agrees: the period saw a proliferation of scribal schools, architectural developments, and improvements to the infrastructure. The abundance of documents is the lasting surprise: the vast majority administrative in nature, they give an impressive amount of information about the functioning of the kingdom, its society and its economy. The same abundance preserved the hymns and school texts that scribes copied for generations.',
+      consequence: 'The renaissance did not outlive the dynasty. When Ur fell, the document trail thinned, and the age it had produced became a memory that later scribes still copied, the way the age had copied the old Sumerian classics.',
+    },
+    university: {
+      cause: 'The middle chronology dates the third dynasty of Ur from about 2112 to 2004 BC, and the dynasty history reaches back further, folding in the dynasty of Gudea of Lagash that ended with the beginning of Ur III. What marks the age is not conquest but continuity: its kings, administrators, and scholars primarily used the Sumerian language and promoted literature in Sumerian, a choice that gave the period its name.',
+      what: 'Three witnesses carry the picture. The dynasty history prints the label itself, the Neo-Sumerian period or Sumerian Renaissance, and the quantity of documents: the vast majority administrative in nature, they record the kingdom’s fields, workshops, and labour in detail. The survey of Ur adds the built world: scribal schools, architectural developments, and improvements to the infrastructure, at the city that reached its height in the age. And the literary corpus, preserved in the same copies, testifies to the primary role of Nippur in royal ideology, so the renaissance was both a southern Sumerian recovery and an imperial cult under Enlil.',
+      consequence: 'The renaissance is the reason the dynasty is studied at all. Without its archives the third dynasty of Ur would be a list of kings and a sack; with them it is a state seen from within, its scribes counting barley and copying hymns. The age ended with the same silence that swallowed its capital, but the copies it made carried Sumerian literature into the schools that followed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'The kings of Ur loved the old Sumerian tongue. Schools opened across the land.',
+    what: 'Scribes copied hymns and counted the kingdom’s grain. Writing filled the temples.',
+    consequence: 'The age was named a renaissance. Its documents still speak to us.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1595,6 +1637,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enheduannaUr,
   mesilimBorder,
   shuSinWall,
+  sumerianRenaissance,
 ];
 
 /**
@@ -1738,6 +1781,26 @@ const shuSinWallPlace: EraLine = {
   ],
 };
 
+const sumerianRenaissancePlace: EraLine = {
+  id: 'sumerian_renaissance_place',
+  name: 'Ur',
+  from: '-2050',
+  to: '-2050',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'Under the dynasty of Ur, about 2112 to 2004 BC, scribes multiplied, schools opened, and the age earned the name Sumerian Renaissance.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
@@ -1760,6 +1823,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   enheduannaUrPlace,
   mesilimBorderPlace,
   shuSinWallPlace,
+  sumerianRenaissancePlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -1789,4 +1853,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 0 },
   { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 1 },
   { lineId: 'shu_sin_wall_place', eventId: 'shu_sin_wall', at: 0 },
+  { lineId: 'sumerian_renaissance_place', eventId: 'sumerian_renaissance', at: 0 },
 ];
