@@ -2244,9 +2244,65 @@ export const untashDurUnash: EraEvent = {
   },
 };
 
+export const hammurabiCode1750: EraEvent = {
+  id: 'hammurabi_code_1750',
+  date: '-1750',
+  precision: 'year',
+  title: 'Hammurabi’s laws are set down on a stele at Babylon',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: ['hammurabi'],
+  note: 'Wikipedia prints that Hammurabi, the sixth king of the Amorite First Dynasty of Babylon, ruled from around 1792 to around 1750 BC by the middle chronology, and that the stele of his laws was rediscovered in 1901 at Susa, taken there as plunder; the archived Britannica biography prints that Hammurabi ruled Babylon from about 1792 to 1750 BCE, that his set of laws consists of his legal decisions collected toward the end of his reign, and that they were inscribed on a stela in Babylon’s temple of Marduk, once considered the oldest promulgation of laws in human history. The date 1750 is the end of the reign both records give, and the Britannica ties the collection of the laws to the end of that reign; the card does not claim a day or a precise year for the promulgation itself.',
+  mapNote: 'Babylon: the city where the stele of Hammurabi’s laws was set up in the temple of Marduk, and where the king whose legal decisions were collected toward the end of his reign ruled; the point marks the same ground the earlier Babylon cards pin.',
+  levels: {
+    primary: {
+      cause: 'Hammurabi had won Babylonia for his line, and he wanted his justice recorded for the whole land, to prevent the strong from oppressing the weak.',
+      what: 'Around 1750 BC the laws of Hammurabi were set down on a stele at Babylon, his legal decisions collected toward the end of his reign, and placed in the temple of Marduk.',
+      consequence: 'The code was once considered the oldest promulgation of laws in human history, and the stele was later carried to Susa as plunder.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that Hammurabi, the sixth king of the Amorite First Dynasty of Babylon, ruled from around 1792 to around 1750 BC by the middle chronology; the archived Britannica prints the same span, about 1792 to 1750 BCE, and calls him the sixth and best-known ruler of the first dynasty of Babylon.',
+      what: 'The Britannica prints that his code consists of his legal decisions collected toward the end of his reign, 282 case laws with economic provisions, inscribed on a stela in Babylon’s temple of Marduk; Wikipedia prints that the primary copy stands on a basalt stele about 2.25 metres tall, with Hammurabi before Shamash, the sun god and god of justice, in relief at the top.',
+      consequence: 'Wikipedia prints that the stele was rediscovered in 1901 at Susa, where it had been taken as plunder 600 years after its creation; the Britannica prints that the code was once considered the oldest promulgation of laws in human history.',
+    },
+    university: {
+      cause: 'The archived Britannica prints the frame: Hammurabi, c. 1792–1750 BCE, sixth and best-known ruler of the first (Amorite) dynasty of Babylon, noted for his surviving set of laws, once considered the oldest promulgation of laws in human history; his laws, the notice adds, are not a law code in the modern sense but an expression of his concern to be a just ruler, an ideal pursued by Mesopotamian kings at all times.',
+      what: 'Wikipedia prints the stele and its text: the primary copy is inscribed on a basalt stele 2.25 metres tall, the top features Hammurabi with Shamash, the Babylonian sun god and god of justice, and below the relief run about 4,130 lines of cuneiform, one fifth prologue and epilogue in poetic style and four fifths the laws generally so called; in the prologue Hammurabi claims the gods granted him rule to prevent the strong from oppressing the weak. The Britannica prints the collection: 282 case laws with economic provisions, gathered toward the end of his reign and set on a stela in Babylon’s temple of Marduk.',
+      consequence: 'Wikipedia prints the stele’s afterlife: rediscovered in 1901 at the site of Susa in present-day Iran, taken as plunder 600 years after its creation, and still one of the most recognizable legal texts of the ancient Near East, written in the Old Babylonian dialect of Akkadian; the Britannica prints the judgment of ages: the laws were once considered the oldest promulgation of laws in human history.',
+    },
+  },
+  story: {
+    cause: 'Hammurabi ruled Babylonia. He wanted his justice written down.',
+    what: 'Around 1750 BC his laws were cut into stone. The stele stood in Babylon.',
+    consequence: 'For centuries the stele lay in Susa, taken as plunder. Then it was found again.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Code_of_Hammurabi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const hammurabiCode1750Place: EraLine = {
+  id: 'hammurabi_code_1750_place',
+  name: 'Babylon',
+  from: '-1750',
+  to: '-1750',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Around 1750 BC the laws of Hammurabi were set down on a stele at Babylon, in the temple of Marduk.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: hammurabiCode1750.sources,
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
+  hammurabiCode1750,
   thutmoseMitanni,
   idrimiAlalakh,
   saushtatarAshur,
@@ -2349,6 +2405,7 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   anittaHattusaPlace,
   hammurabiLarsaPlace,
   hammurabiMariPlace,
+  hammurabiCode1750Place,
   thutmoseMitanniPlace,
   idrimiAlalakhPlace,
   saushtatarAshurPlace,
@@ -2380,6 +2437,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
+  { lineId: 'hammurabi_code_1750_place', eventId: 'hammurabi_code_1750', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
