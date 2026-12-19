@@ -957,6 +957,40 @@ const artemision480Place: EraLine = {
   ],
 };
 
+const melos416Place: EraLine = {
+  id: 'melos_416_place',
+  name: 'Melos',
+  from: '-416',
+  to: '-416',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Athens besieged Melos in 416 BC, took the island city, and killed the men after it yielded.',
+  waypoints: [{ name: 'Melos', lat: 36.7093441, lng: 24.5068338 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Melos', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Thuc.+5.116', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+const cyzicus410Place: EraLine = {
+  id: 'cyzicus_410_place',
+  name: 'Cyzicus',
+  from: '-410',
+  to: '-410',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Athens destroyed the Spartan fleet off Cyzicus on the Propontis coast in 410 BC.',
+  waypoints: [{ name: 'Cyzicus', lat: 40.3879552, lng: 27.8705481 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cyzicus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/cyzicus/', publisher: 'Livius' },
+  ],
+};
+
 const salamis480Place: EraLine = {
   id: 'salamis_480_place',
   name: 'Salamis',
@@ -3447,6 +3481,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   gaugamela331Place,
   chaeronea338Place,
   syracuse415Place,
+  melos416Place,
+  cyzicus410Place,
   brasidasAcanthusAmphipolis,
   athens404Place,
   mytilene427Place,
@@ -3506,6 +3542,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
+  { lineId: 'melos_416_place', eventId: 'melos_416', at: 0 },
+  { lineId: 'cyzicus_410_place', eventId: 'cyzicus_410', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
