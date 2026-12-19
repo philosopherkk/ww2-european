@@ -1513,6 +1513,61 @@ const nicaeaCouncil325Place: EraLine = {
   sources: nicaeaCouncil325.sources,
 };
 
+export const edictThessalonica380: EraEvent = {
+  id: 'edict_thessalonica_380',
+  date: '0380-02',
+  precision: 'month',
+  title: 'Three emperors issue the Edict of Thessalonica',
+  kind: 'diplomacy',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the Edict of Thessalonica was jointly issued by Theodosius I, Gratian and Valentinian II on 27 February 380, was incorporated into Book XVI of the Theodosian Code, and was the milestone of the official Christianization of the Roman Empire; the 1911 Britannica prints that the emperor, kept from the field by illness at Thessalonica, received baptism from Bishop Ascholius and issued a decree, February 380, in favour of the faith of St Peter and Pope Damasus of Rome. Both records fix February 380; Wikipedia gives the day 27.',
+  mapNote: 'Thessalonica: the city where the three emperors issued the edict in February 380, Theodosius having returned there ill and been baptised by Bishop Ascholius; the point marks the modern city of Thessaloniki, the same ground later cards pin.',
+  levels: {
+    primary: {
+      cause: 'Valens had died and Theodosius ruled in the east; Arianism was widespread in the eastern half, the west had remained Nicene, and one faith was wanted for the whole empire.',
+      what: 'On 27 February 380 Theodosius I, Gratian and Valentinian II jointly issued the edict of Thessalonica, ordering belief in the Father, the Son and the Holy Spirit in equal majesty.',
+      consequence: 'The edict was written into Book XVI of the Theodosian Code and stands as the milestone of the official Christianization of the Roman Empire.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that by 379 Arianism was widespread in the eastern half of the Empire while the west had remained steadfastly Nicene, and that Theodosius, born in Hispania, was himself a Nicene Christian; the Britannica prints that in 379 Theodosius reorganised the army at Thessalonica and carried on a campaign of skirmishes along the Danube.',
+      what: 'Wikipedia prints the edict as jointly issued by Theodosius I, emperor of the East, Gratian, emperor of the West, and Valentinian II on 27 February 380; the Britannica prints that the emperor, kept from the field by illness at Thessalonica, received baptism from Bishop Ascholius and there issued a decree, February 380, in favour of the faith of St Peter and Pope Damasus of Rome.',
+      consequence: 'Wikipedia prints that the edict was incorporated into Book XVI of the Theodosian Code and was the milestone of the official Christianization of the Roman Empire; the Britannica prints that this was to be the true Catholic faith.',
+    },
+    university: {
+      cause: 'The Britannica prints the frame: Theodosius reorganised the army at Thessalonica in 379, induced numerous Gothic bands to give in their allegiance, and his lieutenant Modares, a Gothic refugee, defeated the invaders severely in Thrace; in 380 a serious illness kept him from the field. Wikipedia prints the theological ground: by 379 Arianism was widespread in the eastern half while the west had remained steadfastly Nicene, the council of Nicaea had produced the original text of the Nicene Creed rejecting the Arian confession, and the strife did not end with Nicaea.',
+      what: 'Wikipedia prints the edict’s own terms: following the apostolic teaching and the gospel doctrine, believe in the one deity of the Father, the Son and the Holy Spirit, in equal majesty and in a holy Trinity; those who hold otherwise are styled heretics and must look for divine chastisement and the punishment of the emperors’ authority. The Britannica prints the decree as issued in favour of the faith of St Peter and Pope Damasus of Rome after the baptism at Thessalonica, and prints that the orthodox, the Arians, the Eunomians and the Macedonians afterwards sent champions before the emperor, who decided in favour of the orthodox party.',
+      consequence: 'Wikipedia prints the afterlife: the edict was incorporated into Book XVI of the Theodosian Code, was the milestone of the official Christianization of the Roman Empire, and the Nicene formulation remained contentious even among anti-Arian churchmen; the Britannica prints the later legislation: edicts forbade the unorthodox to hold assemblies in the towns, enjoined the surrender of all churches to the catholic bishops, and overthrew the heathen temples.',
+    },
+  },
+  story: {
+    cause: 'Arius and the Arians split the church. The east leaned Arian, the west held the Nicene faith.',
+    what: 'In February 380 three emperors issued an edict at Thessalonica. It ordered one faith for the whole empire.',
+    consequence: 'The edict entered the law code. Christian worship became the mark of the empire.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Thessalonica', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosius_(emperors)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const edictThessalonica380Place: EraLine = {
+  id: 'edict_thessalonica_380_place',
+  name: 'Thessalonica',
+  from: '0380-02',
+  to: '0380-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In February 380 Theodosius I, Gratian and Valentinian II issued the Edict of Thessalonica at Thessalonica, the city now called Thessaloniki.',
+  waypoints: [{ name: 'Thessaloniki', lat: 40.64, lng: 22.94 }],
+  sources: edictThessalonica380.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1537,6 +1592,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   rome_408,
   romulus_476,
   nicaeaCouncil325,
+  edictThessalonica380,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1575,6 +1631,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   rome408Place,
   romulus476Place,
   nicaeaCouncil325Place,
+  edictThessalonica380Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1596,5 +1653,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'rome_408_place', eventId: 'rome_408', at: 0 },
   { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
   { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
+  { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
   ...pollentia402Links,
 ];
