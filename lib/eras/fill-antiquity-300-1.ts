@@ -711,6 +711,45 @@ export const panormus250: EraEvent = {
   },
 };
 
+export const lilybaeum250: EraEvent = {
+  id: 'lilybaeum_250',
+  date: '-250',
+  precision: 'year',
+  title: 'Rome besieges Lilybaeum for nine years',
+  kind: 'siege',
+  fronts: ['mediterranean'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['marcus_atilius_regulus', 'lucius_manlius_vulso'],
+  note: 'Wikipedia dates the siege to 250–241 BC, nine years, at Lilybaeum, modern Marsala, and ends it with the peace after the Roman fleet defeated the Carthaginian fleet near the city at the Aegates Islands: the city was still in Carthaginian hands, and under the Treaty of Lutatius Carthage withdrew from Sicily and the city was evacuated the same year. Livius’ chronology has both consuls commencing the siege of Lilybaeum in 250, the siege of Lilybaeum and Drepana continuing through the years that follow, Hamilcar Barca arriving in Sicily in 247, and peace negotiated with Gesco after the battle of the Aegates Islands on 10 March 241. The nine-year span, the start in 250, the long continuation, Hamilcar’s arrival in 247, the consuls Regulus and Manlius Vulso at the opening, and the peace after the Aegates are shared. The force count over 100,000, the name of Gisco as governor who agreed the terms, and the evacuation of the city in the same year are on the Wikipedia page only. The card is dated to the opening year, 250.',
+  mapNote: 'Lilybaeum, modern Marsala on the west coast of Sicily, held out through a nine-year Roman siege from 250 to 241 BC, and the city was evacuated under the peace that followed the Aegates Islands.',
+  levels: {
+    primary: {
+      cause: 'Rome had crossed to Sicily in 264 BC and was pushing the Carthaginians back. Lilybaeum, the great Carthaginian base in the west of the island, was the prize the war’s last years turned on.',
+      what: 'From 250 to 241 BC Roman armies besieged the city and never took it by storm. Hamilcar Barca came in 247 to revive the Carthaginian war, and the siege ground on.',
+      consequence: 'After the Roman fleet won at the Aegates Islands, Carthage sued for peace. Under the treaty Carthage left Sicily, and the city was evacuated the same year.',
+    },
+    secondary: {
+      cause: 'Rome and Carthage had been at war since 264 BC, fighting mostly on Sicily and the waters around it. By 250 the Romans held most of the island, and for that year the consuls Gaius Atilius Regulus and Lucius Manlius Vulso led a large force against Lilybaeum, with more than a hundred thousand men by the published count and a strong naval contingent with them.',
+      what: 'The siege lasted nine years. The Livius chronology has both consuls commencing it in 250 and the siege of Lilybaeum and Drepana continuing through the years that follow, with Hamilcar Barca arriving in Sicily in 247 and skirmishing along the coast. Roman commanders changed from year to year, but the pressure on the walls did not. In the end the Carthaginian Senate ordered Hamilcar to negotiate a peace, and he left the island in a rage.',
+      consequence: 'The city did not fall to the battering engines. It outlasted the war. After the Roman fleet defeated the Carthaginian fleet at the Aegates Islands in March 241, Carthage sued for peace, and under the terms of the treaty Carthage withdrew from Sicily and the city was evacuated the same year. Sicily became the first Roman province, governed by a praetor.',
+    },
+    university: {
+      cause: 'The war began in 264 BC, and by 250 the Romans held much of Sicily, yet Lilybaeum remained the Carthaginian heart of the island: a fortified western port that could shelter fleets and supply the war. The consuls of 250, Gaius Atilius Regulus and Lucius Manlius Vulso, both experienced men who had served as consuls before, brought two consular armies against the city, more than a hundred thousand men by the published count, with a strong naval contingent. The siege that followed was the longest of the war and defined its last phase.',
+      what: 'The account follows the siege year by year. The consuls of 250 opened it; later commanders kept it up; Hamilcar Barca, who arrived in Sicily in 247, fought to revive the Carthaginian cause without forcing a decisive battle. The Livius chronology agrees on the long pressure, naming the siege of Lilybaeum and Drepana continuing through the mid-war years and the skirmishing around the coast. In 241 the Romans built a new fleet, met the Carthaginian fleet not far from Lilybaeum, and defeated it at the Aegates Islands. The Carthaginians sued for peace, and the war ended after twenty-three years with a Roman victory.',
+      consequence: 'The siege ended not with a storm but with a treaty. The city was still in Carthaginian hands when the peace was made, and under the Treaty of Lutatius Carthage had to withdraw from Sicily, and the city was evacuated the same year. Gisco, the governor of Lilybaeum, agreed the terms with the Romans, and Sicily became the first Roman province, governed by a praetor. The nine-year investment had done what no battle could: it fixed Rome on the island, exhausted the Carthaginian war effort, and left the city’s long resistance as the hardest chapter of the Roman advance.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(250%E2%80%93241_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: 'Rome and Carthage fought over Sicily. One Carthaginian city still held the far west.',
+    what: 'Roman armies besieged Lilybaeum for nine years. The walls never fell.',
+    consequence: 'The peace came after Rome won at sea. The city left the island the same year.',
+  },
+};
+
 export const aegates241: EraEvent = {
   id: 'aegates_241',
   date: '-241-03-10',
@@ -1371,6 +1410,7 @@ export const ANTIQUITY_300_1_EVENTS: EraEvent[] = [
   actium31,
   mylae260,
   panormus250,
+  lilybaeum250,
   aegates241,
   sentinum295,
   corinth146,
@@ -1441,6 +1481,23 @@ const agrigentum262March: EraLine = {
     { name: 'Agrigento', lat: 37.3122991, lng: 13.5746500 },
   ],
   sources: agrigentum262.sources,
+};
+
+const lilybaeum250Place: EraLine = {
+  id: 'lilybaeum_250_place',
+  name: 'Lilybaeum',
+  from: '-250',
+  to: '-250',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary:
+    'Lilybaeum, modern Marsala, held a nine-year Roman siege from 250 to 241 BC and was evacuated under the peace that followed.',
+  waypoints: [{ name: 'Marsala', lat: 37.7979221, lng: 12.4342091 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(250%E2%80%93241_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius.org' },
+  ],
 };
 
 const panormus250Place: EraLine = {
@@ -1520,6 +1577,7 @@ const drepana249March: EraLine = {
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
   agrigentum262March,
   panormus250Place,
+  lilybaeum250Place,
   tunes255Place,
   mylae260Place,
   ecnomus256March,
@@ -1540,6 +1598,7 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 1 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 0 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 1 },
+  { lineId: 'lilybaeum_250_place', eventId: 'lilybaeum_250', at: 0 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
   { lineId: 'mylae_260_place', eventId: 'mylae_260', at: 0 },
   { lineId: 'ecnomus_256_march', eventId: 'ecnomus_256', at: 0 },
