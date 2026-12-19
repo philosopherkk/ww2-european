@@ -1356,6 +1356,90 @@ export const sharKaliSharriAkkad: EraEvent = {
   },
 };
 
+export const shulgiReforms: EraEvent = {
+  id: 'shulgi_reforms',
+  date: '-2094',
+  precision: 'year',
+  title: 'Shulgi standardises the kingdom and takes the divine title',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: [],
+  note: 'The middle chronology gives Shulgi’s reign about 2094 to 2047 BC, and Wikipedia’s infobox prints c. 2094 to c. 2046 BC with death c. 2046. The year used here opens the reign rather than dating one act of reform, since the standardisation, the road works, and the divine cult are spread across the whole reign in both tellings. Britannica prints the dynasty’s span as c. 2112 to c. 2004.',
+  mapNote: 'The point sits at Ur, the capital Shulgi ruled and the seat of his reforms. His year names also record road works, including the straightening of the road from Nippur, but the kingdom’s centre stays Ur.',
+  levels: {
+    primary: {
+      cause: 'Shulgi, son of Ur-Nammu, took the throne of Ur about 2094 BC, after Gutian rule had broken and his father had founded the third dynasty.',
+      what: 'He standardised weights and measures across the realm, repaired roads and canals, restored sanctuaries, and was worshipped as the protector god of his land.',
+      consequence: 'The reformed kingdom lasted about a century, until Elam rose in rebellion and overthrew the dynasty of Ur.',
+    },
+    secondary: {
+      cause: 'Shulgi acceded at Ur about 2094 BC as son and successor of Ur-Nammu, the founder of the third dynasty, which arose after Utu-Hengal threw off the Gutians. The realm his father built was held together by conquest alone, and the opening years of the reign show a court intent on binding the cities into one administration.',
+      what: 'The programme reached deep into daily life. Provincial governors answered to the crown, major sanctuaries were restored, and roads and canals were built and repaired, with one year name marking the straightening of the road from Nippur. Weights and measures were standardised across the cities, and the legal code issued by his father was compiled. Shulgi allied with Mari through a royal marriage, and he was worshipped as protector god of the land, with temples, statues, and festivals in his honour, one of them naming a month of the kingdom’s calendar.',
+      consequence: 'The settlement held for a century. The dynasty ran from about 2112 to 2004 BC, and Shulgi’s divine title outlived his reign. Elam, conquered early in his rule, rose again in rebellion and brought the house of Ur down, an event remembered afterwards in dirges and omen texts.',
+    },
+    university: {
+      cause: 'The middle chronology places the reign of Shulgi at about 2094 to 2047 BC, the second of the rulers of the third dynasty of Ur after Ur-Nammu, and the dynasty itself at about 2112 to 2004 BC. His father had taken kingship in the south after the Gutian collapse, and the new house needed a logic of rule that conquest alone could not supply. Shulgi’s answer was standardisation: one administration, one set of measures, one legal tradition, and one king whose status was lifted above the old pattern of city stewardship.',
+      what: 'The evidence is administrative and liturgical. Year names record road works, including the straightening of the road from Nippur; texts show a provincial administration under royal governors; sanctuaries were restored and endowments recorded. Weights and measures were standardised, and a legal code associated with his father was compiled into the corpus. Diplomacy reached Syria, where an alliance with Mari was cemented by marriage: a son of Shulgi married the daughter of King Apil-kin, who took the name Taram-Uram. The theological climax was the king’s own deification. Hymns present Shulgi as adopted into the divine family of Uruk, son of the goddess Ninsun and King Lugalbanda and thus brother of Gilgamesh, and temples, cult statues, and month-naming festivals mark him as protector god of the land rather than the god of one city.',
+      consequence: 'The administrative state Shulgi built is among the best-documented of its age, and it carried the dynasty through the crises of his successors. The dynasty ended when Elam, vassal after a virtual conquest early in Shulgi’s reign, rebelled and overthrew the house of Ur, an event Mesopotamia remembered in dirges. The pattern of divine kingship he promoted returned in later Mesopotamian courts, and the standardised measures outlived the dynasty that fixed them.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shulgi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260215030107/https://www.britannica.com/biography/Shulgi',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Shulgi took his father’s throne at Ur. The land needed one set of rules.',
+    what: 'He fixed the weights and measures. He mended the roads, and towns worshipped him as a god.',
+    consequence: 'His dynasty ran a hundred years. Elam rose and broke it.',
+  },
+};
+
+export const urNammuCode: EraEvent = {
+  id: 'ur_nammu_code',
+  date: '-2100',
+  precision: 'year',
+  title: 'Ur-Nammu issues the oldest known law code',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: [],
+  note: 'Wikipedia dates the reign of Ur-Nammu to 2112–2095 BC and credits the laws to him in the preface, while the encyclopedia places the code in the middle of the 21st century BC. The year used here, about 2100, sits inside both spans. The code survives only on Old Babylonian copies written centuries after the promulgation, so no tablet can be tied to a single day of issue.',
+  mapNote: 'The point sits at Ur, the city whose king gave the laws their name. Fragments of copied tablets were later dug from Ur itself in 1965, and from Nippur in 1952.',
+  levels: {
+    primary: {
+      cause: 'Ur-Nammu ruled Ur and the cities of the south after the Gutian collapse, and he gave his realm a written law instead of rule by custom alone.',
+      what: 'Scribes wrote his judgments on clay tablets in Sumerian, setting fines for bodily injury and the flight of slaves, and naming the gods who called him to kingship.',
+      consequence: 'The code is the oldest law text known so far, three centuries older than the later collection of Hammurabi.',
+    },
+    secondary: {
+      cause: 'Ur-Nammu founded the third dynasty of Ur after Utu-Hengal drove off the Gutians, and his realm grew beyond the city that gave the house its name. A kingdom spread over the cities of Sumer needed rules that scribes could copy and officials could apply, so the king’s judgments were written down.',
+      what: 'The laws survive on Old Babylonian tablets copied centuries later. Two fragments found at Nippur were translated in 1952, and two more found at Ur in 1965 allowed some thirty of the fifty-seven laws to be reconstructed. The prologue credits the laws directly to the king. The judgments take the form of if a wrong is done, then a fine follows: bodily damage is paid for in silver, while murder, robbery, adultery and rape remain capital offences.',
+      consequence: 'The code sets the pattern later Babylonian law follows: cases written out, fines fixed for injury, and the king named as the servant of the gods who kept the land in justice. It stands as the earliest known example of law written and promulgated by royal authority.',
+    },
+    university: {
+      cause: 'The preface of the code credits it directly to Ur-Nammu of Ur, whose reign the middle chronology places at 2112 to 2095 BC, and the encyclopedia dates the text to the middle of the 21st century BC. Earlier law collections are remembered, such as the code attributed to Urukagina of Lagash, but none survives; this is the earliest extant legal text, and it is three centuries older than the code of Hammurabi.',
+      what: 'The surviving witnesses are Old Babylonian school copies. The Nippur fragments, translated in 1952, preserved the long prologue and five laws; the Ur fragments of 1965 allowed about thirty of the fifty-seven laws to be reconstructed. The laws are arranged casuistically, if a wrong then a penalty, a pattern nearly all later codes follow. Monetary compensation replaces the eye-for-an-eye principle for bodily damage, though murder, robbery, adultery and rape were capital offences. The text also mirrors the social order: beneath the king, society is divided into free persons and slaves.',
+      consequence: 'The code is the foundation stone of the known tradition of written law. Its casuistic shape and its royal prologue became the grammar later Mesopotamian kings used when they published justice, and Hammurabi’s collection, three centuries newer, inherits both. For the third dynasty of Ur it is at once a charter of the king’s piety and a window into the strata, fines, and offices of the society it governed.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Code_of_Ur-Nammu', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'King Ur-Nammu wrote his rules on clay. The land would be judged by written law.',
+    what: 'Scribes copied the judgments. Some tablets were dug at Ur and Nippur centuries later.',
+    consequence: 'No older law book survives. Hammurabi’s came three centuries after.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1376,6 +1460,8 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   heracleopolis2040,
   intefAbydos,
   kubabaKish,
+  shulgiReforms,
+  urNammuCode,
 ];
 
 /**
@@ -1416,6 +1502,46 @@ export const ANTIQUITY_2600_2000_FIGURES: EraFigure[] = [
   sharKaliSharri,
 ];
 
+const shulgiReformsPlace: EraLine = {
+  id: 'shulgi_reforms_place',
+  name: 'Ur',
+  from: '-2094',
+  to: '-2094',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'Shulgi ruled Ur from about 2094 BC, standardised weights and measures across his kingdom, and took the divine title of protector god of the land.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shulgi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260215030107/https://www.britannica.com/biography/Shulgi',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+const urNammuCodePlace: EraLine = {
+  id: 'ur_nammu_code_place',
+  name: 'Ur',
+  from: '-2100',
+  to: '-2100',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'Ur-Nammu of Ur issued the oldest known surviving law code, written on clay tablets in Sumerian.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Code_of_Ur-Nammu', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20250807175808/https://www.britannica.com/biography/Ur-Nammu',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
@@ -1433,6 +1559,8 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   heracleopolis2040March,
   thebesAbydosMarch,
   kubabaKishPlace,
+  shulgiReformsPlace,
+  urNammuCodePlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -1455,4 +1583,6 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
   { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
+  { lineId: 'shulgi_reforms_place', eventId: 'shulgi_reforms', at: 0 },
+  { lineId: 'ur_nammu_code_place', eventId: 'ur_nammu_code', at: 0 },
 ];
