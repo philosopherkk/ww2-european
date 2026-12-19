@@ -1737,6 +1737,62 @@ const diocletianAbdication305Place: EraLine = {
   ],
 };
 
+export const constantinople330: EraEvent = {
+  id: 'constantinople_330',
+  date: '0330-05-11',
+  precision: 'day',
+  title: 'Constantine dedicates Constantinople as the new capital',
+  kind: 'rising',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: "The two records agree on the inauguration day but differ on the founding year. The Wikipedia lead says the city was founded on the site of the existing city of Byzantium in 324 during the reign of Constantine the Great, initially as Nova Roma, and that in 330 it became the new eastern capital of the Roman Empire; the article infobox prints the built date as 11 May 330. The 1911 article gives the founding as A.D. 328 through the enlargement of the old town of Byzantium, and says the city was inaugurated as a new seat of government on the 11th of May, A.D. 330, named New Rome and styled Constantinople. The card dates the inauguration, which both print as 11 May 330; the founding year is left disputed.",
+  mapNote: "The point marks the historic peninsula of Istanbul, the modern city that stands on the site of Constantinople, where Constantine inaugurated his new capital on 11 May 330.",
+  levels: {
+    primary: {
+      cause: "Constantine the Great chose a site at the Bosporus, on the old town of Byzantium, for a capital of his own.",
+      what: "On 11 May 330 the new city was inaugurated as a seat of government, named New Rome and styled Constantinople.",
+      consequence: "It became the eastern capital of the empire and, after the west was lost, its sole capital for over eleven centuries.",
+    },
+    secondary: {
+      cause: "Constantine the Great decided to transfer the capital of the empire to a site of his own choosing, and the old town of Byzantium, astride the trade route between the Black Sea and the Mediterranean, offered a defensible position at the narrowest point of the Bosporus.",
+      what: "The city was founded on the site of Byzantium and, after enlargement, inaugurated as a new seat of government on 11 May 330. It was named New Rome to mark its dignity and styled Constantinople to perpetuate the fame of its founder; the 1911 article gives the founding as 328, while the Wikipedia lead counts from 324.",
+      consequence: "The new capital marked the empire’s Byzantine era: it remained the eastern capital and, after the western parts were lost in the 5th century, the sole capital, holding that place for more than eleven centuries until 1453.",
+    },
+    university: {
+      cause: "Byzantium had prospered for nearly three centuries under the Pax Romana as a trading city astride the Asiatic-European route, famous for a position difficult to besiege, and lay at the gateway between the Mediterranean and the Black Sea. Constantine the Great resolved to transfer the capital of the empire to a new city on that site; the Wikipedia lead counts the founding from 324, while the 1911 article prints 328 for the enlargement of the old town, and both agree that the inauguration fell in 330.",
+      what: "The records agree on the day of the inauguration. The 1911 article prints that the city was founded by Constantine the Great through the enlargement of the old town of Byzantium and was inaugurated as a new seat of government on the 11th of May, A.D. 330, named New Rome to indicate its political dignity and styled Constantinople to perpetuate the fame of its founder. The Wikipedia lead says the city was founded on the site of Byzantium in 324, initially as Nova Roma, and that in 330 it became the new eastern capital of the Roman Empire; the article infobox prints the built date as 11 May 330. Constantine designated it New Rome, and it was later called Second Rome, Eastern Rome, and Roma Constantinopolitana.",
+      consequence: "The dedication decided the shape of the next empire: Constantinople marks the empire’s Byzantine era, remaining the capital through the loss of the western provinces and the fall of the west, and serving as the sole capital after the 5th century. The 1911 article counts more than eleven centuries as the capital of the Roman empire in the East, from 330 to 1453, and ranks the city’s influence against Athens, Rome and Jerusalem. The point on the map marks the historic peninsula of the modern Istanbul, the same site, its Fatih and Beyoğlu districts covering the older city.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: "Byzantium was an old trading town at a busy strait. Constantine wanted something grander.",
+    what: "He built a new city and opened it on 11 May 330. Its names meant New Rome and Constantinople.",
+    consequence: "The city remained the empire’s eastern capital for a very long time.",
+  },
+};
+
+const constantinople330Place: EraLine = {
+  id: 'constantinople_330_place',
+  name: 'Istanbul',
+  from: '0330-05-11',
+  to: '0330-05-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'On 11 May 330 Constantine inaugurated Constantinople as the new eastern capital, named New Rome on the site of Byzantium.',
+  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1765,6 +1821,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   gratianLyon383,
   aquileia238,
   diocletianAbdication305,
+  constantinople330,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1807,6 +1864,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   gratianLyon383Place,
   aquileia238Place,
   diocletianAbdication305Place,
+  constantinople330Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1832,5 +1890,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
+  { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
   ...pollentia402Links,
 ];
