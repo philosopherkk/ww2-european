@@ -1528,6 +1528,48 @@ export const mesilimBorder: EraEvent = {
   },
 };
 
+export const shuSinWall: EraEvent = {
+  id: 'shu_sin_wall',
+  date: '-2030',
+  precision: 'year',
+  title: 'Shu-Sin reinforces the wall against the Amorite incursions',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Ur'],
+  figures: [],
+  note: 'Neither source dates the wall to a numbered year, and the year used here sits inside Shu-Sin’s reign, which the dynasty history places at c. 2037 to 2029 BC. The dynasty history puts the wall in the north of Akkad against the Martu/Amorites of the northwest, while the survey says the great wall protected Ur and adds that it was so long it could not be manned or anchored at either end.',
+  mapNote: 'The point sits at Ur, the kingdom the wall was raised to guard; the wall line itself runs through unnamed country, so no second town can be fixed to it.',
+  levels: {
+    primary: {
+      cause: 'Amorite groups pressed in from the northwest, and the defensive system Shulgi had raised was no longer enough.',
+      what: 'Shu-Sin, king of Ur, reinforced that system by building a new wall along the threatened frontier.',
+      consequence: 'The wall held for a time, but the incursions continued, and the frontier problem outlived the dynasty.',
+    },
+    secondary: {
+      cause: 'Shu-Sin ruled Ur from about 2037 to 2029 BC, the brother and successor of Amar-Sin, and his reign opened with the same problem his family had faced: the northern and eastern peripheries no longer answered tribute reliably.',
+      what: 'The most threatening danger came from the northwest, where Amorite groups had been pressing in for years. To counter them, Shu-Sin reinforced the defensive system established by Shulgi by building a new wall. The survey of Ur adds the scale of the earlier work: Shulgi’s great wall was so long that it could not be properly manned and was not anchored at either end. The tribute from the highlands arrived less regularly, and in the later years much of the power appears to have been in the hands of a chief minister.',
+      consequence: 'The wall was a holding action, not a cure. The Amorite pressure continued under Ibbi-Sin, the archives of the administrative centres dried up, and the frontier that Shu-Sin had sealed was eventually opened by the collapse of the dynasty itself.',
+    },
+    university: {
+      cause: 'The reign of Shu-Sin sits between about 2037 and 2029 BC in the middle chronology, after the consolidation of Amar-Sin and before the disintegration of Ibbi-Sin. The dynasty history reads the wall as the military answer to a slow emergency: the incursions of Amorite groups in the northwest, against which the defensive system Shulgi had built no longer sufficed. The same history notes that the tribute from the northern and eastern peripheries arrived less regularly, a sign of weakening royal authority.',
+      what: 'Shu-Sin reinforced Shulgi’s defensive system by building a new wall, and the survey of Ur preserves the scale of the original work: a great wall so long that it could not be properly manned and was not anchored at either end. The dynasty history places the line in the north of Akkad, facing the Martu, while the Amorite pressure that prompted it would eventually pass through the same gaps. Court politics ran alongside the war: Shu-Sin reinstated governors ousted by his predecessor, another sign of tension at the top of the state, and in the later years much of the power appears to have been held by a chief minister.',
+      consequence: 'The wall belongs to the same strategy as Shulgi’s roads and standardised measures: buying time with infrastructure. The time ran out. Ibbi-Sin’s reign saw the kingdom disintegrate, the archives dry up, and the eastern margins win their autonomy, and the Amorite groups whose pressure had prompted the wall were later remembered among the agents of the fall.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'Amorite raiders pressed the northwest frontier. Ur needed a stronger wall.',
+    what: 'Shu-Sin, the new king, reinforced the wall system with a new wall.',
+    consequence: 'The wall held for a while. The raiders kept coming.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   enmetenaUrlumma,
   urukaginaLagash,
@@ -1552,6 +1594,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   urNammuCode,
   enheduannaUr,
   mesilimBorder,
+  shuSinWall,
 ];
 
 /**
@@ -1675,6 +1718,26 @@ const mesilimBorderPlace: EraLine = {
   ],
 };
 
+const shuSinWallPlace: EraLine = {
+  id: 'shu_sin_wall_place',
+  name: 'Ur',
+  from: '-2030',
+  to: '-2030',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary:
+    'Shu-Sin of Ur reinforced the defensive wall against Amorite incursions from the northwest, inside a reign dated about 2037 to 2029 BC.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   ebla2240Place,
   enmetenaUrlummaPlace,
@@ -1696,6 +1759,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   urNammuCodePlace,
   enheduannaUrPlace,
   mesilimBorderPlace,
+  shuSinWallPlace,
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
@@ -1724,4 +1788,5 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'enheduanna_ur_place', eventId: 'enheduanna_ur', at: 0 },
   { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 0 },
   { lineId: 'mesilim_border_place', eventId: 'mesilim_border', at: 1 },
+  { lineId: 'shu_sin_wall_place', eventId: 'shu_sin_wall', at: 0 },
 ];
