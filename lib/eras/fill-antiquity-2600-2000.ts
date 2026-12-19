@@ -1817,7 +1817,157 @@ export const kutikInshushinak2100: EraEvent = {
   ],
 };
 
+/**
+ * Round of 19 Dec 2026, chapter 1 first-cities. Three Sargonid cards from cached pages only:
+ * Wikipedia Sargon_of_Akkad ("successful military expeditions toward the Iranian Plateau to the
+ * east (notably into Elam)"), archived Britannica Sargon ("conquering all of southern Mesopotamia
+ * as well as parts of Syria, Anatolia, and Elam"), Wikipedia Rimush (the Parahsum excerpt and the
+ * dedication to Enlil after the conquest), archived World History Encyclopedia Akkad ("He
+ * campaigned against Elam, whom he defeated"), the Brepols ARCANE chronology ("Rimush campaigned
+ * against Elam in his 3rd year"; "Akkad had, at least, held Susa, after Sargon claimed supremacy
+ * over Elam"), Wikipedia Manishtushu ("rebuilt the destroyed temple of Inanna in Nineveh c. 2260
+ * BC") and the encyclopedia Akkad page (the Ishtar Temple at Nineveh). No coordinate is new
+ * except the accepted Nominatim archaeological-site row for Nineveh (q=Nineveh%2C+Iraq,
+ * 36.3564339/43.1621647); Susa reuses the row already shipped by the Shulgi and Kutik lines.
+ */
+export const sargonElam: EraEvent = {
+  id: 'sargon_elam',
+  date: '-2334',
+  precision: 'year',
+  title: 'Sargon pushes his arms into Elam',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Elam'],
+  figures: ['sargon'],
+  note: 'No record prints a year for the Elam march. Wikipedia says Sargon undertook successful military expeditions toward the Iranian Plateau to the east, notably into Elam, and toward Syria to the west, though he did not incorporate these territories into his kingdom. Encyclopaedia Britannica styles him one of the earliest of the world’s great empire builders, conquering all of southern Mesopotamia as well as parts of Syria, Anatolia, and Elam. The chronology study says Akkad had, at least, held Susa after Sargon claimed supremacy over Elam. Both biographical notices open the reign at 2334 BCE, and the card uses that year as a shelf date for an expedition no annal names.',
+  mapNote: 'The point marks Susa, the chief city of Elam, which the chronology study says Akkad held after Sargon claimed supremacy over Elam. No field of battle is named, so the campaign stays a single eastern anchor.',
+  levels: {
+    primary: {
+      cause: 'Sargon had raised a new capital and ruled Akkad. East of the river land lay Elam, a highland kingdom rich in pasture and metal.',
+      what: 'He marched his soldiers into the highlands and beat the Elamite cities. The campaign succeeded, and Elam acknowledged his supremacy.',
+      consequence: 'Akkad held Susa afterwards, and the eastern marches stayed quiet for a while. Sargon could turn his arms west toward Syria.',
+    },
+    secondary: {
+      cause: 'The realm Sargon raised from his new capital pressed outward on every side. To the east lay the Iranian Plateau and the highland kingdom of Elam, a power that had long raided and traded with the river cities. Sargon answered that pressure with campaigns rather than walls, and the chronology study records the result as a held city rather than a province.',
+      what: 'His expedition into Elam succeeded, and Akkad held Susa afterwards. Wikipedia adds that he also marched toward Syria to the west, reaching Mari, though it judges that neither the highlands nor the west were incorporated into the kingdom. Reach without annexation is the shape the records give.',
+      consequence: 'Elam answered with tribute and toleration rather than open submission. Susa stayed under Akkadian eyes and anchored the eastern frontier. A generation later Rimush marched there again, and Manishtushu carried the arms past Anshan, so the pattern of periodic Elamite wars begins with this first push east.',
+    },
+    university: {
+      cause: 'The Elam expedition belongs to the opening expansion of the first Semitic empire, and the records treat it differently. Encyclopaedia Britannica credits Sargon with conquering parts of Syria, Anatolia and Elam, while the Wikipedia account restricts the eastern and western marches to successful expeditions that he did not incorporate into his kingdom. The chronology study agrees that Akkad held Susa after Sargon claimed supremacy over Elam, which is the firmest form of the result: a held city and a claimed supremacy rather than a province.',
+      what: 'No regnal year is printed for the march by any of the records, so the card carries the opening of the reign, 2334 BCE, which both biographical notices print. Susa anchors the point because the chronology study names it as the place Akkad held. The campaign field is unnamed, and no ordered route between two towns survives, so the map carries a single point rather than a road.',
+      consequence: 'What the expedition proved was reach, not possession. Elam threw off Akkadian control repeatedly under Rimush, Manishtushu and later kings, and the held city changed hands with every generation. For Sargon’s reign the march is the eastern limit of a programme that also reached Mari and the west, and for later ages it set the pattern: an empire that could overawe the highlands but could not garrison them permanently.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Sargon',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+  story: {
+    cause: 'Sargon wore the crown of Akkad. Far east lived Elam, a proud highland realm.',
+    what: 'His fighters crossed the hills and won. The highland kings bowed to him.',
+    consequence: 'The city of Susa answered to Akkad. The east knew his name for a while.',
+  },
+};
+
+export const rimushElam: EraEvent = {
+  id: 'rimush_elam',
+  date: '-2276',
+  precision: 'year',
+  title: 'Rimush campaigns against Elam',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Elam'],
+  figures: [],
+  note: 'The chronology study dates the campaign to the third regnal year of Rimush, and the biographical notices open his reign near 2279 BCE, so the march falls in 2277 or 2276; the card uses 2276. Wikipedia prints the inscription excerpt naming the coalition at Parahsum and the capture of a general between Awan and Susa, and records a dedication of gold, copper and slaves to Enlil at Nippur after the conquest. Parahsum and Awan have no accepted mounds, so the point stays at Susa, the named city whose site survives.',
+  mapNote: 'The point marks Susa, the chief city of Elam. The inscription names the fighting between Awan and Susa, but neither of those towns has an accepted mound, so the campaign stays anchored at the one city whose site survives.',
+  levels: {
+    primary: {
+      cause: 'Rimush held Akkad after his father Sargon. Elam saw a new king on the throne and rose again in the highlands.',
+      what: 'He marched east and defeated the Elamites in his third year. He captured their general between the cities of Awan and Susa.',
+      consequence: 'The spoils went home, and gold, copper and slaves were dedicated to Enlil at Nippur. Akkadian governors afterwards held the highland land.',
+    },
+    secondary: {
+      cause: 'The revolts that had shaken Sumer after Sargon’s death were answered first, and the chronology study places the capture of Meskigala of Adab in the first or second year of the reign. With the southern cities quiet, the king turned to the old enemy of his father’s house, the highland kingdom beyond the eastern rivers.',
+      what: 'The inscription excerpt names a coalition of Zahar, Elam, Gupin and Meluhha assembled at Parahsum for battle, and says Rimush captured the general of Parahsum between Awan and Susa by the middle river. He heaped a burial mound over the fallen and tore out the foundation of Parahsum. The chronology study dates the Elam campaign to the third regnal year.',
+      consequence: 'After the conquest Rimush dedicated thirty mana of gold, 3,600 mana of copper and 360 slaves to Enlil, the chief deity of Nippur. From the reigns that followed, governors of Elam and of Pashime on the Iranian coast testify to permanent Akkadian control, a hold the chronology study traces back to these campaigns.',
+    },
+    university: {
+      cause: 'The Elam war of Rimush is documented by royal inscription rather than by annal, and the chronology study of the Sargonic period reconstructs the sequence from regnal year names. It places the Elam campaign in the third year of the reign and the Sumerian reconquest, including the capture of Meskigala of Adab, in the first or second. The biographical notices agree on an accession near 2279 BCE, one running the reign to 2271 and the other to 2270, which leaves the campaign a bracket of 2277 or 2276 rather than a dated morning.',
+      what: 'The inscription fragment gives the coalition, the field of Parahsum, the captured general, and the ground between Awan and Susa by the middle river. Parahsum and Awan have no accepted mounds, so the map cannot carry them, and the card pins the campaign at Susa, the one named city whose mound survives. The dedication to Enlil at Nippur fixes the spoils, and the governors of Elam and Pashime that follow fix the result: control, not annexation.',
+      consequence: 'The war made Elam a dependency for a generation. Rimush’s brother Manishtushu conquered Anshan and crossed the Lower Sea, and the Akkadian governors named in the chronology study held the highland marches through the dynasty. When Ur later fell, the Elamites who had learned this pattern carried the memory of Akkadian rule into the dirges, and the eastern frontier opened again.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Rimush', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+  story: {
+    cause: 'Rimush ruled Akkad after his father. Elam rose again in the eastern hills.',
+    what: 'He marched east in his third year. His soldiers beat the coalition and seized its general.',
+    consequence: 'Gold and copper went to the chief god at Nippur. Akkad held the highland land.',
+  },
+};
+
+export const manishtushuNineveh: EraEvent = {
+  id: 'manishtushu_nineveh',
+  date: '-2260',
+  precision: 'year',
+  title: 'Manishtushu rebuilds the temple at Nineveh',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Akkad', 'Nineveh'],
+  figures: [],
+  note: 'The year is printed by one record only. Wikipedia dates the rebuilding of the temple of Inanna at Nineveh to about 2260 BCE inside a reign it opens about 2270 BCE, while the encyclopedia gives the reign as 2271 to 2261 BCE and prints no year for the temple, calling it a work ordered by the king and a very impressive piece of architecture. The goddess is named Inanna by one and Ishtar by the other, the same deity under two names. The card uses the printed year and keeps it inside the Wikipedia span.',
+  mapNote: 'The point marks Nineveh, the northern city where Manishtushu rebuilt the temple of Inanna, a goddess also called Ishtar. The mound on the east bank of the Tigris opposite Mosul preserves the shrine field.',
+  levels: {
+    primary: {
+      cause: 'Manishtushu ruled Akkad after his brother Rimush. The empire he inherited had temples damaged by war, among them a shrine at Nineveh in the north.',
+      what: 'He rebuilt the destroyed temple of the goddess Inanna at Nineveh, about 2260 BCE. The encyclopedia calls the work an impressive piece of architecture ordered by the king.',
+      consequence: 'The rebuilt shrine anchored Akkadian presence in the north, and later ages remembered the temple among the great works of his reign.',
+    },
+    secondary: {
+      cause: 'Manishtushu became king about 2270 BCE after the death of his brother, and the revolts of the preceding years had to be quelled before the business of governing could begin. With the empire pacified, his reign turned to construction, trade and the temples that had suffered during the wars.',
+      what: 'Wikipedia prints the rebuilding of the destroyed temple of Inanna at Nineveh about 2260 BCE, beside his conquest of Anshan and his fleet down the Persian Gulf. The encyclopedia says he ordered the construction of the temple of Ishtar at Nineveh, considered a very impressive piece of architecture, and adds land reform and long-distance trade with Magan and Meluhha.',
+      consequence: 'Inanna and Ishtar are the same goddess under two names, so the two records describe one building. The temple stood in a northern city that later ages would remember, and the work belongs to the building programme that his inscriptions and the later records preserve across the empire.',
+    },
+    university: {
+      cause: 'The Nineveh temple is a building notice inside a reign that the records frame differently. Wikipedia opens the reign about 2270 BCE and dates the rebuilding to about 2260 BCE, while the encyclopedia runs the reign 2271 to 2261 BCE and prints no year for the work. The card follows the only printed date and keeps it inside the Wikipedia span, disclosing that the second record gives the temple without a year.',
+      what: 'The goddess is called Inanna by one record and Ishtar by the other, the same deity under the two names that later tradition kept. Nineveh stood on the east bank of the Tigris opposite Mosul, an old cult city whose mound preserves the shrine field. No march between towns is described, so the card carries one point at the city.',
+      consequence: 'The rebuilt temple belongs to the same programme as the conquests: a king who held the empire by building as well as by campaign. His governors sat in Elam and Pashime, his fleets worked the Gulf, and the north received a shrine. When the dynasty faded, the works outlived the hold, and the temple remained a landmark of Akkadian presence in the north long after the governors were gone.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Manishtushu', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'Manishtushu ruled Akkad after his brother. The empire needed temples as well as soldiers.',
+    what: 'He rebuilt the great shrine at Nineveh. Writers call it an impressive work.',
+    consequence: 'The temple stood in the north. It marked Akkadian power there for ages.',
+  },
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  sargonElam,
+  rimushElam,
+  manishtushuNineveh,
   gudeaTempleGirsu,
   urNammuZiggurat,
   urNammuEkurNippur,
@@ -2118,7 +2268,71 @@ const kutikInshushinak2100Place: EraLine = {
   ],
 };
 
+const sargonElamPlace: EraLine = {
+  id: 'sargon_elam_place',
+  name: 'Susa',
+  from: '-2334',
+  to: '-2334',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Akkad',
+  summary: 'Sargon campaigned east into Elam, and Akkad held the Elamite city of Susa after he claimed supremacy over the highland kingdom.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+const rimushElamPlace: EraLine = {
+  id: 'rimush_elam_place',
+  name: 'Susa',
+  from: '-2276',
+  to: '-2276',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Akkad',
+  summary: 'In his third regnal year Rimush defeated the Elamite coalition and captured its general between Awan and Susa, and Akkadian control of the highland marches followed.',
+  waypoints: [{ name: 'Susa', lat: 32.2003687, lng: 48.2489839 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Rimush', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+const manishtushuNinevehPlace: EraLine = {
+  id: 'manishtushu_nineveh_place',
+  name: 'Nineveh',
+  from: '-2260',
+  to: '-2260',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Akkad',
+  summary: 'Manishtushu rebuilt the destroyed temple of Inanna at Nineveh about 2260 BC, a work the encyclopedia calls an impressive piece of architecture ordered by the king.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3564339, lng: 43.1621647 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Manishtushu', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/akkad/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  sargonElamPlace,
+  rimushElamPlace,
+  manishtushuNinevehPlace,
   gudeaTempleGirsuPlace,
   urNammuZigguratPlace,
   urNammuEkurNippurPlace,
@@ -2149,6 +2363,9 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'sargon_elam_place', eventId: 'sargon_elam', at: 0 },
+  { lineId: 'rimush_elam_place', eventId: 'rimush_elam', at: 0 },
+  { lineId: 'manishtushu_nineveh_place', eventId: 'manishtushu_nineveh', at: 0 },
   { lineId: 'shulgi_elam_place', eventId: 'shulgi_elam', at: 0 },
   { lineId: 'kutik_inshushinak_2100_place', eventId: 'kutik_inshushinak_2100', at: 0 },
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
