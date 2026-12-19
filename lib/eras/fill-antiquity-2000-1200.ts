@@ -1360,13 +1360,17 @@ export const akhenaten: EraFigure = {
 
 const akhenatenAmarnaPlace: EraLine = {
   id: 'akhenaten_amarna_place',
-  name: 'Amarna',
+  name: 'Thebes to Amarna',
   from: '-1353',
   to: '-1353',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Egypt',
   summary: 'Akhenaten left Thebes and founded Akhetaten, later called Amarna, as the royal capital in the reign dated 1353 to 1336 BCE.',
-  waypoints: [{ name: 'Amarna', lat: 27.6597030, lng: 30.9039095 }],
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Amarna', lat: 27.6597030, lng: 30.9039095 },
+  ],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Akhenaten',
