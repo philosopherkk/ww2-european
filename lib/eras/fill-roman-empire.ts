@@ -1612,14 +1612,17 @@ export const gratianLyon383: EraEvent = {
 
 const gratianLyon383Place: EraLine = {
   id: 'gratian_lyon_383_place',
-  name: 'Lyon',
+  name: 'Paris to Lyon',
   from: '0383-08-25',
   to: '0383-08-25',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Empire',
-  summary: 'On 25 August 383 Gratian was killed at Lyon, the city he fled to from Paris after his troops deserted him.',
-  waypoints: [{ name: 'Lyon', lat: 45.7578137, lng: 4.8320114 }],
+  summary: 'On 25 August 383 Gratian fled from Paris to Lyon after his troops deserted him, and was killed at Lyon.',
+  waypoints: [
+    { name: 'Paris', lat: 48.8588897, lng: 2.3200410 },
+    { name: 'Lyon', lat: 45.7578137, lng: 4.8320114 },
+  ],
   sources: gratianLyon383.sources,
 };
 
