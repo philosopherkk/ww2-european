@@ -1458,6 +1458,61 @@ const romulus476Place: EraLine = {
   sources: romulus_476.sources,
 };
 
+export const nicaeaCouncil325: EraEvent = {
+  id: 'nicaea_council_325',
+  date: '0325',
+  precision: 'year',
+  title: 'The first ecumenical council meets at Nicaea',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the First Council of Nicaea was the first ecumenical council of the church, that it met from May until the end of July 325, and that it was attended by at least 200 bishops, almost entirely from the eastern half of the Empire; the 1911 Britannica prints that the Council of Nicaea, A.D. 325, is an event of the highest importance in the history of Christianity, and that among the various estimates of the number of delegates the statement of Athanasius, who speaks of 318 members, has dominated the tradition. The year 325 is the year both records give; the attendee count differs and is not settled here.',
+  mapNote: 'Nicaea: the Bithynian town where the council met in 325, no great way from Nicomedia, the imperial summer residence, and within easy reach by sea of the Oriental bishops; the point marks the modern town of İznik, the same ground the council of 787 pins.',
+  levels: {
+    primary: {
+      cause: 'Constantine had beaten Licinius in 324 and ruled alone, and Arius had written to bishops across the east, so the church needed a decision.',
+      what: 'In 325 Constantine convened the bishops at Nicaea in Bithynia, the first council of the whole church, and it met from May until the end of July.',
+      consequence: 'The council formulated a creed, and through it a precedent was set for later general councils to adopt creeds and canons.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that in 324 Constantine defeated Licinius and became the sole ruler of the Roman Empire, and that Arius travelled to churches around the Roman east and wrote to bishops to gain support of his view; the Britannica prints that Constantine convened a council designed to represent the whole Church of the empire.',
+      what: 'The Britannica prints the convening at Nicaea in Bithynia, a town situated no great way from the imperial summer residence of Nicomedia; Wikipedia prints that the council met from May until the end of July 325, attended by at least 200 bishops, almost entirely from the eastern half of the Empire.',
+      consequence: 'For the numbers the records differ: Wikipedia counts at least 200 bishops, while the Britannica prints that among the various estimates of the number of delegates the statement of Athanasius, who speaks of 318 members, has dominated the tradition.',
+    },
+    university: {
+      cause: 'The Britannica opens with the weight of the day: the Council of Nicaea, A.D. 325, is an event of the highest importance in the history of Christianity, and its convocation and its course illustrate the relation of the emperor to the assembly; it prints that Donatism in the West had been followed by the Arian struggle in the East, and that the bishops of the three most important metropolises were present, Alexander of Alexandria, Eustathius of Antioch and Macarius of Jerusalem, with Eusebius of Nicomedia and his erudite namesake of Caesarea playing prominent parts.',
+      what: 'Wikipedia prints the road to the gathering: Constantine wrote a letter to the two urging them to end their dispute and reconcile, carried to Alexandria by Bishop Hosius of Corduba as his representative; at the council a statement of faith was drafted on the basis of earlier creeds and each line debated, the calculation of Easter settled by the Roman and Alexandrian method over the objection of several eastern bishops, and distinctive elements added, perhaps from the hand of Hosius, specifically to counter the Arian point of view, among them the Greek term homoousios, consubstantial.',
+      consequence: 'The Britannica prints the afterlife of the decisions: the creed was assailed by those very bodies which had composed the laissez-faire centre at Nicaea, and the voting was no criterion of the inward convictions of the council; the relation of the emperor to the assembly was a step toward that independent treatment of ecclesiastical affairs which, in the following centuries, created the peculiar type of the Byzantine state-church. Wikipedia prints that through the council a precedent was set for subsequent general councils to adopt creeds and canons.',
+    },
+  },
+  story: {
+    cause: 'Arius wrote to bishops across the east, gaining support for his view. The church was divided.',
+    what: 'Constantine called the bishops to Nicaea. In 325 the first great council of the church met there.',
+    consequence: 'The council wrote a creed. Later councils followed its example.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/First_Council_of_Nicaea', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nicaea,_Council_of',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const nicaeaCouncil325Place: EraLine = {
+  id: 'nicaea_council_325_place',
+  name: 'Nicaea',
+  from: '0325',
+  to: '0325',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 325 Constantine convened the first ecumenical council of the church at Nicaea in Bithynia, the town now called İznik.',
+  waypoints: [{ name: 'İznik', lat: 40.4303445, lng: 29.7223732 }],
+  sources: nicaeaCouncil325.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1481,6 +1536,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   alexandria_298,
   rome_408,
   romulus_476,
+  nicaeaCouncil325,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1518,6 +1574,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   alexandria298Place,
   rome408Place,
   romulus476Place,
+  nicaeaCouncil325Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1538,5 +1595,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'alexandria_298_place', eventId: 'alexandria_298', at: 0 },
   { lineId: 'rome_408_place', eventId: 'rome_408', at: 0 },
   { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
+  { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
   ...pollentia402Links,
 ];
