@@ -6443,6 +6443,19 @@ const kulikovo1380: EraEvent = {
   ],
 };
 
+const kulikovo1380Place: EraLine = {
+  id: 'kulikovo_1380_place',
+  name: 'Kulikovo Field',
+  from: '1380-09-08',
+  to: '1380-09-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Moscow',
+  summary: 'On 8 September 1380 Dmitry of Moscow defeated Mamai on Kulikovo Field near the Don River.',
+  waypoints: [{ name: 'Kulikovo Field', lat: 53.646148, lng: 38.6112142 }],
+  sources: kulikovo1380.sources,
+};
+
 const dmitryDonskoy: EraFigure = {
   id: 'dmitry_donskoy',
   name: 'Dmitry Donskoy',
@@ -6531,9 +6544,12 @@ export const LATE_MEDIEVAL_ROUND28_FIGURES: EraFigure[] = [
   mamai,
 ];
 
-export const LATE_MEDIEVAL_ROUND28_LINES: EraLine[] = [winchelsea1350Place];
+export const LATE_MEDIEVAL_ROUND28_LINES: EraLine[] = [winchelsea1350Place, kulikovo1380Place];
 
-export const LATE_MEDIEVAL_ROUND28_LINKS: EraLink[] = [...winchelsea1350Links];
+export const LATE_MEDIEVAL_ROUND28_LINKS: EraLink[] = [
+  ...winchelsea1350Links,
+  { lineId: 'kulikovo_1380_place', eventId: 'kulikovo_1380', at: 0 },
+];
 
 const calais1346: EraEvent = {
   id: 'calais_1346',
