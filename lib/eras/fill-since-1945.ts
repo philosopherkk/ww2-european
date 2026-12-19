@@ -7358,19 +7358,23 @@ const havana1959PlaceLinks: EraLink[] = [
 
 const pusan1950Place: EraLine = {
   id: 'pusan_1950_place',
-  name: 'Pusan',
+  name: 'Pusan to Inchon',
   from: '1950-08',
   to: '1950-09',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'United Nations',
-  summary: 'In August 1950 United Nations forces held a defensive line at Pusan, and they kept it until the landing at Inchon on 15 September.',
-  waypoints: [{ name: 'Pusan', lat: 35.1799528, lng: 129.0752365 }],
+  summary: 'In August 1950 United Nations forces held the line at Pusan, until the landing at Inchon on 15 September broke the North Korean attack.',
+  waypoints: [
+    { name: 'Pusan', lat: 35.1799528, lng: 129.0752365 },
+    { name: 'Inchon', lat: 37.456, lng: 126.7052 },
+  ],
   sources: pusan1950.sources,
 };
 
 const pusan1950PlaceLinks: EraLink[] = [
   { lineId: 'pusan_1950_place', eventId: 'pusan_1950', at: 0 },
+  { lineId: 'pusan_1950_place', eventId: 'pusan_1950', at: 1 },
 ];
 
 const vukovar1991Place: EraLine = {

@@ -1523,13 +1523,17 @@ const colenso1899Place: EraLine = {
 
 const leipzig1813Place: EraLine = {
   id: 'leipzig_1813_place',
-  name: 'Leipzig',
+  name: 'Berlin to Leipzig',
   from: '1813-10',
   to: '1813-10',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Austria',
-  summary: 'In October 1813 the coalition decisively defeated Napoleon’s French army at Leipzig.',
-  waypoints: [{ name: 'Leipzig', lat: 51.3406321, lng: 12.3747329 }],
+  summary: 'After a failed French attempt on Berlin, the coalition decisively defeated Napoleon’s army at Leipzig in October 1813.',
+  waypoints: [
+    { name: 'Berlin', lat: 52.5173885, lng: 13.3951309 },
+    { name: 'Leipzig', lat: 51.3406321, lng: 12.3747329 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Leipzig', publisher: 'Wikipedia' },
     { url: 'https://www.history.com/articles/battle-of-leipzig', publisher: 'History.com' },
@@ -1756,13 +1760,17 @@ export const balaclava1854Links: EraLink[] = [
 
 export const adwa1896Place: EraLine = {
   id: 'adwa_1896_place',
-  name: 'Adwa',
+  name: 'Massawa to Adwa',
   from: '1896-03-01',
   to: '1896-03-01',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Ethiopia',
-  summary: 'On 1 March 1896 Emperor Menelik II’s Ethiopian army defeated Oreste Baratieri’s Italian troops at the town of Adwa.',
-  waypoints: [{ name: 'Adwa', lat: 14.1670675, lng: 38.8911617 }],
+  summary: 'Italy’s army depended on the Red Sea port of Massawa, and on 1 March 1896 Menelik’s Ethiopians defeated Baratieri’s troops at Adwa.',
+  waypoints: [
+    { name: 'Massawa', lat: 15.6031828, lng: 39.4636974 },
+    { name: 'Adwa', lat: 14.1670675, lng: 38.8911617 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
@@ -1777,6 +1785,7 @@ export const adwa1896Place: EraLine = {
 
 export const adwa1896Links: EraLink[] = [
   { lineId: 'adwa_1896_place', eventId: 'adwa_1896', at: 0 },
+  { lineId: 'adwa_1896_place', eventId: 'adwa_1896', at: 1 },
 ];
 
 export const fortSumter1861: EraEvent = {
@@ -2818,6 +2827,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 0 },
   { lineId: 'colenso_1899_place', eventId: 'colenso_1899', at: 1 },
   { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 0 },
+  { lineId: 'leipzig_1813_place', eventId: 'leipzig_1813', at: 1 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
   { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
   { lineId: 'sinope_1853_place', eventId: 'sinope_1853', at: 0 },

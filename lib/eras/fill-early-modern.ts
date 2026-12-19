@@ -1895,13 +1895,17 @@ export const tondibi1591Links: EraLink[] = [
 
 export const nagashino1575Place: EraLine = {
   id: "nagashino_1575_place",
-  name: "Nagashino",
+  name: "Okazaki to Nagashino",
   from: "1575-06-28",
   to: "1575-06-28",
   domain: "land",
+  routeKind: "march",
   mover: "Japan",
-  summary: "On 28 June 1575 an allied army defeated the Takeda force at Nagashino.",
-  waypoints: [{ name: "Nagashino", lat: 34.9325634, lng: 137.5761886 }],
+  summary: "Ieyasu’s army lay at Okazaki, and on 28 June 1575 the allied force defeated the Takeda at Nagashino.",
+  waypoints: [
+    { name: "Okazaki", lat: 34.9546124, lng: 137.1737372 },
+    { name: "Nagashino", lat: 34.9325634, lng: 137.5761886 },
+  ],
   sources: [
     {
       "url": "https://en.wikipedia.org/wiki/Battle_of_Nagashino",
@@ -1920,6 +1924,7 @@ export const nagashino1575Place: EraLine = {
 
 export const nagashino1575Links: EraLink[] = [
   { lineId: "nagashino_1575_place", eventId: "nagashino_1575", at: 0 },
+  { lineId: "nagashino_1575_place", eventId: "nagashino_1575", at: 1 },
 ];
 
 export const constantinopleMohacs1526: EraLine = {
@@ -2028,13 +2033,19 @@ export const panipat1526Links: EraLink[] = [
 
 export const sekigahara1600Place: EraLine = {
   "id": "sekigahara_1600_place",
-  "name": "Sekigahara",
+  "name": "Ōgaki to Sekigahara",
   "from": "1600-10-21",
   "to": "1600-10-21",
   "domain": "land",
+  "routeKind": "march",
   "mover": "Japan",
-  "summary": "On 21 October 1600 Tokugawa Ieyasu’s army defeated Mitsunari’s coalition at Sekigahara.",
+  "summary": "Mitsunari’s western army moved from Ōgaki, and on 21 October 1600 Ieyasu’s eastern army defeated it at Sekigahara.",
   "waypoints": [
+    {
+      "name": "Ōgaki",
+      "lat": 35.3596449,
+      "lng": 136.6128847
+    },
     {
       "name": "Sekigahara",
       "lat": 35.3624035,
@@ -2058,22 +2069,33 @@ export const sekigahara1600Links: EraLink[] = [
     "lineId": "sekigahara_1600_place",
     "eventId": "sekigahara_1600",
     "at": 0
+  },
+  {
+    "lineId": "sekigahara_1600_place",
+    "eventId": "sekigahara_1600",
+    "at": 1
   }
 ];
 
 export const poltava1709Place: EraLine = {
   "id": "poltava_1709_place",
-  "name": "Poltava",
+  "name": "Poltava to Moscow",
   "from": "1709",
   "to": "1709",
   "domain": "land",
+  "routeKind": "march",
   "mover": "Russia",
-  "summary": "In 1709 the Swedish army was defeated at Poltava, and Charles XII’s campaign came to an end.",
+  "summary": "In 1709 the Swedish army was defeated at Poltava, on the road Charles XII had meant to carry toward Moscow.",
   "waypoints": [
     {
       "name": "Poltava",
       "lat": 49.5897423,
       "lng": 34.5507948
+    },
+    {
+      "name": "Moscow",
+      "lat": 55.7505412,
+      "lng": 37.6174782
     }
   ],
   "sources": [
@@ -2093,6 +2115,11 @@ export const poltava1709Links: EraLink[] = [
     "lineId": "poltava_1709_place",
     "eventId": "poltava_1709",
     "at": 0
+  },
+  {
+    "lineId": "poltava_1709_place",
+    "eventId": "poltava_1709",
+    "at": 1
   }
 ];
 
@@ -4450,19 +4477,23 @@ export const chevalierDuMuy: EraFigure = {
 
 export const warburg1760Place: EraLine = {
   id: 'warburg_1760_place',
-  name: 'Warburg',
+  name: 'Kassel to Warburg',
   from: '1760-07-31',
   to: '1760-07-31',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Hanover',
-  summary: 'On 31 July 1760 Prince Ferdinand of Brunswick’s allied army defeated the French under du Muy at Warburg.',
-  waypoints: [{ name: 'Warburg', lat: 51.4886533, lng: 9.1488385 }],
+  summary: 'Ferdinand’s allied army held Kassel as its main base, and on 31 July 1760 it defeated du Muy’s French at Warburg.',
+  waypoints: [
+    { name: 'Kassel', lat: 51.3157833, lng: 9.4978479 },
+    { name: 'Warburg', lat: 51.4886533, lng: 9.1488385 },
+  ],
   sources: warburg1760.sources,
 };
 
 export const warburg1760Links: EraLink[] = [
   { lineId: 'warburg_1760_place', eventId: 'warburg_1760', at: 0 },
+  { lineId: 'warburg_1760_place', eventId: 'warburg_1760', at: 1 },
 ];
 
 export const edgehill1642: EraEvent = {
@@ -9362,19 +9393,23 @@ export const robertLilburne: EraFigure = {
 
 export const wiganLane1651Place: EraLine = {
   id: 'wigan_lane_1651_place',
-  name: 'Wigan',
+  name: 'Wigan to Worcester',
   from: '1651-08-25',
   to: '1651-08-25',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
-  summary: 'On 25 August 1651 Colonel Robert Lilburne defeated the Earl of Derby’s royalists at Wigan.',
-  waypoints: [{ name: 'Wigan', lat: 53.5462150, lng: -2.6319112 }],
+  summary: 'On 25 August 1651 Lilburne defeated Derby’s royalists at Wigan, before those recruits could join the king at Worcester.',
+  waypoints: [
+    { name: 'Wigan', lat: 53.5462150, lng: -2.6319112 },
+    { name: 'Worcester', lat: 52.1911849, lng: -2.2206585 },
+  ],
   sources: wiganLane1651.sources,
 };
 
 export const wiganLane1651Links: EraLink[] = [
   { lineId: 'wigan_lane_1651_place', eventId: 'wigan_lane_1651', at: 0 },
+  { lineId: 'wigan_lane_1651_place', eventId: 'wigan_lane_1651', at: 1 },
 ];
 
 export const wexford1649: EraEvent = {
@@ -9433,19 +9468,23 @@ export const davidSynnot: EraFigure = {
 
 export const wexford1649Place: EraLine = {
   id: 'wexford_1649_place',
-  name: 'Wexford',
+  name: 'Dublin to Wexford',
   from: '1649-10-11',
   to: '1649-10-11',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Parliament',
-  summary: 'On 11 October 1649 Oliver Cromwell’s troops broke into Wexford after the castle wall was breached.',
-  waypoints: [{ name: 'Wexford', lat: 52.3367671, lng: -6.4601397 }],
+  summary: 'Cromwell’s army came on from Dublin, and on 11 October 1649 his troops broke into Wexford after the castle wall was breached.',
+  waypoints: [
+    { name: 'Dublin', lat: 53.3493795, lng: -6.2605593 },
+    { name: 'Wexford', lat: 52.3367671, lng: -6.4601397 },
+  ],
   sources: wexford1649.sources,
 };
 
 export const wexford1649Links: EraLink[] = [
   { lineId: 'wexford_1649_place', eventId: 'wexford_1649', at: 0 },
+  { lineId: 'wexford_1649_place', eventId: 'wexford_1649', at: 1 },
 ];
 
 export const alton1643: EraEvent = {

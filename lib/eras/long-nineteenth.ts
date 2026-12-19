@@ -640,13 +640,17 @@ const waterloo: EraEpisode = {
 
 const sedan1870Place: EraLine = {
   id: 'sedan_1870_place',
-  name: 'Sedan',
+  name: 'Sedan to Paris',
   from: '1870-09',
   to: '1870-09',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Germany',
-  summary: 'In September 1870 the German armies won at Sedan, and Napoleon III was captured there.',
-  waypoints: [{ name: 'Sedan', lat: 49.7033759, lng: 4.9433409 }],
+  summary: 'In September 1870 the German armies won at Sedan and took Napoleon III, then marched on toward Paris.',
+  waypoints: [
+    { name: 'Sedan', lat: 49.7033759, lng: 4.9433409 },
+    { name: 'Paris', lat: 48.8534951, lng: 2.3483915 },
+  ],
   sources: [
     {
       "url": "https://www.history.com/articles/paris-commune-1871",
@@ -661,6 +665,7 @@ const sedan1870Place: EraLine = {
 
 const sedan1870Links: EraLink[] = [
   { lineId: 'sedan_1870_place', eventId: 'sedan_1870', at: 0 },
+  { lineId: 'sedan_1870_place', eventId: 'sedan_1870', at: 1 },
 ];
 
 const later: EraEpisode = {
