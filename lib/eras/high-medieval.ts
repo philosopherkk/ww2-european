@@ -1808,6 +1808,22 @@ const rugen1169Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'rugen_1169_place', eventId: 'rugen_1169', at: 0 }],
 };
 
+const bremule1119Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'bremule_1119_place',
+    name: 'Gaillardbois-Cressenville',
+    from: '1119',
+    to: '1119',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'England',
+    summary: 'In 1119 the English army of King Henry I defeated the French king Louis VI at the Battle of Brémule in Normandy.',
+    waypoints: [{ name: 'Gaillardbois-Cressenville', lat: 49.3444658, lng: 1.4056342 }],
+    sources: bremule1119.sources,
+  },
+  links: [{ lineId: 'bremule_1119_place', eventId: 'bremule_1119', at: 0 }],
+};
+
 const ourique1139Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'ourique_1139_place',
@@ -2480,9 +2496,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Brémule',
       monthLabel: '1119',
       events: [bremule1119],
-      lines: [],
+      lines: [bremule1119Point.line],
       figures: [henryIEngland, louisVi],
-      links: [],
+      links: bremule1119Point.links,
     },
     {
       id: 'constantinople-1261',
