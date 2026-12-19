@@ -1568,6 +1568,61 @@ const edictThessalonica380Place: EraLine = {
   sources: edictThessalonica380.sources,
 };
 
+export const gratianLyon383: EraEvent = {
+  id: 'gratian_lyon_383',
+  date: '0383-08-25',
+  precision: 'day',
+  title: 'Gratian is killed at Lyon as Magnus Maximus takes Gaul',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Empire', 'Britain'],
+  figures: [],
+  note: 'Wikipedia prints that Gratian was pursued by Andragathius, Maximus’ magister equitum, and killed at Lugdunum (Lyon) on 25 August 383, and that by 383 his army had abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris); the 1911 Britannica prints that Maximus raised the standard of revolt in Britain and invaded Gaul, that Gratian, then in Paris, being deserted by his troops, fled to Lyons, where through the treachery of the governor he was delivered over to one of the rebel generals and assassinated on the 25th of August 383. Both records fix the day 25 August 383 and the city; the Britannica adds the governor’s treachery, Wikipedia names the pursuer.',
+  mapNote: 'Lyon: the city where Gratian was killed on 25 August 383, having fled there from Paris after his troops deserted him; the point marks the same ground the Lugdunum card of 197 pins.',
+  levels: {
+    primary: {
+      cause: 'Maximus had raised the standard of revolt in Britain and invaded Gaul with a large army, and Gratian’s troops, contemptuous of his Scythian dress and his Alani bodyguard, deserted him near Paris.',
+      what: 'On 25 August 383 Gratian was killed at Lyon, pursued by Andragathius, Maximus’s horse commander, after his flight from Paris; the Britannica prints that the governor’s treachery delivered him to the rebels.',
+      consequence: 'The way of Gaul lay open to the rebel, and the emperor who had ceded the eastern government to Theodosius lay dead at Lyon.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that by 383 Gratian had become unpopular with his army, which abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris); the Britannica prints that by taking Alani into his personal service and appearing in the dress of a Scythian warrior he aroused the contempt and resentment of his Roman troops, and that Maximus took advantage of this feeling.',
+      what: 'Wikipedia prints the pursuer and the day: Andragathius, Maximus’ magister equitum, killed Gratian at Lugdunum (Lyon) on 25 August 383; the Britannica prints the flight: Gratian, then in Paris, being deserted by his troops, fled to Lyons, where through the treachery of the governor he was delivered over to one of the rebel generals and assassinated on the 25th of August 383.',
+      consequence: 'The Britannica dates the reign 375–383 and prints that during it orthodox Christianity for the first time became dominant throughout the empire; Wikipedia prints that Gratian had elevated Theodosius to the eastern throne after Valens died at Adrianople.',
+    },
+    university: {
+      cause: 'The Britannica prints the life: Gratian, Roman emperor 375–383, son of Valentinian I, born at Sirmium, proclaimed Augustus in 367, governing the Gallic provinces while Valentinian II held Italy, Illyria and Africa at Milan; it prints his defeat of the Lentienses at Argentaria near Colmar in 378, the ceding of the eastern government to Theodosius in January 379, and the slow slide into indolence, the chase, and the hands of Merobaudes and Ambrose.',
+      what: 'The two records agree on the end and differ in the middle: the Britannica prints the revolt from Britain, the invasion of Gaul, the desertion at Paris, the flight to Lyons, the governor’s treachery, and the assassination on the 25th of August 383; Wikipedia prints the same city and the same day, names Andragathius as Maximus’ magister equitum who pursued him, and prints the confrontation near Lutetia that emptied his army.',
+      consequence: 'The Britannica closes the notice with the church: the reign of Gratian forms an important epoch in ecclesiastical history, since during that period orthodox Christianity for the first time became dominant throughout the empire, and in dealing with pagans and heretics he was greatly influenced by Ambrose; Wikipedia prints that the eastern government had passed to Theodosius in 379, whom Gratian had raised after Valens’ death at Adrianople.',
+    },
+  },
+  story: {
+    cause: 'Maximus rebelled in Britain and marched into Gaul. Gratian’s soldiers left him.',
+    what: 'Gratian fled from Paris to Lyon. On 25 August 383 he was killed there.',
+    consequence: 'The rebel held the way west. The emperor was dead.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gratian', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gratian',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const gratianLyon383Place: EraLine = {
+  id: 'gratian_lyon_383_place',
+  name: 'Lyon',
+  from: '0383-08-25',
+  to: '0383-08-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'On 25 August 383 Gratian was killed at Lyon, the city he fled to from Paris after his troops deserted him.',
+  waypoints: [{ name: 'Lyon', lat: 45.7578137, lng: 4.8320114 }],
+  sources: gratianLyon383.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1593,6 +1648,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   romulus_476,
   nicaeaCouncil325,
   edictThessalonica380,
+  gratianLyon383,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1632,6 +1688,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   romulus476Place,
   nicaeaCouncil325Place,
   edictThessalonica380Place,
+  gratianLyon383Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1654,5 +1711,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
   { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
+  { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
   ...pollentia402Links,
 ];
