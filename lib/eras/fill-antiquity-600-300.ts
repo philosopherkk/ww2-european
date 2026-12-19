@@ -2998,6 +2998,67 @@ const philipIIThrone359Place: EraLine = {
   ],
 };
 
+export const peaceNicias421: EraEvent = {
+  id: 'peace_nicias_421',
+  date: '-421-03',
+  precision: 'month',
+  title: 'Athens and Sparta sign the Peace of Nicias',
+  kind: 'treaty',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: [],
+  note: 'Wikipedia prints that the Peace of Nicias was a peace treaty signed between Athens and Sparta in March 421 BC that ended the first half of the Peloponnesian War, with Nicias and King Pleistoanax as the signatories; the 1911 Britannica prints that in 421 Sparta and Athens concluded a defensive alliance, and that peace was signed in March 421 on the basis of each side surrendering what it had acquired. The month and the year are the ones both records give.',
+  mapNote: 'Athens: the city where the treaty with Sparta was signed and sworn in March 421 BC, Nicias for Athens and King Pleistoanax for Sparta; the point marks the Athenian side, the same ground the earlier Athenian cards pin.',
+  levels: {
+    primary: {
+      cause: 'The war had ground on through the years, and both Athens and Sparta were weary of it, the peace parties rising in both cities.',
+      what: 'In March 421 BC Athens and Sparta signed the Peace of Nicias, Nicias for Athens and King Pleistoanax for Sparta, and the first half of the war ended.',
+      consequence: 'The two cities kept the treaty through the years that followed, until the truce broke and the war began again.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that both poleis were probably weary by 421 and willing to let the war end in a deadlock; the 1911 Britannica prints that a more permanent agreement followed, the peace parties at Athens and Sparta being in the ascendant.',
+      what: 'The treaty was signed in March 421, the Britannica prints, on the basis of each side surrendering what it had acquired by the war, not including cities acquired by capitulation; Wikipedia prints the same March 421 BC date and names Nicias and King Pleistoanax as the signatories.',
+      consequence: 'The Britannica counts the years that followed as official peace, from 421 to 413, with only scattered fighting; Wikipedia prints that the militant factions in both cities gained power shortly after the truce was signed.',
+    },
+    university: {
+      cause: 'The 1911 Britannica prints the long road to the treaty: Nicias fortified Minoa at the mouth of the harbour of Megara, led a predatory expedition along the north-west coast in 426 without achieving any positive victory, and failed in a plot with the democratic party in Megara to seize that town; the doubling of the tribute in 425 pressed hardly on the allies, and the brilliant campaigns of Brasidas shook the Athenian position in the north.',
+      what: 'The Britannica prints the treaty in its own section head, From 421 to 413: peace was signed in March 421 on the basis of each side’s surrendering what had been acquired by the war, not including those cities which had been acquired by capitulation, and, the notice adds, it was to last for fifty years, its weak points numerous. Wikipedia prints the same March 421 BC date, names Nicias and King Pleistoanax as the signatories, and prints the long list of Athenian representatives who signed, Lampon and Nicias and Demosthenes among them.',
+      consequence: 'The Britannica counts the span that followed: in 419 and 417 there is practically no fighting, the Mantinean War of 418 a disconnected episode, in 420 only obscure battles in Thrace, in 416 only the expedition to Melos, and from 421 to 413 official peace; Wikipedia prints that the militant factions in both cities gained power shortly after the truce was signed, and that the six cities named neutral in the treaty were a temporary compromise against Athenian revenge.',
+    },
+  },
+  story: {
+    cause: 'The war had dragged on. Athens and Sparta were both weary of it.',
+    what: 'In March 421 BC the two cities signed a peace. Nicias led the Athenian side.',
+    consequence: 'The peace held for eight years. Then the war began again.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Peace_of_Nicias', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const peaceNicias421Place: EraLine = {
+  id: 'peace_nicias_421_place',
+  name: 'Athens',
+  from: '-421-03',
+  to: '-421-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In March 421 BC Athens and Sparta signed the Peace of Nicias, the treaty that ended the first half of the Peloponnesian War.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Peace_of_Nicias', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -3042,6 +3103,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   aristidesOstracism482,
   themistoclesOstracism471,
   philipIIThrone359,
+  peaceNicias421,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3335,6 +3397,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   aristidesOstracism482Place,
   themistoclesOstracism471Place,
   philipIIThrone359Place,
+  peaceNicias421Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3395,4 +3458,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'aristides_ostracism_482_place', eventId: 'aristides_ostracism_482', at: 0 },
   { lineId: 'themistocles_ostracism_471_place', eventId: 'themistocles_ostracism_471', at: 0 },
   { lineId: 'philip_ii_throne_359_place', eventId: 'philip_ii_throne_359', at: 0 },
+  { lineId: 'peace_nicias_421_place', eventId: 'peace_nicias_421', at: 0 },
 ];
