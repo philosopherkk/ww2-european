@@ -528,6 +528,45 @@ export const gaza332: EraEvent = {
   },
 };
 
+export const siwa331: EraEvent = {
+  id: 'siwa_331',
+  date: '-331',
+  precision: 'year',
+  title: 'Alexander consults the oracle of Ammon at Siwa',
+  kind: 'diplomacy',
+  fronts: ['africa'],
+  countries: ['Macedon', 'Egypt'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia places Alexander’s advance on Egypt in later 332 BC and prints that he sacrificed at Memphis and consulted the oracle of Amun-Ra at the Siwa Oasis in the Libyan desert, where he was pronounced the son of the deity Amun; it prints no year for the journey itself. Britannica sends the expedition inland from Paraetonium to the oracle of Amon at Sīwah, calls the journey difficult, and has Alexander return to Tyre in spring 331, which sets the journey in the winter of 332–331. The card uses 331, the year the winter closes. The horned coinage and the son-of-Zeus-Ammon title are on the Wikipedia page only; the priest’s salutation and the secret reply are on the Britannica page only. The 1911 article calls the journey one of the two memorable actions of the winter 332–331 that Alexander spent in Egypt.',
+  mapNote: 'Alexander crossed the Libyan desert to the oracle of Ammon at the Siwa Oasis in the winter that closed in 331 BC, and the priest there pronounced him the son of the god.',
+  levels: {
+    primary: {
+      cause: 'Alexander had taken Egypt and needed the Egyptians to accept him as pharaoh. The oldest crown sat at an oracle deep in the desert, and he set out to claim it.',
+      what: 'At Siwa the priest of Amun-Ra pronounced him the son of the god. The king asked about the success of his expedition and kept the answer to himself.',
+      consequence: 'Alexander afterwards called himself the son of Zeus-Ammon. The desert journey gave his Egyptian crown a religious seal that no battle had supplied.',
+    },
+    secondary: {
+      cause: 'The invasion had reached the Nile in 332 BC and Alexander was welcomed there as a liberator. Yet the title of pharaoh carried a religious weight that no Macedonian victory could supply, and the shrine of Amun-Ra at Siwa, in the Libyan desert, was the place where a king could still be pronounced in the old fashion. The crossing of the sand was long and waterless, and later tradition magnified its hardship.',
+      what: 'Wikipedia prints the sacrifice at Memphis first and the pronunciation at Siwa afterwards. Britannica prints the route inland from Paraetonium, the priest’s traditional salutation naming Alexander son of Amon, and a question about the success of the expedition whose answer the king revealed to no one. The two records agree on the shape of the journey and differ on what they print around it.',
+      consequence: 'The visit fixed a claim that no battle could fix. After Alexander’s death coins showed him with horns, and the horns of Ammon became a symbol of his divinity. The Greeks read the oracle’s message as one addressed to all pharaohs, and the story that Alexander was the son of Zeus grew from this single winter journey.',
+    },
+    university: {
+      cause: 'The campaign in Egypt began in later 332 BC. Alexander was welcomed as a liberator, but the Egyptian crown required a religious act that a field army could not perform. Siwa lay far to the west in the Libyan desert, and its oracle of Amun-Ra held a dynastic credential older than any Macedonian line. By travelling to it Alexander placed himself inside a succession the desert had already conferred, and the hardship of the crossing, which later writers magnified, became part of the story of his kingship before he turned towards Mesopotamia.',
+      what: 'The accounts agree on the shape and differ on the detail. Wikipedia prints the sacrifice at Memphis, the consultation at Siwa, the pronunciation as son of Amun, the later title son of Zeus-Ammon, and coinage showing Alexander with horns after his death. Britannica prints the route inland from Paraetonium, the traditional salutation of a pharaoh, the question about the success of the expedition, and the silence that followed, and it calls the journey difficult and later embroidered with flattering legends. Neither record prints the cost of the crossing in water or in days.',
+      consequence: 'The oracle visit turned a conquest into a coronation. Egypt received a pharaoh pronounced by its oldest god, and the Greek world received a king who could be called divine without offence to either tradition. The pronunciation travelled: Zeus-Ammon appeared on coinage after Alexander’s death, and the horns of Ammon became a symbol of his divinity. The incident fed the later story that he was the son of Zeus, which ancient biographers treated as deification. What the journey proved was not military but religious, and it is why the point sits on the map as a destination rather than a battle.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Alexander_the_Great', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Alexander needed Egypt to name him pharaoh. The old crown waited in the desert.',
+    what: 'He crossed the sand to Siwa. The priest of Ammon called him the god’s son.',
+    consequence: 'The king now claimed divine parentage. His Egyptian crown gained a blessing no army gave.',
+  },
+};
+
 export const persianGate330: EraEvent = {
   id: 'persian_gate_330',
   date: '-330',
@@ -631,6 +670,23 @@ const tyre332Place: EraLine = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/tyre-332-bce', publisher: 'Livius.org' },
+  ],
+};
+
+const siwa331Place: EraLine = {
+  id: 'siwa_331_place',
+  name: 'Siwa Oasis',
+  from: '-331',
+  to: '-331',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary:
+    'Alexander crossed the Libyan desert to the oracle of Ammon at Siwa, and the priest pronounced him the son of the god.',
+  waypoints: [{ name: 'Siwa Oasis', lat: 29.2034664, lng: 25.5192273 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Alexander_the_Great', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
   ],
 };
 
@@ -1501,6 +1557,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   issus333,
   tyre332,
   gaza332,
+  siwa331,
   persianGate330,
   salamis306,
   hydaspes326,
@@ -1532,6 +1589,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   issus333Place,
   tyre332Place,
   gaza332March,
+  siwa331Place,
   persianGate330Place,
   susaPersepolis330,
   salamis306Place,
@@ -1567,6 +1625,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 1 },
+  { lineId: 'siwa_331_place', eventId: 'siwa_331', at: 0 },
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
