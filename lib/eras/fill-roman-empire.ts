@@ -1906,6 +1906,62 @@ const constantineDeath337Place: EraLine = {
   ],
 };
 
+export const councilOfArles314: EraEvent = {
+  id: 'council_of_arles_314',
+  date: '0314',
+  precision: 'year',
+  title: 'The first council called by Constantine meets at Arles',
+  kind: 'diplomacy',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'The two records print the same year but only one prints the day. The Wikipedia article prints that the first council of Arles opened on 1 August 314, a year after the Edict of Milan, with Marinus of Arles presiding as bishop while Chrestus of Syracusae held the imperial authority to organise the agenda; it adds that three British bishops attended, that the council was the first called by Constantine and the forerunner of the First Council of Nicaea, and that Donatism was condemned and Donatus Magnus excommunicated after the Donatists’ appeal against the Roman synod of 313 had gone against them. The 1911 Britannica article says Constantine intervened in the Donatist controversy as early as 313 and presided at the council of Arles in the following year, which fixes the year but not the day. The Wikipedia article also covers a later council of 353; the card is about the council of 314.',
+  mapNote: 'The point marks Arles in southern Gaul, the city where bishops gathered in 314 in the first council called by Constantine.',
+  levels: {
+    primary: {
+      cause: 'Two sides in the church had a dispute, and both took their case before the emperor Constantine.',
+      what: 'In 314 bishops gathered at Arles in the first council called by Constantine. The council condemned Donatism and excommunicated its leader Donatus Magnus.',
+      consequence: 'The council set rules for church discipline and became a forerunner of the great council at Nicaea.',
+    },
+    secondary: {
+      cause: 'The church had only recently won legal standing, and disputes over discipline and leadership remained. The Donatists had taken their case to Constantine against a synod of 313 held in Rome under Pope Miltiades, and the decision had gone against them.',
+      what: 'The first council called by Constantine met at Arles in 314, a year after Christianity became a legal religion. The 1911 record says that Constantine presided at the council in the year after his intervention of 313, and the Wikipedia record prints the opening day as 1 August.',
+      consequence: 'Donatism was condemned as a heresy and Donatus Magnus was excommunicated. Easter was to be kept on the same day throughout the world, and canons were issued against the non-residence of clergy.',
+    },
+    university: {
+      cause: 'Christianity had become a legal religion only the year before, after the agreement at Milan, and the church was still settling its discipline and its claims. The Donatists had carried their dispute against the synod of 313 held in Rome under Pope Miltiades to the emperor; Constantine, who had secured toleration soon after his victory over Maxentius and intervened in the Donatist controversy as early as 313, resolved to have the matter examined by a council of bishops.',
+      what: 'The council met at Arles in 314. The Wikipedia article prints the opening as 1 August 314, with Marinus of Arles presiding as bishop while Chrestus of Syracusae held the imperial authority to organise the agenda, and records three British bishops among the attendees — Eborius, Restitutus and Adelfius — documenting the presence of Christianity in Roman Britain. The 1911 Britannica account states that Constantine presided at the council of Arles in the year following his intervention of 313.',
+      consequence: 'The council condemned Donatism as a heresy and excommunicated Donatus Magnus, and ruled that certain clerics should be deposed while their official acts were held valid. Easter was to be held on the same day throughout the world rather than by each local church, and canons were issued against the non-residence of clergy and against participation in races and gladiatorial fights. Augustine of Hippo called it an ecumenical council, and it stands as the forerunner of the First Council of Nicaea.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Some Christians had quarrelled. They asked the emperor to settle it.',
+    what: 'Bishops came together in a city called Arles. The great meeting settled the dispute.',
+    consequence: 'The leaders of the wrong side were cast out. The church made new rules.',
+  },
+};
+
+const councilOfArles314Place: EraLine = {
+  id: 'council_of_arles_314_place',
+  name: 'Arles',
+  from: '0314',
+  to: '0314',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'In 314 bishops gathered at Arles in the first council called by Constantine, which condemned Donatism and set rules for church discipline.',
+  waypoints: [{ name: 'Arles', lat: 43.6776223, lng: 4.6309653 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1937,6 +1993,7 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   constantinople330,
   edictOfMilan313,
   constantineDeath337,
+  councilOfArles314,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1982,6 +2039,7 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   constantinople330Place,
   edictOfMilan313Place,
   constantineDeath337Place,
+  councilOfArles314Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -2010,5 +2068,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
   { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
   { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
+  { lineId: 'council_of_arles_314_place', eventId: 'council_of_arles_314', at: 0 },
   ...pollentia402Links,
 ];
