@@ -1965,7 +1965,136 @@ export const hezekiahTunnel: EraEvent = {
   ],
 };
 
+export const solomonTemple: EraEvent = {
+  id: 'solomon_temple',
+  date: '-966',
+  precision: 'year',
+  title: 'Solomon builds the temple at Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel', 'Judah'],
+  figures: [],
+  note: 'The Wikipedia record prints the reign as c. 970–931 BCE and marks it hypothesised, and no source prints a year for the temple itself; the year used here places the building early in that reign, following the traditional fourth-year count of the biblical text.',
+  mapNote: 'Jerusalem is the city where Solomon built the temple, the permanent home gathered for the Ark of the Covenant; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'David gathered materials for a house of the Ark, and the building passed to his son.',
+      what: 'Solomon built the temple at Jerusalem, with help and materials sent by Hiram of Tyre.',
+      consequence: 'The temple became the centre of worship for the kingdom and for later ages.',
+    },
+    secondary: {
+      cause: 'Solomon succeeded David on the regnal pair the Wikipedia record prints as c. 970–931 BCE and marks hypothesised, and his reign gathered the traditions of wisdom, wealth, and building into a single figure remembered across the region.',
+      what: 'The temple account occupies considerable space in the book of Kings, and the 1911 Britannica notes that the description of the magnificent temple of Jerusalem appears in more elaborate form in the chronicler’s later work; the palace and the temple stood adjoining, separated only by a wall.',
+      consequence: 'The 1911 Britannica sets the whole reign as the age under which the throne of Israel reached its highest glory, and later tradition magnified the figure far beyond the builders’ record.',
+    },
+    university: {
+      cause: 'The temple sits between text and silence: the biblical books give a detailed building account, while excavations in Jerusalem have uncovered no monumental architecture from the era and no remains of the temple or the palace, a gap the Wikipedia record states plainly, so the building is known from literature first and from archaeology only through later traces.',
+      what: 'The Wikipedia record says Solomon is described as undertaking the construction of the temple with the help of an architect also named Hiram, and other materials sent from King Hiram of Tyre, while David had collected materials for a permanent home for the Ark. The 1911 Britannica stresses that the temple and palace were adjoining buildings and that the temple did not originally hold the prominence later ascribed to it.',
+      consequence: 'The temple gave Jerusalem its cultic centre and its name in later history; the 1911 Britannica finds the biblical records full of incongruous elements that make a just estimate of the reign difficult, and the Wikipedia record keeps the debate open between minimal and maximal readings of the building and its place in the united monarchy.',
+    },
+  },
+  story: {
+    cause: 'David stored the materials. His son took the work.',
+    what: 'Solomon built the temple. Hiram of Tyre sent cedar.',
+    consequence: 'The house stood at Jerusalem. Writers prized it for ages.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solomon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solomon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const jehu842: EraEvent = {
+  id: 'jehu_842',
+  date: '-842',
+  precision: 'year',
+  title: 'Jehu seizes the throne of Israel',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: [],
+  note: 'The Wikipedia record prints the reign as 28 years, c. 841–814 BCE on Thiele’s count and c. 842–815 on Albright’s; the year used here follows the later of the two accessions, and the coup sits beside the expedition against Hazael in 842 at which the Assyrian records name Ya-u-a son of Omri paying tribute.',
+  mapNote: 'Samaria is the capital Jehu’s line ruled from and the city where the record says he was buried; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Jehoram of Israel fell at Ramoth-Gilead, and Jehu, a military commander, was anointed king by a son of the prophets.',
+      what: 'He killed the kings of Israel and Judah, exterminated the royal family, and seated a new dynasty at Samaria.',
+      consequence: 'The house of Jehu ruled for four generations, and Assyrian records still called the land the house of Omri.',
+    },
+    secondary: {
+      cause: 'Jehoram was wounded at Ramoth-Gilead and tended at Jezreel by Ahaziah of Judah, and the writer of Kings says Elisha’s school sent a student to anoint Jehu captain over the people of Israel.',
+      what: 'Jehu drove through Jezreel, killed Jehoram, pursued Ahaziah, and ended the line of Ahab with Jezebel’s death; the 1911 Britannica records that he slew both kings and proceeded to exterminate the whole of the royal family, while the royal princes of Judah shared the fate.',
+      consequence: 'In 842 Shalmaneser II received tribute of silver and gold from Ya-u-a son of Omri, Tyre, and Sidon on an expedition against Hazael, and the Israelite story reads the whole rising as a religious revolution inspired by Elijah.',
+    },
+    university: {
+      cause: 'The Jehu record is unusually double: the books of Kings give a prophetic drama of anointing, slaughter at Jezreel, and the fall of Jezebel, while the Black Obelisk of Shalmaneser III carries the only known ancient Near Eastern portrayal of an Israelite or Judaean monarch, and the Assyrian annals tie the scene to tribute paid in 842.',
+      what: 'The Wikipedia record says Jehu was anointed king by one of the sons of the prophets at the behest of Elisha, that he killed Jehoram and Ahaziah, and that his descendants Jehoahaz, Jehoash, Jeroboam II, and Zachariah ruled Israel for 102 years; the 1911 Britannica adds that Israelite historians viewed the events as a great religious revolution inspired by Elijah and initiated by Elisha.',
+      consequence: 'The dynasty held the throne for four generations and survived the Omri name in Assyrian usage, yet the Book of Hosea ties punishment to the massacre at Jezreel; Samaria kept the royal seat until the Assyrian conquest ended the northern kingdom, and the city remained a provincial capital under foreign rule long after the house of Jehu passed from it.',
+    },
+  },
+  story: {
+    cause: 'The king fell in battle. A commander was anointed.',
+    what: 'Jehu took the throne. The royal family fell.',
+    consequence: 'His line ruled long. Assyria knew his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Jehu', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehu',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const hezekiahReform: EraEvent = {
+  id: 'hezekiah_reform',
+  date: '-715',
+  precision: 'year',
+  title: 'Hezekiah purges Judah and renews the temple cult',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'No source prints a year for the purge; the Wikipedia record gives sole rule c. 716/15–687/86 BCE and places the renewal early in the reign, while the 1911 Britannica dates the reforms attributed to the early reign much later, so the year used here opens the reign on the modern count.',
+  mapNote: 'Jerusalem is the city where the temple stood and where the high places and the bronze serpent were destroyed; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'Idols and high places had spread through Judah, and the worship of Jerusalem needed a single centre.',
+      what: 'Hezekiah destroyed the high places and the bronze serpent, purged the temple, and centralised worship at Jerusalem.',
+      consequence: 'The renewed cult bound the kingdom to one temple, and the Passover drew the tribes back to Jerusalem.',
+    },
+    secondary: {
+      cause: 'Hezekiah ruled Judah as sole ruler from c. 716/15, after the northern kingdom had fallen to Assyria, and the biblical record places his renewal in the early part of the reign, with the temple purified and the priesthood reformed.',
+      what: 'He destroyed the high places and the bronze serpent recorded as made by Moses, which had become objects of idolatrous worship, centralised the worship of the sole God at the temple, and resumed the Passover pilgrimage, inviting the tribes of Israel to keep it; the Wikipedia record ties the whole program to consolidating power and temple resources in a turbulent time.',
+      consequence: 'The 1911 Britannica cautions that the reforms attributed to the early reign were doubtless much later and must not be overestimated, fixing the crisis of 701 as the earliest safe date in the reign.',
+    },
+    university: {
+      cause: 'The renewal is a test case for how Judah’s history is written: the books of Kings and Chronicles date it to Hezekiah’s early reign and tie it to the prophet Isaiah, while the 1911 Britannica reads the same texts as projecting a later movement backwards, and the archaeological record offers no decisive marker either way.',
+      what: 'The Wikipedia record says Hezekiah purified and repaired Solomon’s temple, purged its idols, and reformed the priesthood, destroyed the high places and the bronze serpent, centralised worship at the temple in Jerusalem, and resumed the Passover pilgrimage; the 1911 Britannica, working from the same biblical books, finds the Deuteronomic language of the account and dates the movement to a later age, while still naming the crisis of 701 as the reign’s fixed point.',
+      consequence: 'The two readings leave the temple at the centre either way: Judah’s cult stayed unified at Jerusalem through the siege of Sennacherib, and the renewal remained a landmark in later memory, quoted by reformers and readers who saw in Hezekiah’s purge a pattern for their own age, long after the high places had returned and the temple stood again.',
+    },
+  },
+  story: {
+    cause: 'Many shrines burned with incense. One temple called.',
+    what: 'Hezekiah broke the idols. He kept the Passover.',
+    consequence: 'Jerusalem’s worship stood renewed. Later reformers remembered it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
+  solomonTemple,
+  jehu842,
+  hezekiahReform,
   gyges680,
   omriSamaria,
   hezekiahTunnel,
@@ -2254,7 +2383,85 @@ const hezekiahTunnelPlace: EraLine = {
   ],
 };
 
+/**
+ * Solomon's temple (-966), pinned at Jerusalem: the city the biblical text
+ * and the 1911 Britannica both name as the temple's site. The coordinate
+ * reuses the Jerusalem row already shipped by this chapter.
+ */
+const solomonTemplePlace: EraLine = {
+  id: 'solomon_temple_place',
+  name: 'Jerusalem',
+  from: '-966',
+  to: '-966',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Solomon built the temple at Jerusalem, gathering the materials his father had stored and the cedar and help sent by Hiram of Tyre.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solomon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solomon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Jehu's Samaria (-842), pinned at the northern capital: the seat of the
+ * house of Jehu and the burial place the record names. The coordinate reuses
+ * the Samaria row already shipped by this chapter.
+ */
+const jehu842Place: EraLine = {
+  id: 'jehu_842_place',
+  name: 'Samaria',
+  from: '-842',
+  to: '-842',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Jehu seized the throne of Israel after the fall of Jehoram at Ramoth-Gilead, and his line ruled from Samaria for four generations.',
+  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Jehu', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehu',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Hezekiah's renewal (-715), pinned at Jerusalem: the city of the temple he
+ * purged. The coordinate reuses the Jerusalem row already shipped by this
+ * chapter.
+ */
+const hezekiahReformPlace: EraLine = {
+  id: 'hezekiah_reform_place',
+  name: 'Jerusalem',
+  from: '-715',
+  to: '-715',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Hezekiah destroyed the high places and the bronze serpent, and centralised the worship of Jerusalem at the temple.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  solomonTemplePlace,
+  jehu842Place,
+  hezekiahReformPlace,
   gyges680Place,
   omriSamariaPlace,
   hezekiahTunnelPlace,
@@ -2326,4 +2533,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'gyges_680_place', eventId: 'gyges_680', at: 0 },
   { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 0 },
   { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
+  { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
+  { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },
+  { lineId: 'hezekiah_reform_place', eventId: 'hezekiah_reform', at: 0 },
 ];
