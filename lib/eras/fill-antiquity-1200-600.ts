@@ -1019,7 +1019,7 @@ export const elamKassite1158: EraEvent = {
   countries: ['Elam', 'Babylon'],
   figures: [],
   note: 'The chronology is not settled. Wikipedia gives the reign as about 1184 to 1155 BC on the middle chronology and dates the invasion of Kassite Babylonia to 1158 BC, while Britannica dates the destruction of the Kassite dynasty to about 1155 BC. Both accounts agree the campaign was led by Shutruk-Nahhunte and that the Kassite line ended in it.',
-  mapNote: 'The raid fell on the cities of the Babylonian plain, Babylon, Sippar and Eshnunna, carried out from the Elamite highland capital at Susa, whose later burning by Assyria is shown on this map.',
+  mapNote: 'The march runs from Susa, the Elamite highland capital, to Babylon on the plain; the raid fell on Babylon, Sippar and Eshnunna, and the later Assyrian burning of Susa is shown by its own line.',
   levels: {
     primary: {
       cause: 'A king of Elam, whose capital was Susa, went to war with the Kassite kings of Babylonia. His wife came from the Kassite royal family, and a change of king in Babylon gave him a reason to march.',
@@ -1615,13 +1615,18 @@ const carchemish605Place: EraLine = {
  */
 export const elamKassitePlace: EraLine = {
   id: 'elam_kassite_place',
-  name: 'Babylon',
+  name: 'Susa to Babylon',
   from: '-1158',
   to: '-1158',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Elam',
-  summary: "The Elamite army under Shutruk-Nahhunte fell on the Babylonian plain and the Kassite line ended at Babylon, where he set his eldest son on the throne.",
-  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  summary:
+    'Shutruk-Nakhunte’s Elamite army advanced from Susa into Babylonia; the Kassite line ended at Babylon, where he set his eldest son on the throne.',
+  waypoints: [
+    { name: 'Susa', lat: 32.2003687, lng: 48.2489839 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Shutruk-Nahhunte', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/', publisher: 'World History Encyclopedia' },
@@ -1676,6 +1681,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'olympia_776_place', eventId: 'olympia_776', at: 0 },
   { lineId: 'olympia_776_place', eventId: 'pheidon_olympia_668', at: 0 },
   { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 0 },
+  { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 1 },
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
