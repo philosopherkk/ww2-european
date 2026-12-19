@@ -2876,6 +2876,128 @@ const aristidesOstracism482Place: EraLine = {
   ],
 };
 
+export const themistoclesOstracism471: EraEvent = {
+  id: 'themistocles_ostracism_471',
+  date: '-471',
+  precision: 'year',
+  title: 'Themistocles is ostracised and leaves Athens',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: ['themistocles'],
+  note: 'Wikipedia prints that Themistocles was ostracised in either 472 or 471 BC and went into exile in Argos; the 1911 Britannica prints that some time between 476 and 471 he was ostracized and retired to Argos. The year 471 used here is the year the Wikipedia article prints and the outer bound of the Britannica range.',
+  mapNote: 'Athens: the city where the citizens wrote his name on a shard of pottery and sent him into exile, the second great ostracism of the rivalry with Aristides after the vote of 482 BC that removed Aristides.',
+  levels: {
+    primary: {
+      cause: 'Themistocles had won Salamis and the walls, but his enemies accused him of bribes and boasting, and the people began to lose confidence in him.',
+      what: 'The citizens voted his ostracism, in either 472 or 471 BC as Wikipedia prints it, and he went into exile in Argos.',
+      consequence: 'The architect of the navy that saved Greece left Athens, and his name became a byword for exile until the city needed him again.',
+    },
+    secondary: {
+      cause: 'The 1911 Britannica prints that accusations of boastfulness and of readiness to take bribes, recorded by Diodorus and Plutarch, eroded his standing, and that some time between 476 and 471 he was ostracized.',
+      what: 'Wikipedia prints the vote in either 472 or 471 BC and the exile in Argos; the Britannica adds that the Spartans further accused him of treasonable intrigue after his retirement from Athens.',
+      consequence: 'The ostracism removed the champion of the fleet just as Persia remained a threat; the Britannica records his death at Magnesia at sixty-five with a splendid memorial raised by the Magnesians.',
+    },
+    university: {
+      cause: 'The Britannica prints the charge in full: Diodorus and Plutarch refer to an accusation levelled against Themistocles, partly owing to his boastfulness, it is said because he built near his own house a sanctuary to Artemis Aristoboulē of good counsel, and partly to his alleged readiness to take bribes; the notice concludes that some time between 476 and 471 he was ostracized.',
+      what: 'Wikipedia prints the same fall twice: in either 472 or 471 BC he was ostracised, and eventually, in either 472 or 471 BC, he was ostracised. The two records agree on the early 470s and on Argos as the first place of exile; the Britannica follows the story south, where the Spartans accused him of treasonable intrigue, and then east, where the Persian king received him and he settled at Magnesia on the Maeander, the Magnesians worshipping him as a hero.',
+      consequence: 'The vote ended the career of the commander of Salamis, yet the institution itself, which the same rivalry had used against Aristides in 482, outlived him; Athens later recalled the ostracised against the Persian threat, and the Britannica prints his death at Magnesia at the age of sixty-five with a splendid memorial raised by the people of the town, though it is said that his bones were secretly transferred to Attica.',
+    },
+  },
+  story: {
+    cause: 'Themistocles saved Greece at Salamis. His enemies accused him of bribes.',
+    what: 'In 471 BC the citizens voted him into exile. He left for Argos.',
+    consequence: 'The saviour of Greece became an outcast. Athens later missed him.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const philipIIThrone359: EraEvent = {
+  id: 'philip_ii_throne_359',
+  date: '-359',
+  precision: 'year',
+  title: 'Philip II seizes the throne of Macedon',
+  kind: 'succession',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon'],
+  figures: ['philip_ii_macedon'],
+  note: 'The 1911 Britannica prints that Philip II, son of Amyntas II and the Lyncestian Eurydice, reigned 359–336, that pretenders sprang up after Perdiccas fell in 360–359, and that Philip seized the throne and drove back his rivals; Wikipedia prints that in 359 BC Perdiccas III died against the Illyrians and Philip succeeded in taking the kingdom for himself. The year 359 is the year both records give.',
+  mapNote: 'Aigai: the point marks the site of the ancient Macedonian capital that Wikipedia names, at the modern village of Vergina; neither record prints the city of the proclamation, so the point sits at the capital the sources name.',
+  levels: {
+    primary: {
+      cause: 'The king fell fighting northerners, his heir was a child, and strong men armed for the crown.',
+      what: 'Philip, guardian of the child king, took the crown in 359 BC and beat back every claimant.',
+      consequence: 'A guardianship became a kingship, and the realm gained a soldier ruler who would remake its armies.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that in 359 BC, perhaps in May, Perdiccas III died in battle against the Illyrians, and that before leaving he had appointed Philip regent for his infant son Amyntas IV.',
+      what: 'Philip succeeded in taking the kingdom for himself; the 1911 Britannica prints that various pretenders sprang up, the kingdom fell into confusion, and Philip seized the throne and drove back his rivals.',
+      consequence: 'The Britannica prints his reign as 359–336, and the throne he seized in the confusion became the base from which Macedon later intervened in the long wars of the Greek cities.',
+    },
+    university: {
+      cause: 'The Britannica opens the notice with the regnal facts: Philip II, 382–336 B.C., king of Macedonia, the son of Amyntas II and the Lyncestian Eurydice, reigned 359–336; it prints that after Perdiccas fell before an onset of the hill tribes, leaving only an infant son, various pretenders sprang up and the kingdom fell into confusion.',
+      what: 'Into that confusion Philip walked: Wikipedia prints that he had been appointed regent for the infant Amyntas IV and succeeded in taking the kingdom for himself, while the Britannica prints that he seized the throne and drove back his rivals and began the great task of his life. The Illyrian and Paeonian wars that followed secured the frontier while he rebuilt the phalanx, and the Britannica remembers the years he spent at Thebes, where the boy observed and learnt much of the warfare of the Greek cities.',
+      consequence: 'The seizure ended the regency and made Macedon a kingdom with a king of its own; the Britannica’s regnal dates run from 359 to 336, closing with the assassination at Aigai that Wikipedia prints for October 336 BC, and the throne Philip took in the confusion passed to his son Alexander, who would carry the Macedonian army across the Hellespont into the Persian empire.',
+    },
+  },
+  story: {
+    cause: 'The king died against the Illyrians. His son was an infant.',
+    what: 'The regent Philip took the throne in 359 BC. He drove back his rivals.',
+    consequence: 'A regency became a kingdom. Macedon gained a soldier king.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philip_II_of_Macedon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Philip_II.,_king_of_Macedonia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const themistoclesOstracism471Place: EraLine = {
+  id: 'themistocles_ostracism_471_place',
+  name: 'Athens',
+  from: '-471',
+  to: '-471',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 471 BC the citizens ostracised Themistocles, the commander of Salamis, and he went into exile in Argos.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const philipIIThrone359Place: EraLine = {
+  id: 'philip_ii_throne_359_place',
+  name: 'Aigai',
+  from: '-359',
+  to: '-359',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 359 BC Philip II seized the throne of Macedon after the death of Perdiccas III and drove back his rivals.',
+  waypoints: [{ name: 'Aigai', lat: 40.4871136, lng: 22.3172749 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philip_II_of_Macedon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Philip_II.,_king_of_Macedonia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -2918,6 +3040,8 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   cyrusSardis547,
   solonLaws594,
   aristidesOstracism482,
+  themistoclesOstracism471,
+  philipIIThrone359,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3209,6 +3333,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   cyrusSardis547Place,
   solonLaws594Place,
   aristidesOstracism482Place,
+  themistoclesOstracism471Place,
+  philipIIThrone359Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3267,4 +3393,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cyrus_sardis_547_place', eventId: 'cyrus_sardis_547', at: 0 },
   { lineId: 'solon_laws_594_place', eventId: 'solon_laws_594', at: 0 },
   { lineId: 'aristides_ostracism_482_place', eventId: 'aristides_ostracism_482', at: 0 },
+  { lineId: 'themistocles_ostracism_471_place', eventId: 'themistocles_ostracism_471', at: 0 },
+  { lineId: 'philip_ii_throne_359_place', eventId: 'philip_ii_throne_359', at: 0 },
 ];
