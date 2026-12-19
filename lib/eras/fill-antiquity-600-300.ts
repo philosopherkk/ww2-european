@@ -3321,6 +3321,61 @@ const thirtyTyrants404Place: EraLine = {
   sources: thirtyTyrants404.sources,
 };
 
+export const naxosSiege499: EraEvent = {
+  id: 'naxos_siege_499',
+  date: '-499',
+  precision: 'year',
+  title: 'The failed siege of Naxos',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Miletus', 'Persia', 'Naxos'],
+  figures: ['darius_i'],
+  note: 'Wikipedia titles the siege 499 BC and calls it the opening act of the Greco-Persian Wars; the 1911 Britannica article on Aristagoras dates the attempt to 500 BC and adds Megabates, the Persian commander who warned the inhabitants. The card keeps 499 BC, the year the rising that followed is dated here.',
+  mapNote: 'Naxos is the Cycladic island whose chief town the Milesian tyrant Aristagoras tried to take for Darius in 499 BCE.',
+  levels: {
+    primary: {
+      cause: 'Aristagoras, the tyrant of Miletus, sought to conquer the island of Naxos for Darius. In 499 BC he led the expedition against it.',
+      what: 'The attack failed. The inhabitants, warned beforehand, held out, and Aristagoras had to raise the siege.',
+      consequence: 'The failure left Aristagoras under Persian suspicion, and he raised the standard of revolt in Ionia.',
+    },
+    secondary: {
+      cause: 'Exiled Naxian aristocrats asked Aristagoras to help them return to their island, and he saw a chance to strengthen his own position at Miletus. With the leave of Darius and the satrap Artaphernes, he prepared an expedition against Naxos.',
+      what: 'The expedition sailed under Persian support, but the Persian commander Megabates quarrelled with Aristagoras and warned the inhabitants, so the Naxians were ready. The attack failed, and the Milesian force went away without having taken the town.',
+      consequence: 'Aristagoras returned under Persian suspicion, and, egged on by Histiaeus, he raised the standard of revolt in Ionia. The failed siege thus stood at the opening of the longer war that followed.',
+    },
+    university: {
+      cause: 'The siege belongs to the opening moves of the Greco-Persian Wars. Aristagoras, who acted as regent at Miletus while Histiaeus was at the Persian court, had both Persian leave and a local pretext: the exiled Naxian families who wanted to be restored. The expedition therefore carried the name of Darius himself, and the failure that followed helped turn a provincial tyrant into the author of the Ionian revolt.',
+      what: 'The attempt carried the name of Darius and the forces of Miletus, but the Persian commander warned the island beforehand and the element of surprise was lost. The siege is remembered as the first act of the long wars that followed: a failed conquest that helped unseat a tyrant and ignite the rising in Ionia.',
+      consequence: 'The sequel is the point. Aristagoras, suspected by Persia and encouraged by Histiaeus, raised the standard of revolt, and the Ionian cities rose behind him. The siege that failed thus became the opening of the longer struggle between the Greek cities and the Persian Empire, a struggle that would run for some fifty years and exhaust both powers.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Naxos_(499_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+  story: {
+    cause: 'A Milesian tyrant wanted to conquer an island.',
+    what: 'He attacked Naxos with Persian help, but failed.',
+    consequence: 'His failure pushed the Ionian cities to revolt.',
+  },
+};
+
+const naxosSiege499Place: EraLine = {
+  id: 'naxos_siege_499_place',
+  name: 'Naxos',
+  from: '-499',
+  to: '-499',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Miletus',
+  summary: 'In 499 BC Aristagoras led a failed expedition against the island of Naxos, the opening act of the Greco-Persian Wars.',
+  waypoints: [{ name: 'Naxos', lat: 37.1020709, lng: 25.3762458 }],
+  sources: naxosSiege499.sources,
+};
+
 export const delianLeague478: EraEvent = {
   id: 'delian_league_478',
   date: '-478',
@@ -3479,6 +3534,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   thirtyTyrants404,
   delianLeague478,
   periclesDeath429,
+  naxosSiege499,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -3781,6 +3837,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   thirtyTyrants404Place,
   delianLeague478Place,
   periclesDeath429Place,
+  naxosSiege499Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3850,4 +3907,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'thirty_tyrants_404_place', eventId: 'thirty_tyrants_404', at: 0 },
   { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
+  { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
 ];
