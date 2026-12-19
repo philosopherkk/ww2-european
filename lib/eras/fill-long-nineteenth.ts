@@ -5718,7 +5718,7 @@ export const gravelotte1870: EraEvent = {
   countries: ['Prussia', 'France'],
   figures: ['bazaine'],
   note: 'One page calls the fight the Battle of Gravelotte or Gravelotte–St. Privat and styles the German sovereign King Wilhelm I. The other calls the village Gravelotte, names Saint Privat to the north, and styles the sovereign King William of Prussia. The shared day is 18 August 1870, the shared French commander is Marshal Bazaine, and the sovereign’s two names are not given a life. Troop totals are on one page only.',
-  mapNote: 'The village of Gravelotte in Lorraine, where a German army defeated Marshal Bazaine’s French army on 18 August 1870.',
+  mapNote: 'On 18 August 1870 the field ran from Gravelotte north through Amanvillers and Sainte-Marie-aux-Chênes to Roncourt.',
   levels: {
     primary: {
       cause: 'Marshal Bazaine placed a French army by the Lorraine village of Gravelotte, and a German army came up to attack that position.',
@@ -5768,19 +5768,27 @@ export const bazaine: EraFigure = {
 
 export const gravelotte1870Place: EraLine = {
   id: 'gravelotte_1870_place',
-  name: 'Gravelotte',
+  name: 'Gravelotte to Roncourt',
   from: '1870-08-18',
   to: '1870-08-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Prussia',
-  summary: 'On 18 August 1870 the battle at Gravelotte in Lorraine ended as a German victory after French resistance collapsed at St. Privat.',
-  waypoints: [{ name: 'Gravelotte', lat: 49.1104819, lng: 6.0304869 }],
+  summary: 'On 18 August 1870 the battle named for Gravelotte ran north through Amanvillers and Sainte-Marie-aux-Chênes to Roncourt.',
+  waypoints: [
+    { name: 'Gravelotte', lat: 49.1104819, lng: 6.0304869 },
+    { name: 'Amanvillers', lat: 49.1675933, lng: 6.0439406 },
+    { name: 'Sainte-Marie-aux-Chênes', lat: 49.1921063, lng: 5.9987938 },
+    { name: 'Roncourt', lat: 49.2022114, lng: 6.0439094 },
+  ],
   sources: gravelotte1870.sources,
 };
 
 export const gravelotte1870Links: EraLink[] = [
   { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 0 },
+  { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 1 },
+  { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 2 },
+  { lineId: 'gravelotte_1870_place', eventId: 'gravelotte_1870', at: 3 },
 ];
 
 export const jena1806: EraEvent = {

@@ -4579,7 +4579,7 @@ export const torgau1760: EraEvent = {
   countries: ['Prussia', 'Austria'],
   figures: ['frederick_ii_prussia', 'marshal_daun'],
   note: 'Wikipedia dates a costly Prussian victory on 3 November 1760 and places Daun on the Süptitzer Höhen just west of Torgau. British Battles dates the same day, calls the win Prussian with very heavy losses, and describes the attack to the west of the village of Süptitz. Wikipedia adds that Daun still held Dresden afterwards. Strengths are not stated, because the two pages do not print the same totals.',
-  mapNote: 'Süptitz, the village just west of Torgau in Saxony, where Frederick the Great attacked Marshal Daun’s army on 3 November 1760.',
+  mapNote: 'Süptitz and Torgau mark the ground where Frederick attacked Daun’s Austrians on 3 November 1760.',
   levels: {
     primary: {
       cause: 'Late in the Seven Years War, Frederick the Great led a Prussian army against Marshal Daun’s Austrians in Saxony.',
@@ -4610,19 +4610,23 @@ export const torgau1760: EraEvent = {
 
 export const torgau1760Place: EraLine = {
   id: 'torgau_1760_place',
-  name: 'Süptitz',
+  name: 'Süptitz and Torgau',
   from: '1760-11-03',
   to: '1760-11-03',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Prussia',
-  summary: 'On 3 November 1760 Frederick the Great attacked Marshal Daun’s army at Süptitz, just west of Torgau.',
-  waypoints: [{ name: 'Süptitz', lat: 51.5666504, lng: 12.9186912 }],
+  summary: 'On 3 November 1760 Frederick attacked Daun’s Austrians at Süptitz, the village just west of Torgau.',
+  waypoints: [
+    { name: 'Süptitz', lat: 51.5666504, lng: 12.9186912 },
+    { name: 'Torgau', lat: 51.5383243, lng: 12.9934474 },
+  ],
   sources: torgau1760.sources,
 };
 
 export const torgau1760Links: EraLink[] = [
   { lineId: 'torgau_1760_place', eventId: 'torgau_1760', at: 0 },
+  { lineId: 'torgau_1760_place', eventId: 'torgau_1760', at: 1 },
 ];
 
 
