@@ -2617,11 +2617,65 @@ const mutina72Place: EraLine = {
   sources: mutina72.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72, mutina72];
+export const nola72: EraEvent = {
+  id: 'nola_72',
+  date: '-72',
+  precision: 'year',
+  title: 'The slave hosts raid Nola in Campania',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia dates the widening of the raiding territory to the winter of 73–72 BC, when the rebels trained, armed, and equipped their new recruits and extended their raids to the towns of Nola, Nuceria, Thurii, and Metapontum. The 1911 Britannica prints that Nola and Nuceria in Campania, and Thurii and Metapontum in Lucania, were plundered, and that the senate at last dispatched both consuls against the rebels in 72. The two records agree on Nola and on the season of the raid; the Britannica alone prints the plunder of the Lucanian towns, and the year 72 is kept here as the later year of the winter range.',
+  mapNote: 'Nola: the Campanian town plundered by the slave hosts in the winter of 73–72 BC, when their raiding territory widened across Italy. The point marks the town itself.',
+  levels: {
+    primary: {
+      cause: 'In the winter of 73–72 BC the rebel host, swollen by new recruits, extended its raiding across Italy.',
+      what: 'The raiding territory now included the towns of Nola and Nuceria in Campania, and the slave hosts plundered Nola.',
+      consequence: 'The raid brought the war to the doors of Campania, and Rome answered by sending both consuls against the rebels.',
+    },
+    secondary: {
+      cause: 'During the winter of 73–72 BC the rebels trained, armed, and equipped their new recruits, and their raiding territory widened to include the towns of Nola, Nuceria, Thurii, and Metapontum, far and wide across the peninsula.',
+      what: 'The slave hosts struck into Campania and plundered Nola, and carried their arms as far as Nuceria. The raid was part of a widening circle of plunder that reached from the Campanian towns to the Greek cities of Lucania.',
+      consequence: 'The plunder of Nola and Nuceria marked the widening of the war: the senate answered it by dispatching both consuls against the rebels in 72 BC, and the war entered its closing year.',
+    },
+    university: {
+      cause: 'The winter of 73–72 BC was the season in which the rebel army reforged itself: new recruits were trained, armed, and equipped, and the raiding territory was pushed outward from the mountain fastnesses of Campania. The hosts that issued from the winter camps carried war into the organised towns of the peninsula, and Nola, in the Campanian plain, was among the first of the towns to feel the change.',
+      what: 'The slave hosts struck into Campania and plundered Nola, and the same winter carried their arms to Nuceria, while in the south the Greek towns of Thurii and Metapontum in Lucania shared the same fate. The towns named by the ancient authorities lie far apart, from the Campanian plain to the Gulf of Taranto, and the distance between them indicates that the rebel army moved in separated bodies under different leaders.',
+      consequence: 'The raid on Nola answered nothing that Rome had yet attempted against the rebels. The praetorian forces sent against them had been beaten or eluded, and the senate dispatched both consuls against the rebel hosts in 72 BC; yet the closing act belonged to Crassus, to whom the senate entrusted the conduct of the war, and it ended with the destruction of the rebel host in the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The slave army grew strong through the winter.',
+    what: 'Raiders struck the town of Nola in Campania.',
+    consequence: 'Nola was plundered. Rome answered with both consuls.',
+  },
+};
+
+const nola72Place: EraLine = {
+  id: 'nola_72_place',
+  name: 'Nola',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In the winter of 73–72 BC the slave hosts plundered Nola, the Campanian town at the edge of the widening rebel raiding country.',
+  waypoints: [{ name: 'Nola', lat: 40.9210826, lng: 14.5327402 }],
+  sources: nola72.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72, mutina72, nola72];
+
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place, mutina72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place, mutina72Place, nola72Place];
+
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2669,4 +2723,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'vesuvius_73_place', eventId: 'vesuvius_73', at: 0 },
   { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
   { lineId: 'mutina_72_place', eventId: 'mutina_72', at: 0 },
+  { lineId: 'nola_72_place', eventId: 'nola_72', at: 0 },
 ];
