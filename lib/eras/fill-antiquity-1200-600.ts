@@ -646,18 +646,6 @@ const thebes663Place: EraLine = {
   sources: thebes663.sources,
 };
 
-const nineveh612Place: EraLine = {
-  id: 'nineveh_612_place',
-  name: 'Nineveh',
-  from: '-612',
-  to: '-612',
-  domain: 'land',
-  mover: 'Media',
-  summary: 'In 612 BCE the Medes and Babylonians took Nineveh, the Assyrian capital at modern Mosul.',
-  waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
-  sources: nineveh612.sources,
-};
-
 const ashurNineveh612: EraLine = {
   id: 'ashur_nineveh_612',
   name: 'Ashur to Nineveh',
@@ -707,35 +695,6 @@ const lachish701Place: EraLine = {
   summary: 'In 701 BCE Sennacherib’s Assyrians besieged and took Lachish in Judah.',
   waypoints: [{ name: 'Lachish', lat: 31.5655212, lng: 34.8491898 }],
   sources: lachish701.sources,
-};
-
-const lachishJerusalem701: EraLine = {
-  id: 'lachish_jerusalem_701',
-  name: 'Lachish to Jerusalem',
-  from: '-701',
-  to: '-701',
-  domain: 'land',
-  routeKind: 'march',
-  mover: 'Assyria',
-  summary:
-    'In 701 BCE Sennacherib reduced Lachish in Judah and from there turned on Jerusalem, sending his officers to demand its surrender.',
-  waypoints: [
-    { name: 'Lachish', lat: 31.5655212, lng: 34.8491898 },
-    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
-  ],
-  sources: lachish701.sources,
-};
-
-const ashur614Place: EraLine = {
-  id: 'ashur_614_place',
-  name: 'Ashur',
-  from: '-614',
-  to: '-614',
-  domain: 'land',
-  mover: 'Media',
-  summary: 'In 614 BCE the Medes sacked Ashur, the Assyrian city at Qal’at Sherqat.',
-  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
-  sources: ashur614.sources,
 };
 
 const memphis671Place: EraLine = {
@@ -1194,12 +1153,9 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   qarqar853Place,
   jerusalem701Place,
   lachish701Place,
-  lachishJerusalem701,
   memphis671Place,
   thebes663Place,
   susa647Place,
-  ashur614Place,
-  nineveh612Place,
   ashurNineveh612,
   jerusalem587Place,
   samaria720Place,
@@ -1214,12 +1170,8 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 1 },
-  { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
-  { lineId: 'nineveh_612_place', eventId: 'nineveh_612', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
