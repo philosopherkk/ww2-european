@@ -1648,14 +1648,17 @@ export const athens86: EraEvent = {
 
 const athens86Place: EraLine = {
   id: 'athens_86_place',
-  name: 'Athens',
+  name: 'Piraeus to Athens',
   from: '-86-03-01',
   to: '-86-03-01',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 86 BC Sulla took Athens on the Kalends of March, after investing the Piraeus, and the city was sacked.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary: 'In 86 BC Sulla invested the Piraeus, the port of Athens, and took the city on the Kalends of March.',
+  waypoints: [
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: athens86.sources,
 };
 
