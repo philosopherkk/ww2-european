@@ -1184,6 +1184,62 @@ const heracleopolis2040March: EraLine = {
   ],
 };
 
+export const mentuhotepTempleDeirElBahari: EraEvent = {
+  id: 'mentuhotep_temple_deir_el_bahari',
+  date: '-2025',
+  precision: 'year',
+  title: 'Mentuhotep II raises his mortuary temple at Deir el-Bahari',
+  kind: 'rising',
+  fronts: ['africa'],
+  countries: ['Thebes'],
+  figures: [],
+  note: "No year is printed for the temple by either record. Wikipedia gives the reign as c. 2060 to c. 2040 BC over south Egypt and c. 2040 to c. 2009 BC over all Egypt, counts 51 years on the Turin King List, and places the death at c. 2009 BC; Livius.org places the eleventh dynasty at c.2140 to c.2000 and records the reunification and the building. The middle of the c. 2040 to c. 2009 span is used, as for other buildings in this chapter without printed years.",
+  mapNote: "The point marks Deir el-Bahari above the Theban necropolis on the west bank at Luxor, where Mentuhotep II raised his great mortuary temple; the terraced site still stands among the cliffs.",
+  levels: {
+    primary: {
+      cause: "After the long civil wars ended, Mentuhotep II ruled all Egypt from Thebes and raised a monument for his death.",
+      what: "His mortuary temple rose at Deir el-Bahari above the Theban necropolis, carrying the name Akh-sut Nebhepetre.",
+      consequence: "The complex broke with pyramid tradition and inspired the temples of Hatshepsut and Thutmose III centuries later.",
+    },
+    secondary: {
+      cause: "The eleventh dynasty held the south from Thebes, and Mentuhotep II ended the tenth dynasty at Heracleopolis to reunify the two lands. With the country quiet under one court, his building projects could turn to the monuments of kingship, and his mortuary temple was the most ambitious of them.",
+      what: "The temple stood at Deir el-Bahari above Thebes and was called Akh-sut Nebhepetre, Transfigured are the places of Nebhepetre. Its many architectural innovations broke with the Old Kingdom tradition of pyramid complexes, and religiously it was the earliest mortuary temple where the king enacts ceremonies for the deities instead of only receiving offerings.",
+      consequence: "Five and a half centuries later the same cliffs received the temples of Hatshepsut and Thutmose III, which Wikipedia calls a major source of inspiration drawn from Mentuhotep’s temple. The complex also identified the dead king with Osiris, and its decoration and royal statuary carried that Osirian message.",
+    },
+    university: {
+      cause: "Mentuhotep II was the third ruler of the eleventh dynasty, a Theban house that began as a local dynasty and ended the tenth dynasty at Heracleopolis. Wikipedia gives his reign as c. 2060 to c. 2040 BC over south Egypt and c. 2040 to c. 2009 BC over all Egypt, counts 51 years on the Turin King List, and places his death at c. 2009 BC. Livius.org dates the dynasty c.2140 to c.2000 and records the reunification and the building of the temple.",
+      what: "The mortuary temple at Deir el-Bahari carried the name Akh-sut Nebhepetre, Transfigured are the places of Nebhepetre, and Wikipedia calls it Mentuhotep’s most ambitious and innovative building project. Its architectural innovations mark a break with the Old Kingdom tradition of pyramid complexes and foreshadow the Temples of Millions of Years of the New Kingdom. Religiously the innovations run deeper: it is the earliest mortuary temple where the king is not the recipient of offerings but enacts ceremonies for the deities, in this case Amun-Ra, and the decoration and royal statuary emphasize the Osirian aspects of the dead ruler, identifying the king with Osiris.",
+      consequence: "The temple’s influence ran long: Wikipedia calls it a major source of inspiration for the nearby temples of Hatshepsut and Thutmose III, 550 years later, and its form foreshadows the Temples of Millions of Years of the New Kingdom. The site itself still stands at Deir el-Bahari on the west bank at Luxor, the point this line marks. Livius.org records the building in its summary of the dynasty, and no year is printed by either record, so the middle of the c. 2040 to c. 2009 reign span is used.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/11th-dynasty-upper-egypt/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: "Mentuhotep II ruled a reunified Egypt from Thebes. He chose a tomb above the old necropolis.",
+    what: "A great mortuary temple rose at Deir el-Bahari. Its name meant Transfigured are the places of Nebhepetre.",
+    consequence: "The temple broke with pyramid tradition. Later rulers looked back to it for their own temples.",
+  },
+};
+
+const mentuhotepTempleDeirElBahariPlace: EraLine = {
+  id: 'mentuhotep_temple_deir_el_bahari_place',
+  name: 'The mortuary temple at Deir el-Bahari',
+  from: '-2025',
+  to: '-2025',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Thebes',
+  summary:
+    'In the middle of his reign Mentuhotep II raised his great mortuary temple at Deir el-Bahari above Thebes.',
+  waypoints: [{ name: 'Deir el-Bahari', lat: 25.7376127, lng: 32.6073986 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/11th-dynasty-upper-egypt/', publisher: 'Livius.org' },
+  ],
+};
+
 export const intefAbydos: EraEvent = {
   id: 'intef_abydos',
   date: '-2065',
@@ -2126,6 +2182,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   urElam2004,
   rimushSumerRevolt,
   heracleopolis2040,
+  mentuhotepTempleDeirElBahari,
   intefAbydos,
   kubabaKish,
   shulgiReforms,
@@ -2550,6 +2607,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   eshnunna2026Place,
   rimushSumerRevoltPlace,
   heracleopolis2040March,
+  mentuhotepTempleDeirElBahariPlace,
   thebesAbydosMarch,
   kubabaKishPlace,
   shulgiReformsPlace,
@@ -2586,6 +2644,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'rimush_sumer_revolt_place', eventId: 'rimush_sumer_revolt', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
+  { lineId: 'mentuhotep_temple_deir_el_bahari_place', eventId: 'mentuhotep_temple_deir_el_bahari', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
   { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
