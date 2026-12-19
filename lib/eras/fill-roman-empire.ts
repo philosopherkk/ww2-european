@@ -1284,6 +1284,180 @@ const bedriacum69Place: EraLine = {
   sources: bedriacum69.sources,
 };
 
+export const alexandria_298: EraEvent = {
+  id: 'alexandria_298',
+  date: '0298-03',
+  precision: 'month',
+  title: 'Siege of Alexandria',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Roman Empire', 'Egypt'],
+  figures: [],
+  note: 'The Wikipedia biography of Diocletian dates the usurpation to July or August 297, the death of Domitianus to December, and the fall of Alexandria to March 298, and names Aurelius Achilleus as the organiser of the city’s defence. Livius’s chronology dates the insurrection to 296, gives the same Achilleus as Domitianus’s successor, and compresses the campaign into one line: Diocletian suppresses the rising in Egypt and sacks Alexandria. A further Wikipedia article on Domitianus adds that the revolt may have been sparked by a new tax edict, which it calls uncertain.',
+  mapNote: 'Alexandria in Egypt: the city that held for Domitius Domitianus, was besieged by Diocletian, and fell in March 298. The point marks the city itself, whose right to mint was later taken away.',
+  levels: {
+    primary: {
+      cause: 'A revolt against Diocletian broke out in Egypt over taxes, and a usurper named Domitius Domitianus took the purple and won much of the province for his cause.',
+      what: 'Diocletian marched south, crushed the rebels in the Thebaid, and shut Alexandria up in a siege that lasted until the spring of 298.',
+      consequence: 'The city fell in 298, its right to mint coins was taken away as punishment, and a census and a triumphal column marked the province’s return to firm imperial control.',
+    },
+    secondary: {
+      cause: 'Diocletian’s attempts to bring the Egyptian tax system into line with imperial standards stirred discontent, and after the general Galerius left the region a revolt swept it. The usurper Domitius Domitianus declared himself emperor in July or August 297, and much of Egypt, Alexandria included, recognised his rule.',
+      what: 'Diocletian came into Egypt in person and first put down the rebels in the Thebaid during the autumn of 297, then turned on Alexandria. Domitianus died in December, by which time the countryside was imperial, but the city itself held out under its corrector Aurelius Achilleus until probably March 298.',
+      consequence: 'Alexandria paid for the revolt. It lost the ability to mint independently, and later in 298 a triumphal column, now known as Pompey’s Pillar, was erected in the city to honour Diocletian. A census completed the reorganisation of the province.',
+    },
+    university: {
+      cause: 'The rising was a tax province’s revolt against a fiscal settlement it did not recognise. Diocletian had made Egypt’s administration the target of his reorganisation, and the work of that reorganisation fell on a province whose wealth ran to grain and to a privileged Alexandria. When the usurper Domitius Domitianus took the purple in the summer of 297, the revolt was not a foreign invasion but a contest inside the province over who might levy and keep its revenue. Livius’s chronology dates the insurrection to 296 and names Achilleus as Domitianus’s successor, which shows how thin and how contested the surviving record is.',
+      what: 'The campaign reads as a race between a march and a siege. Diocletian moved into Egypt and broke the rebels in the Thebaid during the autumn of 297, which cut the city off from the countryside and its grain. Domitianus died in December, and with him the immediate question of who held the province, yet Alexandria under Aurelius Achilleus kept its walls until probably March 298. The chronology is softer than the outcome: the Wikipedia account gives months, while Livius compresses the whole affair into the line that Diocletian suppressed the rising in Egypt and sacked Alexandria.',
+      consequence: 'The settlement after the siege was administrative rather than destructive. Alexandria lost the right to mint independently, a census reorganised the province, and a triumphal column was raised to Diocletian in 298. The episode shows the tetrarchy’s method: a revolt was answered in person, its city was punished, and its revenue was returned to the imperial ledger.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Diocletian',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.livius.org/articles/person/diocletian/',
+      publisher: 'Livius.org',
+    },
+  ],
+  story: {
+    cause: 'Egypt rose against the emperor over taxes. A usurper called Domitianus won the province for himself.',
+    what: 'Diocletian came with his army. He broke the rebels inland, then shut the city in a siege.',
+    consequence: 'The city fell in spring. Its mint was taken away, and Egypt was counted again.',
+  },
+};
+
+export const rome_408: EraEvent = {
+  id: 'rome_408',
+  date: '0408-09',
+  precision: 'month',
+  title: 'Siege of Rome (408–409)',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Visigoths'],
+  figures: ['alaric_i'],
+  note: 'The Wikipedia article on Alaric dates the first blockade to September 408, calls the ending an agreed ransom, and has Alaric bypass Ravenna and menace Rome with a strict blockade. Britannica’s Alaric gives the same sequence: Stilicho’s murder in August 408, the massacre of barbarian families at Rome, the siege of 408 ended by a Senate subsidy, and the second surrounding of the city in 409. Both place the third siege and the sack in 410, which belongs to a separate card.',
+  mapNote: 'Rome in 408 and 409: the city Alaric blockaded twice while the Senate bought him off with a subsidy, and the point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Alaric’s Goths were still in Italy after Stilicho’s murder, and the court at Ravenna would not grant the land and supplies the troops had asked for.',
+      what: 'In September 408 Alaric menaced Rome with a strict blockade, and the Senate bought him off with a subsidy and help in his talks with Honorius; in 409, when the emperor stayed hard, he surrounded the city again.',
+      consequence: 'Each siege ended in money and promises rather than a battle, and each left Alaric stronger in Italy. The third approach in 410 ended with the city opened and sacked.',
+    },
+    secondary: {
+      cause: 'Stilicho, the general who had managed the Goths, was murdered in August 408, and an anti-barbarian party took power in Rome; it incited the troops to massacre the families of barbarians serving in the Roman army. Alaric, already in Italy, moved across the Julian Alps, bypassed the marsh-guarded court at Ravenna, and turned on the city that had refused his requests for land and supplies.',
+      what: 'The first siege began in September 408, when Alaric menaced Rome with a strict blockade. It ended without a battle: the Senate granted him another subsidy and assistance in his negotiations with the emperor. Honorius remained intransigent, so in 409 Alaric surrounded Rome again, and this time he also proclaimed the senator Priscus Attalus as a rival emperor before marching on Ravenna to press his demands.',
+      consequence: 'The sieges bought Alaric money, supplies and a puppet, but not the peace he wanted. Honorius kept the eastern throne and refused the west’s terms; Alaric kept his army in Italy and deposed Attalus in the summer of 410, then came back for a third siege that ended with the sack.',
+    },
+    university: {
+      cause: 'The sieges of 408 and 409 are the political history of an army that would not disband. Alaric’s Goths had entered Italy as foederati, were cheated of the land they had been promised, and after Stilicho’s murder in August 408 found Rome itself turning against the barbarian soldiers in its service. Britannica records the massacre of their wives and children at Rome; the Wikipedia account has Alaric crossing the Julian Alps with routes and supplies that Stilicho had once arranged for him, which is a sharper charge about how Italy had been used and discarded. The court at Ravenna, behind its marshes and port, could ignore the city’s Senate; the Senate could neither feed nor defend the city alone, and so it bought.',
+      what: 'What makes these sieges unusual is that no decisive battle was fought at the walls. The first blockade of September 408 ended when the Senate granted Alaric another subsidy and help in his negotiations with Honorius, a ransom rather than a defeat. The second began in 409 after the emperor stayed intransigent, and it widened into a succession crisis: Alaric proclaimed Priscus Attalus, marched on Ravenna, extracted concessions from Honorius, then refused them and demanded the emperor’s deposition. The fighting was therefore a pressure instrument, and the third approach in 410, after negotiations broke down and Attalus was deposed, is the one that ended at the walls with the city opened from inside.',
+      consequence: 'The result for 408 and 409 was a Rome that paid and stayed unpunished, and an emperor whose refusal hardened into policy. Alaric left Italy only to return; each round added precedent. By the summer of 410 he had deposed Attalus and come a third time, and the city he had blockaded twice was opened to him. The episode also shows what blockade could and could not do: it pressed the city, but the Senate still chose to buy rather than fight.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Alaric_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'The Gothic king wanted land and pay. The court at Ravenna said no.',
+    what: 'He shut the city with his men. Rome paid him to leave, then was besieged again.',
+    consequence: 'No battle decided either siege. The third came in 410, and the city fell.',
+  },
+};
+
+export const romulus_476: EraEvent = {
+  id: 'romulus_476',
+  date: '0476-09',
+  precision: 'month',
+  title: 'Deposition of Romulus Augustulus',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Italy'],
+  figures: [],
+  note: 'The Wikipedia article gives the days: Orestes proclaimed Romulus on 31 October 475, Odoacer beat Orestes at Ticinum on 28 August 476, and Ravenna fell on 4 September with the deposition. Britannica’s biography keeps the same sequence but is thinner on place names, and its Odoacer article adds that Odoacer was proclaimed king by his troops, recognised Zeno’s overlordship, and executed Orestes at Placentia, now Piacenza. The Wikipedia article matches the eastern recognition with the regalia sent to Zeno.',
+  mapNote: 'Ravenna in 476: the capital where Odoacer took the city, deposed the boy emperor Romulus, and sent the western regalia east to Zeno.',
+  levels: {
+    primary: {
+      cause: 'Orestes, who had made his young son emperor, refused the land the Italian foederati asked for, and their officer Odoacer led them in revolt.',
+      what: 'Odoacer beat Orestes at Ticinum in August 476 and put him to death; days later he took Ravenna, deposed the boy Romulus, and sent the imperial regalia east to Zeno.',
+      consequence: 'No new western emperor was named. The boy kept his life and a pension in Campania, and Odoacer ruled Italy as its first king under Zeno.',
+    },
+    secondary: {
+      cause: 'The foederati in Italy, mainly Heruli, Scirii and Turcilings, demanded land to settle on, and Orestes, the emperor who had displaced Julius Nepos in 475, refused. His answer was war: Odoacer, an officer of uncertain tribe who had served in the Roman army, was chosen to lead the mutineers.',
+      what: 'On 28 August 476 Odoacer defeated Orestes at Ticinum, captured him and had him executed. On 4 September he captured Ravenna, killing Orestes’s deputy and brother Paulus in the fighting, and Romulus was captured and deposed. Odoacer then sent the western imperial regalia to the eastern emperor Zeno and swore allegiance to him.',
+      consequence: 'Odoacer became king of Italy, not emperor, and named no successor in the west. Romulus was spared for his youth and beauty, given a pension of 6,000 solidi and an estate at the Castellum Lucullanum in Campania. Because no emperor followed, later history treats the deposition as the end of the western empire.',
+    },
+    university: {
+      cause: 'The deposition is usually told as the end of everything, and the sources keep it smaller than that. Romulus had been proclaimed on 31 October 475 by his father Orestes after the displacement of Julius Nepos, and Britannica calls him a usurper and puppet not recognised by the eastern court. The revolt that ended his rule began as a land demand: the foederati of Heruli, Scirii and Turcilings wanted settlements in Italy, Orestes refused, and the refusal brought the legions against him. Odoacer emerged from that mutiny as its leader.',
+      what: 'The campaign of 476 is dated to the day. Odoacer was proclaimed king by his troops, defeated Orestes at Ticinum on 28 August, captured and executed him, and on 4 September took Ravenna, where Romulus was captured and deposed. The regalia went to Zeno, allegiance was sworn, and the young emperor was spared: Britannica says he was given a pension and sent to live with relatives in Campania, while the Wikipedia account names the estate, the Castellum Lucullanum, and a pension of 6,000 solidi. No battle at the walls decided the outcome; the war was a march, a capture, and an administrative closing.',
+      consequence: 'What ended in 476 was a western court, not the imperial office itself: Zeno remained emperor, Odoacer ruled as king, and Nepos kept a claim in Dalmatia until 480. Because Odoacer named no successor and sent the regalia east, the western throne stood empty, and later ages read the empty throne as the end. The episode is therefore a deposition with an afterlife: a boy with a pension in Campania, a king with Zeno’s consent, and an empire in the east that went on for another thousand years.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Romulus_Augustulus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Romulus-Augustulus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'The king gave his son the throne. The soldiers wanted land, and were refused.',
+    what: 'Odoacer beat the king’s army. The boy emperor was taken and set aside.',
+    consequence: 'No new western emperor came. The boy lived on with a pension.',
+  },
+};
+
+const alexandria298Place: EraLine = {
+  id: 'alexandria_298_place',
+  name: 'Alexandria',
+  from: '0298-03',
+  to: '0298-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 298 Diocletian’s army took Alexandria after a siege that followed the revolt of Domitius Domitianus.',
+  waypoints: [{ name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 }],
+  sources: alexandria_298.sources,
+};
+
+const rome408Place: EraLine = {
+  id: 'rome_408_place',
+  name: 'Rome',
+  from: '0408-09',
+  to: '0409',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Visigoths',
+  summary: 'Alaric blockaded Rome in September 408 and surrounded it again in 409, and each time the Senate bought him off with a subsidy.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: rome_408.sources,
+};
+
+const romulus476Place: EraLine = {
+  id: 'romulus_476_place',
+  name: 'Ravenna',
+  from: '0476-09',
+  to: '0476-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Odoacer',
+  summary: 'On 4 September 476 Odoacer took Ravenna, deposed the boy emperor Romulus Augustulus, and sent the western regalia east to Zeno.',
+  waypoints: [{ name: 'Ravenna', lat: 44.4161414, lng: 12.2017617 }],
+  sources: romulus_476.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1304,6 +1478,9 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   masada_73,
   rome_410,
   carnuntum308,
+  alexandria_298,
+  rome_408,
+  romulus_476,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1338,6 +1515,9 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   masada73Place,
   rome410Place,
   carnuntum308Place,
+  alexandria298Place,
+  rome408Place,
+  romulus476Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1355,5 +1535,8 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'florentia_406_place', eventId: 'florentia_406', at: 0 },
   { lineId: 'rome_455_place', eventId: 'rome_455', at: 0 },
   { lineId: 'naissus_269_place', eventId: 'naissus_269', at: 0 },
+  { lineId: 'alexandria_298_place', eventId: 'alexandria_298', at: 0 },
+  { lineId: 'rome_408_place', eventId: 'rome_408', at: 0 },
+  { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
   ...pollentia402Links,
 ];
