@@ -2445,6 +2445,86 @@ export const kamoseHyksos: EraEvent = {
   },
 };
 
+export const burnaBuriashEgypt: EraEvent = {
+  id: 'burna_buriash_egypt',
+  date: '-1350',
+  precision: 'year',
+  title: 'Burna-Buriash II exchanges letters with Egypt',
+  kind: 'diplomacy',
+  fronts: ['africa', 'asia'],
+  countries: ['Babylon', 'Egypt'],
+  figures: ['akhenaten'],
+  note: 'The Wikipedia article gives the Kassite reign as c. 1360 to 1333 BC and prints the correspondence with Amenhotep III, Amenhotep IV and Tutankhaten in nine Amarna letters, EA 6 to 14, including the underweight-gold complaint of EA 10; no single letter carries a printed year. The archived Britannica prints the same reign range and the correspondence with Amenhotep III and Akhenaton over the lapis lazuli trade. The year used here is c. 1350 BC, a round year within the reign; the letters span the reign rather than one season.',
+  mapNote: 'The point marks Babylon, the Kassite capital from which Burna-Buriash II wrote to the pharaohs; a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Burna-Buriash II ruled Babylonia from about 1360 to 1333 BC, and his court sought kinship and gold with Egypt.',
+      what: 'He wrote to the pharaohs as a brother, exchanged horses and lapis lazuli for ivory, ebony and gold, and complained when the gold came underweight.',
+      consequence: 'The friendly house of Amenhotep III cooled into reproach, and the letters outlived both courts.',
+    },
+    secondary: {
+      cause: 'The Kassite dynasty ruled Babylonia from its new capital, and Babylon’s scribes kept the old language of kinship with Egypt; Burna-Buriash II wrote of the mutual declaration of friendship his ancestors had made with Egypt’s kings, an inherited courtesy rather than a new alliance.',
+      what: 'The Wikipedia article preserves the exchange in nine Amarna letters, EA 6 to 14: greetings, gift lists, a lapis-lazuli necklace for the newborn princess Meritaten, and then EA 10, in which the king complains that the gold sent was underweight and reproaches the pharaoh for detaining his messenger two years. He also tests the pharaoh with a feigned ignorance of the distance between Babylon and Egypt, a four-month journey by caravan.',
+      consequence: 'The marriage alliance never closed, the gold never satisfied, and the friendly opening of the reign hardened into the reproaches of EA 10; the letters kept at Amarna are now the working record of Kassite diplomacy with Egypt.',
+    },
+    university: {
+      cause: 'Babylon under the Kassite dynasty sat at the far end of the Late Bronze Age diplomatic system, the circles of great kingship in which Egypt, Hatti, Babylonia and the eastern kingdoms addressed one another as brothers; the Amarna letters are its surviving minutes. Burna-Buriash II reigned through the reigns of Amenhotep III, Akhenaton and Tutankhaten, and his court in Babylon managed the lapis lazuli routes from the east while the pharaohs answered with the gold and ivory of Egypt.',
+      what: 'The nine letters EA 6 to 14, preserved at Amarna, carry the whole arc: the formula of ancestors’ friendship, the gift exchanges of horses and lapis lazuli against ivory, ebony and gold, the lapis-lazuli necklace sent for the birth of Meritaten, the feigned ignorance of the four-month caravan distance used to press for gold, and EA 10’s complaint that the gold was underweight and the messenger detained two years. The archived Britannica compresses the same relationship into a trade interest in lapis lazuli and a correspondence with Amenhotep III and Akhenaton; the Wikipedia article adds the marriage alliance in the making and the souring that follows.',
+      consequence: 'No war came of the friction: the Kassite kingdom held its ground, the correspondence continued through Tutankhaten, and the letters remained the working records of two courts that insisted on equality. The same language of brotherhood that opened the reign ended in EA 10’s reproach over underweight gold — the courtesy fully intact and the gold measurably short.',
+    },
+  },
+  story: {
+    cause: 'Babylon and Egypt were brother kings. Gold moved slowly.',
+    what: 'Letters crossed the desert. The gold came back underweight.',
+    consequence: 'Kassite Babylon kept its dignity. The letters survived.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Burna-Buriash_II', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Burnaburiash', publisher: 'Britannica' },
+  ],
+};
+
+export const zimriLimMari: EraEvent = {
+  id: 'zimri_lim_mari',
+  date: '-1775',
+  precision: 'year',
+  title: 'Zimri-Lim takes the throne of Mari',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Mari'],
+  figures: ['zimri_lim'],
+  note: 'The Wikipedia article gives the reign as ca. 1775 to 1761 BC and says Zimri-Lim seized Mari after the death of Shamshi-Adad, whose line had ousted Zimri-Lim’s family; the archived World History Encyclopedia article prints the same range, 1775 to 1761 BCE, and calls the height of Mari the reign of Zimri-Lim. The year used here is 1775 BC, the opening of the reign both records print. The palace archives were left by the Babylonian conquerors who looted the palace at the end of the reign.',
+  mapNote: 'Mari on the Euphrates, the river city whose royal palace and extensive tablets made the reign one of the best-documented in ancient history; the point marks the site, and a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Zimri-Lim’s family had been ousted from Mari by Shamshi-Adad, and he grew up under the protection of the king of Aleppo.',
+      what: 'After Shamshi-Adad’s death Zimri-Lim seized Mari and became its king, resisting Eshnunna and quelling the revolt of the Benjaminite tribes.',
+      consequence: 'His palace became the heart of the kingdom, and its archives made the reign one of the best documented in ancient history.',
+    },
+    secondary: {
+      cause: 'Mari sat on the Euphrates between the Tigris lands and the steppe, the hinge of the Jazira’s trade and of the letters between great kings; Shamshi-Adad of Ekallatum had taken it for his son, and the city’s old dynasty had taken refuge with Aleppo.',
+      what: 'The Wikipedia article prints the reign as ca. 1775 to 1761 BC: Zimri-Lim seized Mari after Shamshi-Adad’s death, held the Jazira as suzerain, faced the growing ambitions of the Babylonian king, and likely died during the capture of Mari in 1761 BC, which preceded the city’s destruction. The archived World History Encyclopedia article prints the same range and adds the alliance with Hammurabi of Babylon, who then turned on him and destroyed the city circa 1761.',
+      consequence: 'The palace he ruled from became the administrative heart of the kingdom, its storerooms and its queen Shibtu’s household documented by the extensive tablets the Babylonian conquerors left behind when they looted the palace at the end of the reign.',
+    },
+    university: {
+      cause: 'Mari was the hinge of the middle Euphrates, the river city whose position on the trade routes between the Jazira, Aleppo and Babylonia made it the prize of every western power; Shamshi-Adad I of Ekallatum had built the first Assyrian kingdom by taking it, and his sons held it after him. The old dynasty of Mari, of whom Zimri-Lim was a member, fled to Aleppo, and the city waited for the opportunity that Shamshi-Adad’s death opened.',
+      what: 'The Wikipedia article gives the reign as ca. 1775 to 1761 BC and the seizure after Shamshi-Adad’s death, with Zimri-Lim resisting Eshnunna, quelling the Benjaminite tribes and ruling the Jazira as suzerain; the palace was the heart of the administration, with storerooms, a large female staff under Queen Shibtu and the extensive cuneiform archives the Babylonian conquerors left when they looted the palace at the end of the reign. The archived World History Encyclopedia article prints the height of Mari under Zimri-Lim, 1775 to 1761 BCE, and the alliance with Hammurabi of Babylon that ended in the city’s destruction circa 1761; the archived Livius article on the Babylonian empire records the same arc: Hammurabi and Zimrilim waged war against Aššur together, then the Babylonians attacked their ally and Mari was sacked.',
+      consequence: 'The archives are the point: a reign otherwise known mostly from its enemies’ lists is instead one of the best-documented in ancient history, because the palace texts survived in the hands of the conquerors who destroyed it. Hammurabi’s sack ended the city, but not the record; Mari’s name outlived its walls, and the tablets are still read.',
+    },
+  },
+  story: {
+    cause: 'Shamshi-Adad took Mari. His line pushed Zimri-Lim into exile.',
+    what: 'After Shamshi-Adad died, Zimri-Lim seized the city. He kept the palace and the archives.',
+    consequence: 'Mari reached its height. Hammurabi would end it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Zimri-Lim', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/', publisher: 'World History Encyclopedia' },
+    { url: 'https://www.livius.org/articles/place/babylonian-empire/', publisher: 'Livius.org' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/article/106/history-of-assyria/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
@@ -2481,6 +2561,8 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   seqenenraAvaris,
   kamoseKush,
   kamoseHyksos,
+  burnaBuriashEgypt,
+  zimriLimMari,
 ];
 
 export const anitta: EraFigure = {
@@ -2616,6 +2698,38 @@ const kamoseHyksosMarch: EraLine = {
   ],
 };
 
+const burnaBuriashEgyptPlace: EraLine = {
+  id: 'burna_buriash_egypt_place',
+  name: 'Burna-Buriash II writes to Egypt',
+  from: '-1350',
+  to: '-1350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Burna-Buriash II wrote to the pharaohs from Babylon, the Kassite capital; the nine Amarna letters of the exchange are its surviving minutes.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Burna-Buriash_II', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Burnaburiash', publisher: 'Britannica' },
+  ],
+};
+
+const zimriLimMariPlace: EraLine = {
+  id: 'zimri_lim_mari_place',
+  name: 'Zimri-Lim seizes Mari',
+  from: '-1775',
+  to: '-1775',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Mari',
+  summary: 'Zimri-Lim seized Mari after Shamshi-Adad’s death and ruled from its royal palace; the point marks the Euphrates city.',
+  waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Zimri-Lim', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
@@ -2648,6 +2762,8 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   seqenenraAvarisPlace,
   kamoseKushPlace,
   kamoseHyksosMarch,
+  burnaBuriashEgyptPlace,
+  zimriLimMariPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2687,4 +2803,6 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kamose_kush_place', eventId: 'kamose_kush', at: 0 },
   { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 0 },
   { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 1 },
+  { lineId: 'burna_buriash_egypt_place', eventId: 'burna_buriash_egypt', at: 0 },
+  { lineId: 'zimri_lim_mari_place', eventId: 'zimri_lim_mari', at: 0 },
 ];

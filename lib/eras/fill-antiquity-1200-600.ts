@@ -2502,6 +2502,45 @@ const tiglathPileserThrone745Place: EraLine = {
   ],
 };
 
+export const essarhaddonNineveh680: EraEvent = {
+  id: 'essarhaddon_nineveh_680',
+  date: '-680',
+  precision: 'year',
+  title: 'Esarhaddon claims the Assyrian throne at Nineveh',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The archived Britannica prints that Sennacherib was murdered in 681 by one or more of Esarhaddon’s brothers, that the rebel leaders fled, and that Esarhaddon continued on to Nineveh, where he claimed the throne without opposition. The Wikipedia article gives the accession as 680 BC and the reign 680 to 669, and counts a six-week war of succession raised by Arda-Mulissu and Nabu-sharru-usur before Esarhaddon could ascend; its page illustrates his recognition as king at Nineveh. The year used here is 680 BC, the accession year both records converge on.',
+  mapNote: 'Nineveh, the Assyrian capital on the Tigris, is where Esarhaddon claimed the throne in 680 BC after his father’s murder; the point marks the capital on the Tigris, and a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Sennacherib was murdered in 681 BC by one or more of his sons, and the empire’s succession fell open.',
+      what: 'Esarhaddon marched against the rebels, and the leaders fled; he then went on to Nineveh and claimed the throne.',
+      consequence: 'The accession at 680 BC began a twelve-year reign that conquered Egypt and handed the empire to two sons.',
+    },
+    secondary: {
+      cause: 'The assassination at Nineveh in 681 BC left the Neo-Assyrian Empire with a contested succession: Esarhaddon was proclaimed heir by his father Sennacherib, but other sons, among them Arda-Mulissu and Nabu-sharru-usur, drew the sword in the palace and in the streets.',
+      what: 'The archived Britannica records that Esarhaddon marched quickly, that the rebel leaders fled, and that he continued on to Nineveh, where he claimed the throne without opposition. The Wikipedia article gives the accession as 680 BC and counts a six-week war of succession before Esarhaddon could ascend; its account of the royal proclamation has the brothers drawing swords in the middle of Nineveh and the gods looking on with wrath.',
+      consequence: 'Esarhaddon ruled twelve years, conquered Egypt, and in 672 bound his vassals and sons to a planned succession that his two heirs carried out smoothly at his death in 669, a transition neither record doubts.',
+    },
+    university: {
+      cause: 'The assassination of Sennacherib in 681 BC threw the Neo-Assyrian Empire’s succession into the open: the elder sons who had been designated or expected to rule instead drew the sword against the heir Esarhaddon, whom Sennacherib had proclaimed and appointed governor of Babylon after sacking that city. The empire’s southern provinces were already restless, and a Chaldean chief attacked the Assyrian governor at Ur in the south.',
+      what: 'The two records agree on the shape and differ on the texture. The archived Britannica prints the quick march, the flight of the rebel leaders, and the acclamation at Nineveh without opposition. The Wikipedia article prints the regnal arithmetic — accession 681 by one reckoning, reign 680 to 669 — and a six-week war of succession; it quotes Esarhaddon’s own proclamation, in which the brothers “drew their swords, godlessly, in the middle of Nineveh” and Ashur, Shamash, Bel, Nabu and Ishtar looked on with wrath, before naming the sons who would inherit. The year used here is 680 BC, the accession year of the Wikipedia table and the year the Britannica narrative implies.',
+      consequence: 'Esarhaddon held the throne twelve years: he took Egypt, rebuilt Babylon to win the south, and in 672 proclaimed the succession of Ashurbanipal over Assyria and Shamash-shumu-ukin over Babylonia, binding vassals including the Median ruler Ramataia of Urakazabarna with treaties and oaths. At his death in 669 the arrangement held long enough for the transfer, though Shamash-shumu-ukin’s Babylon would rise in revolt under Ashurbanipal.',
+    },
+  },
+  story: {
+    cause: 'Sennacherib was murdered. His sons drew swords in Nineveh.',
+    what: 'Esarhaddon marched. Brothers rose and fell in six weeks.',
+    consequence: 'He claimed the throne at Nineveh. Two sons inherited later.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Britannica' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   harran609,
   damascus732,
@@ -2544,6 +2583,7 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   nabonidus556,
   tiglathPileserBabylon729,
   tiglathPileserThrone745,
+  essarhaddonNineveh680,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -2951,6 +2991,22 @@ const athaliah841Place: EraLine = {
   ],
 };
 
+const essarhaddonNineveh680Place: EraLine = {
+  id: 'essarhaddon_nineveh_680_place',
+  name: 'Esarhaddon claims the throne at Nineveh',
+  from: '-680',
+  to: '-680',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'Esarhaddon claimed the Assyrian throne at Nineveh in 680 BC after his father’s murder; the point marks the capital on the Tigris.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   harran609Place,
   damascus732Place,
@@ -2993,6 +3049,7 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   nabonidus556Place,
   tiglathPileserBabylon729Place,
   tiglathPileserThrone745Place,
+  essarhaddonNineveh680Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -3045,4 +3102,5 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'athaliah_841_place', eventId: 'athaliah_841', at: 0 },
   { lineId: 'tiglath_pileser_babylon_729_place', eventId: 'tiglath_pileser_babylon_729', at: 0 },
   { lineId: 'tiglath_pileser_throne_745_place', eventId: 'tiglath_pileser_throne_745', at: 0 },
+  { lineId: 'essarhaddon_nineveh_680_place', eventId: 'essarhaddon_nineveh_680', at: 0 },
 ];
