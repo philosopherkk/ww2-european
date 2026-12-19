@@ -2408,11 +2408,115 @@ const ilerda49Place: EraLine = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49];
+export const spartacusRevolt73: EraEvent = {
+  id: 'spartacus_revolt_73',
+  date: '-73',
+  precision: 'year',
+  title: 'Spartacus leads the revolt from the gladiator school at Capua',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia says the revolt began in 73 BC with the escape of around 70 slave gladiators from a gladiator school in Capua, and that within two years some 120,000 men, women and children had joined the host. The 1911 Britannica prints that Spartacus, a Thracian by birth who had served in the Roman army and been sold as a slave, broke out of a training school at Capua with a band of fellow-gladiators and took refuge on Mt Vesuvius, naming Crixus and Oenomaus as his lieutenants. Both records place the outbreak at Capua in 73; the Britannica adds the mountain refuge, which the card treats as the next move rather than a separate place.',
+  mapNote: 'Capua: the Campanian city where Spartacus and his fellow-gladiators broke out of the training school in 73 BCE, lighting the Third Servile War. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Spartacus, a Thracian gladiator sold as a slave, was condemned to the arena at Capua, where a school held him and his fellows.',
+      what: 'In 73 BC Spartacus and about seventy fellow gladiators broke out of the school at Capua and defeated the small Roman force sent against them.',
+      consequence: 'The escape lit a revolt; within two years some 120,000 men, women and children had joined the rebel army in Italy.',
+    },
+    secondary: {
+      cause: 'Spartacus had served in the Roman army, deserted, been taken prisoner and sold as a slave, and was destined for the arena. At Capua a gladiator school held him with his fellows, and the games that supplied the arena kept slaves under armed guard in Campania.',
+      what: 'In 73 BC Spartacus and a band of fellow-gladiators broke out of the training school at Capua, easily defeated the small Roman force sent to recapture them, and took refuge on the mountain slopes. Crixus and Oenomaus, two Celts who like Spartacus had been gladiators, became his lieutenants.',
+      consequence: 'The breakout opened the Third Servile War, the last and greatest of the slave wars against Rome. Desperate men swarmed to the rebel standard, and within two years the able-bodied adults of the host numbered some 120,000, while the Roman army that seemed powerless to suppress the revolt had to raise larger forces.',
+    },
+    university: {
+      cause: 'The Third Servile War grew out of the machinery of the games. Gladiatorial entertainment in the late Republic depended on slaves trained in schools, and a school at Capua held Spartacus, a Thracian who had served in the Roman army, deserted, been captured and sold for the arena. The conditions of that confinement, and the desperation of the condemned men held there, supplied the fuse for a rising that would shake the Republic in its Italian heartland.',
+      what: 'In 73 BC Spartacus and his companions broke out of the Capuan school, destroyed the small detachment sent to recapture them, and withdrew to the strong ground of Mount Vesuvius above the country around Capua. From that foothold the rebels recruited heavily, and the host grew until the able-bodied adults alone numbered some 120,000 within two years of the breakout, when the Roman commanders found that the flight of a school of seventy gladiators had become an armed insurrection.',
+      consequence: 'The breakout marked the opening of the Third Servile War, the gravest of the servile risings that troubled the final decades of the Republic. Rome had to commit consular armies to Italy itself, and the war would run two more years before Spartacus fell in Lucania. For the slave host the flight from the arena had become a war, and for a while a state in arms, feared alike by the senators and the slave markets of Italy.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'A gladiator named Spartacus was a slave. The arena at Capua waited for him.',
+    what: 'He and his friends fought their way out. The soldiers sent against them ran.',
+    consequence: 'More slaves joined the fight. The whole land knew the revolt.',
+  },
+};
+
+export const vesuvius73: EraEvent = {
+  id: 'vesuvius_73',
+  date: '-73',
+  precision: 'year',
+  title: 'The Romans fail to starve out Spartacus on Vesuvius',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia prints a Praetorian defeat at Mount Vesuvius in 73 BC and says the rebels, after recruiting in the region surrounding Capua, retired to a more defensible position on the mountain. The 1911 Britannica names the Roman commander and the scale, a hastily collected force of 3000 men under C. Claudius Pulcher that endeavoured to starve out the rebels, and says the rebels clambered down the precipices and put the Romans to flight. The two records agree on the mountain, the year and the Roman failure; the Britannica alone names Pulcher and the 3000.',
+  mapNote: 'Mount Vesuvius: the mountain where Spartacus took refuge after breaking out from Capua in 73 BCE, and where the Roman blockade under Claudius Pulcher was put to flight. The point marks the mountain itself.',
+  levels: {
+    primary: {
+      cause: 'After the breakout from Capua, Spartacus retired with his rebels to Mount Vesuvius, strong ground where they could hold off pursuit.',
+      what: 'A hastily collected Roman force of 3000 men under C. Claudius Pulcher tried to starve the rebels out, but they clambered down the precipices and put the Romans to flight.',
+      consequence: 'The failed blockade left the rebels master of their mountain foothold, and swarms of desperate men soon joined them from the surrounding country.',
+    },
+    secondary: {
+      cause: 'The rebels had withdrawn from the Campanian plain to Mount Vesuvius, a defensible position above the country around Capua. There they maintained themselves as captains of brigands while Rome gathered what force it could against them in the first months of the war.',
+      what: 'A hastily collected force of 3000 men under C. Claudius Pulcher was sent to starve the rebels out of their strong ground. The enterprise failed: the besieged clambered down the precipices of Mount Vesuvius and, coming out against the besiegers, put the Romans to flight.',
+      consequence: 'The blockade added a Roman defeat to the rebel cause, and the survivors carried news back to the capital that the rising could not be choked off in its first fastness. The mountain fastness held, the rebel numbers grew unbroken, and the war spread over the country around.',
+    },
+    university: {
+      cause: 'Rome’s first answer to the rising was blockade rather than open battle. The rebels, withdrawn from the Campanian plain to Mount Vesuvius, had chosen ground that want of supply could hardly reach, and a hastily collected force gathered to contain them undertook to starve the host into surrender without ever closing at the sword. The design assumed a multitude without organisation; the mountain proved otherwise, and the blockade became the first Roman defeat of the war.',
+      what: 'The attempt is recorded as a Roman failure. Claudius Pulcher’s 3000 men endeavoured to starve the rebels out of their mountain, but the enterprise miscarried: the besieged clambered down the precipices of Vesuvius and, coming out against the besiegers, put the Romans to flight. The mountain that was to have starved the revolt had fed its reputation instead, and the foothold on the slope survived the attempt unbroken.',
+      consequence: 'The failure taught both sides the measure of the rising. The force gathered to choke the revolt in its cradle was itself defeated, and the rebels emerged from the mountain with their numbers unbroken and their reputation made. Swarms of hardy and desperate men now joined the standard, the war spread over Campania and beyond, and the Republic learned that the slave host could fight as well as flee.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The rebels climbed a high mountain. Rome sent soldiers to watch them.',
+    what: 'The Romans tried to wait them out. The rebels came down and attacked.',
+    consequence: 'The Romans ran away. The rebels held the mountain.',
+  },
+};
+
+const spartacusRevolt73Place: EraLine = {
+  id: 'spartacus_revolt_73_place',
+  name: 'Capua',
+  from: '-73',
+  to: '-73',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 73 BC Spartacus and about seventy fellow-gladiators broke out of the training school at Capua, lighting the Third Servile War.',
+  waypoints: [{ name: 'Capua', lat: 41.1079984, lng: 14.2097176 }],
+  sources: spartacusRevolt73.sources,
+};
+
+const vesuvius73Place: EraLine = {
+  id: 'vesuvius_73_place',
+  name: 'Mount Vesuvius',
+  from: '-73',
+  to: '-73',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 73 BC a Roman force of 3000 men under Claudius Pulcher failed to starve out Spartacus’s rebels on Mount Vesuvius and was put to flight.',
+  waypoints: [{ name: 'Mount Vesuvius', lat: 40.8213963, lng: 14.4261967 }],
+  sources: vesuvius73.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2456,4 +2560,6 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'avaricum_52_place', eventId: 'avaricum_52', at: 0 },
   { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
   { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
+  { lineId: 'spartacus_revolt_73_place', eventId: 'spartacus_revolt_73', at: 0 },
+  { lineId: 'vesuvius_73_place', eventId: 'vesuvius_73', at: 0 },
 ];
