@@ -6789,13 +6789,13 @@ const placed = [
   ),
   placePoint(
     'afghanistan_1979_place',
-    'Afghanistan',
+    'Kabul',
     'afghanistan_1979',
     '1979-12-24',
     'Soviet Union',
-    'On 24 December 1979 the Soviet Union invaded Afghanistan.',
-    33.7680065,
-    66.2385139,
+    'On 24 December 1979 the Soviet Union invaded Afghanistan and took control of Kabul.',
+    34.5269503,
+    69.1850584,
     afghanistan1979.sources
   ),
   placePoint(
@@ -7678,19 +7678,23 @@ const libya1986PlaceLinks: EraLink[] = [
 
 const cairo2011Place: EraLine = {
   id: 'cairo_2011_place',
-  name: 'Cairo',
+  name: 'Cairo and Alexandria',
   from: '2011-02-11',
   to: '2011-02-11',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Egypt',
-  summary: 'On 11 February 2011 Hosni Mubarak resigned as president, and the news was received in Cairo.',
-  waypoints: [{ name: 'Cairo', lat: 30.0443879, lng: 31.2357257 }],
+  summary: 'On 11 February 2011 Hosni Mubarak resigned as president, and the news was received in Cairo and Alexandria.',
+  waypoints: [
+    { name: 'Cairo', lat: 30.0443879, lng: 31.2357257 },
+    { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
+  ],
   sources: cairo2011.sources,
 };
 
 const cairo2011PlaceLinks: EraLink[] = [
   { lineId: 'cairo_2011_place', eventId: 'cairo_2011', at: 0 },
+  { lineId: 'cairo_2011_place', eventId: 'cairo_2011', at: 1 },
 ];
 
 const lisbon1974Place: EraLine = {

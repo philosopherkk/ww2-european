@@ -3629,13 +3629,17 @@ export const josephBonaparte: EraFigure = {
 
 export const talavera1809Place: EraLine = {
   id: 'talavera_1809_place',
-  name: 'Talavera',
+  name: 'Talavera and Madrid',
   from: '1809-07-28',
   to: '1809-07-28',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
-  summary: 'On 28 July 1809 Sir Arthur Wellesley’s army and General Cuesta’s Spanish troops held the town of Talavera against Joseph Bonaparte’s French army.',
-  waypoints: [{ name: 'Talavera', lat: 39.9522413, lng: -4.8901772 }],
+  summary: 'On 28 July 1809 Sir Arthur Wellesley’s army and General Cuesta’s Spanish troops held the town of Talavera, south-west of Madrid, against Joseph Bonaparte’s French army.',
+  waypoints: [
+    { name: 'Talavera', lat: 39.9522413, lng: -4.8901772 },
+    { name: 'Madrid', lat: 40.416782, lng: -3.703507 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Talavera', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-talavera/', publisher: 'British Battles' },
@@ -3644,6 +3648,7 @@ export const talavera1809Place: EraLine = {
 
 export const talavera1809Links: EraLink[] = [
   { lineId: 'talavera_1809_place', eventId: 'talavera_1809', at: 0 },
+  { lineId: 'talavera_1809_place', eventId: 'talavera_1809', at: 1 },
 ];
 
 export const salamanca1812Place: EraLine = {
@@ -4645,13 +4650,17 @@ export const rolica1808Links: EraLink[] = [
 
 export const fuentes1811Place: EraLine = {
   id: 'fuentes_1811_place',
-  name: 'Fuentes de Oñoro',
+  name: 'Fuentes de Oñoro and Almeida',
   from: '1811-05-03',
   to: '1811-05-05',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Britain',
   summary: 'From 3 to 5 May 1811 Wellington’s army fought Marshal André Massena at the village of Fuentes de Oñoro and stopped the French relief of Almeida.',
-  waypoints: [{ name: 'Fuentes de Oñoro', lat: 40.5885229, lng: -6.8132385 }],
+  waypoints: [
+    { name: 'Fuentes de Oñoro', lat: 40.5885229, lng: -6.8132385 },
+    { name: 'Almeida', lat: 40.7260772, lng: -6.9065743 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Fuentes_de_O%C3%B1oro', publisher: 'Wikipedia' },
     { url: 'https://www.britishbattles.com/peninsular-war/battle-of-fuentes-de-onoro/', publisher: 'British Battles' },
@@ -4660,6 +4669,7 @@ export const fuentes1811Place: EraLine = {
 
 export const fuentes1811Links: EraLink[] = [
   { lineId: 'fuentes_1811_place', eventId: 'fuentes_1811', at: 0 },
+  { lineId: 'fuentes_1811_place', eventId: 'fuentes_1811', at: 1 },
 ];
 
 export const orthez1814Place: EraLine = {
@@ -5666,19 +5676,23 @@ export const dupont: EraFigure = {
 
 export const bailen1808Place: EraLine = {
   id: 'bailen_1808_place',
-  name: 'Bailén',
+  name: 'Bailén and Andújar',
   from: '1808-07',
   to: '1808-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Spain',
-  summary: 'In July 1808 a Spanish army defeated General Dupont’s French corps near Bailén, in the province of Jaén, and Dupont surrendered.',
-  waypoints: [{ name: 'Bailén', lat: 38.096787, lng: -3.7765601 }],
+  summary: 'In July 1808 a Spanish army defeated General Dupont’s French corps near Bailén, after Dupont had held Andújar, and Dupont surrendered.',
+  waypoints: [
+    { name: 'Bailén', lat: 38.096787, lng: -3.7765601 },
+    { name: 'Andújar', lat: 38.0392362, lng: -4.0505603 },
+  ],
   sources: bailen1808.sources,
 };
 
 export const bailen1808Links: EraLink[] = [
   { lineId: 'bailen_1808_place', eventId: 'bailen_1808', at: 0 },
+  { lineId: 'bailen_1808_place', eventId: 'bailen_1808', at: 1 },
 ];
 
 export const aspernEssling1809: EraEvent = {
@@ -7165,19 +7179,23 @@ export const dennewitz1813Links: EraLink[] = [
 
 export const craonne1814Place: EraLine = {
   id: 'craonne_1814_place',
-  name: 'Craonne',
+  name: 'Craonne and Laon',
   from: '1814-03-07',
   to: '1814-03-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
-  summary: 'On 7 March 1814 Napoleon’s French army fought the advance guard of Blücher’s Russians and Prussians at the village of Craonne.',
-  waypoints: [{ name: 'Craonne', lat: 49.4393721, lng: 3.7872093 }],
+  summary: 'On 7 March 1814 Napoleon’s French army fought the advance guard of Blücher’s Russians and Prussians at Craonne, south-east of Laon.',
+  waypoints: [
+    { name: 'Craonne', lat: 49.4393721, lng: 3.7872093 },
+    { name: 'Laon', lat: 49.5646650, lng: 3.6206860 },
+  ],
   sources: craonne1814.sources,
 };
 
 export const craonne1814Links: EraLink[] = [
   { lineId: 'craonne_1814_place', eventId: 'craonne_1814', at: 0 },
+  { lineId: 'craonne_1814_place', eventId: 'craonne_1814', at: 1 },
 ];
 
 export const craonneLaon1814: EraLine = {
@@ -8433,19 +8451,23 @@ export const bassano1796: EraEvent = {
 
 export const bassano1796Place: EraLine = {
   id: 'bassano_1796_place',
-  name: 'Bassano',
+  name: 'Bassano to Vicenza',
   from: '1796-09-08',
   to: '1796-09-08',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 8 September 1796 Napoleon’s French army defeated Wurmser’s Austrians at Bassano.',
-  waypoints: [{ name: 'Bassano', lat: 45.767146, lng: 11.7343807 }],
+  summary: 'On 8 September 1796 Napoleon’s French army defeated Wurmser’s Austrians at Bassano, and the pursuit ran on toward Vicenza.',
+  waypoints: [
+    { name: 'Bassano', lat: 45.767146, lng: 11.7343807 },
+    { name: 'Vicenza', lat: 45.5462770, lng: 11.5566829 },
+  ],
   sources: bassano1796.sources,
 };
 
 export const bassano1796Links: EraLink[] = [
   { lineId: 'bassano_1796_place', eventId: 'bassano_1796', at: 0 },
+  { lineId: 'bassano_1796_place', eventId: 'bassano_1796', at: 1 },
 ];
 
 export const wurmser: EraFigure = {
@@ -9181,19 +9203,23 @@ export const enricoCialdini: EraFigure = {
 
 export const castelfidardo1860Place: EraLine = {
   id: 'castelfidardo_1860_place',
-  name: 'Castelfidardo',
+  name: 'Castelfidardo and Ancona',
   from: '1860-09-18',
   to: '1860-09-18',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Sardinia',
-  summary: 'On 18 September 1860 Enrico Cialdini’s Sardinian column defeated the Papal army at Castelfidardo.',
-  waypoints: [{ name: 'Castelfidardo', lat: 43.4645740, lng: 13.5467001 }],
+  summary: 'On 18 September 1860 Enrico Cialdini’s Sardinian column defeated the Papal army at Castelfidardo and kept it from Ancona.',
+  waypoints: [
+    { name: 'Castelfidardo', lat: 43.4645740, lng: 13.5467001 },
+    { name: 'Ancona', lat: 43.6170137, lng: 13.5170982 },
+  ],
   sources: castelfidardo1860.sources,
 };
 
 export const castelfidardo1860Links: EraLink[] = [
   { lineId: 'castelfidardo_1860_place', eventId: 'castelfidardo_1860', at: 0 },
+  { lineId: 'castelfidardo_1860_place', eventId: 'castelfidardo_1860', at: 1 },
 ];
 
 export const alexandria1801: EraEvent = {
@@ -9446,19 +9472,23 @@ export const aboukir1799Links: EraLink[] = [
 
 export const marengo1800Place: EraLine = {
   id: 'marengo_1800_place',
-  name: 'Marengo',
+  name: 'Marengo and Alessandria',
   from: '1800-06-14',
   to: '1800-06-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'France',
   summary: 'On 14 June 1800 Napoleon’s French army defeated Melas on the plain at Marengo, east of Alessandria.',
-  waypoints: [{ name: 'Marengo', lat: 44.8861753, lng: 8.6829041 }],
+  waypoints: [
+    { name: 'Marengo', lat: 44.8861753, lng: 8.6829041 },
+    { name: 'Alessandria', lat: 44.9129853, lng: 8.6154564 },
+  ],
   sources: marengo1800.sources,
 };
 
 export const marengo1800Links: EraLink[] = [
   { lineId: 'marengo_1800_place', eventId: 'marengo_1800', at: 0 },
+  { lineId: 'marengo_1800_place', eventId: 'marengo_1800', at: 1 },
 ];
 
 export const saalfeld1806Place: EraLine = {

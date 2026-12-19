@@ -6176,19 +6176,23 @@ export const glaubitz: EraFigure = {
 
 export const emsdorf1760Place: EraLine = {
   id: 'emsdorf_1760_place',
-  name: 'Emsdorf',
+  name: 'Emsdorf and Marburg',
   from: '1760-07',
   to: '1760-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Hesse-Kassel',
-  summary: 'In July 1760 the hereditary prince of Hesse-Kassel defeated a French force of about 3,000 at Emsdorf in Hesse.',
-  waypoints: [{ name: 'Emsdorf', lat: 50.8670706, lng: 8.9854002 }],
+  summary: 'In July 1760 the hereditary prince of Hesse-Kassel defeated a French force of about 3,000 at Emsdorf, on the road toward Marburg.',
+  waypoints: [
+    { name: 'Emsdorf', lat: 50.8670706, lng: 8.9854002 },
+    { name: 'Marburg', lat: 50.8090106, lng: 8.7704695 },
+  ],
   sources: emsdorf1760.sources,
 };
 
 export const emsdorf1760Links: EraLink[] = [
   { lineId: 'emsdorf_1760_place', eventId: 'emsdorf_1760', at: 0 },
+  { lineId: 'emsdorf_1760_place', eventId: 'emsdorf_1760', at: 1 },
 ];
 
 export const kesselsdorf1745: EraEvent = {
@@ -7991,19 +7995,23 @@ export const thomasHorton: EraFigure = {
 
 export const stFagans1648Place: EraLine = {
   id: 'st_fagans_1648_place',
-  name: 'St Fagans',
+  name: 'St Fagans and Cardiff',
   from: '1648-05-08',
   to: '1648-05-08',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Parliament',
-  summary: 'On 8 May 1648 Colonel Thomas Horton’s parliament troops routed Rowland Laugharne’s rebel army at St Fagans.',
-  waypoints: [{ name: 'St Fagans', lat: 51.4889813, lng: -3.2668717 }],
+  summary: 'On 8 May 1648 Colonel Thomas Horton’s parliament troops routed Rowland Laugharne’s rebel army at St Fagans, outside Cardiff.',
+  waypoints: [
+    { name: 'St Fagans', lat: 51.4889813, lng: -3.2668717 },
+    { name: 'Cardiff', lat: 51.4816546, lng: -3.1791934 },
+  ],
   sources: stFagans1648.sources,
 };
 
 export const stFagans1648Links: EraLink[] = [
   { lineId: 'st_fagans_1648_place', eventId: 'st_fagans_1648', at: 0 },
+  { lineId: 'st_fagans_1648_place', eventId: 'st_fagans_1648', at: 1 },
 ];
 
 
