@@ -2217,6 +2217,116 @@ export const athaliah841: EraEvent = {
   ],
 };
 
+export const tiglathPileserBabylon729: EraEvent = {
+  id: 'tiglath_pileser_babylon_729',
+  date: '-729',
+  precision: 'year',
+  title: 'Tiglath-Pileser III takes Babylonia and its kingship',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: [],
+  note: 'Wikipedia prints that in 729 Tiglath-Pileser captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians; the 1911 Britannica prints that the next year Tiglath-Pileser entered Babylonia, but it was not until 729 B.C. that the Chaldaean prince Ukin-zer (Chinzirus) was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. The year 729 is the year both records give.',
+  mapNote: 'Babylon: the city Tiglath-Pileser captured in 729 BC, where the Chaldaean prince Ukin-zer was driven out and he was acknowledged as the city’s legitimate ruler. The point marks the same Babylon ground the earlier Babylonian cards pin.',
+  levels: {
+    primary: {
+      cause: 'The Chaldaean prince Ukin-zer held Babylon, and Tiglath-Pileser of Assyria had entered the country to reduce the tribes and win the priests.',
+      what: 'In 729 Ukin-zer was driven from Babylon, and Tiglath-Pileser was acknowledged as the city’s legitimate ruler, proclaiming himself king of Babylon.',
+      consequence: 'He became the first Assyrian king recognised as king of Babylon, joining the two oldest crowns under one ruler.',
+    },
+    secondary: {
+      cause: 'Tiglath-Pileser’s first task, the 1911 Britannica prints, was to reduce the Aramaean tribes to order and so win the gratitude of the Babylonian priests; the next year he entered Babylonia, where the Chaldaean prince Ukin-zer held the city.',
+      what: 'It was not until 729 B.C., the 1911 Britannica records, that Ukin-zer was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. Wikipedia prints the same year with the wider claim: he captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians.',
+      consequence: 'The dual kingship changed the map of the Near East: Babylonia, long outside Assyrian rule since the fall of the older dynasty, passed to the Assyrian king, who ruled as sovereign of both countries.',
+    },
+    university: {
+      cause: 'Tiglath-Pileser III, or IV, was, in the words of the 1911 Britannica, a successful general who usurped the Assyrian throne in 745 B.C. after the fall of the older dynasty, changing his name of Pulu (Pul) to that of the famous conqueror of earlier times; in Babylonia he continued to be known as Pulu. His first task was to reduce the Aramaean tribes to order and so win the gratitude of the Babylonian priests, and the next year he entered Babylonia, the country whose priests and chronicles remembered a king by the older name.',
+      what: 'The decisive year is 729 in both records. The 1911 Britannica prints that it was not until 729 B.C. that the Chaldaean prince Ukin-zer, called Chinzirus, was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. Wikipedia prints the same year and the same act with the wider consequence: Tiglath-Pileser captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians, becoming the first ruler of the two countries in his own person.',
+      consequence: 'The capture made Assyria a bi-national monarchy and gave the Assyrian kings a claim, echoed later in the titles of their successors, to the kingship of Babylon, the oldest crown of the region. The 1911 Britannica closes the notice with the king’s death in the early part of Tebet 727 B.C., after he had built two palaces, one at Nineveh and the other at Calah; the Babylonian kingship he had won in 729 outlasted him by generations.',
+    },
+  },
+  story: {
+    cause: 'A rival prince held Babylon. Tiglath-Pileser marched into the country.',
+    what: 'In 729 the prince was driven out. Tiglath-Pileser was named its ruler.',
+    consequence: 'Two old crowns passed to one king. Assyria gained Babylon.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const tiglathPileserThrone745: EraEvent = {
+  id: 'tiglath_pileser_throne_745',
+  date: '-745',
+  precision: 'year',
+  title: 'Tiglath-Pileser III usurps the Assyrian throne',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The 1911 Britannica prints that Tiglath-Pileser III, or IV, a successful general, usurped the Assyrian throne on the 13th of Iyyar 745 B.C. after the fall of the older dynasty, and changed his name of Pulu (Pul) to that of the famous conqueror of earlier times; Wikipedia prints that if Tiglath-Pileser became king in 745 the eponym chronology follows, and it records a revolt in Nimrud, the capital of the Assyrian Empire, in 746/745 as part of the accession turmoil. The year 745 is the year both records give for the usurpation.',
+  mapNote: 'Nineveh: the great city of Assyria and the seat of the throne Tiglath-Pileser usurped in 745 BC. Neither record prints the city of the usurpation; the 1911 Britannica notes the palace he later built at Nineveh, and Wikipedia places the 746/745 BC revolt at Nimrud. The point marks Nineveh as the throne’s seat.',
+  levels: {
+    primary: {
+      cause: 'The older dynasty had fallen, the court was in revolt at the capital, and a successful general named Tiglath-Pileser stood in the line of succession.',
+      what: 'On the 13th of Iyyar in 745 B.C., the 1911 Britannica prints, he usurped the Assyrian throne and took the name of the famous earlier conqueror.',
+      consequence: 'The usurper ruled for two decades, and his new name carried the old conqueror’s fame into a new reign.',
+    },
+    secondary: {
+      cause: 'The 1911 Britannica prints that Tiglath-Pileser III, or IV, was a successful general who rose after the fall of the older dynasty; Wikipedia connects the accession with a revolt in Nimrud, the capital of the Assyrian Empire, in 746/745, and with the replacement of numerous officials and governors after 745.',
+      what: 'He usurped the throne on the 13th of Iyyar 745 B.C., the 1911 Britannica records, and changed his name of Pulu (Pul) to that of the famous conqueror of earlier times; in Babylonia, the same notice adds, he continued to be known as Pulu. Wikipedia’s eponym discussion prints the year 745 as the year he became king.',
+      consequence: 'The usurpation began a reign of massive expansion and centralization, the 1911 Britannica’s notice of palaces at Nineveh and Calah marking the builder-king, and some researchers considering his reign the actual transition of Assyria into an empire.',
+    },
+    university: {
+      cause: 'The accession sits on a chronologists’ fault. The 1911 Britannica prints the traditional date without hesitation: Tiglath-Pileser III, or IV, a successful general, usurped the Assyrian throne on the 13th of Iyyar 745 B.C. after the fall of the older dynasty, and changed his name of Pulu, the name by which he was known in Babylonia, to that of the famous conqueror of earlier times. Wikipedia’s article preserves the modern argument: the Eponym Chronicle suggests Ashur-nirari ruled until 744, with Tiglath-Pileser counted from 745, and the chronicle confirms a revolt in Nimrud, the capital of the empire, the year before Tiglath-Pileser became king, with numerous officials and governors replaced after 745.',
+      what: 'The story the two records tell together is a general’s seizure at a moment of revolt. The throne passed to him in the year both records print, 745, and the capital he had to secure was the city the Wikipedia article names as the empire’s seat at the time, Nimrud, where the revolt of 746/745 burned. He took the throne name of the famous earlier conqueror, Tiglath-Pileser, while Babylonia knew him by the older Pulu, and the eponym lists, by the Wikipedia discussion, place his regnal years from 745 or 744 depending on the reading of Ashur-nirari’s ten-year reign.',
+      consequence: 'The usurper became an empire-builder. Because of the massive expansion and centralization of Assyrian territory and the establishment of a standing army, some researchers, as the Wikipedia article prints it, consider Tiglath-Pileser’s reign to mark the actual transition of Assyria into an empire. The 1911 Britannica closes his notice with two palaces, one at Nineveh and the other at Calah, and a death in the early part of Tebet 727 B.C.; the throne he seized in 745 passed to Shalmaneser and then, by the article’s family table, to Sargon II.',
+    },
+  },
+  story: {
+    cause: 'The old dynasty fell. The empire’s cities rose in revolt.',
+    what: 'A general seized the throne in 745. He took an older king’s name.',
+    consequence: 'The usurper ruled for twenty years. Assyria became an empire.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const tiglathPileserBabylon729Place: EraLine = {
+  id: 'tiglath_pileser_babylon_729_place',
+  name: 'Babylon',
+  from: '-729',
+  to: '-729',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'In 729 BC Tiglath-Pileser drove the Chaldaean prince Ukin-zer from Babylon and was acknowledged as the city’s legitimate ruler.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const tiglathPileserThrone745Place: EraLine = {
+  id: 'tiglath_pileser_throne_745_place',
+  name: 'Nineveh',
+  from: '-745',
+  to: '-745',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'In 745 BC Tiglath-Pileser usurped the Assyrian throne on the 13th of Iyyar, taking the name of the famous earlier conqueror.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   harran609,
   damascus732,
@@ -2254,6 +2364,8 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   carthage814,
   solon594,
   nabonidus556,
+  tiglathPileserBabylon729,
+  tiglathPileserThrone745,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -2698,6 +2810,8 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   carthage814Place,
   solon594Place,
   nabonidus556Place,
+  tiglathPileserBabylon729Place,
+  tiglathPileserThrone745Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
@@ -2745,4 +2859,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'harran_609_place', eventId: 'harran_609', at: 0 },
   { lineId: 'damascus_732_place', eventId: 'damascus_732', at: 0 },
   { lineId: 'athaliah_841_place', eventId: 'athaliah_841', at: 0 },
+  { lineId: 'tiglath_pileser_babylon_729_place', eventId: 'tiglath_pileser_babylon_729', at: 0 },
+  { lineId: 'tiglath_pileser_throne_745_place', eventId: 'tiglath_pileser_throne_745', at: 0 },
 ];
