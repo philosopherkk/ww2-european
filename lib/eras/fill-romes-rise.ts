@@ -1962,11 +1962,176 @@ const perusia41Place: EraLine = {
   ],
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+export const carthago146: EraEvent = {
+  id: 'carthago_146',
+  date: '-146',
+  precision: 'year',
+  title: 'The destruction of Carthage',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: [],
+  note: 'Wikipedia’s article on the destruction of Carthage dates the final assault to early 146 BC and records that the Romans destroyed the city over one week, killing its inhabitants and selling 50,000 prisoners into slavery on the last day; the 1911 Britannica prints that the third Punic War lasted three years and the city fell in 146, with temples, houses and fortifications levelled to the ground and the site dedicated to the infernal gods. The year 146 is the year both records give.',
+  mapNote: 'Carthage in North Africa: the city Rome destroyed at the end of the third Punic War, its buildings levelled and its site forbidden to human habitation. The point marks the same ground as the earlier Carthaginian cards, the Byrsa site on the coast near modern Tunis.',
+  levels: {
+    primary: {
+      cause: 'Rome had fought Carthage a third time, and the senate resolved that the old rival must not stand again.',
+      what: 'After a siege the Romans entered the city and, over one week, destroyed it systematically and killed its inhabitants.',
+      consequence: 'Carthage ended as a forbidden ruin, and all human habitation across the vast ruined area was expressly forbidden.',
+    },
+    secondary: {
+      cause: 'The third Punic War lasted three years, and Carthage had risen again after the first war’s settlement. The 1911 Britannica records a heroic resistance before the fall; the Roman commanders were Scipio Aemilianus and Manius Manilius, according to the Wikipedia article’s infobox.',
+      what: 'In early 146 BC the Romans launched their final assault, by Wikipedia, and over one week systematically destroyed the city, killing its inhabitants; only on the last day did they take prisoners, 50,000, who were sold into slavery. The 1911 Britannica prints that in the city itself temples, houses and fortifications were levelled to the ground.',
+      consequence: 'The city that had contested the western Mediterranean for centuries became a ruin dedicated with solemn imprecations to the infernal gods. The 1911 Britannica notes that the site was expressly forbidden habitation, and twenty-four years later the Roman senate decided to plant a Latin colony on the ground.',
+    },
+    university: {
+      cause: 'Carthage had been destroyed once before in the Roman mind’s eye, and the 1911 Britannica prints the old distrust: the city’s resumption of its place as mistress of Africa and its independent spirit reawakened the jealousy of Rome. The third Punic War lasted three years, and after a heroic resistance the city fell in 146. The Wikipedia article frames the end as a siege and subsequent destruction, with Scipio Aemilianus and Manius Manilius among the commanders, and dates the final assault to the early months of 146 BC.',
+      what: 'The end came in a week. According to the Wikipedia account, the Romans launched their final assault in early 146 BC and over one week systematically destroyed the city and killed its inhabitants, taking 50,000 prisoners into slavery only on the last day. The 1911 Britannica’s description is of levelled temples, houses and fortifications, a site dedicated with solemn imprecations to the infernal gods, and a ban on all human habitation across the ruined area. The two records agree on the outcome: the capital of the old Carthaginian world was erased rather than occupied.',
+      consequence: 'The destruction closed three generations of Roman fear. The 1911 Britannica records that twenty-four years after the destruction the senate decided to plant a Latin colony on the site, and that the walls of Carthage were rebuilt only in the age of Theodosius II, hastily renewed before Genseric appeared before them. For the map the point stands on the Byrsa ground, the same site the earlier Punic War cards pin, and the city never again held the rank it had held before 146.',
+    },
+  },
+  story: {
+    cause: 'Rome fought Carthage a third time. The old rival must not stand.',
+    what: 'The Romans stormed the city. For a week they destroyed it.',
+    consequence: 'Carthage became a forbidden ruin. No one might build on the ground.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Destruction_of_Carthage', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const caesar44: EraEvent = {
+  id: 'caesar_44',
+  date: '-44-03-15',
+  precision: 'day',
+  title: 'The assassination of Caesar',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar'],
+  note: 'Wikipedia’s article on the assassination dates it to the Ides of March of 44 BC, when the conspirators gathered for a scheduled Senate meeting at the Theatre of Pompey; the 1911 Britannica prints that Caesar returned to Rome in September and six months later, on the 15th of March 44 BC, was murdered in the senate house at the foot of Pompey’s statue. Both records fix the same day, and the date is used here with day precision.',
+  mapNote: 'Rome: the city where Caesar was murdered in the senate house at the foot of Pompey’s statue on 15 March 44 BC. The point marks the city itself, the same ground the Roman cards of the later republic pin.',
+  levels: {
+    primary: {
+      cause: 'Caesar’s power had grown into a dictatorship, and a group of senators believed the republic could not survive him.',
+      what: 'On the Ides of March of 44 BC the conspirators attacked Caesar as he came to the Senate meeting at the Theatre of Pompey.',
+      consequence: 'Caesar died in the senate house, and the murder did not restore the republic it was meant to save.',
+    },
+    secondary: {
+      cause: 'Caesar’s dictatorship had become, as the 1911 Britannica puts it, more undisguised with time, and the honours conferred upon him were designed to raise him above the rest of humanity. The last Senate meeting before the Ides fell on the 15th, and so the conspirators chose that day, according to Wikipedia.',
+      what: 'On the Ides of March of 44 BC about sixty conspirators, by Eutropius as cited in the Wikipedia article, gathered at the scheduled meeting in the Curia of Pompey and attacked Caesar on the steps outside the theatre. The 1911 Britannica prints that he was murdered in the senate house at the foot of Pompey’s statue.',
+      consequence: 'Seneca remarked, as the 1911 Britannica records, that among Caesar’s murderers were more of his friends than of his enemies. The deed aimed at a man left the structure it defended broken: the civil strife of the Roman world continued after the Ides.',
+    },
+    university: {
+      cause: 'The conspiracy that killed Caesar was woven in the months when Pompey was absent in the East, and the 1911 Britannica prints that there can be no doubt Caesar was cognizant of some at least of its threads. His power was exercised under the form of dictatorship, and the honours he allowed to be heaped upon him made that form more undisguised. The old republican sentiment found its organ in the band of senators who had seen the state reduced to one man’s will; the conspirators numbered about sixty, by Eutropius as cited in the Wikipedia article.',
+      what: 'The deed fell on the Ides of March. The last Senate meeting before that date was on the 15th, and so the conspirators chose the day, when Caesar would attend a scheduled meeting in the Curia of Pompey, atop the steps outside the Theatre of Pompey, according to the Wikipedia account. The 1911 Britannica fixes the same day from the other side: Caesar returned to Rome in September, and six months later, on the 15th of March 44 BC, he was murdered in the senate house at the foot of Pompey’s statue. Plutarch, as the Wikipedia article records, preserved the warning of the seer that Caesar’s life would be in danger no later than the Ides of March.',
+      consequence: 'The assassination solved nothing. Seneca’s remark, printed by the 1911 Britannica, that more of Caesar’s murderers were his friends than his enemies marks the confusion of the cause: a regime no one could name, and men who believed a deed would restore a constitution the deed had made impossible to restore. The republic’s civil wars ran on after the Ides, and the conspirators themselves ended in the conflicts that followed, the 1911 Britannica recording that most of the republican leaders were later killed.',
+    },
+  },
+  story: {
+    cause: 'Caesar’s power frightened the old republic. Senators plotted his death.',
+    what: 'On 15 March 44 BC the blow fell in the senate house.',
+    consequence: 'Caesar died. The murder did not save the republic it aimed at.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Julius_Caesar', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const catiline63: EraEvent = {
+  id: 'catiline_63',
+  date: '-63',
+  precision: 'year',
+  title: 'Cicero exposes the Catilinarian conspiracy',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia’s article on the Catilinarian conspiracy dates the exposure to November 63, when Cicero’s revelation caused Catiline to flee from Rome to his army in Etruria; the 1911 Britannica prints that a plan to murder Cicero in his own house on the morning of the 7th of November was frustrated, and that Catiline was once more rejected for the consulship in 63. The year 63 is the year both records give for the exposure and the flight.',
+  mapNote: 'Rome: the city where Cicero exposed the conspiracy in November 63 and where Catiline fled to join his army in Etruria. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Catiline had been rejected for the consulship and planned to seize the state by force instead of winning it at the polls.',
+      what: 'In November 63 Cicero exposed the conspiracy from the speaker’s platform, and Catiline fled from Rome to his army in Etruria.',
+      consequence: 'The plot was uncovered inside the city, and Rome’s consuls held the capital while the conspirator marched for Etruria.',
+    },
+    secondary: {
+      cause: 'Catiline had stood for the consulship three times by 63 BC and was rejected every time, according to Wikipedia; the conspiracy was formed after his defeat in the consular elections. The 1911 Britannica prints that the orator’s warning of the impending danger was so impressive that Catiline was once more rejected in 63.',
+      what: 'In November 63 Cicero exposed the conspiracy, by Wikipedia, causing Catiline to flee from Rome and eventually to his army in Etruria. The 1911 Britannica records the counter-move before the exposure: a plan to murder Cicero in his own house on the morning of the 7th of November was frustrated.',
+      consequence: 'The exposure split the conspiracy: its leader left the city for the banners in Etruria, and the consuls held Rome. The 1911 Britannica notes that one of the new consuls, Cicero, was mysteriously able to thwart all the schemes of the conspirators.',
+    },
+    university: {
+      cause: 'The conspiracy was an attempted coup, by Wikipedia, by Lucius Sergius Catilina — Catiline — to overthrow the consuls of 63 BC, Marcus Tullius Cicero and Gaius Antonius Hybrida, and forcibly assume control of the state. Catiline had stood for the consulship three times by 63 BC and been rejected every time; the plot was formed after his defeat in the consular elections, held in early autumn 63. The 1911 Britannica’s account opens with the same rejection: the orator had given so impressive a warning of the danger impending that Catiline was once more rejected, and the consuls were invested with absolute authority.',
+      what: 'The crisis broke in November. A plan to murder Cicero in his own house on the morning of the 7th of November was frustrated, the 1911 Britannica prints, and one of the new consuls, Cicero, was mysteriously able to thwart all the schemes of the conspirators. Then, in November 63, Cicero exposed the conspiracy from the platform, by Wikipedia, causing Catiline to flee from Rome and eventually to his army in Etruria. The city that had feared a night attack found the conspiracy’s author marching for the banners instead.',
+      consequence: 'The exposure moved the crisis from the city to the field: Catiline joined the army in Etruria, and the consuls held Rome with absolute authority. The affair left its mark on the age’s memory — the 1911 Britannica’s bibliography carries the modern studies of the struggle, von Stern’s Catilina und die Parteikämpfe in Rom 66-63 among them — and the frustrated plot of the 7th of November remained the episode Roman writers told longest: the night the city was saved from within.',
+    },
+  },
+  story: {
+    cause: 'Catiline failed at the polls. He turned to violence instead.',
+    what: 'Cicero named the plot from the platform. Catiline ran for Etruria.',
+    consequence: 'The city stayed safe under its consuls. The plotter marched to war.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Catilinarian_conspiracy', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Catiline', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const carthago146Place: EraLine = {
+  id: 'carthago_146_place',
+  name: 'Carthage',
+  from: '-146',
+  to: '-146',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 146 BC the Romans destroyed Carthage after a siege, levelling temples and houses and forbidding all human habitation of the site.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Destruction_of_Carthage', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const caesar44Place: EraLine = {
+  id: 'caesar_44_place',
+  name: 'Rome',
+  from: '-44-03-15',
+  to: '-44-03-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'On 15 March 44 BC Caesar was murdered in the senate house at the foot of Pompey’s statue.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Julius_Caesar', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const catiline63Place: EraLine = {
+  id: 'catiline_63_place',
+  name: 'Rome',
+  from: '-63',
+  to: '-63',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In November 63 Cicero exposed the Catilinarian conspiracy, and Catiline fled from Rome to his army in Etruria.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Catilinarian_conspiracy', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Catiline', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2001,4 +2166,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'capua_211_place', eventId: 'capua_211', at: 0 },
   { lineId: 'tarentum_212_place', eventId: 'tarentum_212', at: 0 },
   { lineId: 'perusia_41_place', eventId: 'perusia_41', at: 0 },
+  { lineId: 'carthago_146_place', eventId: 'carthago_146', at: 0 },
+  { lineId: 'caesar_44_place', eventId: 'caesar_44', at: 0 },
+  { lineId: 'catiline_63_place', eventId: 'catiline_63', at: 0 },
 ];
