@@ -1240,6 +1240,62 @@ const mentuhotepTempleDeirElBahariPlace: EraLine = {
   ],
 };
 
+export const mentuhotepNubia: EraEvent = {
+  id: 'mentuhotep_nubia',
+  date: '-2032',
+  precision: 'year',
+  title: 'Mentuhotep II pushes his rule south into Nubia',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Thebes', 'Nubia'],
+  figures: [],
+  note: "The campaigns are dated by regnal years, not calendar years. Wikipedia places them in the 29th and 31st years of the reign, under the vizier Khety, and calls the record the first attested appearance of the term Kush for Nubia in Egyptian records; its reign runs c. 2060 to c. 2040 BC over south Egypt and c. 2040 to c. 2009 BC over all Egypt, so the 29th year falls near 2032 BC. Encyclopaedia Britannica says only that northern Nubia was annexed later in the reign, within a scheme that gives the reign as 2008 to 1957 BC. The year used here follows the Wikipedia regnal years.",
+  mapNote: "The point marks Elephantine Island at the first cataract, the island fortress where Mentuhotep posted a garrison so that troops could be deployed rapidly southwards; it anchors the annexation of northern Nubia.",
+  levels: {
+    primary: {
+      cause: "Nubia had won its independence while Egypt was broken, and the Theban king turned his armies south once the land was whole.",
+      what: "Mentuhotep II campaigned south under his vizier Khety in the 29th and 31st years of his reign, and northern Nubia was annexed.",
+      consequence: "The record first names the land Kush, and a garrison was posted on Elephantine Island to hold the road south.",
+    },
+    secondary: {
+      cause: "Nubia had gained its independence during the First Intermediate Period, when no single court controlled the Nile valley. After the reunification, Mentuhotep II could turn the armies of a whole kingdom south, and the campaigns that followed carry the first attested appearance of the term Kush for Nubia in Egyptian records.",
+      what: "The campaigns were launched in the 29th and 31st years of the reign under the command of the vizier Khety. Britannica records the result plainly: northern Nubia was annexed later in the reign. To hold the new frontier the king posted a garrison on the island fortress of Elephantine, at the first cataract, so that troops could be deployed rapidly southwards whenever the need arose.",
+      consequence: "The annexation carried Egyptian rule beyond the first cataract, and the garrison on Elephantine Island gave the court a fortress from which troops could be deployed rapidly into the land. The name Kush entered the Egyptian records for the first time in these campaigns.",
+    },
+    university: {
+      cause: "During the First Intermediate Period Nubia, the land south of the first cataract, gained its independence from Egypt, and the term Kush would enter Egyptian records only generations later. Mentuhotep II reunified the two lands and ended the tenth dynasty at Heracleopolis; with the valley quiet under one court, the armies of the eleventh dynasty could be turned south. Wikipedia places the campaigns in the 29th and 31st years of his reign, under the command of his vizier Khety, and Britannica records that northern Nubia was annexed later in the same reign.",
+      what: "The Wikipedia article is precise about the machinery: the campaigns were launched under the command of the vizier Khety, in the 29th and 31st years of the reign, and the record of them carries the first attested appearance of the term Kush for Nubia in Egyptian records. The article also prints the frontier measure: Mentuhotep posted a garrison on the island fortress of Elephantine, at the first cataract above the modern town of Aswan, so that troops could be rapidly deployed southwards. Britannica gives the result in one clause — northern Nubia was annexed later in the reign — and dates the reign itself differently, from 2008 to 1957 BC.",
+      consequence: "The annexation gave Egypt a frontier beyond the cataract and a fortress at Elephantine from which troops could move rapidly into the south, and the name Kush entered the Egyptian records in these very campaigns. The chronology rests on regnal years rather than calendar years: the 29th year of a reign that Wikipedia dates from c. 2060 BC falls near 2032 BC, while Britannica’s scheme, which gives the reign as 2008 to 1957 BC, would place the same events some fifty years later. The card follows the Wikipedia regnal years and marks the garrison island as the point of the line.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Mentuhotep-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: "Nubia had grown independent while Egypt was broken. The reunified king turned south.",
+    what: "The armies marched under the vizier Khety. Northern Nubia was annexed to the kingdom.",
+    consequence: "A garrison held the island fortress. The records now named the land Kush.",
+  },
+};
+
+const mentuhotepNubiaPlace: EraLine = {
+  id: 'mentuhotep_nubia_place',
+  name: 'The garrison at Elephantine',
+  from: '-2032',
+  to: '-2032',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Thebes',
+  summary:
+    'In the 29th year of his reign Mentuhotep II annexed northern Nubia and garrisoned Elephantine Island at the first cataract.',
+  waypoints: [{ name: 'Elephantine Island', lat: 24.0910553, lng: 32.8901110 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Mentuhotep_II', publisher: 'Wikipedia' },
+    { url: 'https://www.britannica.com/biography/Mentuhotep-II', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const intefAbydos: EraEvent = {
   id: 'intef_abydos',
   date: '-2065',
@@ -2183,6 +2239,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   rimushSumerRevolt,
   heracleopolis2040,
   mentuhotepTempleDeirElBahari,
+  mentuhotepNubia,
   intefAbydos,
   kubabaKish,
   shulgiReforms,
@@ -2608,6 +2665,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   rimushSumerRevoltPlace,
   heracleopolis2040March,
   mentuhotepTempleDeirElBahariPlace,
+  mentuhotepNubiaPlace,
   thebesAbydosMarch,
   kubabaKishPlace,
   shulgiReformsPlace,
@@ -2645,6 +2703,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 0 },
   { lineId: 'heracleopolis_2040_march', eventId: 'heracleopolis_2040', at: 1 },
   { lineId: 'mentuhotep_temple_deir_el_bahari_place', eventId: 'mentuhotep_temple_deir_el_bahari', at: 0 },
+  { lineId: 'mentuhotep_nubia_place', eventId: 'mentuhotep_nubia', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 0 },
   { lineId: 'thebes_abydos_march', eventId: 'intef_abydos', at: 1 },
   { lineId: 'kubaba_kish_place', eventId: 'kubaba_kish', at: 0 },
