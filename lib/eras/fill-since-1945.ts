@@ -8236,6 +8236,328 @@ const lamSon1971PlaceLinks: EraLink[] = [
   { lineId: 'lam_son_1971_place', eventId: 'lam_son_1971', at: 0 },
 ];
 
+const tehran1979Place: EraLine = {
+  id: 'tehran_1979_place',
+  name: 'Tehran',
+  from: '1979-02-01',
+  to: '1979-02-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Iran',
+  summary: 'On 1 February 1979 Ruhollah Khomeini landed in Tehran, where very large crowds met his return from exile.',
+  waypoints: [{ name: 'Tehran', lat: 35.6892523, lng: 51.3896004 }],
+  sources: iran1979.sources,
+};
+
+const tehran1979PlaceLinks: EraLink[] = [
+  { lineId: 'tehran_1979_place', eventId: 'iran_1979', at: 0 },
+];
+
+const entebbe1976Place: EraLine = {
+  id: 'entebbe_1976_place',
+  name: 'Entebbe',
+  from: '1976-07-04',
+  to: '1976-07-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary: 'On 4 July 1976 Israeli commandos landed at Entebbe and freed hostages held in the old airport terminal.',
+  waypoints: [{ name: 'Entebbe', lat: 0.0611715, lng: 32.4698564 }],
+  sources: entebbe1976.sources,
+};
+
+const entebbe1976PlaceLinks: EraLink[] = [
+  { lineId: 'entebbe_1976_place', eventId: 'entebbe_1976', at: 0 },
+];
+
+const baghdad2003Place: EraLine = {
+  id: 'baghdad_2003_place',
+  name: 'Baghdad',
+  from: '2003-04-09',
+  to: '2003-04-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'Through March and April 2003 American forces advanced on Baghdad, and the city fell.',
+  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  sources: baghdad2003.sources,
+};
+
+const baghdad2003PlaceLinks: EraLink[] = [
+  { lineId: 'baghdad_2003_place', eventId: 'baghdad_2003', at: 0 },
+];
+
+const hagaru1950Place: EraLine = {
+  id: 'hagaru_1950_place',
+  name: 'Hagaru-ri',
+  from: '1950-11',
+  to: '1950-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'In November 1950 United States marines at Hagaru-ri, beside the Chosin Reservoir, held a camp and an airfield there.',
+  waypoints: [{ name: 'Hagaru-ri', lat: 40.3952567, lng: 127.2605046 }],
+  sources: chosin1950.sources,
+};
+
+const hagaru1950PlaceLinks: EraLink[] = [
+  { lineId: 'hagaru_1950_place', eventId: 'chosin_1950', at: 0 },
+];
+
+const kabul2021Place: EraLine = {
+  id: 'kabul_2021_place',
+  name: 'Kabul',
+  from: '2021-08-15',
+  to: '2021-08-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Taliban',
+  summary: 'On 15 August 2021 Taliban fighters entered Kabul, and President Ashraf Ghani fled the country.',
+  waypoints: [{ name: 'Kabul', lat: 34.5269503, lng: 69.1850584 }],
+  sources: kabul2021.sources,
+};
+
+const kabul2021PlaceLinks: EraLink[] = [
+  { lineId: 'kabul_2021_place', eventId: 'kabul_2021', at: 0 },
+];
+
+const newYork2001Place: EraLine = {
+  id: 'new_york_2001_place',
+  name: 'New York',
+  from: '2001-09-11',
+  to: '2001-09-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'al-Qaeda',
+  summary: 'On 11 September 2001 hijacked aircraft struck New York, where people were trapped in the World Trade Center.',
+  waypoints: [{ name: 'New York', lat: 40.7127281, lng: -74.0060152 }],
+  sources: september112001.sources,
+};
+
+const newYork2001PlaceLinks: EraLink[] = [
+  { lineId: 'new_york_2001_place', eventId: 'september_11_2001', at: 0 },
+];
+
+const phnomPenh1975Place: EraLine = {
+  id: 'phnom_penh_1975_place',
+  name: 'Phnom Penh',
+  from: '1975-04-17',
+  to: '1975-04-17',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Khmer Rouge',
+  summary: 'On 17 April 1975 Khmer Rouge troops captured Phnom Penh, and the government’s forces surrendered.',
+  waypoints: [{ name: 'Phnom Penh', lat: 11.5682710, lng: 104.9224426 }],
+  sources: phnomPenh1975.sources,
+};
+
+const phnomPenh1975PlaceLinks: EraLink[] = [
+  { lineId: 'phnom_penh_1975_place', eventId: 'phnom_penh_1975', at: 0 },
+];
+
+const santiago1973Place: EraLine = {
+  id: 'santiago_1973_place',
+  name: 'Santiago',
+  from: '1973-09-11',
+  to: '1973-09-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Chile',
+  summary: 'On 11 September 1973 the armed forces attacked La Moneda, the presidential palace in Santiago.',
+  waypoints: [{ name: 'Santiago', lat: -33.4376995, lng: -70.6510671 }],
+  sources: chile1973.sources,
+};
+
+const santiago1973PlaceLinks: EraLink[] = [
+  { lineId: 'santiago_1973_place', eventId: 'chile_1973', at: 0 },
+];
+
+const berlin1989Place: EraLine = {
+  id: 'berlin_1989_place',
+  name: 'Berlin',
+  from: '1989-11-09',
+  to: '1989-11-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'East Germany',
+  summary: 'On 9 November 1989 East German officials opened the Berlin Wall and allowed travel from the east of the city.',
+  waypoints: [{ name: 'Berlin', lat: 52.5173885, lng: 13.3951309 }],
+  sources: berlinWall1989.sources,
+};
+
+const berlin1989PlaceLinks: EraLink[] = [
+  { lineId: 'berlin_1989_place', eventId: 'berlin_wall_1989', at: 0 },
+];
+
+const beijing1989Place: EraLine = {
+  id: 'beijing_1989_place',
+  name: 'Beijing',
+  from: '1989-06-04',
+  to: '1989-06-04',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'China',
+  summary: 'On 4 June 1989 soldiers moved against demonstrators around Tiananmen Square in Beijing.',
+  waypoints: [{ name: 'Beijing', lat: 39.9057136, lng: 116.3912972 }],
+  sources: tiananmen1989.sources,
+};
+
+const beijing1989PlaceLinks: EraLink[] = [
+  { lineId: 'beijing_1989_place', eventId: 'tiananmen_1989', at: 0 },
+];
+
+const dhaka1971Place: EraLine = {
+  id: 'dhaka_1971_place',
+  name: 'Dhaka',
+  from: '1971-12-16',
+  to: '1971-12-16',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Pakistan',
+  summary: 'On 16 December 1971 Pakistani forces surrendered at Dhaka after Indian troops had encircled them.',
+  waypoints: [{ name: 'Dhaka', lat: 23.7643863, lng: 90.3890144 }],
+  sources: dhaka1971.sources,
+};
+
+const dhaka1971PlaceLinks: EraLink[] = [
+  { lineId: 'dhaka_1971_place', eventId: 'dhaka_1971', at: 0 },
+];
+
+const baghdad1991Place: EraLine = {
+  id: 'baghdad_1991_place',
+  name: 'Baghdad',
+  from: '1991-01',
+  to: '1991-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'In January 1991 aircraft of a United States-led coalition bombed Iraq, and Baghdad was among the cities they hit.',
+  waypoints: [{ name: 'Baghdad', lat: 33.3061701, lng: 44.3872213 }],
+  sources: desertStorm1991.sources,
+};
+
+const baghdad1991PlaceLinks: EraLink[] = [
+  { lineId: 'baghdad_1991_place', eventId: 'desert_storm_1991', at: 0 },
+];
+
+const hongKong1997Place: EraLine = {
+  id: 'hong_kong_1997_place',
+  name: 'Hong Kong',
+  from: '1997-07-01',
+  to: '1997-07-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'China',
+  summary: 'At midnight on 1 July 1997 a ceremony transferred Hong Kong from British rule to China.',
+  waypoints: [{ name: 'Hong Kong', lat: 22.2818333, lng: 114.1582831 }],
+  sources: hongKong1997.sources,
+};
+
+const hongKong1997PlaceLinks: EraLink[] = [
+  { lineId: 'hong_kong_1997_place', eventId: 'hong_kong_1997', at: 0 },
+];
+
+const abbottabad2011Place: EraLine = {
+  id: 'abbottabad_2011_place',
+  name: 'Abbottabad',
+  from: '2011-05-02',
+  to: '2011-05-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 2 May 2011 United States forces raided a compound in Abbottabad and killed Osama bin Laden there.',
+  waypoints: [{ name: 'Abbottabad', lat: 34.1436136, lng: 73.2132747 }],
+  sources: abbottabad2011.sources,
+};
+
+const abbottabad2011PlaceLinks: EraLink[] = [
+  { lineId: 'abbottabad_2011_place', eventId: 'abbottabad_2011', at: 0 },
+];
+
+const srebrenica1995Place: EraLine = {
+  id: 'srebrenica_1995_place',
+  name: 'Srebrenica',
+  from: '1995-07-11',
+  to: '1995-07-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bosnian Serbs',
+  summary: 'In July 1995 Bosnian Serb forces took Srebrenica after an offensive that opened in the first week of the month.',
+  waypoints: [{ name: 'Srebrenica', lat: 44.1063188, lng: 19.2952783 }],
+  sources: srebrenica1995.sources,
+};
+
+const srebrenica1995PlaceLinks: EraLink[] = [
+  { lineId: 'srebrenica_1995_place', eventId: 'srebrenica_1995', at: 0 },
+];
+
+const fallujah2004Place: EraLine = {
+  id: 'fallujah_2004_place',
+  name: 'Fallujah',
+  from: '2004-11-07',
+  to: '2004-11-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 7 November 2004 American, Iraqi, and British forces opened an assault on Fallujah.',
+  waypoints: [{ name: 'Fallujah', lat: 33.3532137, lng: 43.7875674 }],
+  sources: fallujah2004.sources,
+};
+
+const fallujah2004PlaceLinks: EraLink[] = [
+  { lineId: 'fallujah_2004_place', eventId: 'fallujah_2004', at: 0 },
+];
+
+const mosul2014Place: EraLine = {
+  id: 'mosul_2014_place',
+  name: 'Mosul',
+  from: '2014-06-10',
+  to: '2014-06-10',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Islamic State',
+  summary: 'On 10 June 2014 Islamic State fighters overran Mosul, and Iraqi troops fled the city.',
+  waypoints: [{ name: 'Mosul', lat: 36.3415843, lng: 43.1291386 }],
+  sources: mosul2014.sources,
+};
+
+const mosul2014PlaceLinks: EraLink[] = [
+  { lineId: 'mosul_2014_place', eventId: 'mosul_2014', at: 0 },
+];
+
+const sarajevo1992Place: EraLine = {
+  id: 'sarajevo_1992_place',
+  name: 'Sarajevo',
+  from: '1992-04-05',
+  to: '1992-04-05',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Bosnian Serbs',
+  summary: 'On 5 April 1992 Bosnian Serb forces began the siege of Sarajevo and surrounded the capital.',
+  waypoints: [{ name: 'Sarajevo', lat: 43.8570713, lng: 18.4126147 }],
+  sources: sarajevo1992.sources,
+};
+
+const sarajevo1992PlaceLinks: EraLink[] = [
+  { lineId: 'sarajevo_1992_place', eventId: 'sarajevo_1992', at: 0 },
+];
+
+const kigali1994Place: EraLine = {
+  id: 'kigali_1994_place',
+  name: 'Kigali',
+  from: '1994-04-06',
+  to: '1994-04-06',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rwanda',
+  summary: 'On 6 April 1994 the president’s aircraft was shot down above Kigali as it came in to land.',
+  waypoints: [{ name: 'Kigali', lat: -1.9534357, lng: 30.1140089 }],
+  sources: kigali1994.sources,
+};
+
+const kigali1994PlaceLinks: EraLink[] = [
+  { lineId: 'kigali_1994_place', eventId: 'kigali_1994', at: 0 },
+];
 
 export const SINCE_1945_PLACE_LINES: EraLine[] = [
   ...placed.map((item) => item.line),
@@ -8310,6 +8632,25 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   beslan2004Place,
   izium2022Place,
   lamSon1971Place,
+  tehran1979Place,
+  entebbe1976Place,
+  baghdad2003Place,
+  hagaru1950Place,
+  kabul2021Place,
+  newYork2001Place,
+  phnomPenh1975Place,
+  santiago1973Place,
+  berlin1989Place,
+  beijing1989Place,
+  dhaka1971Place,
+  baghdad1991Place,
+  hongKong1997Place,
+  abbottabad2011Place,
+  srebrenica1995Place,
+  fallujah2004Place,
+  mosul2014Place,
+  sarajevo1992Place,
+  kigali1994Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -8384,6 +8725,25 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...beslan2004PlaceLinks,
   ...izium2022PlaceLinks,
   ...lamSon1971PlaceLinks,
+  ...tehran1979PlaceLinks,
+  ...entebbe1976PlaceLinks,
+  ...baghdad2003PlaceLinks,
+  ...hagaru1950PlaceLinks,
+  ...kabul2021PlaceLinks,
+  ...newYork2001PlaceLinks,
+  ...phnomPenh1975PlaceLinks,
+  ...santiago1973PlaceLinks,
+  ...berlin1989PlaceLinks,
+  ...beijing1989PlaceLinks,
+  ...dhaka1971PlaceLinks,
+  ...baghdad1991PlaceLinks,
+  ...hongKong1997PlaceLinks,
+  ...abbottabad2011PlaceLinks,
+  ...srebrenica1995PlaceLinks,
+  ...fallujah2004PlaceLinks,
+  ...mosul2014PlaceLinks,
+  ...sarajevo1992PlaceLinks,
+  ...kigali1994PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

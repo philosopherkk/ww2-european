@@ -2679,6 +2679,23 @@ export const downs1639: EraEvent = {
   },
 };
 
+export const dover1639Place: EraLine = {
+  id: 'dover_1639_place',
+  name: 'Dover',
+  from: '1639-10-21',
+  to: '1639-10-21',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Netherlands',
+  summary: 'On 21 October 1639 Maarten Tromp’s Dutch fleet attacked Spanish ships in the Downs, off Dover.',
+  waypoints: [{ name: 'Dover', lat: 51.1251275, lng: 1.3134228 }],
+  sources: downs1639.sources,
+};
+
+export const dover1639Links: EraLink[] = [
+  { lineId: 'dover_1639_place', eventId: 'downs_1639', at: 0 },
+];
+
 export const afonsoDeAlbuquerque: EraFigure = {
   id: 'afonso_de_albuquerque',
   name: 'Afonso de Albuquerque',
