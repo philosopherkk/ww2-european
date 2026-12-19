@@ -2512,11 +2512,63 @@ const vesuvius73Place: EraLine = {
   sources: vesuvius73.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73];
+export const crixusGarganus72: EraEvent = {
+  id: 'crixus_garganus_72',
+  date: '-72',
+  precision: 'year',
+  title: 'Crixus is defeated and killed near Mount Garganus',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia says the consular armies were at first successful: Gellius engaged a group of about 30,000 slaves under the command of Crixus near Mount Garganus and killed two thirds of the rebels, including Crixus. The 1911 Britannica prints that the senate dispatched both consuls against the rebels in 72, that the slaves under Crixus were defeated at Mt Garganus in Apulia by the praetor Q. Arrius, and that Spartacus then overthrew both consuls and pressed toward the Alps. The two records agree on the place, the year, and the destruction of Crixus’s host; they differ over the Roman commander, Gellius in one account and Arrius in the other.',
+  mapNote: 'Mount Garganus: the Apulian promontory where Crixus’s host was destroyed in 72 BC and two thirds of the rebels perished with their leader. The point marks the promontory itself.',
+  levels: {
+    primary: {
+      cause: 'Crixus commanded a slave host of some thirty thousand in Italy, while the senate sent both consular armies against the rebels.',
+      what: 'Near Mount Garganus a Roman army engaged Crixus’s followers and killed two thirds of the host, including Crixus himself.',
+      consequence: 'The defeat destroyed two thirds of the host and removed its second leader in the war.',
+    },
+    secondary: {
+      cause: 'In 72 BC the senate dispatched both consuls against the rebels in Italy, and Crixus, commanding a great column of slaves, was met by a Roman army upon the Apulian promontory.',
+      what: 'The fight fell near Mount Garganus, where the Romans came upon Crixus’s followers and cut two thirds of them to pieces. Crixus perished in the battle, and the column that had borne his command was broken.',
+      consequence: 'With Crixus dead the rebel cause lost a leader of the first rank, and the Roman commanders, now successful, carried the war on into the campaigns of the following year, when Spartacus himself faced the consuls.',
+    },
+    university: {
+      cause: 'The Third Servile War had by 72 BC reached a point where the senate thought only the consuls themselves equal to it, and the rebel host had divided into great bodies under its leaders. Crixus, one of the two Celtic gladiators who had broken out from the school at Capua with Spartacus, commanded a column of some thirty thousand slaves, and the Roman high command now sought a decisive engagement with the separate armies.',
+      what: 'The engagement fell near Mount Garganus, the long promontory that runs into the Adriatic from the Apulian plain. There the Romans came upon Crixus’s column and destroyed two thirds of it, Crixus falling with the greater part of his men. The column that had borne his command ceased to exist as a fighting force, and its destruction removed from the slave army one of the two great bodies into which the rebel host had been divided.',
+      consequence: 'The destruction of Crixus’s column was a severe loss to the rebel cause, and the Roman armies, now emboldened, carried the war into the campaigns that followed. Spartacus himself met the consular armies and overthrew them one after the other and pressed toward the Alps, though the war would not end until Crassus took it in hand.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Crixus led a great host of slaves in southern Italy.',
+    what: 'Roman soldiers attacked his camp near Mount Garganus.',
+    consequence: 'Crixus died there. Two thirds of his men fell.',
+  },
+};
+
+const crixusGarganus72Place: EraLine = {
+  id: 'crixus_garganus_72_place',
+  name: 'Mount Garganus',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 72 BC a Roman army engaged Crixus’s slave host near Mount Garganus in Apulia and killed two thirds of it, Crixus himself among the dead.',
+  waypoints: [{ name: 'Mount Garganus', lat: 41.7234694, lng: 15.8237734 }],
+  sources: crixusGarganus72.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72];
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusRevolt73Place, vesuvius73Place, crixusGarganus72Place];
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -2562,4 +2614,5 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
   { lineId: 'spartacus_revolt_73_place', eventId: 'spartacus_revolt_73', at: 0 },
   { lineId: 'vesuvius_73_place', eventId: 'vesuvius_73', at: 0 },
+  { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
 ];
