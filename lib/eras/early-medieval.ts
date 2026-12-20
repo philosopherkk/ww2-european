@@ -465,16 +465,30 @@ const jerusalem637Place: EraLine = {
   ],
 };
 
+const brunanburh937Place: EraLine = {
+  id: 'battle_of_brunanburh_937_place',
+  name: 'Bromborough',
+  from: '0937',
+  to: '0937',
+  domain: 'land',
+  mover: 'Wessex',
+  routeKind: 'site',
+  summary: 'In 937 Æthelstan defeated the coalition at Bromborough on the Wirral, the place-name identification used for the battle.',
+  waypoints: [{ name: 'Bromborough', lat: 53.3333672, lng: -2.9774612 }],
+  sources: battleOfBrunanburh.sources,
+};
+
 const roundTwo: EraEpisode = {
   id: 'yarmouk-brunanburh-bach-dang',
   title: 'Yarmouk, Brunanburh, and Bạch Đằng',
   monthLabel: '15 August 636 – 938',
   events: [battleOfYarmouk, siegeOfJerusalem637, battleOfBrunanburh, battleOfBachDang],
-  lines: [yarmouk636Place, jerusalem637Place, bachDang938Place],
+  lines: [yarmouk636Place, jerusalem637Place, brunanburh937Place, bachDang938Place],
   figures: [khalidIbnAlWalid, heraclius, athelstan, edmund, constantineIi, owainOfStrathclyde, olafOfDublin, ngoQuyen],
   links: [
     { lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 },
     { lineId: 'jerusalem_637_place', eventId: 'siege_of_jerusalem_637', at: 0 },
+    { lineId: 'battle_of_brunanburh_937_place', eventId: 'battle_of_brunanburh_937', at: 0 },
     { lineId: 'bach_dang_938_place', eventId: 'battle_of_bach_dang_938', at: 0 },
   ],
 };
