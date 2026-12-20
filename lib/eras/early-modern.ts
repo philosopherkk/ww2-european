@@ -686,14 +686,21 @@ const blenheim1704Place: EraLine = {
 
 const plassey1757Place: EraLine = {
   id: 'plassey_1757_place',
-  name: 'Plassey',
-  from: '1757-06-23',
+  name: 'Calcutta to Plassey',
+  from: '1757-02',
   to: '1757-06-23',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'On 23 June 1757 Clive’s company troops defeated Siraj’s army at Plassey in Bengal.',
-  waypoints: [{ name: 'Plassey', lat: 23.7764847, lng: 88.2834273 }],
-  sources: plassey1757.sources,
+  summary: 'After the Company won Calcutta back, Clive’s troops marched north and on 23 June 1757 defeated Siraj’s army at Plassey.',
+  waypoints: [
+    { name: 'Kolkata', lat: 22.5726459, lng: 88.3638953 },
+    { name: 'Plassey', lat: 23.7764847, lng: 88.2834273 },
+  ],
+  sources: [
+    ...plassey1757.sources,
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Plassey', publisher: 'Wikipedia' },
+  ],
 };
 
 const episode: EraEpisode = {
@@ -724,7 +731,10 @@ export const EARLY_MODERN = {
       events: [plassey1757],
       lines: [plassey1757Place],
       figures: [robertClive, sirajUdDaulah],
-      links: [{ lineId: 'plassey_1757_place', eventId: 'plassey_1757', at: 0 }],
+      links: [
+        { lineId: 'plassey_1757_place', eventId: 'plassey_1757', at: 0 },
+        { lineId: 'plassey_1757_place', eventId: 'plassey_1757', at: 1 },
+      ],
     },
     {
       id: 'arcot-1751',
