@@ -2572,14 +2572,33 @@ const roundEightyTwo: EraEpisode = {
   links: [],
 };
 
+const sicilyConquest902Place: EraLine = {
+  id: 'sicily_conquest_902_place',
+  name: 'Sicily',
+  from: '0902',
+  to: '0902',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Muslims',
+  summary: 'Muslim forces completed the conquest of Sicily in 902; the point marks the island rather than a single town.',
+  waypoints: [{ name: 'Sicily', lat: 37.4742763, lng: 14.1385298 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
 const roundEightyThree: EraEpisode = {
   id: 'sicily-902',
   title: 'The conquest of Sicily',
   monthLabel: 'Year 902',
   events: [sicilyConquest902],
-  lines: [],
+  lines: [sicilyConquest902Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'sicily_conquest_902_place', eventId: 'sicily_conquest_902', at: 0 }],
 };
 
 const domeOfTheRock691Place: EraLine = {

@@ -5432,7 +5432,7 @@ export const sicilyConquest902: EraEvent = {
   countries: ['Muslims', 'Byzantine Empire'],
   figures: [],
   note: 'The conquest page dates the war from June 827 to August 902 and says the last major Byzantine stronghold, Taormina, fell, which it calls the effective end of Byzantine Sicily. It also uses the Aghlabid name. The chronology says the Byzantine island of Sicily fell to the Muslims in 902 after raids that began in 827. Taormina, the months, and the Aghlabid name stay out of the year.',
-  mapNote: 'Sicily, the Byzantine island whose conquest by Muslim forces was completed in 902.',
+  mapNote: 'The point marks Sicily, the island whose conquest was completed in 902; Taormina is not used as a separate point.',
   story: {
     cause: 'Muslim forces had been attacking Byzantine Sicily since 827.',
     what: 'In 902 they completed the conquest of the island.',
