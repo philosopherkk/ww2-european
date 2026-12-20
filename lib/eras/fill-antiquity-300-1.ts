@@ -1483,23 +1483,6 @@ const agrigentum262March: EraLine = {
   sources: agrigentum262.sources,
 };
 
-const lilybaeum250Place: EraLine = {
-  id: 'lilybaeum_250_place',
-  name: 'Lilybaeum',
-  from: '-250',
-  to: '-250',
-  domain: 'land',
-  routeKind: 'site',
-  mover: 'Rome',
-  summary:
-    'Lilybaeum, modern Marsala, held a nine-year Roman siege from 250 to 241 BC and was evacuated under the peace that followed.',
-  waypoints: [{ name: 'Marsala', lat: 37.7979221, lng: 12.4342091 }],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lilybaeum_(250%E2%80%93241_BC)', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/articles/concept/first-punic-war/', publisher: 'Livius.org' },
-  ],
-};
-
 const panormus250Place: EraLine = {
   id: 'panormus_250_place',
   name: 'Lilybaeum to Panormus',
@@ -1590,7 +1573,6 @@ const drepana249March: EraLine = {
 export const ANTIQUITY_300_1_LINES: EraLine[] = [
   agrigentum262March,
   panormus250Place,
-  lilybaeum250Place,
   tunes255Place,
   mylae260Place,
   aegates241Place,
@@ -1612,7 +1594,7 @@ export const ANTIQUITY_300_1_LINKS: EraLink[] = [
   { lineId: 'agrigentum_262_march', eventId: 'agrigentum_262', at: 1 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 0 },
   { lineId: 'panormus_250_place', eventId: 'panormus_250', at: 1 },
-  { lineId: 'lilybaeum_250_place', eventId: 'lilybaeum_250', at: 0 },
+  { lineId: 'panormus_250_place', eventId: 'lilybaeum_250', at: 0 },
   { lineId: 'tunes_255_place', eventId: 'tunes_255', at: 0 },
   { lineId: 'mylae_260_place', eventId: 'mylae_260', at: 0 },
   { lineId: 'aegates_241_place', eventId: 'aegates_241', at: 0 },
