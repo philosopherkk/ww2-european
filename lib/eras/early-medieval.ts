@@ -2575,14 +2575,27 @@ const roundEightyOne: EraEpisode = {
   links: [{ lineId: 'theodore_canterbury_669_place', eventId: 'theodore_canterbury_669', at: 0 }],
 };
 
+const pepinKing751Place: EraLine = {
+  id: 'pepin_king_751_place',
+  name: 'Soissons',
+  from: '0751',
+  to: '0751',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 751 Pepin the Short was anointed king of the Franks at Soissons.',
+  waypoints: [{ name: 'Soissons', lat: 49.3837621, lng: 3.3276130 }],
+  sources: pepinKing751.sources,
+};
+
 const roundEightyTwo: EraEpisode = {
   id: 'pepin-king-751',
   title: 'Pepin becomes king of the Franks',
   monthLabel: 'Year 751',
   events: [pepinKing751],
-  lines: [],
+  lines: [pepinKing751Place],
   figures: [pepinTheShort],
-  links: [],
+  links: [{ lineId: 'pepin_king_751_place', eventId: 'pepin_king_751', at: 0 }],
 };
 
 const sicilyConquest902Place: EraLine = {

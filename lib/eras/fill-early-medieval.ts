@@ -5377,8 +5377,8 @@ export const pepinKing751: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Franks'],
   figures: ['pepin_the_short'],
-  note: 'The royal life anoints him a first time in 751 at Soissons and a second time in 754 at Saint-Denis, names Pope Stephen II for the later rite, and says Childeric was confined to a monastery. The chronology, under 751, says Pepin the Short deposed Childeric III and became king of the Franks, and it names no town. Soissons, Saint-Denis, and the monastery stay out of the year.',
-  mapNote: 'The Frankish kingdom, where Pepin the Short deposed Childeric III and became king in 751.',
+  note: 'Wikipedia says Pepin was anointed a first time in 751 in Soissons and a second time in 754 at Saint-Denis. The Annals of Lorsch translation says Pipin was named king of the Franks in 751 and anointed in the city of Soissons. The chronology dates the deposition of Childeric III and Pepin’s kingship to 751. The year, kingship and Soissons are shared; the later Saint-Denis rite remains separate.',
+  mapNote: 'Soissons, where Pepin was first anointed king in 751.',
   story: {
     cause: 'Childeric still wore the crown of the Franks.',
     what: 'In 751 Pepin deposed him and took the kingship.',
@@ -5404,6 +5404,7 @@ export const pepinKing751: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Pepin_the_Short', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://sourcebooks.fordham.edu/source/lorsch1.asp', publisher: 'Fordham University' },
   ],
 };
 
