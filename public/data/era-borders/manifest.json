@@ -1,0 +1,139 @@
+{
+  "source": "Historical boundaries of world countries and cultural regions: André Ourednik and contributors, historical-basemaps (GPL-3.0), https://github.com/aourednik/historical-basemaps",
+  "licence": "GPL-3.0",
+  "note": "Schematic historical realms, approximate at world scale. The map uses the dated snapshot closest to the year on the slider.",
+  "snapshots": [
+    {
+      "year": -2000,
+      "label": "2000 BCE",
+      "file": "/data/era-borders/bc2000.json",
+      "realms": 46
+    },
+    {
+      "year": -1500,
+      "label": "1500 BCE",
+      "file": "/data/era-borders/bc1500.json",
+      "realms": 69
+    },
+    {
+      "year": -1000,
+      "label": "1000 BCE",
+      "file": "/data/era-borders/bc1000.json",
+      "realms": 70
+    },
+    {
+      "year": -500,
+      "label": "500 BCE",
+      "file": "/data/era-borders/bc500.json",
+      "realms": 76
+    },
+    {
+      "year": -323,
+      "label": "323 BCE",
+      "file": "/data/era-borders/bc323.json",
+      "realms": 71
+    },
+    {
+      "year": -100,
+      "label": "100 BCE",
+      "file": "/data/era-borders/bc100.json",
+      "realms": 85
+    },
+    {
+      "year": 100,
+      "label": "100 CE",
+      "file": "/data/era-borders/100.json",
+      "realms": 85
+    },
+    {
+      "year": 400,
+      "label": "400 CE",
+      "file": "/data/era-borders/400.json",
+      "realms": 79
+    },
+    {
+      "year": 600,
+      "label": "600 CE",
+      "file": "/data/era-borders/600.json",
+      "realms": 86
+    },
+    {
+      "year": 800,
+      "label": "800 CE",
+      "file": "/data/era-borders/800.json",
+      "realms": 121
+    },
+    {
+      "year": 1000,
+      "label": "1000 CE",
+      "file": "/data/era-borders/1000.json",
+      "realms": 130
+    },
+    {
+      "year": 1200,
+      "label": "1200 CE",
+      "file": "/data/era-borders/1200.json",
+      "realms": 132
+    },
+    {
+      "year": 1400,
+      "label": "1400 CE",
+      "file": "/data/era-borders/1400.json",
+      "realms": 118
+    },
+    {
+      "year": 1492,
+      "label": "1492 CE",
+      "file": "/data/era-borders/1492.json",
+      "realms": 1133
+    },
+    {
+      "year": 1600,
+      "label": "1600 CE",
+      "file": "/data/era-borders/1600.json",
+      "realms": 607
+    },
+    {
+      "year": 1700,
+      "label": "1700 CE",
+      "file": "/data/era-borders/1700.json",
+      "realms": 580
+    },
+    {
+      "year": 1800,
+      "label": "1800 CE",
+      "file": "/data/era-borders/1800.json",
+      "realms": 567
+    },
+    {
+      "year": 1880,
+      "label": "1880 CE",
+      "file": "/data/era-borders/1880.json",
+      "realms": 160
+    },
+    {
+      "year": 1900,
+      "label": "1900 CE",
+      "file": "/data/era-borders/1900.json",
+      "realms": 150
+    },
+    {
+      "year": 1960,
+      "label": "1960 CE",
+      "file": "/data/era-borders/1960.json",
+      "realms": 152
+    },
+    {
+      "year": 1994,
+      "label": "1994 CE",
+      "file": "/data/era-borders/1994.json",
+      "realms": 170
+    },
+    {
+      "year": 2010,
+      "label": "2010 CE",
+      "file": "/data/era-borders/2010.json",
+      "realms": 171
+    }
+  ]
+}

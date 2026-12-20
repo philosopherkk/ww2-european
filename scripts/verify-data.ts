@@ -9,7 +9,7 @@
  * scripts/verify-data-forks.txt (one `label<TAB>url` per line). A new fork
  * usage fails. Rewrite that file only by running with WW2_WRITE_FORK_BASELINE=1.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CAMPAIGN_EVENT_LINKS } from '@/lib/data/campaign-events';
 import { CAMPAIGN_LINES } from '@/lib/data/campaigns';
@@ -688,6 +688,41 @@ function checkLineProvenance(failures: string[]): void {
   }
 }
 
+function checkEraBorders(failures: string[]): void {
+  const root = process.env.WW2_ROOT ?? process.cwd();
+  const manifestPath = join(root, 'public/data/era-borders/manifest.json');
+  if (!existsSync(manifestPath)) {
+    failures.push('era-borders manifest is missing');
+    return;
+  }
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as {
+    snapshots?: Array<{ year?: number; file?: string; realms?: number }>;
+  };
+  const snapshots = manifest.snapshots ?? [];
+  if (snapshots.length < 12) failures.push(`era-borders has ${snapshots.length} snapshots; need at least 12`);
+  for (const snap of snapshots) {
+    if (typeof snap.year !== 'number' || !snap.file) {
+      failures.push('era-borders snapshot is missing year or file');
+      continue;
+    }
+    const rel = snap.file.replace(/^\//, '');
+    const filePath = join(root, 'public', rel.replace(/^data\//, 'data/'));
+    const resolved = snap.file.startsWith('/data/')
+      ? join(root, 'public', snap.file.slice(1))
+      : join(root, snap.file);
+    if (!existsSync(resolved) && !existsSync(filePath)) {
+      failures.push(`era-borders file missing for ${snap.year}: ${snap.file}`);
+      continue;
+    }
+    const body = JSON.parse(readFileSync(existsSync(resolved) ? resolved : filePath, 'utf8')) as {
+      features?: unknown[];
+    };
+    if (!Array.isArray(body.features) || body.features.length === 0) {
+      failures.push(`era-borders ${snap.year} has no features`);
+    }
+  }
+}
+
 function main(): void {
   selfTest();
   const failures: string[] = [];
@@ -873,6 +908,7 @@ function main(): void {
   checkChains(failures);
   checkSearch(failures);
   checkForkFreeze(failures);
+  checkEraBorders(failures);
 
   if (failures.length > 0) {
     const shown = failures.slice(0, 40);
