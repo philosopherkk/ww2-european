@@ -2685,7 +2685,204 @@ export const hammurabiAccession1792: EraEvent = {
   ],
 };
 
+export const shalmaneserKalhu: EraEvent = {
+  id: 'shalmaneser_kalhu',
+  date: '-1250',
+  precision: 'year',
+  title: 'Shalmaneser I founds Kalhu',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'Wikipedia’s Shalmaneser I annals say he founded Kalhu, the biblical Calah or Nimrud, and Britannica’s Shalmaneser I article says his buildings at Nineveh and Calah were partially excavated and that he founded Calah. The World History Encyclopedia Ashur history gives his reign as 1274–1245 BCE, while Wikipedia prints 1273–1244 and Britannica prints about 1263–1234. No source fixes the foundation year, so the card uses c. 1250 BC inside the shared reign span.',
+  mapNote: 'The point marks Nimrud, the modern name of Kalhu or Calah; both publisher accounts equate the city with that site.',
+  levels: {
+    primary: {
+      cause: 'Shalmaneser I ruled Assyria, and his father had already secured the Mitanni lands.',
+      what: 'He founded Kalhu, the biblical Calah or Nimrud, and built there in northern Iraq.',
+      consequence: 'Assyria gained a new city whose name later became a royal capital.',
+    },
+    secondary: {
+      cause: 'Assyria had grown under Shalmaneser I, who continued the conquests of Adad-nirari I and needed a city to honour his house. The old capital at Ashur remained important and prosperous.',
+      what: 'He founded Kalhu, also called Calah or Nimrud, and his buildings there were later excavated. Britannica says he founded the city, while the annals name Kalhu among his works. The site lies in northern Iraq.',
+      consequence: 'Kalhu became a new Assyrian centre and later a capital. Its foundations gave the king a lasting memorial in northern Mesopotamia. Later kings used the city as a royal seat for a time.',
+    },
+    university: {
+      cause: 'The foundation of Kalhu belongs to the Middle Assyrian expansion, when kings claimed new cities as well as new provinces. Shalmaneser I inherited a realm from Adad-nirari I and continued its northern and western campaigns. The annals place Kalhu among his building works, while Britannica identifies Calah with modern Nimrud and credits him with its foundation.',
+      what: 'Wikipedia’s annals say he founded Kalhu, the biblical Calah or Nimrud. Britannica says his buildings at Nineveh and Calah were partially excavated and that he founded Calah. The World History Encyclopedia Ashur history gives his reign as 1274–1245 BCE, while other chronologies place it from 1273 to 1244 or about 1263 to 1234. The card therefore uses c. 1250 BC inside the shared span rather than pretending a foundation day is printed.',
+      consequence: 'Kalhu became a new Assyrian centre and later a royal capital. The city’s foundations gave Shalmaneser I a lasting memorial, while Ashur remained the older spiritual centre. Later kings moved the capital to Kalhu, but the older city kept its religious importance. That division of roles shaped the later Assyrian capital and its religious legacy for centuries.',
+    },
+  },
+  story: {
+    cause: 'Assyria had a new king. He wanted a city of his own.',
+    what: 'Shalmaneser founded Kalhu. Its stones later spoke of him.',
+    consequence: 'A new capital rose. Ashur kept its older glory.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shalmaneser_I', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shalmaneser-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashur/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+const shalmaneserKalhuPlace: EraLine = {
+  id: 'shalmaneser_kalhu_place',
+  name: 'Nimrud',
+  from: '-1250',
+  to: '-1250',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'Shalmaneser I founded Kalhu, also called Calah or Nimrud, and its buildings later became a royal capital.',
+  waypoints: [{ name: 'Nimrud', lat: 36.1000896, lng: 43.3097974 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Shalmaneser_I', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Shalmaneser-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const karTukultiNinurta: EraEvent = {
+  id: 'kar_tukulti_ninurta',
+  date: '-1230',
+  precision: 'year',
+  title: 'Tukulti-Ninurta I founds a new capital',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: ['tukulti_ninurta_i'],
+  note: 'Britannica’s Tukulti-Ninurta I article says he constructed a new capital, Kar-Tukulti-Ninurta, facing Ashur across the Tigris. The World History Encyclopedia Ashur history says he built his own city across the river from Ashur and that its beginnings are debated: some inscriptions place it after Babylon, while archaeological evidence suggests an earlier start. Wikipedia’s Tukulti-Ninurta I article also says he built a new capital as relations with the priesthood deteriorated. The card uses c. 1230 BC inside the printed reign spans rather than choosing a construction year.',
+  mapNote: 'The point marks Ashur, the old capital opposite the new city across the Tigris; the sources disagree on whether the new city was begun early or after Babylon, so no separate mound is claimed.',
+  levels: {
+    primary: {
+      cause: 'Tukulti-Ninurta I ruled Assyria, and Ashur was its old capital on the Tigris.',
+      what: 'He built Kar-Tukulti-Ninurta, a new city facing Ashur across the Tigris river.',
+      consequence: 'The king gained a new capital and a memorial to his reign.',
+    },
+    secondary: {
+      cause: 'Ashur had been the Assyrian capital for centuries, but Tukulti-Ninurta I wanted a project that would bear his own name. Relations with the priesthood had also deteriorated, and the old city offered little room for expansion.',
+      what: 'He built Kar-Tukulti-Ninurta, the harbour of Tukulti-Ninurta, across the Tigris from Ashur. Britannica calls it a new capital, while the Ashur history says the same officials worked on both sides of the river.',
+      consequence: 'The new city became his personal project and a centre of royal display. After his death it was abandoned in favour of Ashur, which remained the older capital. Its royal inscriptions later faded.',
+    },
+    university: {
+      cause: 'The foundation of Kar-Tukulti-Ninurta belongs to the middle Assyrian age of ambitious building. Tukulti-Ninurta I inherited a wide realm from Shalmaneser I and wanted his own royal project. Britannica places the new capital opposite Ashur across the Tigris, while the Ashur history records that the same officials worked in both cities. The question of whether the city began early or after Babylon remains debated.',
+      what: 'Wikipedia’s Tukulti-Ninurta I article says he built a new capital as relations with the priesthood deteriorated. Britannica says he constructed Kar-Tukulti-Ninurta facing Ashur across the river, and the Ashur history says he built his own city there. The card uses c. 1230 BC inside the printed reign spans, not a fixed construction year, because the sources disagree on the sequence.',
+      consequence: 'The new city became a personal project and a display of royal power. After Tukulti-Ninurta’s death it was abandoned in favour of Ashur, and the old capital kept its religious and political role. The foundation therefore marks an attempt to renew the Assyrian capital rather than to replace it completely. Its later abandonment showed how fragile such royal projects could be.',
+    },
+  },
+  story: {
+    cause: 'Ashur was old. Tukulti-Ninurta wanted a city of his own.',
+    what: 'He built a new capital across the river.',
+    consequence: 'His city bore his name. Ashur kept its older role.',
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tukulti-Ninurta-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashur/',
+      publisher: 'World History Encyclopedia',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Tukulti-Ninurta_I', publisher: 'Wikipedia' },
+  ],
+};
+
+const karTukultiNinurtaPlace: EraLine = {
+  id: 'kar_tukulti_ninurta_place',
+  name: 'Ashur',
+  from: '-1230',
+  to: '-1230',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'Tukulti-Ninurta I built Kar-Tukulti-Ninurta across the Tigris from Ashur, his old capital.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tukulti-Ninurta-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashur/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+export const kidinHutranBabylon: EraEvent = {
+  id: 'kidin_hutran_babylon',
+  date: '-1225',
+  precision: 'year',
+  title: 'Kidin-Hutran III raids Babylonia',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Elam', 'Babylon'],
+  figures: [],
+  note: 'Wikipedia’s Kashtiliash IV history says Kidin-Hutran III led two successive incursions into Babylonia after Kaštiliašu’s overthrow. Britannica’s ancient Iran history describes a successful and devastating raid on Babylonia by Kidin-Khutran before Tukulti-Ninurta’s expansion. The Elamite king lists are confused, so the card uses 1225 BC as a shelf date after the Kassite overthrow rather than a fixed campaign year.',
+  mapNote: 'Babylon was the target of Kidin-Hutran III’s incursions after Kaštiliašu’s overthrow; the point marks the city, not a separate battlefield.',
+  levels: {
+    primary: {
+      cause: 'Babylon had fallen to Assyria, and Elam watched its neighbouring kingdom closely.',
+      what: 'Kidin-Hutran III led two incursions into Babylonia after the Kassite overthrow in 1225 BC.',
+      consequence: 'The raids tested Assyrian control and kept Babylon under pressure for a time.',
+    },
+    secondary: {
+      cause: 'Kaštiliašu IV had been overthrown, and Elam sought to profit from the vacuum in Babylonia. The old Kassite dynasty had lost its grip, while Assyrian rule was still being organised. The situation was unstable.',
+      what: 'Kidin-Hutran III led two successive incursions into Babylonia. Britannica describes a successful and devastating raid, while the Kassite history explains the moves as loyalty to the fallen dynasty or raiding in the Assyrians’ weakness.',
+      consequence: 'The incursions kept Babylon under pressure and showed Elam’s reach. They did not restore the old Kassite dynasty, but they complicated the new Assyrian administration. Babylon remained the prize for now.',
+    },
+    university: {
+      cause: 'The incursions belong to the confused transition between Kassite rule and Assyrian government in Babylonia. Kidin-Hutran III was an Elamite king, and the chronology of the Elamite royal houses is disputed. Wikipedia’s Kassite history places his two incursions after Kaštiliašu’s overthrow, while Britannica’s ancient Iran history describes a devastating raid before Tukulti-Ninurta’s expansion. The card therefore treats 1225 BC as a shelf date, not a fixed campaign year.',
+      what: 'Wikipedia says Kidin-Hutran III led two successive incursions into Babylonia after Kaštiliašu’s overthrow. Britannica describes Kidin-Khutran’s successful and devastating raid on Babylonia. The two accounts differ in the ordering of the Elamite kings, but both make Babylon the target of Elamite pressure during this unstable period. The distinction between loyalty to the fallen dynasty and opportunistic raiding remains unresolved.',
+      consequence: 'The raids kept Babylon under pressure and complicated Assyrian government. They did not restore the Kassite dynasty, but they showed that Elam could exploit the transition. Babylon remained the prize, and the new administration had to answer. The episode therefore belongs to the wider struggle for Mesopotamia rather than to a single battle for power.',
+    },
+  },
+  story: {
+    cause: 'Babylon had fallen. Elam watched the vacuum closely.',
+    what: 'Kidin-Hutran came again. Two raids followed behind him.',
+    consequence: 'Assyria felt the pressure. Babylon stayed uneasy for now.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kashtiliash_IV', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/ancient-Iran',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const kidinHutranBabylonPlace: EraLine = {
+  id: 'kidin_hutran_babylon_place',
+  name: 'Babylon',
+  from: '-1225',
+  to: '-1225',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Elam',
+  summary: 'Kidin-Hutran III led two incursions into Babylonia after the Kassite overthrow, with Babylon as their target.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kashtiliash_IV', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/ancient-Iran',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
+  shalmaneserKalhu,
+  karTukultiNinurta,
+  kidinHutranBabylon,
   hammurabiLarsa,
   hammurabiMari,
   hammurabiCode1750,
@@ -2975,6 +3172,9 @@ const hatshepsutPuntPlace: EraLine = {
 };
 
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
+  shalmaneserKalhuPlace,
+  karTukultiNinurtaPlace,
+  kidinHutranBabylonPlace,
   kaneshKarumPlace,
   anittaHattusaPlace,
   hammurabiLarsaPlace,
@@ -3016,6 +3216,9 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
+  { lineId: 'shalmaneser_kalhu_place', eventId: 'shalmaneser_kalhu', at: 0 },
+  { lineId: 'kar_tukulti_ninurta_place', eventId: 'kar_tukulti_ninurta', at: 0 },
+  { lineId: 'kidin_hutran_babylon_place', eventId: 'kidin_hutran_babylon', at: 0 },
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 1 },
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
