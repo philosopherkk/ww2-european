@@ -3626,7 +3626,7 @@ export const kashmir1965: EraEvent = {
   fronts: ['asia'],
   countries: ['India', 'Pakistan'],
   figures: [],
-  note: 'Wikipedia dates Pakistani soldiers crossing the Line of Control on 5 August 1965 and the Tashkent Declaration on 10 January 1966, and it names Lal Bahadur Shastri and Muhammad Ayub Khan at that signing. The Office of the Historian says hostilities intensified in August when the Pakistani Army tried to take Kashmir by force, that India accepted a ceasefire on 21 September and Pakistan on 22 September, and that negotiations in Tashkent concluded in January 1966. The day in August, the September days, the January day, and those two names are not used above. Lahore and other Punjab towns are on the Wikipedia page only. Kashmir is not a town, and Tashkent is the later conference, not a stage of the August advance, so no line is drawn.',
+  note: 'Wikipedia dates Pakistani soldiers crossing the Line of Control on 5 August 1965 and the Tashkent Declaration on 10 January 1966, and it names Lal Bahadur Shastri and Muhammad Ayub Khan at that signing. The Office of the Historian says hostilities intensified in August when the Pakistani Army tried to take Kashmir by force, that India accepted a ceasefire on 21 September and Pakistan on 22 September, and that negotiations in Tashkent concluded in January 1966. The day in August, the September days, the January day, and those two names are not used above. Lahore and other Punjab towns are on the Wikipedia page only. Wikipedia records the Indian capture of Haji Pir pass, and the Office of the Historian captions a patrol in the Haji Pir pass sector of Kashmir, so the map point is that pass. Tashkent is the later conference, not a stage of the August advance.',
   mapNote: 'Kashmir, which Pakistani forces entered in August 1965 when the dispute with India became open war.',
   levels: {
     primary: {
@@ -8829,6 +8829,23 @@ const imjin1951PlaceLinks: EraLink[] = [
   { lineId: 'imjin_1951_place', eventId: 'imjin_1951', at: 0 },
 ];
 
+const kashmir1965Place: EraLine = {
+  id: 'kashmir_1965_place',
+  name: 'Haji Pir Pass',
+  from: '1965-08',
+  to: '1965-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Pakistan',
+  summary: 'In August 1965 Pakistani forces entered Kashmir, and Indian troops later took Haji Pir pass in the fighting that followed.',
+  waypoints: [{ name: 'Haji Pir Pass', lat: 33.9637899, lng: 74.0695271 }],
+  sources: kashmir1965.sources,
+};
+
+const kashmir1965PlaceLinks: EraLink[] = [
+  { lineId: 'kashmir_1965_place', eventId: 'kashmir_1965', at: 0 },
+];
+
 const sinoVietnamese1979March: EraLine = {
   id: 'dong_dang_lang_son_1979_march',
   name: 'Đồng Đăng to Lạng Sơn',
@@ -8952,6 +8969,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   sinoVietnamese1979March,
   tehran1980Place,
   imjin1951Place,
+  kashmir1965Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9055,6 +9073,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...sinoVietnamese1979MarchLinks,
   ...tehran1980PlaceLinks,
   ...imjin1951PlaceLinks,
+  ...kashmir1965PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
