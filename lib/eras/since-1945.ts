@@ -572,9 +572,9 @@ const chinaKoreaKuwait: EraEpisode = {
   title: 'China, Korea, the Pusan Perimeter, the Imjin, the Pueblo, Vietnam, Phnom Penh in 1979, Kuwait, the Gulf, Hong Kong, and Naypyidaw',
   monthLabel: 'October 1949 – February 2021',
   events: [prc1949, koreanWar1950, pusan1950, chosin1950, imjin1951, pueblo1968, sinoVietnamese1979, phnomPenh1979, tiananmen1989, kuwait1990, desertStorm1991, hongKong1997, myanmar2021],
-  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'pueblo_1968', 'sino_vietnamese_1979', 'tiananmen_1989', 'phnom_penh_1979', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997', 'myanmar_2021']).lines,
+  lines: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'imjin_1951', 'pueblo_1968', 'sino_vietnamese_1979', 'tiananmen_1989', 'phnom_penh_1979', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997', 'myanmar_2021']).lines,
   figures: [maoZedong, harrySTruman, saddamHussein, jamesCarne, minAungHlaing, lloydBucher],
-  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'pueblo_1968', 'sino_vietnamese_1979', 'tiananmen_1989', 'phnom_penh_1979', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997', 'myanmar_2021']).links,
+  links: since1945PlacesFor(['prc_1949', 'korean_war_1950', 'pusan_1950', 'chosin_1950', 'imjin_1951', 'pueblo_1968', 'sino_vietnamese_1979', 'tiananmen_1989', 'phnom_penh_1979', 'kuwait_1990', 'desert_storm_1991', 'hong_kong_1997', 'myanmar_2021']).links,
 };
 
 const suezBerlinIndia: EraEpisode = {

@@ -7831,8 +7831,8 @@ export const elchingen1805: EraEvent = {
   fronts: ['german_lands'],
   countries: ['France', 'Austria'],
   figures: ['mack'],
-  note: 'Wikipedia dates the battle 14 October 1805 at Elchingen in Bavaria and names Michel Ney and Johann Sigismund Riesch, with the defeat leading to the investment of Mack’s army in Ulm. The 1911 Napoleonic Campaigns article, in the campaign of 1805, says that on the morning of the 14th of October the armies met at the bridge of Elchingen, that the French crossed, and that the defeat sealed the fate of the Austrians, though Mack was still determined to endure a siege. The year is the campaign heading, not repeated beside the bridge, and the card keeps 14 October 1805. Ney, Riesch, Bavaria, and Ulm are not in the 1911 sentences on this fight, so they are not used above. The ruined beams of the bridge are in the 1911 article only. Mack already has a life.',
-  mapNote: 'Elchingen, where the French defeated the Austrians on 14 October 1805 and sealed the fate of Mack’s army.',
+  note: 'Wikipedia dates the battle 14 October 1805 at Elchingen in Bavaria and names Michel Ney and Johann Sigismund Riesch, with the defeat leading to the investment of Mack’s army in Ulm. It also says Ney’s 6th Light captured the Elchingen Abbey and all of Ober-Elchingen except a brickworks. The 1911 Napoleonic Campaigns article, in the campaign of 1805, says that on the morning of the 14th of October the armies met at the bridge of Elchingen, that the French crossed, and that the defeat sealed the fate of the Austrians, though Mack was still determined to endure a siege. Napoleon & Empire places the Austrian corps on the hills around Unter-Elchingen, Ober-Elchingen and its convent. The year is the campaign heading, not repeated beside the bridge, and the card keeps 14 October 1805. Ney, Riesch, Bavaria, and Ulm are not in the 1911 sentences on this fight, so they are not used above. The ruined beams of the bridge are in the 1911 article only. Mack already has a life.',
+  mapNote: 'Ober-Elchingen, the Bavarian village where French troops took the abbey on 14 October 1805 and sealed the fate of Mack’s army.',
   story: {
     cause: 'French soldiers met the Austrian army at Elchingen.',
     what: 'On 14 October 1805 the French defeated the men they found there.',
@@ -7858,8 +7858,26 @@ export const elchingen1805: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Elchingen', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.napoleon-empire.org/en/battles/elchingen.php', publisher: 'Napoleon & Empire' },
   ],
 };
+
+export const elchingen1805Place: EraLine = {
+  id: 'elchingen_1805_place',
+  name: 'Ober-Elchingen',
+  from: '1805-10-14',
+  to: '1805-10-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 14 October 1805 French troops under Ney took Ober-Elchingen and its abbey, sealing the fate of Mack’s Austrian army.',
+  waypoints: [{ name: 'Ober-Elchingen', lat: 48.4498080, lng: 10.0801168 }],
+  sources: elchingen1805.sources,
+};
+
+export const elchingen1805Links: EraLink[] = [
+  { lineId: 'elchingen_1805_place', eventId: 'elchingen_1805', at: 0 },
+];
 
 export const pultusk1806: EraEvent = {
   id: 'pultusk_1806',

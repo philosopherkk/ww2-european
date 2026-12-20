@@ -357,6 +357,8 @@ import {
   grossbeeren1813Place,
   grossbeeren1813Links,
   elchingen1805,
+  elchingen1805Place,
+  elchingen1805Links,
   pultusk1806,
   pultusk1806Place,
   pultusk1806Links,
@@ -1166,9 +1168,9 @@ const round30: EraEpisode = {
   title: 'Elchingen, Pultusk, and Hanau',
   monthLabel: 'October 1805 – 1813',
   events: [elchingen1805, pultusk1806, hanau1813],
-  lines: [pultusk1806Place, hanau1813Place],
+  lines: [elchingen1805Place, pultusk1806Place, hanau1813Place],
   figures: [wrede],
-  links: [...pultusk1806Links, ...hanau1813Links],
+  links: [...elchingen1805Links, ...pultusk1806Links, ...hanau1813Links],
 };
 
 const round31: EraEpisode = {
