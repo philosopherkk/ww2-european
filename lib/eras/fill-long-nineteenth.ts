@@ -2852,8 +2852,8 @@ export const tsushima1905: EraEvent = {
   fronts: ['asia'],
   countries: ['Japan', 'Russia'],
   figures: [],
-  note: 'Both families date the fight to 27 and 28 May 1905 and both name the water it was fought in as the Tsushima Strait, so the marker sits in the strait and the line spans the two days. The parts that carry the story are not evenly printed: the Japanese manoeuvre of crossing the enemy’s T appears in the shorter biographical account, while the tally of losses, all eleven Russian battleships against 117 Japanese dead, and the wounding and capture of the Russian commander after his flagship burned, appear only in the longer account, so they are credited there and not doubled. The long voyage out of the Baltic to reach the strait is likewise given its length in one account only. No march is drawn: two days of sea fighting inside one named strait, and neither family orders a route across it.',
-  mapNote: 'At sea in the Tsushima Strait, the water joining the Sea of Japan to the East China Sea. The strait itself is the place named by both accounts; no harbour, port or island town was fought over.',
+  note: 'Wikipedia and Britannica date the fight to 27 and 28 May 1905 and both name the water it was fought in as the Tsushima Strait, so the marker sits in the strait and the line spans the two days. The parts that carry the story are not evenly printed: the Japanese manoeuvre of crossing the enemy’s T appears in the shorter biographical account, while the tally of losses, all eleven Russian battleships against 117 Japanese dead, and the wounding and capture of the Russian commander after his flagship burned, appear only in the longer account, so they are credited there and not doubled. The long voyage out of the Baltic to reach the strait is likewise given its length in one account only. Both accounts place Port Arthur before that voyage and the fight in the strait, so the line runs from Port Arthur to the Tsushima Strait.',
+  mapNote: 'Port Arthur, the Russian base Japan blockaded, and the Tsushima Strait, where the Baltic Fleet was destroyed on 27 and 28 May 1905.',
   levels: {
     primary: {
       cause: 'Japan had taken Port Arthur in January 1905, so the tsar sent his Baltic squadron on an enormous voyage to reach Vladivostok and rescue the army stuck in Manchuria. Japan had to destroy it on the way through.',
@@ -2884,18 +2884,23 @@ export const tsushima1905: EraEvent = {
 
 export const tsushima1905Place: EraLine = {
   id: 'tsushima_1905_place',
-  name: 'Tsushima Strait',
+  name: 'Port Arthur to Tsushima Strait',
   from: '1905-05-27',
   to: '1905-05-28',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Japan',
-  summary: 'On 27 and 28 May 1905 the Japanese fleet destroyed the Russian Baltic Fleet in the Tsushima Strait, the water between Tsushima Island and the Korean mainland.',
-  waypoints: [{ name: 'Tsushima Strait', lat: 34.0953726, lng: 129.8714728 }],
+  summary: 'After Japan’s blockade of Port Arthur, the Russian Baltic Fleet met Tōgō’s fleet in the Tsushima Strait on 27 and 28 May 1905.',
+  waypoints: [
+    { name: 'Port Arthur', lat: 38.8509468, lng: 121.2568005 },
+    { name: 'Tsushima Strait', lat: 34.0953726, lng: 129.8714728 },
+  ],
   sources: tsushima1905.sources,
 };
 
 export const tsushima1905Links: EraLink[] = [
   { lineId: 'tsushima_1905_place', eventId: 'tsushima_1905', at: 0 },
+  { lineId: 'tsushima_1905_place', eventId: 'tsushima_1905', at: 1 },
 ];
 
 export const navarino1827: EraEvent = {
@@ -9063,7 +9068,7 @@ export const aboukir1799: EraEvent = {
   countries: ['France', 'Turkey'],
   figures: ['napoleon_bonaparte'],
   note: 'Wikipedia dates the battle 25 July 1799 and calls the place Abukir, also Aboukir. It names an Ottoman army under Mustafa Pasha and says that army was annihilated. The 1911 French Revolutionary Wars article dates Napoleon’s victory at Aboukir on 25 July 1799 and calls the enemy a Turkish army that had landed there. Mustafa Pasha’s name, the spelling Abu Qir, and the strengths are not in both accounts, so they are omitted. Napoleon already has a life.',
-  mapNote: 'Aboukir, where Napoleon destroyed a Turkish army that had landed there on 25 July 1799.',
+  mapNote: 'Acre, where the French siege failed, and Aboukir, where the Turkish landing was destroyed on 25 July 1799.',
   story: {
     cause: 'Napoleon came back to Egypt and found a Turkish army at Aboukir.',
     what: 'On 25 July 1799 his soldiers destroyed that army.',
@@ -9698,19 +9703,23 @@ export const carnot: EraFigure = {
 
 export const aboukir1799Place: EraLine = {
   id: 'aboukir_1799_place',
-  name: 'Aboukir',
+  name: 'Acre to Aboukir',
   from: '1799-07-25',
   to: '1799-07-25',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 25 July 1799 Napoleon destroyed a Turkish army that had landed at Aboukir.',
-  waypoints: [{ name: 'Aboukir', lat: 31.3203016, lng: 30.0641979 }],
+  summary: 'Napoleon was held at Acre in the spring of 1799, and on 25 July he destroyed a Turkish army that had landed at Aboukir.',
+  waypoints: [
+    { name: 'Acre', lat: 32.9281731, lng: 35.0756378 },
+    { name: 'Aboukir', lat: 31.3203016, lng: 30.0641979 },
+  ],
   sources: aboukir1799.sources,
 };
 
 export const aboukir1799Links: EraLink[] = [
   { lineId: 'aboukir_1799_place', eventId: 'aboukir_1799', at: 0 },
+  { lineId: 'aboukir_1799_place', eventId: 'aboukir_1799', at: 1 },
 ];
 
 export const marengo1800Place: EraLine = {

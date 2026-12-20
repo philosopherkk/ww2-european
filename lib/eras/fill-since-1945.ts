@@ -2498,7 +2498,7 @@ export const mosul2014: EraEvent = {
   countries: ['Iraq'],
   figures: [],
   note: "Wikipedia says ISIL captured all of Mosul on 10 June 2014 and that the Iraqi army and police abandoned the city, including the airport, prison, and banks. The BBC, published 10 June 2014, says troops fled as hundreds of ISIS fighters overran Mosul, that Nouri al-Maliki asked parliament to declare a state of emergency, and that some 150,000 people fled. Wikipedia’s garrison figures and the BBC’s hundreds are not the same strength, so neither is used as a shared total. One chronicle writes ISIL and another writes ISIS.",
-  mapNote: 'Mosul, the Iraqi city Islamist fighters overran on 10 June 2014 after government troops fled.',
+  mapNote: 'Fallujah, held from January 2014, and Mosul, overrun on 10 June 2014.',
   levels: {
     primary: {
       cause: "Islamist fighters had already been striking towns in northern Iraq, and Mosul lay on that path.",
@@ -3346,7 +3346,7 @@ export const romania1989: EraEvent = {
   countries: ['Romania'],
   figures: ['nicolae_ceausescu'],
   note: 'History.com dates the Timișoara shooting as three days before 22 December, which would be 19 December. Wikipedia places the army in Timișoara’s streets on 17 December, with gunfire that night. Neither day is used above. History.com says the couple were executed by a firing squad after a conviction for mass murder. Wikipedia says they were tried on charges of genocide and executed on Christmas Day 1989, and it names Târgoviște as the place of capture. The squad, the charges, and that town are not used above. Elena is named on the Wikipedia page. History.com says his wife, so the life does not depend on her given name. Victor Stănculescu is on the Wikipedia page only.',
-  mapNote: 'Bucharest, the capital Nicolae Ceaușescu fled by helicopter on 22 December 1989, the day his government fell.',
+  mapNote: 'Timișoara, where the rising opened, and Bucharest, which Nicolae Ceaușescu fled on 22 December 1989.',
   levels: {
     primary: {
       cause: 'The rising began in Timișoara, where the authorities fired on crowds, and the trouble then ran on towards Bucharest.',
@@ -7415,19 +7415,23 @@ const vukovar1991PlaceLinks: EraLink[] = [
 
 const bucharest1989Place: EraLine = {
   id: 'bucharest_1989_place',
-  name: 'Bucharest',
+  name: 'Timișoara to Bucharest',
   from: '1989-12-22',
   to: '1989-12-22',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Romania',
-  summary: 'On 22 December 1989 Nicolae Ceaușescu’s government fell, and he fled Bucharest by helicopter.',
-  waypoints: [{ name: 'Bucharest', lat: 44.4361414, lng: 26.1026840 }],
+  summary: 'The rising began at Timișoara, and on 22 December 1989 Nicolae Ceaușescu’s government fell in Bucharest, which he then fled by helicopter.',
+  waypoints: [
+    { name: 'Timișoara', lat: 45.7538355, lng: 21.2257474 },
+    { name: 'Bucharest', lat: 44.4361414, lng: 26.1026840 },
+  ],
   sources: romania1989.sources,
 };
 
 const bucharest1989PlaceLinks: EraLink[] = [
   { lineId: 'bucharest_1989_place', eventId: 'romania_1989', at: 0 },
+  { lineId: 'bucharest_1989_place', eventId: 'romania_1989', at: 1 },
 ];
 
 
@@ -8675,19 +8679,23 @@ const saigonHue1968PlaceLinks: EraLink[] = [
 
 const mosul2014Place: EraLine = {
   id: 'mosul_2014_place',
-  name: 'Mosul',
+  name: 'Fallujah to Mosul',
   from: '2014-06-10',
   to: '2014-06-10',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Islamic State',
-  summary: 'On 10 June 2014 Islamic State fighters overran Mosul, and Iraqi troops fled the city.',
-  waypoints: [{ name: 'Mosul', lat: 36.3415843, lng: 43.1291386 }],
+  summary: 'Islamic State fighters took Fallujah in January 2014, and on 10 June 2014 they overran Mosul.',
+  waypoints: [
+    { name: 'Fallujah', lat: 33.3532137, lng: 43.7875674 },
+    { name: 'Mosul', lat: 36.3415843, lng: 43.1291386 },
+  ],
   sources: mosul2014.sources,
 };
 
 const mosul2014PlaceLinks: EraLink[] = [
   { lineId: 'mosul_2014_place', eventId: 'mosul_2014', at: 0 },
+  { lineId: 'mosul_2014_place', eventId: 'mosul_2014', at: 1 },
 ];
 
 const sarajevo1992Place: EraLine = {
