@@ -6195,8 +6195,8 @@ export const leoIconoclasm815: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire'],
   figures: ['leo_v'],
-  note: 'The iconoclasm page says Emperor Leo V the Armenian instituted a second period of Iconoclasm in 815, and that a synod in the Hagia Sophia rendered the revival official. The chronology says that under Emperor Leo V (the Armenian) the Council of St. Sophia revives Iconoclasm in the Byzantine Church. The second period, the word official, and the two church names stay out of the retelling. The year, the emperor, and the council’s revival are what the year keeps. The church names are not the same string, and Constantinople is not in the chronology sentence, so no point is marked.',
-  mapNote: 'Leo V revived Iconoclasm in 815 through a council of the Byzantine Church.',
+  note: 'Wikipedia dates Leo V’s revival of Iconoclasm to 815 and places the synod in the Hagia Sophia. The Prosopography of the Byzantine Empire identifies that church as Hagia Sophia (Constantinople) and dates Theodotos’s council to shortly after Easter 815. The chronology also dates the Council of St. Sophia’s revival to 815. The year, emperor, council and Constantinople are shared.',
+  mapNote: 'Constantinople, where Leo V’s 815 synod met in the Hagia Sophia.',
   story: {
     cause: 'Pictures of the holy had crept back into worship.',
     what: 'The Armenian emperor forbade them again that year.',
@@ -6222,6 +6222,7 @@ export const leoIconoclasm815: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Byzantine_Iconoclasm', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://pbe.kcl.ac.uk/data/D78/F13.htm', publisher: 'Prosopography of the Byzantine Empire' },
   ],
 };
 
