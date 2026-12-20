@@ -39,7 +39,6 @@ john_ii_of_france source	https://www.newworldencyclopedia.org/entry/Battle_of_Po
 john_smith source	https://www.newworldencyclopedia.org/entry/Jamestown_Settlement
 judar_pasha source	https://www.newworldencyclopedia.org/entry/Songhai_Empire
 koniggratz_1866_place source	https://www.newworldencyclopedia.org/entry/Austro-Prussian_War
-ksar_el_kebir_1578_place source	https://www.newworldencyclopedia.org/entry/Portuguese_Empire
 louis_ii_of_hungary source	https://www.newworldencyclopedia.org/entry/Battle_of_Mohacs
 louis_vii source	https://www.newworldencyclopedia.org/entry/Second_Crusade
 maarten_tromp source	https://www.newworldencyclopedia.org/entry/Eighty_Years%27_War
