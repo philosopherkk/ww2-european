@@ -2340,7 +2340,132 @@ const enshakushanaKishPlace: EraLine = {
   ],
 };
 
+export const mesannepadaKishClaim: EraEvent = {
+  id: 'mesannepada_kish_claim',
+  date: '-2600',
+  precision: 'year',
+  title: 'Mesannepada claims the kingship of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Ur', 'Kish'],
+  figures: [],
+  note: 'Wikipedia’s Gilgamesh article dates a seal impression naming Mesannepada, king of Kish, found in the Royal Cemetery at Ur, to circa 2600 BC. Wikipedia’s Kish history calls him one of the earliest rulers to adopt that title upon subjecting Kish, and Britannica’s Eannatum article says Mesannepada of Ur and Eannatum of Lagash frequently called themselves king of Kish when claiming sovereignty over northern Babylonia. The year is the artifact’s date, not a measured day of proclamation.',
+  mapNote: 'The point marks Ur, where Mesannepada’s seal was excavated; his claim was to the kingship of Kish in northern Babylonia.',
+  levels: {
+    primary: {
+      cause: 'Mesannepada ruled Ur, and Kish claimed the older northern kingship in Mesopotamia.',
+      what: 'He took the title king of Kish and laid claim to northern Babylonia.',
+      consequence: 'Ur’s royal house gained the older title, and Kish’s claim passed to a new ruler.',
+    },
+    secondary: {
+      cause: 'Ur had its own dynasty, but Kish had long been the northern centre of royal authority. A seal from the Royal Cemetery at Ur names Mesannepada as king of Kish and is dated to about 2600 BC.',
+      what: 'Mesannepada adopted the title upon subjecting Kish. Later accounts say he and Eannatum of Lagash frequently used it when claiming sovereignty over northern Babylonia. The claim was political as well as military.',
+      consequence: 'The title linked Ur’s ruler to the older northern kingdom. It did not erase Kish’s independence, but it gave Mesannepada’s house a wider claim. Later rulers inherited that political claim.',
+    },
+    university: {
+      cause: 'The title king of Kish was both a political claim and a statement of succession. Mesannepada of Ur belonged to an early dynasty whose seals reached the Royal Cemetery at Ur, while Kish had long represented northern authority. The artifact is dated about 2600 BC, but the claim itself belongs to the wider contest for Mesopotamian hegemony.',
+      what: 'Wikipedia’s Kish history says Mesannepada was one of the earliest rulers to adopt the title upon subjecting Kish. Britannica’s Eannatum article places Mesannepada and Eannatum of Lagash among those who frequently called themselves king of Kish when asserting sovereignty over northern Babylonia. The seal gives the artifact date, not a precise proclamation year or a single battlefield.',
+      consequence: 'The claim gave Ur’s dynasty a place in the northern royal tradition. It did not settle the independence of Kish, which returned after Mesannepada’s death, but it shaped later assertions of kingship. The seal therefore matters as evidence of a claim, not as proof of a single battle or a fixed day. Its political meaning outlasted the ruler who first used it.',
+    },
+  },
+  story: {
+    cause: 'Ur had a new king. Kish claimed the older crown.',
+    what: 'Mesannepada took the title of Kish. He sought northern rule.',
+    consequence: 'Ur gained a wider claim. Kish kept its own memory.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gilgamesh', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Kish_(Sumer)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const mesannepadaKishClaimPlace: EraLine = {
+  id: 'mesannepada_kish_claim_place',
+  name: 'Ur',
+  from: '-2600',
+  to: '-2600',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary: 'Mesannepada of Ur claimed the kingship of Kish, and a seal from the Royal Cemetery at Ur is dated to about 2600 BC.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gilgamesh', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const eannatumKishClaim: EraEvent = {
+  id: 'eannatum_kish_claim',
+  date: '-2450',
+  precision: 'year',
+  title: 'Eannatum claims the kingship of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Lagash', 'Kish', 'Akshak', 'Mari'],
+  figures: ['eannatum'],
+  note: 'Wikipedia’s Eannatum article prints a reign of about 2450 BC and says he claimed the title king of Kish, demanded tribute as far as Mari, and defeated Kish, Akshak and Mari. Britannica’s Eannatum article likewise says Eannatum of Lagash frequently called himself king of Kish when claiming sovereignty over northern Babylonia. The year follows the Wikipedia regnal notice; the earlier Stele of the Vultures keeps its own dating.',
+  mapNote: 'Lagash was Eannatum’s seat; his claim was to the kingship of Kish and tribute as far as Mari, so the map keeps a single point at Lagash.',
+  levels: {
+    primary: {
+      cause: 'Eannatum ruled Lagash, and Kish had long held the older northern title.',
+      what: 'He claimed the kingship of Kish and demanded tribute as far as Mari.',
+      consequence: 'Lagash gained a wider claim, and the northern royal title passed to a new ruler.',
+    },
+    secondary: {
+      cause: 'Lagash had grown strong under Eannatum, while Kish still carried the old northern prestige. The two cities were linked by conquest, tribute and the claim to royal authority. The claim was not only military.',
+      what: 'Eannatum claimed the title king of Kish and demanded tribute as far as Mari. His inscriptions also name Kish, Akshak and Mari among the defeated cities. The campaign reached beyond Lagash.',
+      consequence: 'The title gave Lagash a wider northern claim. Kish later regained its independence, but Eannatum’s demand for tribute showed how far his authority could be pressed. That claim outlived the battle.',
+    },
+    university: {
+      cause: 'The kingship of Kish was a prize in the contest for northern Mesopotamia. Eannatum of Lagash belonged to a dynasty that had already fought Umma, and his inscriptions present victory over Kish, Akshak and Mari as part of a wider claim. The regnal notice places him about 2450 BC, while the Stele of the Vultures keeps a different dating.',
+      what: 'Wikipedia’s Eannatum article says he claimed the title king of Kish, demanded tribute as far as Mari, and defeated Kish, Akshak and Mari. Britannica’s Eannatum article also places him among the rulers who frequently called themselves king of Kish when asserting sovereignty over northern Babylonia. The title was therefore both a political claim and a statement of conquest.',
+      consequence: 'Lagash emerged with a wider northern claim, though Kish later regained its independence. The demand for tribute as far as Mari shows the reach Eannatum asserted, while the title linked his house to the older royal tradition. The claim did not end the rivalry; it gave later rulers a model for asserting northern authority. Its political meaning outlasted the battle.',
+    },
+  },
+  story: {
+    cause: 'A new ruler rose in Lagash. The northern crown waited.',
+    what: 'Eannatum sought Kish’s title and pressed his demands to Mari.',
+    consequence: 'His house gained a wider mandate. The old city remembered.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eannatum', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const eannatumKishClaimPlace: EraLine = {
+  id: 'eannatum_kish_claim_place',
+  name: 'Lagash',
+  from: '-2450',
+  to: '-2450',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lagash',
+  summary: 'Eannatum of Lagash claimed the kingship of Kish and demanded tribute as far as Mari, with a single point at his seat.',
+  waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eannatum', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  mesannepadaKishClaim,
+  eannatumKishClaim,
   enshakushanaKish,
   sargonElam,
   rimushElam,
@@ -2772,6 +2897,8 @@ const gutiansOverrunElamPlace: EraLine = {
 };
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  mesannepadaKishClaimPlace,
+  eannatumKishClaimPlace,
   enshakushanaKishPlace,
   sargonElamPlace,
   rimushElamPlace,
@@ -2812,6 +2939,8 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'mesannepada_kish_claim_place', eventId: 'mesannepada_kish_claim', at: 0 },
+  { lineId: 'eannatum_kish_claim_place', eventId: 'eannatum_kish_claim', at: 0 },
   { lineId: 'enshakushana_kish_place', eventId: 'enshakushana_kish', at: 0 },
   { lineId: 'sargon_elam_place', eventId: 'sargon_elam', at: 0 },
   { lineId: 'rimush_elam_place', eventId: 'rimush_elam', at: 0 },
