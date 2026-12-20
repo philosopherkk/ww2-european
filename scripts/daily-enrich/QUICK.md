@@ -1,6 +1,8 @@
-# Worldwarpedia Local Qwen4 Quick Card (Dual-Engine Polish Mode)
+# Worldwarpedia Local Dual-Engine Quick Card (Qwen4 default, Glimmer fallback)
 
-You are the local model (`strata/qwen4-35b-a3b-gsq-rco-q4_k_s`) running 24/7 in parallel with Grok 4.7.
+You are a local model running 24/7 in parallel with Grok 4.7.
+Default: `strata/qwen4-35b-a3b-gsq-rco-q4_k_s`. Fallback when Strata is unavailable: `llama-cpp/muse-glimmer-1.5-30b`.
+Ollama and every cloud model stay forbidden.
 Your dedicated worktree is `/Users/ka-kinpoon/Project/WW2/wt-ww2-local` (branch `agent/ww2-local`).
 Follow these steps strictly in order without skipping.
 
@@ -10,7 +12,7 @@ cd /Users/ka-kinpoon/Project/WW2/wt-ww2-local
 git status --porcelain                                                   # If non-empty, STOP immediately and report output
 git rebase world-map                                                     # If conflict: git rebase --abort and STOP
 sh scripts/daily-enrich/agent-run.sh start worldwarpedia <BUDGET_MIN>    # Only proceed on GO
-node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK
+node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK (Qwen4 or Glimmer)
 node scripts/daily-enrich/local-polish-queue.mjs                         # Read active stage (L1 -> L2 -> L3) & targets
 ```
 
