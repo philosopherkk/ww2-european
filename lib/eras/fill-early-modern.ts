@@ -3514,7 +3514,7 @@ export const lutzen1632: EraEvent = {
   countries: ['Sweden', 'Holy Roman Empire'],
   figures: ['gustavus_adolphus'],
   note: "Wilson’s strengths are 19,175 imperial troops and 43 guns against 18,738 Swedes and allies with 60 guns. He counts 5,160 imperial casualties and about 6,000 Swedish, and he has called the result a marginal imperial tactical victory even where the consensus is a Swedish win. Britannica also prints 6 November 1632 Old Style beside 16 November.",
-  mapNote: 'Lützen in Saxony is the town outside which Gustavus Adolphus was killed on 16 November 1632, and the point sits on the modern town.',
+  mapNote: 'Gustavus Adolphus advanced from Naumburg and was killed at Lützen on 16 November 1632.',
   levels: {
     primary: {
       cause: "King Gustavus Adolphus marched to help his north German allies against the imperial general Wallenstein.",
@@ -3565,27 +3565,34 @@ export const gustavusAdolphus: EraFigure = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCtzen', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
 
 export const lutzen1632Place: EraLine = {
   id: 'lutzen_1632_place',
-  name: 'Lützen',
+  name: 'Naumburg to Lützen',
   from: '1632-11-16',
   to: '1632-11-16',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Sweden',
   summary:
-    'On 16 November 1632 Gustavus Adolphus was killed at Lützen, and Wallenstein drew the imperial army off in good order.',
-  waypoints: [{ name: 'Lützen', lat: 51.2585623, lng: 12.1459521 }],
+    'In November 1632 Gustavus Adolphus advanced from Naumburg and fought Wallenstein at Lützen, where the king was killed.',
+  waypoints: [
+    { name: 'Naumburg', lat: 51.1525648, lng: 11.8099186 },
+    { name: 'Lützen', lat: 51.2585623, lng: 12.1459521 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Lutzen', publisher: 'Britannica' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCtzen', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
 
 export const lutzen1632Links: EraLink[] = [
   { lineId: 'lutzen_1632_place', eventId: 'lutzen_1632', at: 0 },
+  { lineId: 'lutzen_1632_place', eventId: 'lutzen_1632', at: 1 },
 ];
 
 export const marstonMoor1644: EraEvent = {
