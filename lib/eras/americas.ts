@@ -417,34 +417,6 @@ const placed = [
   ]
   ),
   place(
-    'quebec_1759_place',
-    'Quebec',
-    quebec.id,
-    '1759-09-13',
-    'Britain',
-    'On 13 September 1759 Wolfe’s British army defeated Montcalm’s French army at Quebec.',
-    46.8137431,
-    -71.2084061,
-    quebec.sources
-  ),
-  place(
-    'saratoga_1777_place',
-    'Saratoga',
-    saratoga.id,
-    '1777-09-19',
-    'United States',
-    'In September 1777 the American army defeated Burgoyne’s British force at Saratoga, New York.',
-    43.0833231,
-    -73.8712155,
-    [
-    { url: 'https://en.wikipedia.org/wiki/Battles_of_Saratoga', publisher: 'Wikipedia' },
-    {
-      url: 'https://www.battlefields.org/learn/revolutionary-war/battles/saratoga',
-      publisher: 'American Battlefield Trust',
-    },
-  ]
-  ),
-  place(
     'alamo_1836_place',
     'The Alamo',
     alamo.id,
@@ -516,16 +488,70 @@ const yorktown1781Links: EraLink[] = [
   { lineId: 'yorktown_1781_place', eventId: 'yorktown_1781', at: 1 },
 ];
 
+const quebec1759March: EraLine = {
+  id: 'quebec_1759_place',
+  name: 'Anse au Foulon to Quebec',
+  from: '1759-09-13',
+  to: '1759-09-13',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Britain',
+  summary: 'On the night of 12 September 1759 Wolfe’s boats landed at the Anse au Foulon, and the next morning his army fought Montcalm on the high ground at Quebec.',
+  waypoints: [
+    { name: 'Anse au Foulon', lat: 46.7862122, lng: -71.2311895 },
+    { name: 'Quebec', lat: 46.8137431, lng: -71.2084061 },
+  ],
+  sources: quebec.sources,
+};
+
+const quebec1759Links: EraLink[] = [
+  { lineId: 'quebec_1759_place', eventId: 'quebec_1759', at: 0 },
+  { lineId: 'quebec_1759_place', eventId: 'quebec_1759', at: 1 },
+];
+
+const saratoga1777March: EraLine = {
+  id: 'saratoga_1777_place',
+  name: 'Fort Edward to Saratoga',
+  from: '1777-09-19',
+  to: '1777-09-19',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Britain',
+  summary: 'In September 1777 Burgoyne’s army left Fort Edward and marched south toward Saratoga, where the Americans met it.',
+  waypoints: [
+    { name: 'Fort Edward', lat: 43.2672060, lng: -73.5847090 },
+    { name: 'Saratoga', lat: 43.0833231, lng: -73.8712155 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battles_of_Saratoga', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.battlefields.org/learn/revolutionary-war/battles/saratoga',
+      publisher: 'American Battlefield Trust',
+    },
+  ],
+};
+
+const saratoga1777Links: EraLink[] = [
+  { lineId: 'saratoga_1777_place', eventId: 'saratoga_1777', at: 0 },
+  { lineId: 'saratoga_1777_place', eventId: 'saratoga_1777', at: 1 },
+];
+
+const earlyMarchIds = new Set(['quebec_1759', 'saratoga_1777']);
+
 export const EARLY_MODERN_LINES: EraLine[] = [
   ...placed
-    .filter((item) => earlyIds.has(item.link.eventId))
+    .filter((item) => earlyIds.has(item.link.eventId) && !earlyMarchIds.has(item.link.eventId))
     .map((item) => item.line),
+  quebec1759March,
+  saratoga1777March,
   yorktown1781March,
 ];
 export const EARLY_MODERN_LINKS: EraLink[] = [
   ...placed
-    .filter((item) => earlyIds.has(item.link.eventId))
+    .filter((item) => earlyIds.has(item.link.eventId) && !earlyMarchIds.has(item.link.eventId))
     .map((item) => item.link),
+  ...quebec1759Links,
+  ...saratoga1777Links,
   ...yorktown1781Links,
 ];
 export const LONG_NINETEENTH_LINES: EraLine[] = placed

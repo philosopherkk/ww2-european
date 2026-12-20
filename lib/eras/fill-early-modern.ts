@@ -7088,7 +7088,7 @@ export const inverlochy1645: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Scotland'],
   figures: ['marquis_of_montrose', 'alasdair_maccolla', 'duncan_campbell_auchinbreck'],
-  note: 'Wikipedia and the BCW Project both date the fight 2 February 1645 at Inverlochy, under Ben Nevis. Both name the Marquis of Montrose and Sir Alasdair MacColla on the royalist side, and both say Argyll retired to a galley on Loch Linnhe and left Sir Duncan Campbell of Auchinbreck in command. The flank each gives MacColla is not the same, so no flank is stated. Kilcumin is on the BCW Project page only. Strengths differ, so none are stated.',
+  note: 'Wikipedia and the BCW Project both date the fight 2 February 1645 at Inverlochy, under Ben Nevis. Both name the Marquis of Montrose and Sir Alasdair MacColla on the royalist side, and both say Argyll retired to a galley on Loch Linnhe and left Sir Duncan Campbell of Auchinbreck in command. The flank each gives MacColla is not the same, so no flank is stated. Wikipedia names the halt at Kilchummin; the BCW Project names Kilcumin and equates it with Fort Augustus. Those spellings are not a town row, so the march is not drawn. Strengths differ, so none are stated.',
   mapNote: 'On 2 February 1645 the Marquis of Montrose and Sir Alasdair MacColla defeated the covenanters under Ben Nevis at Inverlochy.',
   levels: {
     primary: {
