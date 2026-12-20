@@ -2365,14 +2365,27 @@ const roundSeventyOne: EraEpisode = {
   links: [{ lineId: 'oleg_constantinople_907_place', eventId: 'oleg_constantinople_907', at: 0 }],
 };
 
+const battleOfTheMasts655Place: EraLine = {
+  id: 'battle_of_the_masts_655_place',
+  name: 'Finike',
+  from: '0655',
+  to: '0655',
+  domain: 'sea',
+  mover: 'Rashidun Caliphate',
+  routeKind: 'site',
+  summary: 'In 655 the Arab fleet defeated the Byzantine fleet off Phoenix, near modern Finike.',
+  waypoints: [{ name: 'Finike', lat: 36.3046148, lng: 30.1445334 }],
+  sources: battleOfTheMasts655.sources,
+};
+
 const roundSeventyTwo: EraEpisode = {
   id: 'masts-655',
   title: 'The Battle of the Masts',
   monthLabel: 'Year 655',
   events: [battleOfTheMasts655],
-  lines: [],
+  lines: [battleOfTheMasts655Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'battle_of_the_masts_655_place', eventId: 'battle_of_the_masts_655', at: 0 }],
 };
 
 const verden782Place: EraLine = {

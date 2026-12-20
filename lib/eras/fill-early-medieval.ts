@@ -4975,8 +4975,8 @@ export const battleOfTheMasts655: EraEvent = {
   fronts: ['mediterranean', 'anatolia_and_levant'],
   countries: ['Arabs', 'Byzantine Empire'],
   figures: [],
-  note: 'The battle page dates 654 or 655 and places the fight off the Lycian coast at Phoenice, which it calls modern Finike. The chronology places the destruction of a Byzantine fleet by an Arab fleet in 655 and calls it the Battle of Attaleia, or the Battle of the Masts, off the coast of Asia Minor. Phoenice and Attaleia are not the same town, so no point is marked. The year kept is 655. Commanders named on the battle page alone stay out of the year.',
-  mapNote: 'The Battle of the Masts in 655, when an Arab fleet destroyed a Byzantine fleet at sea.',
+  note: 'Wikipedia places the battle off the Lycian coast at Phoenice, modern Finike. Sirah Atlas also dates it to July 655 in the basin of Phoenix near modern Finike. The Encyclopedia.com chronology instead calls it the Battle of Attaleia off the coast of Asia Minor. Finike is therefore the identification used here, with the Attaleia alternative retained in the note.',
+  mapNote: 'Finike, the identification used for the 655 Battle of the Masts; Attaleia remains an alternative in the chronology.',
   levels: {
     primary: {
       cause: 'In 655 a Byzantine fleet put to sea against an Arab fleet in the waters of the eastern Mediterranean.',
@@ -4997,6 +4997,7 @@ export const battleOfTheMasts655: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Masts', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://sirah-atlas.com/en/battles/uthman-dhat-al-sawari', publisher: 'Sirah Atlas' },
   ],
   story: {
     cause: "Byzantine warships sailed into the eastern Mediterranean in 655. They confronted an Arab navy.",
