@@ -2703,14 +2703,33 @@ const roundNinetyOne: EraEpisode = {
   links: [{ lineId: 'vladimir_cherson_988_place', eventId: 'vladimir_cherson_988', at: 0 }],
 };
 
+const donationPepin756Place: EraLine = {
+  id: 'donation_pepin_756_place',
+  name: 'Ravenna',
+  from: '0756',
+  to: '0756',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Franks',
+  summary: 'Pepin the Short gave the pope control of Ravenna in 756; the point marks that city.',
+  waypoints: [{ name: 'Ravenna', lat: 44.4161414, lng: 12.2017617 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Donation_of_Pepin', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
 const roundNinetyTwo: EraEpisode = {
   id: 'donation-pepin-756',
   title: 'Pepin endows the pope',
   monthLabel: 'Year 756',
   events: [donationOfPepin756],
-  lines: [],
+  lines: [donationPepin756Place],
   figures: [pepinTheShort],
-  links: [],
+  links: [{ lineId: 'donation_pepin_756_place', eventId: 'donation_of_pepin_756', at: 0 }],
 };
 
 const ganjinNara753Place: EraLine = {

@@ -5897,7 +5897,7 @@ export const donationOfPepin756: EraEvent = {
   countries: ['Franks', 'Lombards', 'Papacy'],
   figures: ['pepin_the_short'],
   note: 'The donation page dates the transfer to 756, names Pope Stephen II and the Lombard king Aistulf, and says the written guarantee was placed on the altar of Old St Peter’s in Rome. It also recalls a promise of 754 that included Ravenna. The chronology dates 756, says Pepin the Short defeats the Lombards, and says the Papal States are declared an independent territory under the pope. In the same entry it says he gives the pope control of Ravenna. Rome is on the donation page only. Ravenna as the 756 gift is on the chronology only. The pope’s personal name, Aistulf, Rome, and Ravenna stay out of the year.',
-  mapNote: 'Lands taken from the Lombards, which Pepin the Short gave to the pope in 756.',
+  mapNote: 'The point marks Ravenna, the city named in the 756 donation; the separate document at Old St Peter’s in Rome is not used as the point.',
   story: {
     cause: 'Lombard power still pressed hard upon the pope.',
     what: 'In 756 Pepin broke that power and endowed the pope.',
