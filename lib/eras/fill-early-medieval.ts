@@ -5690,8 +5690,8 @@ export const ottoItaly982: EraEvent = {
   fronts: ['italy', 'german_lands'],
   countries: ['Germany', 'Italy'],
   figures: ['otto_ii'],
-  note: 'The battle page titles the fight the Battle of Stilo, also the Battle of Cape Colonna and the Battle of Crotone, and says it was fought on 13 or 14 July 982 near Crotone in Calabria. It calls Otto II Holy Roman Emperor and names the emir Abu’l-Qasim. The chronology files 982 and says German king Otto II’s troops are defeated by Muslim forces near Stilo in southern Italy. The July days, Calabria, Crotone, Cape Colonna, Stilo, the imperial title, and the emir stay out of the year, which keeps the defeat in Italy.',
-  mapNote: 'Italy, where a Muslim force defeated Otto II’s German army in 982.',
+  note: 'Wikipedia’s infobox locates the battle at Capo Colonna, near Crotone, and gives 13 or 14 July 982. Atlas of Battles also places it at Capo Colonna on 14 July 982. The Encyclopedia.com chronology instead says near Stilo in southern Italy. The cape row is used as the named battlefield, not the nearby city of Crotone.',
+  mapNote: 'Capo Colonna, the named battlefield near Crotone in 982; Stilo is the alternative name in the chronology.',
   story: {
     cause: 'Soldiers from Germany crossed south into the peninsula.',
     what: 'Muslim fighters then crushed Otto’s host during 982.',
@@ -5735,6 +5735,7 @@ export const ottoIi: EraFigure = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Stilo', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://atlasofbattles.com/battles/stilo-982', publisher: 'Atlas of Battles' },
   ],
 };
 
