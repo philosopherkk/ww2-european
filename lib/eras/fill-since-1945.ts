@@ -4295,8 +4295,8 @@ export const algeria1962: EraEvent = {
   fronts: ['maghreb'],
   countries: ['Algeria', 'France'],
   figures: [],
-  note: 'Wikipedia says a referendum on 1 July 1962 produced a vote for independence, that de Gaulle pronounced Algeria independent on 3 July, and that a provisional executive proclaimed 5 July as a day of celebration. The Office of the Historian says Algeria opted for independence in a referendum on 1 July 1962 and that France recognised Algeria as an independent state on 3 July 1962. The ballot totals, the 5 July anniversary, and President Kennedy’s message are not used above. Neither page names a town for the 3 July act, so no line is drawn. De Gaulle is named only on the Wikipedia page, so no life is added.',
-  mapNote: 'Algeria, which became independent of France on 3 July 1962 after a referendum on 1 July.',
+  note: 'Wikipedia says a referendum on 1 July 1962 produced a vote for independence, that de Gaulle pronounced Algeria independent on 3 July, and that a provisional executive proclaimed 5 July as a day of celebration. The Office of the Historian says Algeria opted for independence in a referendum on 1 July 1962 and that France recognised Algeria as an independent state on 3 July 1962. CVCE titles the declaration “Declaration recognising Algeria’s independence (Paris, 3 July 1962)”. 24H Algérie prints the closing formula “Fait à Paris, le 3 juillet 1962.” The ballot totals, the 5 July anniversary, and President Kennedy’s message are not used above. De Gaulle is named only on the Wikipedia page, so no life is added.',
+  mapNote: 'Paris, where France recognised Algerian independence on 3 July 1962 after a referendum on 1 July.',
   levels: {
     primary: {
       cause: 'Algeria was still under French rule when its people were called to vote on independence.',
@@ -4317,6 +4317,8 @@ export const algeria1962: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Algerian_War', publisher: 'Wikipedia' },
     { url: 'https://history.state.gov/countries/algeria', publisher: 'Office of the Historian' },
+    { url: 'https://www.cvce.eu/en/obj/declaration_recognising_algeria_s_independence_paris_3_july_1962-en-05d4d86f-da65-4c7e-b4d7-e09999516f68.html', publisher: 'CVCE' },
+    { url: 'https://www.24hdz.dz/de-gaulle-le-3-juillet-1962-la-france-reconnait-solennellement-lindependance-de-lalgerie/', publisher: '24H Algérie' },
   ],
   story: {
     cause: "Algeria lived under French sway. Its people were asked to vote on breaking free.",
@@ -8438,6 +8440,23 @@ const hagaru1950PlaceLinks: EraLink[] = [
   { lineId: 'hagaru_1950_place', eventId: 'chosin_1950', at: 0 },
 ];
 
+const paris1962Place: EraLine = {
+  id: 'paris_1962_place',
+  name: 'Paris',
+  from: '1962-07-03',
+  to: '1962-07-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'France',
+  summary: 'On 3 July 1962 France recognised Algerian independence in a declaration made at Paris.',
+  waypoints: [{ name: 'Paris', lat: 48.8534951, lng: 2.3483915 }],
+  sources: algeria1962.sources,
+};
+
+const paris1962PlaceLinks: EraLink[] = [
+  { lineId: 'paris_1962_place', eventId: 'algeria_1962', at: 0 },
+];
+
 const kabul2021Place: EraLine = {
   id: 'kabul_2021_place',
   name: 'Kabul',
@@ -8990,6 +9009,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   imjin1951Place,
   kashmir1965Place,
   baghuz2019Place,
+  paris1962Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9095,6 +9115,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...imjin1951PlaceLinks,
   ...kashmir1965PlaceLinks,
   ...baghuz2019PlaceLinks,
+  ...paris1962PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

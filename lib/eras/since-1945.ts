@@ -551,7 +551,7 @@ const widerWorld: EraEpisode = {
   title: 'Dien Bien Phu, the Bay of Pigs, East Timor, Dhaka, Soweto, Algeria, and Mandela',
   monthLabel: 'May 1954 – February 1990',
   events: [dienBienPhu1954, bayOfPigs1961, dili1975, dhaka1971, soweto1976, algeria1962, mandela1990],
-  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976', 'mandela_1990']).lines,
+  lines: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976', 'algeria_1962', 'mandela_1990']).lines,
   figures: [
     hoChiMinh,
     fidelCastro,
@@ -564,7 +564,7 @@ const widerWorld: EraEpisode = {
     jagjitSinghAurora,
     nelsonMandela,
   ],
-  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976', 'mandela_1990']).links,
+  links: since1945PlacesFor(['dien_bien_phu_1954', 'bay_of_pigs_1961', 'dili_1975', 'dhaka_1971', 'soweto_1976', 'algeria_1962', 'mandela_1990']).links,
 };
 
 const chinaKoreaKuwait: EraEpisode = {
