@@ -3078,14 +3078,27 @@ const roundOneHundredSix: EraEpisode = {
   links: [],
 };
 
+const paulinusNorthumbria627Place: EraLine = {
+  id: 'paulinus_northumbria_627_place',
+  name: 'York',
+  from: '0627',
+  to: '0627',
+  domain: 'land',
+  mover: 'Northumbria',
+  routeKind: 'site',
+  summary: 'In 627 Paulinus baptised King Edwin at York in Northumbria.',
+  waypoints: [{ name: 'York', lat: 53.9590555, lng: -1.0815361 }],
+  sources: paulinusNorthumbria627.sources,
+};
+
 const roundOneHundredSeven: EraEpisode = {
   id: 'paulinus-northumbria-627',
   title: 'Paulinus converts Edwin',
   monthLabel: 'Year 627',
   events: [paulinusNorthumbria627],
-  lines: [],
+  lines: [paulinusNorthumbria627Place],
   figures: [paulinus, edwinOfNorthumbria],
-  links: [],
+  links: [{ lineId: 'paulinus_northumbria_627_place', eventId: 'paulinus_northumbria_627', at: 0 }],
 };
 
 export const EARLY_MEDIEVAL = {

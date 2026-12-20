@@ -6694,8 +6694,8 @@ export const paulinusNorthumbria627: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Northumbria', 'Kent'],
   figures: ['paulinus', 'edwin_of_northumbria'],
-  note: 'The bishop’s life says Edwin and many followers were baptised at York in 627, and that Paulinus came to Northumbria with Æthelburg of Kent and converted Edwin. The chronology, under 627, says Bishop Paulinus of Kent goes on a mission to Northumbria, where he converts King Edwin and many of his subjects. York, Æthelburg, and the palace at Yeavering stay out of the retelling. The shared ground is Northumbria, not a town both name.',
-  mapNote: 'Northumbria, where Paulinus converted King Edwin in 627.',
+  note: 'Wikipedia says Edwin and many followers were baptised at York in 627. Bede’s Fordham translation dates Edwin’s baptism to 12 April 627 and places it in the church of St Peter at York, where Paulinus was bishop. The chronology also dates Paulinus’s mission to Northumbria in 627. The year, Paulinus, Edwin and the conversion are shared; York is the baptism site.',
+  mapNote: 'York, where Edwin was baptised by Paulinus in 627.',
   story: {
     cause: 'A Kentish churchman went north to win a ruler.',
     what: 'In 627 Edwin and many subjects accepted Christianity.',
@@ -6721,6 +6721,7 @@ export const paulinusNorthumbria627: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Paulinus_of_York', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://sourcebooks.fordham.edu/basis/bede-book2.asp', publisher: 'Fordham University' },
   ],
 };
 
