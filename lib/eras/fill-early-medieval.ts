@@ -1236,7 +1236,7 @@ export const battleOfRoncevauxPass778: EraEvent = {
   countries: ['Frankish Empire', 'Basques'],
   figures: [],
   note: "The fight belongs to 778 at Roncesvalles, or Roncevaux, in the Pyrenees, where Basques attacked Charlemagne’s force as it returned from a failed foray into Spain. The battle tradition adds 15 August, Roland’s death, the razing of Pamplona’s walls, and a rearguard wiped out, with a modern estimate of three thousand in the pass. Munir A. Shaikh’s year-entry records the Basque attack and the later Song of Roland, without the day or the commander’s fall. Refusal to lead another Iberian campaign in person belongs to the longer tradition.",
-  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, on the road back from Pamplona.',
+  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778.',
   levels: {
     primary: {
       cause: "In 778 Charlemagne led a Frankish host across the Pyrenees into Spain, failed in his errand, and turned back through the mountains.",
@@ -1499,7 +1499,7 @@ export const vouille507: EraEvent = {
   countries: ['Franks', 'Visigoths'],
   figures: ['clovis_i'],
   note: "The year is 507. Gregory of Tours, writing more than fifty years later, sets the meeting on the plain of Vouillé ten miles from Poitiers and says Clovis slew Alaric. Later retellings call that killing an allegation. Encyclopaedia Britannica records the older name Vouillé for Campus Vogladensis and notes that the field is now often placed at Voulon, also near Poitiers. Anastasius afterwards granted an honorary consulship.",
-  mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis; Toulouse lies to the south. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
+  mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
   levels: {
     primary: {
       cause: "Clovis treated Arian worship as a pretext for war and led a Frankish host to seize Aquitaine, the wealthy province Alaric II ruled.",
@@ -1650,7 +1650,7 @@ export const pavia774: EraEvent = {
   countries: ['Franks', 'Lombards'],
   figures: [],
   note: 'The dates sit two ways. One account gives the reign of Desiderius as 757 to 774 and another as 756 to 774 in the same place, and the card keeps both. The long account prints the fall of the city as 5 June 774 in its table and says in the narrative that Desiderius opened the gates on some Tuesday in June, so the month is taken as certain and the day is not. The statement that the river Ticino rose and flooded the Frankish camp, forcing the siege to be given up, belongs to a painted cycle commissioned at Pavia in 1514 and is recorded here as a later memory of the town, not as anything that happened. Verona is named as the refuge of Adelchis and the household of Carloman, and it is the only other settlement the longer account names in order.',
-  mapNote: 'Lombard capital on the Ticino, the older name being Ticinum, encircled from September 773 and surrendered in June 774 after a year of siege; the royal refuge of Verona lay east across the plain.',
+  mapNote: 'Lombard capital on the Ticino, the older name being Ticinum, encircled from September 773 and surrendered in June 774 after a year of siege.',
   levels: {
     primary: {
       cause: 'The Lombard king Desiderius pressed the papacy, and Pope Hadrian called on the Franks. Charlemagne entered Italy in 773 and shut the Lombard capital at Pavia.',
