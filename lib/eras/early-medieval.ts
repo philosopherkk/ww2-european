@@ -2894,14 +2894,27 @@ const roundNinetySix: EraEpisode = {
   links: [{ lineId: 'martin_constantinople_653_place', eventId: 'martin_constantinople_653', at: 0 }],
 };
 
+const leoIconoclasm815Place: EraLine = {
+  id: 'leo_iconoclasm_815_place',
+  name: 'Constantinople',
+  from: '0815',
+  to: '0815',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 815 Leo V’s iconoclast synod met in the Hagia Sophia at Constantinople.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: leoIconoclasm815.sources,
+};
+
 const roundNinetySeven: EraEpisode = {
   id: 'leo-iconoclasm-815',
   title: 'Leo V revives Iconoclasm',
   monthLabel: 'Year 815',
   events: [leoIconoclasm815],
-  lines: [],
+  lines: [leoIconoclasm815Place],
   figures: [leoV],
-  links: [],
+  links: [{ lineId: 'leo_iconoclasm_815_place', eventId: 'leo_iconoclasm_815', at: 0 }],
 };
 
 const photiusPatriarch858Place: EraLine = {
