@@ -310,8 +310,10 @@ export const battleOfBrunanburh: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Brunanburh', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/battle-brunanburh', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.nottingham.ac.uk/news/new-book-by-nottingham-academics-paves-the-way-for-ending-the-debate-on-location-of-historic-british-battle', publisher: 'University of Nottingham' },
   ],
-  note: 'Both accounts date the battle to 937 and name Æthelstan, also spelled Athelstan, with his brother Edmund, against Constantine II of Scotland, Owain of Strathclyde, and Olaf of Dublin. One spells that Dublin king Guthfrithson and the other Guthfrithsson. One places the field at Bromborough on the Wirral. The other says the site remains uncertain. A claim that five kings were killed is marked as something said, in only one account.',
+  note: 'Wikipedia’s infobox identifies Bromborough on the Wirral as the battle location. The University of Nottingham’s study says the evidence points to Bromborough and explains the place-name evidence. The Oxford Companion says the site remains uncertain and names Brough or Aldborough as possibilities if the Dublin fleet used the Humber. Bromborough is therefore the identification used here, with that uncertainty retained.',
+  mapNote: 'Bromborough, Wirral, the place-name identification used for Æthelstan’s victory in 937.',
   story: {
     cause: "A southern ruler stood up to three northern and seaborne chiefs.",
     what: "His men and his sibling broke the joined chiefs there.",
