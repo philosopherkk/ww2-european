@@ -2463,7 +2463,69 @@ const eannatumKishClaimPlace: EraLine = {
   ],
 };
 
+export const puzurSuenAccession: EraEvent = {
+  id: 'puzur_suen_accession',
+  date: '-2360',
+  precision: 'year',
+  title: 'Puzur-Suen takes the throne of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Kish'],
+  figures: [],
+  note: 'Wikipedia’s Puzur-Suen article dates his reign to c. 2360 BC and says he ruled in Kish for 25 years according to the Sumerian King List. The World History Encyclopedia Kish history calls him Kubaba’s son and gives the same reign, c. 2360 BCE. The episode is kept separate from kubaba_kish (-2400): Puzur-Suen’s own reign is dated c. 2360 BC, while Kubaba’s rule is placed about 2400 BC.',
+  mapNote: 'The point marks Kish, Puzur-Suen’s royal seat; the Sumerian King List gives his reign as c. 2360 BC, after Kubaba’s earlier rule.',
+  levels: {
+    primary: {
+      cause: 'Kish had passed through Kubaba’s long rule, and Puzur-Suen was her son.',
+      what: 'He took the throne of Kish and ruled for twenty-five years, according to the king list.',
+      consequence: 'Kish regained a royal line, and Ur-Zababa followed him as his successor.',
+    },
+    secondary: {
+      cause: 'The Sumerian King List placed Puzur-Suen after Kubaba and before Ur-Zababa. Kish had lost and regained its royal standing, and the new king belonged to the same northern dynasty once more.',
+      what: 'Puzur-Suen ruled Kish for twenty-five years, according to the king list. Wikipedia dates his reign to about 2360 BC, while the World History Encyclopedia gives the same year and names him as Kubaba’s son.',
+      consequence: 'His son Ur-Zababa followed, and Kish kept its claim to northern authority. The list presents a direct succession rather than a conquest by a foreign king. The change was dynastic, not military.',
+    },
+    university: {
+      cause: 'Puzur-Suen’s accession belongs to the uncertain early dynasties of Kish, where king lists mix history with legend. The list calls him Kubaba’s son and gives him twenty-five years, while other accounts question the length and historicity of these rulers. The card keeps the shared date of about 2360 BC and treats the succession as a political change rather than a documented battle.',
+      what: 'Wikipedia’s Puzur-Suen article says he ruled in Kish for twenty-five years and dates his reign to about 2360 BC. The World History Encyclopedia Kish history also gives Puzur-Suen’s reign as circa 2360 BCE and calls him Kubaba’s son. Both place him before Ur-Zababa, whose own reign is dated about 2340 BC. The sequence is clear even where the details are doubtful.',
+      consequence: 'Puzur-Suen’s line restored Kish’s place in the northern royal order. Ur-Zababa followed him, and later traditions remembered Sargon’s service as cupbearer. The accession therefore matters as a change of dynasty, not as proof of a single campaign. Its historical value lies in the sequence of rulers rather than in a battlefield narrative or a single campaign.',
+    },
+  },
+  story: {
+    cause: 'A new ruler rose in Kish. The old queen’s son claimed the crown.',
+    what: 'He held the throne for twenty-five years. His son came next.',
+    consequence: 'The northern line continued. Kish remembered its kings.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Puzur-Suen', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+const puzurSuenAccessionPlace: EraLine = {
+  id: 'puzur_suen_accession_place',
+  name: 'Kish',
+  from: '-2360',
+  to: '-2360',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kish',
+  summary: 'Puzur-Suen took the throne of Kish for twenty-five years, according to the Sumerian King List, with a reign dated to about 2360 BC.',
+  waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Puzur-Suen', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  puzurSuenAccession,
   mesannepadaKishClaim,
   eannatumKishClaim,
   enshakushanaKish,
@@ -2897,6 +2959,7 @@ const gutiansOverrunElamPlace: EraLine = {
 };
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  puzurSuenAccessionPlace,
   mesannepadaKishClaimPlace,
   eannatumKishClaimPlace,
   enshakushanaKishPlace,
@@ -2939,6 +3002,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'puzur_suen_accession_place', eventId: 'puzur_suen_accession', at: 0 },
   { lineId: 'mesannepada_kish_claim_place', eventId: 'mesannepada_kish_claim', at: 0 },
   { lineId: 'eannatum_kish_claim_place', eventId: 'eannatum_kish_claim', at: 0 },
   { lineId: 'enshakushana_kish_place', eventId: 'enshakushana_kish', at: 0 },
