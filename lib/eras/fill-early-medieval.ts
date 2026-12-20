@@ -6558,8 +6558,8 @@ export const althing930: EraEvent = {
   fronts: ['scandinavia'],
   countries: ['Iceland'],
   figures: [],
-  note: 'The parliament page says the original Althing was founded in 930 at Þingvellir, anglicised as Thingvellir, east of what later became Reykjavík. The chronology says a parliament, the Althing, was established in Iceland in 930, and that representatives meet yearly in a natural amphitheatre. Thingvellir, Reykjavík, the yearly meeting, and the amphitheatre stay out of the retelling, which keeps the founding, the name, the year, and Iceland.',
-  mapNote: 'Iceland, where the Althing was established as a parliament in 930.',
+  note: 'Wikipedia dates the original Althing to 930 at Þingvellir, anglicised as Thingvellir. The Icelandic Thingvellir site says Alþingi was founded around 930 and met there until 1798. The chronology also dates the Althing’s establishment to 930 in Iceland. The year and the founding are shared; the official site supplies the place name.',
+  mapNote: 'Thingvellir, where the original Althing was founded in 930.',
   story: {
     cause: 'Iceland’s settlers needed one assembly for the whole land.',
     what: 'The Althing was established there in the year 930.',
@@ -6585,6 +6585,7 @@ export const althing930: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Althing', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.thingvellir.is/', publisher: 'Thingvellir' },
   ],
 };
 

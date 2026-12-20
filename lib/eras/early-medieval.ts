@@ -3022,14 +3022,27 @@ const roundOneHundredThree: EraEpisode = {
   links: [],
 };
 
+const althing930Place: EraLine = {
+  id: 'althing_930_place',
+  name: 'Þingvellir',
+  from: '0930',
+  to: '0930',
+  domain: 'land',
+  mover: 'Iceland',
+  routeKind: 'site',
+  summary: 'In 930 the original Althing was founded at Þingvellir in Iceland.',
+  waypoints: [{ name: 'Þingvellir', lat: 64.2590998, lng: -21.1212537 }],
+  sources: althing930.sources,
+};
+
 const roundOneHundredFour: EraEpisode = {
   id: 'althing-930',
   title: 'The Althing is established',
   monthLabel: 'Year 930',
   events: [althing930],
-  lines: [],
+  lines: [althing930Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'althing_930_place', eventId: 'althing_930', at: 0 }],
 };
 
 const changan635Place: EraLine = {
