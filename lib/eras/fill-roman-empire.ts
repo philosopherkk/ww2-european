@@ -469,22 +469,6 @@ export const antioch_272: EraEvent = {
   },
 };
 
-const antioch272Place: EraLine = {
-  id: 'antioch_272_place',
-  name: 'Antioch',
-  from: '0272',
-  to: '0272',
-  domain: 'land',
-  mover: 'Roman Empire',
-  summary:
-    'In 272 Aurelian beat the Palmyrene field army in the plain below the great city of the Orontes, opening the road south to Emesa and the desert beyond.',
-  waypoints: [{ name: 'Antioch', lat: 36.2036546, lng: 36.1637648 }],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Emesa', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Zenobia', publisher: 'Britannica' },
-  ],
-};
-
 const palmyra272March: EraLine = {
   id: 'palmyra_272_march',
   name: 'Antioch to Palmyra',
@@ -911,7 +895,7 @@ export const florentia_406: EraEvent = {
   countries: ['Western Roman Empire', 'Goths'],
   figures: ['flavius_stilicho'],
   note: 'Wikipedia dates the invasion to late 405 and the first half of 406 and gives the execution as 23 August 406, while the companion account puts the capture and execution in August of 406; the day is printed by only one of them, so the card stays at the year. Florentia is named for the fighting by both, and the modern city of Florence is given in parentheses by the World History Encyclopedia. The hills of Fiesole, 8 km off, are named by only one of them, so the redoubt where the king was caught is not marked separately. The strength figures, and the claim that the blockade cost a third of the Gothic force, appear in the Wikipedia article alone, and that article calls the invaders Goths where the other calls them Ostrogoths under a Gothic king.',
-  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406; the king was caught in the hills of Fiesole 8 km away.',
+  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406.',
   levels: {
     primary: {
       cause: 'A Gothic king named Radagaisus brought a huge force into northern Italy from the north. Rome had no army near at hand, so the invaders had the country to themselves for months.',
@@ -948,7 +932,7 @@ export const florentia406Place: EraLine = {
   to: '0406',
   domain: 'land',
   mover: 'Goths',
-  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town and drove the king into the hills of Fiesole.',
+  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town.',
   waypoints: [
     { name: 'Florentia', lat: 43.7697955, lng: 11.2556404 },
   ],
@@ -1331,7 +1315,6 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   augustodunum350Place,
   carthage439Place,
   abritus251Place,
-  antioch272Place,
   palmyra272March,
   amida359Place,
   pollentia402Place,
@@ -1346,7 +1329,6 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'amida_359_place', eventId: 'amida_359', at: 0 },
   { lineId: 'masada_73_place', eventId: 'masada_73', at: 0 },
   { lineId: 'rome_410_place', eventId: 'rome_410', at: 0 },
-  { lineId: 'antioch_272_place', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'antioch_272', at: 0 },
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
