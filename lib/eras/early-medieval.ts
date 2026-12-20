@@ -2747,14 +2747,27 @@ const roundEightySeven: EraEpisode = {
   links: [{ lineId: 'quinisext_692_place', eventId: 'quinisext_692', at: 0 }],
 };
 
+const ottoItaly982Place: EraLine = {
+  id: 'otto_italy_982_place',
+  name: 'Capo Colonna',
+  from: '0982',
+  to: '0982',
+  domain: 'land',
+  mover: 'Fatimid-Sicilian',
+  routeKind: 'site',
+  summary: 'In July 982 Otto II’s army was defeated at Capo Colonna near Crotone.',
+  waypoints: [{ name: 'Capo Colonna', lat: 39.0295652, lng: 17.2052527 }],
+  sources: ottoItaly982.sources,
+};
+
 const roundEightyEight: EraEpisode = {
   id: 'otto-italy-982',
   title: 'Otto II is defeated in Italy',
   monthLabel: 'Year 982',
   events: [ottoItaly982],
-  lines: [],
+  lines: [ottoItaly982Place],
   figures: [ottoIi],
-  links: [],
+  links: [{ lineId: 'otto_italy_982_place', eventId: 'otto_italy_982', at: 0 }],
 };
 
 const erikGreenland982Place: EraLine = {
