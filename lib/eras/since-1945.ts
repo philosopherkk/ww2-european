@@ -582,9 +582,9 @@ const suezBerlinIndia: EraEpisode = {
   title: 'India, the 1962 war, the 1965 war, Suez, Port Said, the Berlin Airlift, Berlin, and Lisbon',
   monthLabel: 'August 1947 – November 1989',
   events: [india1947, sinoIndian1962, kashmir1965, suez1956, portSaid1956, berlinAirlift1948, berlinWall1961, berlinWall1989, lisbon1974],
-  lines: since1945PlacesFor(['india_1947', 'sino_indian_1962', 'suez_1956', 'port_said_1956', 'berlin_airlift_1948', 'berlin_wall_1961', 'berlin_wall_1989', 'lisbon_1974']).lines,
+  lines: since1945PlacesFor(['india_1947', 'sino_indian_1962', 'kashmir_1965', 'suez_1956', 'port_said_1956', 'berlin_airlift_1948', 'berlin_wall_1961', 'berlin_wall_1989', 'lisbon_1974']).lines,
   figures: [jawaharlalNehru, mahatmaGandhi, gamalAbdelNasser, walterUlbricht, antonioDeSpinola],
-  links: since1945PlacesFor(['india_1947', 'sino_indian_1962', 'suez_1956', 'port_said_1956', 'berlin_airlift_1948', 'berlin_wall_1961', 'berlin_wall_1989', 'lisbon_1974']).links,
+  links: since1945PlacesFor(['india_1947', 'sino_indian_1962', 'kashmir_1965', 'suez_1956', 'port_said_1956', 'berlin_airlift_1948', 'berlin_wall_1961', 'berlin_wall_1989', 'lisbon_1974']).links,
 };
 
 const israelInchonAfghanistan: EraEpisode = {
