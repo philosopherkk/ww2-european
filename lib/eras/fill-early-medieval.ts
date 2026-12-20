@@ -6521,8 +6521,8 @@ export const councilOfCharroux989: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['France'],
   figures: [],
-  note: 'The Peace of God page says the peace was first proclaimed in 989 at the Council of Charroux, and it places a Benedictine abbey of Charroux in La Marche, on the borders of Aquitaine. It also says the bishops who signed sat in the west of France, beyond the limited jurisdiction of King Hugh Capet. The chronology, under 989, says the Council of Charroux, a synod sanctioned by Hugh Capet, issues the Peace of God. The sanction, La Marche, and Aquitaine stay out of the retelling. A search for Charroux returned two villages, one in the Allier and one in the Vienne, and the chronology names no province that would choose between them.',
-  mapNote: 'Charroux, where a council proclaimed the Peace of God in 989.',
+  note: 'Wikipedia’s Peace of God page dates the first proclamation to 989 at the Council of Charroux and places a Benedictine abbey in La Marche, on the Aquitaine border. The Poitou heritage site identifies Charroux as a village in southern Vienne, about forty kilometres south of Poitiers, and dates the first council to 989. The chronology also dates the Council of Charroux and the Peace of God to 989. The year, council and Vienne are shared; the Allier homonym is not used.',
+  mapNote: 'Charroux, Vienne, where the first Peace of God council met in 989.',
   story: {
     cause: 'Attacks on churches called for a public restraint.',
     what: 'Charroux proclaimed the Peace of God in 989.',
@@ -6548,6 +6548,7 @@ export const councilOfCharroux989: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Peace_of_God', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://poitou.org/charroux/', publisher: 'Poitou' },
   ],
 };
 
