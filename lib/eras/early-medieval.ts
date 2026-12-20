@@ -1294,14 +1294,39 @@ const roundTwentyEight: EraEpisode = {
   ],
 };
 
+const taginae552Corridor: EraLine = {
+  id: 'taginae_552_corridor',
+  name: 'Fabriano–Gualdo Tadino',
+  from: '0552',
+  to: '0552',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Byzantine Empire',
+  summary: 'Fabriano and Gualdo Tadino bracket the disputed Taginae battlefield of 552, with Narses defeating Totila.',
+  waypoints: [
+    { name: 'Fabriano', lat: 43.3358407, lng: 12.9046187 },
+    { name: 'Gualdo Tadino', lat: 43.2316518, lng: 12.7809617 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundTwentyNine: EraEpisode = {
   id: 'taginae-552',
   title: 'Narses at Taginae',
   monthLabel: 'Year 552',
   events: [battleOfTaginae552],
-  lines: [],
+  lines: [taginae552Corridor],
   figures: [narses, totila],
-  links: [],
+  links: [
+    { lineId: 'taginae_552_corridor', eventId: 'battle_of_taginae_552', at: 0 },
+    { lineId: 'taginae_552_corridor', eventId: 'battle_of_taginae_552', at: 1 },
+  ],
 };
 
 const dara530Place: EraLine = {
