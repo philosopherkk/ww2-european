@@ -2730,14 +2730,27 @@ const roundEightyEight: EraEpisode = {
   links: [],
 };
 
+const erikGreenland982Place: EraLine = {
+  id: 'erik_greenland_982_place',
+  name: 'Qassiarsuk',
+  from: '0982',
+  to: '0982',
+  domain: 'land',
+  mover: 'Norse settlers',
+  routeKind: 'site',
+  summary: 'In 982 Erik the Red began his Greenland expedition, and Brattahlíð later stood at Qassiarsuk.',
+  waypoints: [{ name: 'Qassiarsuk', lat: 61.1549259, lng: -45.5168084 }],
+  sources: erikGreenland982.sources,
+};
+
 const roundEightyNine: EraEpisode = {
   id: 'erik-greenland-982',
   title: 'Erik the Red settles Greenland',
   monthLabel: 'Year 982',
   events: [erikGreenland982],
-  lines: [],
+  lines: [erikGreenland982Place],
   figures: [erikTheRed],
-  links: [],
+  links: [{ lineId: 'erik_greenland_982_place', eventId: 'erik_greenland_982', at: 0 }],
 };
 
 const baekgang663Place: EraLine = {

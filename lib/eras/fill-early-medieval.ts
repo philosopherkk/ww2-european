@@ -5744,8 +5744,8 @@ export const erikGreenland982: EraEvent = {
   fronts: ['scandinavia'],
   countries: ['Iceland', 'Greenland'],
   figures: ['erik_the_red'],
-  note: 'The life page says that around 982 Erik was exiled from Iceland for three years, explored Greenland, and founded the first successful European settlement on the island. It also places an estate at Brattahlíð near present-day Narsarsuaq, in what is known today as Qassiarsuk. The chronology dates 982 and says he was banished from Iceland for manslaughter and settled on the island he later calls Greenland. The three-year term, the claim to be first, the manslaughter, the estate, and the modern town stay out of the year.',
-  mapNote: 'Greenland, the island Erik the Red settled in 982 after he was exiled from Iceland.',
+  note: 'Wikipedia dates Erik’s exile and exploration to around 982 and says he returned with colonists in 985, when the Eastern Settlement was established. It places Brattahlíð near present-day Narsarsuaq in Qassiarsuk. NASA identifies Qassiarsuk as the site of Brattahlíð, founded by Erik the Red, with settlers arriving in 985. The chronology dates 982 and calls it settlement. The year kept is 982 for the exile and exploration; the later settlement date is noted.',
+  mapNote: 'Qassiarsuk, the present site of Brattahlíð, Erik the Red’s Greenland estate.',
   story: {
     cause: 'Erik the Red was driven out of Iceland.',
     what: 'In 982 he explored Greenland and settled there.',
@@ -5771,6 +5771,7 @@ export const erikGreenland982: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Erik_the_Red', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://science.nasa.gov/earth/earth-observatory/brattahlid-norse-greenland-5548/', publisher: 'NASA' },
   ],
 };
 
