@@ -2445,7 +2445,7 @@ export const battleOfTaginae552: EraEvent = {
   countries: ['Byzantine Empire', 'Ostrogoths'],
   figures: ['narses', 'totila'],
   note: "Narses’s defeat of Totila in 552, and Totila’s mortal wound, are secure. July and the names Taginae and Busta Gallorum stand beside a summer date in the Apennines near Fabriano, so no single modern town is fixed. The campaign story gives Salona, the Po, Ravenna, the Via Flaminia, and as many as 6,000 slain. Totila’s capture of Rome in 546, Belisarius’s recall in 549, and a kingship from 541 belong to the longer Italian narrative.",
-  mapNote: 'The Battle of Taginae in 552, where Narses defeated the Gothic army and Totila was mortally wounded.',
+  mapNote: 'Fabriano and Gualdo Tadino bracket the disputed Taginae battlefield of 552; the corridor avoids choosing one modern field.',
   levels: {
     primary: {
       cause: "In 552 Justinian sent his general Narses into Italy to finish the war against Totila, king of the Ostrogoths.",
