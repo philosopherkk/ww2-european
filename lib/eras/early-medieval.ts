@@ -2888,14 +2888,27 @@ const roundNinetyFour: EraEpisode = {
   links: [{ lineId: 'council_constantinople_869_place', eventId: 'council_constantinople_869', at: 0 }],
 };
 
+const asparukhTreaty681Place: EraLine = {
+  id: 'asparukh_treaty_681_place',
+  name: 'Pliska',
+  from: '0681',
+  to: '0681',
+  domain: 'land',
+  mover: 'Bulgars',
+  routeKind: 'site',
+  summary: 'In 681 Byzantium recognised Asparukh’s Bulgarian state; Pliska was its first capital.',
+  waypoints: [{ name: 'Pliska', lat: 43.3620649, lng: 27.1248256 }],
+  sources: asparukhTreaty681.sources,
+};
+
 const roundNinetyFive: EraEpisode = {
   id: 'asparukh-681',
   title: 'The empire recognises Asparukh',
   monthLabel: 'Year 681',
   events: [asparukhTreaty681],
-  lines: [],
+  lines: [asparukhTreaty681Place],
   figures: [asparukh],
-  links: [],
+  links: [{ lineId: 'asparukh_treaty_681_place', eventId: 'asparukh_treaty_681', at: 0 }],
 };
 
 const martinConstantinople653Place: EraLine = {

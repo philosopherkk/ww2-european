@@ -6082,8 +6082,8 @@ export const asparukhTreaty681: EraEvent = {
   fronts: ['balkans', 'danube'],
   countries: ['Bulgaria', 'Byzantine Empire'],
   figures: ['asparukh'],
-  note: 'The empire page dates a peace treaty to 681, says the Byzantines acknowledged Bulgaria as an independent state, and cedes territories north of the Balkan Mountains. Its opening dates the foundation to 680–681 and spells the leader Asparuh. A western chronicle it cites prefers 680. The khan’s page spells Asparukh as a redirect. The chronology dates 681 and says the empire recognises by treaty that the land between the Balkans and the Danube is under Asparukh’s horde. The tribute, the 680 reading, and any town of the signing stay out of the year.',
-  mapNote: 'The land between the Balkans and the Danube, recognised as Asparukh’s by treaty in 681.',
+  note: 'Wikipedia’s First Bulgarian Empire page dates the peace treaty to 681 and says the Byzantines acknowledged Bulgaria as an independent state. Turkic Atlas says the state was recognised by treaty in 681 and that its first capital was set up at Pliska, near present-day Aboba. The chronology also dates the recognition to 681 and places Asparukh’s horde between the Balkans and the Danube. The year, treaty and Pliska as the first capital are shared; the precise signing place is not asserted.',
+  mapNote: 'Pliska, the first capital of the Bulgarian state recognised by treaty in 681.',
   story: {
     cause: 'Bulgar riders had pressed the empire’s Balkan edge.',
     what: 'In 681 Byzantium recognised Asparukh’s horde by treaty.',
@@ -6118,6 +6118,10 @@ export const asparukhTreaty681: EraEvent = {
     {
       url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
       publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://turkicatlas.org/places/pliska',
+      publisher: 'Turkic Atlas',
     },
   ],
 };
