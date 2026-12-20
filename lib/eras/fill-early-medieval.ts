@@ -6401,7 +6401,7 @@ export const battleOfAmbleve716: EraEvent = {
   countries: ['Franks', 'Neustria'],
   figures: ['charles_martel', 'chilperic_ii'],
   note: 'The battle page says the fight took place in 716 near Amel, and that Charles Martel, mayor of the palace of Austrasia, defeated Neustrian and Frisian rivals led by King Chilperic II, his mayor Ragenfrid, and Redbad, king of the Frisians. The chronology, inside the entry headed 716, says the newly crowned king of the Neustrians, Chilperic II, was defeated by forces of Charles Martel at the Battle of Ambleve, and that he was recalled from exile in 719. Amel, Austrasia, the Frisians, Ragenfrid, Redbad, the new crowning, and 719 stay out of the retelling. A village row named Amel was not used, because the chronology does not give that name. A query for Amblève returned the river, not a town of that battle’s name.',
-  mapNote: 'Amblève, where Charles Martel defeated the Neustrian king Chilperic II in 716.',
+  mapNote: 'The point marks the Amblève river, the battlefield named in 716; no village is claimed.',
   story: {
     cause: 'A king from Neustria came against Charles Martel.',
     what: 'Martel beat Chilperic II at Amblève during 716.',

@@ -2862,14 +2862,33 @@ const roundOneHundred: EraEpisode = {
   links: [{ lineId: 'bede_jarrow_703_place', eventId: 'bede_jarrow_703', at: 0 }],
 };
 
+const ambleve716Place: EraLine = {
+  id: 'ambleve_716_place',
+  name: 'Amblève',
+  from: '0716',
+  to: '0716',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Franks',
+  summary: 'Charles Martel defeated Chilperic II at the Amblève river in 716; the point marks the river rather than a village.',
+  waypoints: [{ name: 'Amblève', lat: 50.3833079, lng: 5.9041361 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ambl%C3%A8ve', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
 const roundOneHundredOne: EraEpisode = {
   id: 'ambleve-716',
   title: 'Charles Martel at Amblève',
   monthLabel: 'Year 716',
   events: [battleOfAmbleve716],
-  lines: [],
+  lines: [ambleve716Place],
   figures: [chilpericIi],
-  links: [],
+  links: [{ lineId: 'ambleve_716_place', eventId: 'battle_of_ambleve_716', at: 0 }],
 };
 
 const seville619Place: EraLine = {
