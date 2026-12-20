@@ -2,8 +2,10 @@
 /**
  * Pre-flight for a scheduled round: two independent gates, model lock + mutex.
  *
- * MODEL LOCK — verify .opencode/opencode.json is pinned to strata/qwen4-35b-a3b-gsq-rco-q4_k_s with all
- * other providers denied.
+ * MODEL LOCK — verify .opencode/opencode.json is pinned to a local dual-engine model:
+ *   strata/qwen4-35b-a3b-gsq-rco-q4_k_s  OR  llama-cpp/muse-glimmer-1.5-30b
+ * Default remains Qwen4. llama-cpp is allowed so Glimmer fallback can run without
+ * "Model unavailable". Ollama and every cloud provider stay hard-rejected.
  *
  * MUTEX — added 2026-12-05. This machine has ONE local-model slot (measured: strata /props
  * total_slots 1, decode 118-120 tok/s flat at 1/2/4 concurrency), so two rounds in flight do not
@@ -24,7 +26,10 @@ import { readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const WANTED = 'strata/qwen4-35b-a3b-gsq-rco-q4_k_s';
+const QWEN4 = 'strata/qwen4-35b-a3b-gsq-rco-q4_k_s';
+const GLIMMER = 'llama-cpp/muse-glimmer-1.5-30b';
+const ALLOWED_MODELS = new Set([QWEN4, GLIMMER]);
+const ALLOWED_PROVIDERS = new Set(['strata', 'llama-cpp']);
 const lockPath = join(process.cwd(), '.opencode', 'opencode.json');
 
 // Same file, same four-line format, same liveness rules as scripts/daily-enrich/agent-run.sh —
@@ -81,6 +86,70 @@ function mutexRefusal(file = LOCK, myKey = OWN_KEY) {
   );
 }
 
+function modelProblems(cfg) {
+  const problems = [];
+  if (!ALLOWED_MODELS.has(cfg.model)) problems.push(`model=${cfg.model}`);
+  if (!ALLOWED_MODELS.has(cfg.small_model)) problems.push(`small_model=${cfg.small_model}`);
+  for (const role of ['build', 'plan', 'general', 'explore', 'title', 'summary', 'compaction']) {
+    const m = cfg.agents?.[role]?.model;
+    if (!ALLOWED_MODELS.has(m)) problems.push(`agents.${role}.model=${m}`);
+  }
+  const policies = Array.isArray(cfg.policies) ? cfg.policies : [];
+  const denyAll = policies.some(
+    (p) => p?.action === 'provider.use' && p?.resource === '*' && p?.effect === 'deny'
+  );
+  const allowStrata = policies.some(
+    (p) => p?.action === 'provider.use' && p?.resource === 'strata' && p?.effect === 'allow'
+  );
+  const allowLlama = policies.some(
+    (p) => p?.action === 'provider.use' && p?.resource === 'llama-cpp' && p?.effect === 'allow'
+  );
+  if (!denyAll) problems.push('missing provider.use * deny');
+  if (!allowStrata) problems.push('missing provider.use strata allow');
+  if (!allowLlama) problems.push('missing provider.use llama-cpp allow');
+
+  for (const p of policies) {
+    if (p?.action !== 'provider.use' || p?.effect !== 'allow') continue;
+    const resource = String(p?.resource || '');
+    if (resource === '*') {
+      problems.push('provider.use * allow');
+      continue;
+    }
+    if (!ALLOWED_PROVIDERS.has(resource)) {
+      problems.push(`cloud/ollama provider allowed: ${resource}`);
+    }
+    if (/ollama|xai|openai|anthropic|google|ohmygpt|poe/i.test(resource)) {
+      problems.push(`rejected provider ${resource}`);
+    }
+  }
+  const model = String(cfg.model || '');
+  if (/ollama|xai\/|openai\/|anthropic\/|google-vertex\/|ohmygpt/i.test(model)) {
+    problems.push(`rejected model ${model}`);
+  }
+  return problems;
+}
+
+function pinnedConfig(model) {
+  return {
+    model,
+    small_model: model,
+    agents: {
+      build: { model },
+      plan: { model },
+      general: { model },
+      explore: { model },
+      title: { model },
+      summary: { model },
+      compaction: { model },
+    },
+    policies: [
+      { action: 'provider.use', resource: '*', effect: 'deny' },
+      { action: 'provider.use', resource: 'strata', effect: 'allow' },
+      { action: 'provider.use', resource: 'llama-cpp', effect: 'allow' },
+    ],
+  };
+}
+
 function selftest() {
   let bad = 0;
   const ok = (name, cond, extra = '') => {
@@ -123,11 +192,26 @@ function selftest() {
   ok('unreadable lock contents -> dead, pass', mutexRefusal(t) === null);
   rm();
 
+  ok('qwen4 lock passes', modelProblems(pinnedConfig(QWEN4)).length === 0, modelProblems(pinnedConfig(QWEN4)).join(', '));
+  ok('glimmer lock passes', modelProblems(pinnedConfig(GLIMMER)).length === 0, modelProblems(pinnedConfig(GLIMMER)).join(', '));
+
+  const ollama = pinnedConfig(QWEN4);
+  ollama.model = 'ollama/medgemma2:26b';
+  ok('ollama model rejected', modelProblems(ollama).length > 0);
+
+  const cloud = pinnedConfig(QWEN4);
+  cloud.policies.push({ action: 'provider.use', resource: 'xai', effect: 'allow' });
+  ok('cloud provider rejected', modelProblems(cloud).length > 0);
+
+  const missingLlama = pinnedConfig(QWEN4);
+  missingLlama.policies = missingLlama.policies.filter((p) => p.resource !== 'llama-cpp');
+  ok('missing llama-cpp allow rejected', modelProblems(missingLlama).length > 0);
+
   if (bad) {
     console.log(`selftest FAIL ${bad}`);
     process.exit(1);
   }
-  console.log('selftest OK (mutex gate: a live foreign lock stops the round; dead or corrupt locks pass)');
+  console.log('selftest OK (mutex gate + dual local model lock: Qwen4 and Glimmer pass; Ollama/cloud fail)');
 }
 
 if (process.argv.includes('--selftest')) {
@@ -141,23 +225,7 @@ if (process.argv.includes('--selftest')) {
     process.exit(1);
   }
 
-  const problems = [];
-  if (cfg.model !== WANTED) problems.push(`model=${cfg.model}`);
-  if (cfg.small_model !== WANTED) problems.push(`small_model=${cfg.small_model}`);
-  for (const role of ['build', 'plan', 'general', 'explore', 'title', 'summary', 'compaction']) {
-    const m = cfg.agents?.[role]?.model;
-    if (m !== WANTED) problems.push(`agents.${role}.model=${m}`);
-  }
-  const policies = Array.isArray(cfg.policies) ? cfg.policies : [];
-  const denyAll = policies.some(
-    (p) => p?.action === 'provider.use' && p?.resource === '*' && p?.effect === 'deny'
-  );
-  const allowStrata = policies.some(
-    (p) => p?.action === 'provider.use' && p?.resource === 'strata' && p?.effect === 'allow'
-  );
-  if (!denyAll) problems.push('missing provider.use * deny');
-  if (!allowStrata) problems.push('missing provider.use strata allow');
-
+  const problems = modelProblems(cfg);
   if (problems.length > 0) {
     console.error(`MODEL_LOCK_INVALID: ${problems.join(', ')}`);
     process.exit(1);
@@ -170,5 +238,5 @@ if (process.argv.includes('--selftest')) {
     process.exit(1);
   }
 
-  console.log(`MODEL_LOCK_OK (${WANTED})`);
+  console.log(`MODEL_LOCK_OK (${cfg.model})`);
 }
