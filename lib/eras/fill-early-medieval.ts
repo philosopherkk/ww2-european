@@ -3942,8 +3942,8 @@ export const battleOfEllendun825: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Wessex', 'Mercia'],
   figures: ['ecgberht'],
-  note: 'The battle page dates September 825, names Beornwulf of Mercia, calls the ground the Battle of Wroughton, and places it near Swindon in Wiltshire while saying the exact site has not been determined. The chronology dates 825, spells the winner Egbert, names Beorhtric as king of Mercia, spells the fight Ellendune, and adds that Kent, Sussex, Surrey, and Essex then accepted him. September, Beornwulf, Beorhtric, Wroughton, Swindon, Wiltshire, and those four kingdoms stay out of the year.',
-  mapNote: 'Ellendun, also called Ellendune, where Ecgberht of Wessex defeated the king of Mercia in 825.',
+  note: 'Wikipedia dates the battle to September 825 and names Beornwulf of Mercia. It calls the ground the Battle of Wroughton, places it near Swindon in Wiltshire, and says the exact site has not been determined. The Oxford Companion entry dates it to 825 and places it just south of Swindon near the modern village of Wroughton. The year and the Wessex victory are shared; the alternative sites remain disputed.',
+  mapNote: 'Wroughton, south of Swindon, the traditional site of Ecgberht’s victory over Mercia in 825.',
   levels: {
     primary: {
       cause: 'In 825 Ecgberht, also called Egbert, king of Wessex, met the king of Mercia at Ellendun, also called Ellendune.',
@@ -3965,6 +3965,10 @@ export const battleOfEllendun825: EraEvent = {
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_Ellendun',
       publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ellendun-battle',
+      publisher: 'Encyclopedia.com',
     },
     {
       url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',

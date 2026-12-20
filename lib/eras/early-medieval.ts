@@ -1919,14 +1919,27 @@ const roundFiftyThree: EraEpisode = {
   links: [{ lineId: 'london_886_place', eventId: 'alfred_london_886', at: 0 }],
 };
 
+const ellendun825Place: EraLine = {
+  id: 'ellendun_825_place',
+  name: 'Wroughton',
+  from: '0825',
+  to: '0825',
+  domain: 'land',
+  mover: 'Wessex',
+  routeKind: 'site',
+  summary: 'In 825 Ecgberht defeated the Mercian king at the traditional site of Wroughton, south of Swindon.',
+  waypoints: [{ name: 'Wroughton', lat: 51.5252185, lng: -1.7910777 }],
+  sources: battleOfEllendun825.sources,
+};
+
 const roundFiftyFour: EraEpisode = {
   id: 'ellendun-825',
   title: 'Ecgberht at Ellendun',
   monthLabel: 'Year 825',
   events: [battleOfEllendun825],
-  lines: [],
+  lines: [ellendun825Place],
   figures: [ecgberht],
-  links: [],
+  links: [{ lineId: 'ellendun_825_place', eventId: 'battle_of_ellendun_825', at: 0 }],
 };
 
 const cluny910Place: EraLine = {
