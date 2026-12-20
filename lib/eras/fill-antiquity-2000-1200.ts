@@ -1047,7 +1047,7 @@ export const hatshepsutPuntExpedition: EraEvent = {
   countries: ['Egypt'],
   figures: [],
   note: "Wikipedia places the Punt expedition in year 9, about 1471 BC, and says the delegation returned with 31 living myrrh trees and frankincense. Encyclopaedia Britannica describes a seaborne trading voyage to Punt, a vanished centre on the East African coast beyond the Red Sea, and lists gold, ebony, skins, baboons, processed myrrh, and living trees planted at Dayr al-Bahri. Britannica gives no calendar year for the sailing. The round year 1470 BC follows the year-9 dating.",
-  mapNote: 'Neither source fixes the far shore of the voyage. One prints that Punt’s exact location is debated by historians; the other places it loosely on the East African coast beyond the southern end of the Red Sea, so nothing is drawn on the map.',
+  mapNote: 'Neither publisher fixes the far shore of Punt, so the point does not mark the voyage’s end. It marks Thebes, the city whose western bank holds Dayr al-Baḥrī, where the living trees were planted and the voyage carved in reliefs; the same ground the earlier Akhenaten card pins.',
   levels: {
     primary: {
       cause: "Temple lamps needed fragrant gum that grew only in far Punt, so Queen Hatshepsut fitted ships and crews to trade for it.",
@@ -1360,13 +1360,17 @@ export const akhenaten: EraFigure = {
 
 const akhenatenAmarnaPlace: EraLine = {
   id: 'akhenaten_amarna_place',
-  name: 'Amarna',
+  name: 'Thebes to Amarna',
   from: '-1353',
   to: '-1353',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Egypt',
   summary: 'Akhenaten left Thebes and founded Akhetaten, later called Amarna, as the royal capital in the reign dated 1353 to 1336 BCE.',
-  waypoints: [{ name: 'Amarna', lat: 27.6597030, lng: 30.9039095 }],
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Amarna', lat: 27.6597030, lng: 30.9039095 },
+  ],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Akhenaten',
@@ -2161,9 +2165,530 @@ export const mursiliIi: EraFigure = {
   ],
 };
 
+export const codeHammurabi: EraEvent = {
+  id: "code_hammurabi",
+  date: "-1750",
+  precision: 'year',
+  title: "The Code of Hammurabi",
+  kind: "diplomacy",
+  fronts: ["asia"],
+  countries: ["Babylon"],
+  figures: ["hammurabi"],
+  note: "No source prints a single regnal year for the code. Wikipedia gives Hammurabi’s reign as around 1792 to around 1750 BC and says the stele was taken to Susa as plunder 600 years after its creation; the archived Britannica says the legal decisions were collected toward the end of his reign, which ends in 1750 BCE; World History Encyclopedia gives the same 1792-1750 BCE span. The year used here is c. 1750 BC, derived from the shared end of the reign.",
+  mapNote: "The point marks Babylon, Hammurabi’s capital. The archived Britannica says his laws were inscribed on a stela in Babylon’s temple of Marduk. The Wikipedia article and World History Encyclopedia both say the stele was later carried off to Susa as plunder and rediscovered there around 1901-1902.",
+  levels: {
+    primary: {
+      cause: "Hammurabi of Babylon brought southern Mesopotamia under one crown, and toward the end of his reign he had his legal decisions cut into a stone stele.",
+      what: "The stele carries a relief of Hammurabi before Shamash, the god of justice, above about 4,130 lines of cuneiform: a prologue, the laws, and an epilogue.",
+      consequence: "Elamite raiders carried the stele off to Susa as plunder centuries later. Excavators found it in 1901-1902, and it now stands in the Louvre.",
+    },
+    secondary: {
+      cause: "Hammurabi ruled Babylon from about 1792 to about 1750 BC, the sixth king of the Amorite first dynasty, and he expanded his kingdom through war and alliance until it held all of Mesopotamia under one crown.",
+      what: "The code survives on a basalt stele 2.25 m tall. The archived Britannica counts 282 case laws covering prices, tariffs, trade, marriage, divorce, assault, theft, slavery, and debt. The laws are casuistic, if-then sentences, and the prologue says the gods granted Hammurabi rule to prevent the strong from oppressing the weak.",
+      consequence: "The code was once considered the oldest promulgation of laws in human history; older, shorter law collections have since been found. The stele was taken to Susa as plunder 600 years after its creation and was rediscovered in 1901.",
+    },
+    university: {
+      cause: "The purpose of the code is debated among scholars: whether it is legislation, a law report, or jurisprudence. Its establishment on public stelae was supposedly intended to increase access to justice, down to the concrete measure of a wronged man having the stele read aloud to him so that the gods’ justice could be heard in the open.",
+      what: "The text was copied and studied by Mesopotamian scribes for over a millennium, long after Babylon lost it. Scheil’s editio princeps appeared in 1902; he hypothesised that the Elamite king Shutruk-Nakhunte took the stele to Susa as plunder and commissioned the erasure of several laws. The relief above the text shows Hammurabi with Shamash, the Babylonian sun god and god of justice.",
+      consequence: "The find at Susa made the code world-famous and fixed Elam’s claim to Babylonian royal memory. Modern scholarship reads the code as one term in a long Near Eastern tradition of law collections rather than the first, and the stele itself, restored from its fragments, now resides in the Louvre in Paris, where it can still be seen today.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Code_of_Hammurabi", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Code_of_Hammurabi", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2026/https://www.britannica.com/biography/Hammurabi", publisher: "Britannica" },
+    { url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/", publisher: "World History Encyclopedia" },
+    { url: "https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/", publisher: "World History Encyclopedia" },
+  ],
+  story: {
+    cause: "Hammurabi ruled Babylon and made one big kingdom.",
+    what: "He had his laws carved on a tall black stone.",
+    consequence: "The stone was carried away as plunder. Excavators found it again. It stands in a museum now.",
+  },
+};
+
+export const untashDurUnash: EraEvent = {
+  id: "untash_dur_unash",
+  date: "-1250",
+  precision: 'year',
+  title: "Untash-Napirisha founds Dur-Untash",
+  kind: "diplomacy",
+  fronts: ["asia"],
+  countries: ["Elam"],
+  figures: [],
+  note: "No source prints a single year for the founding. The Wikipedia article on Untash-Napirisha dates his reign to c. 1275–1240 BC; the Chogha Zanbil article says the construction date is unclear but the conventionally assumed date is 1250 BC; World History Encyclopedia gives the same 1275-1240 BCE reign span for the king who built the ziggurat and temple complex of Dur Untash. The year used here is c. 1250 BC, the conventional date inside the shared reign span.",
+  mapNote: "The point marks Chogha Zanbil, the modern name of Dur-Untash, the religious city Untash-Napirisha founded. The Wikipedia articles place it 30-40 km southeast of Susa; the coordinates come from an accepted Nominatim row for Chogha Zanbil, Khuzestan, Iran.",
+  levels: {
+    primary: {
+      cause: "Untash-Napirisha ruled Elam from Susa between about 1275 and 1240 BC, and was linked by marriage to the Babylonian royal house.",
+      what: "He founded a new religious city, Dur-Untash, southeast of Susa, and built its great ziggurat and temple complex.",
+      consequence: "Construction ended abruptly after his death, but the ziggurat still stands at Chogha Zanbil, one of the few existing ziggurats outside Mesopotamia.",
+    },
+    secondary: {
+      cause: "Untash-Napirisha, the Elamite king whose reign is dated c. 1275–1240 BC, dedicated a statue of the god Immiriya in Chogha Zanbil to his father-in-law, the Babylonian king Burna-Buriash, in a marriage that linked the Elamite and Babylonian royal houses.",
+      what: "He founded and built extensively a new city, Dur-Untash, 40 km southeast of Susa, the modern Chogha Zanbil, and left building inscriptions for more than 50 temples and buildings. World History Encyclopedia says he built the ziggurat and temple complex of Dur Untash as well as over 50 other structures.",
+      consequence: "The religious city complex was never finished after his death. The Chogha Zanbil article places the city’s end with the Assyrian king Ashurbanipal, and the site is now one of the best-preserved ziggurats outside Mesopotamia.",
+    },
+    university: {
+      cause: "Middle Elamite chronology is unsettled, and Untash-Napirisha’s reign is argued from a small set of anchors: inscriptions, the Berlin Letter, and the genealogy of Sutruk-Nahhunte I. The Wikipedia article notes that scholars question the Burna-Buriash reference and date the reign to c. 1275–1240 BC on that evidence, while other reconstructions place the reign earlier, around 1340–1300 BC.",
+      what: "The construction date of the city is unclear due to uncertainty in the chronology of the reign of Untash-Napirisha, but is clearly sometime in the 14th or 13th century BC; the conventionally assumed date is 1250 BC. The site lies approximately 30 km southeast of Susa and 80 km north of Ahvaz, in the Khuzestan province of Iran.",
+      consequence: "Dur-Untash shows that Elamite royal building could rival Babylon: a planned religious city with a great ziggurat, built by a king who also invested in Susa, Choga Gotvand, and more than 50 temples and buildings. The ziggurat’s survival, one of the few outside Mesopotamia, makes the site a key witness to Elamite statecraft and religion in the second millennium BC.",
+    },
+  },
+  sources: [
+    { url: "https://en.wikipedia.org/wiki/Untash-Napirisha", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Untash-Napirisha", publisher: "Wikipedia" },
+    { url: "https://en.wikipedia.org/wiki/Chogha_Zanbil", publisher: "Wikipedia" },
+    { url: "https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/", publisher: "World History Encyclopedia" },
+  ],
+  story: {
+    cause: "An Elamite king named Untash-Napirisha built a great holy city.",
+    what: "He raised a huge stepped tower, a ziggurat, southeast of Susa.",
+    consequence: "The great tower still stands at Chogha Zanbil today.",
+  },
+};
+
+export const hammurabiCode1750: EraEvent = {
+  id: 'hammurabi_code_1750',
+  date: '-1750',
+  precision: 'year',
+  title: 'Hammurabi’s laws are set down on a stele at Babylon',
+  kind: 'diplomacy',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: ['hammurabi'],
+  note: 'Wikipedia prints that Hammurabi, the sixth king of the Amorite First Dynasty of Babylon, ruled from around 1792 to around 1750 BC by the middle chronology, and that the stele of his laws was rediscovered in 1901 at Susa, taken there as plunder; the archived Britannica biography prints that Hammurabi ruled Babylon from about 1792 to 1750 BCE, that his set of laws consists of his legal decisions collected toward the end of his reign, and that they were inscribed on a stela in Babylon’s temple of Marduk, once considered the oldest promulgation of laws in human history. The date 1750 is the end of the reign both records give, and the Britannica ties the collection of the laws to the end of that reign; the card does not claim a day or a precise year for the promulgation itself.',
+  mapNote: 'Babylon: the city where the stele of Hammurabi’s laws was set up in the temple of Marduk, and where the king whose legal decisions were collected toward the end of his reign ruled; the point marks the same ground the earlier Babylon cards pin.',
+  levels: {
+    primary: {
+      cause: 'Hammurabi had won Babylonia for his line, and he wanted his justice recorded for the whole land, to prevent the strong from oppressing the weak.',
+      what: 'Around 1750 BC the laws of Hammurabi were set down on a stele at Babylon, his legal decisions collected toward the end of his reign, and placed in the temple of Marduk.',
+      consequence: 'The code was once considered the oldest promulgation of laws in human history, and the stele was later carried to Susa as plunder.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that Hammurabi, the sixth king of the Amorite First Dynasty of Babylon, ruled from around 1792 to around 1750 BC by the middle chronology; the archived Britannica prints the same span, about 1792 to 1750 BCE, and calls him the sixth and best-known ruler of the first dynasty of Babylon.',
+      what: 'The Britannica prints that his code consists of his legal decisions collected toward the end of his reign, 282 case laws with economic provisions, inscribed on a stela in Babylon’s temple of Marduk; Wikipedia prints that the primary copy stands on a basalt stele about 2.25 metres tall, with Hammurabi before Shamash, the sun god and god of justice, in relief at the top.',
+      consequence: 'Wikipedia prints that the stele was rediscovered in 1901 at Susa, where it had been taken as plunder 600 years after its creation; the Britannica prints that the code was once considered the oldest promulgation of laws in human history.',
+    },
+    university: {
+      cause: 'The archived Britannica prints the frame: Hammurabi, c. 1792–1750 BCE, sixth and best-known ruler of the first (Amorite) dynasty of Babylon, noted for his surviving set of laws, once considered the oldest promulgation of laws in human history; his laws, the notice adds, are not a law code in the modern sense but an expression of his concern to be a just ruler, an ideal pursued by Mesopotamian kings at all times.',
+      what: 'Wikipedia prints the stele and its text: the primary copy is inscribed on a basalt stele 2.25 metres tall, the top features Hammurabi with Shamash, the Babylonian sun god and god of justice, and below the relief run about 4,130 lines of cuneiform, one fifth prologue and epilogue in poetic style and four fifths the laws generally so called; in the prologue Hammurabi claims the gods granted him rule to prevent the strong from oppressing the weak. The Britannica prints the collection: 282 case laws with economic provisions, gathered toward the end of his reign and set on a stela in Babylon’s temple of Marduk.',
+      consequence: 'Wikipedia prints the stele’s afterlife: rediscovered in 1901 at the site of Susa in present-day Iran, taken as plunder 600 years after its creation, and still one of the most recognizable legal texts of the ancient Near East, written in the Old Babylonian dialect of Akkadian; the Britannica prints the judgment of ages: the laws were once considered the oldest promulgation of laws in human history.',
+    },
+  },
+  story: {
+    cause: 'Hammurabi ruled Babylonia. He wanted his justice written down.',
+    what: 'Around 1750 BC his laws were cut into stone. The stele stood in Babylon.',
+    consequence: 'For centuries the stele lay in Susa, taken as plunder. Then it was found again.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Code_of_Hammurabi', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const hammurabiCode1750Place: EraLine = {
+  id: 'hammurabi_code_1750_place',
+  name: 'Babylon',
+  from: '-1750',
+  to: '-1750',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Around 1750 BC the laws of Hammurabi were set down on a stele at Babylon, in the temple of Marduk.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: hammurabiCode1750.sources,
+};
+
+/**
+ * Round of 19 Dec 2026, chapter 2 bronze-kingdoms. Three Theban cards from cached pages only:
+ * the archived World History Encyclopedia Hyksos page (the Ta’o paragraph: the hippopotamus-pool
+ * message from Apepi, the march on Avaris, the mummy evidence, and Seqenenra Taa dated c. 1580
+ * BCE), Wikipedia Kamose (the Northern Campaign in the third regnal year, Nefrusy north of Cusae,
+ * the captured courier, the Bahariya Oasis detachment, the first Nubian Campaign, and the reign
+ * c. 1555-1550 BC), and the archived Britannica Kamose page (the Cusae border, the messenger
+ * captured en route to Kush, the Baḥriyyah Oasis detachment, the stelae at Karnak, and the name
+ * at the Second Nile Cataract). Coordinates: Thebes 25.702096/32.647186, the row already shipped
+ * by the Thebes waypoints above, and Avaris 30.7860137/31.8228480, the row the Ahmose march
+ * carries. No figure cards are added; the events carry figures: [] per the Ahmose precedent.
+ */
+export const seqenenraAvaris: EraEvent = {
+  id: 'seqenenra_avaris',
+  date: '-1580',
+  precision: 'year',
+  title: 'Seqenenra Taa marches on Avaris and falls',
+  kind: 'battle',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Hyksos'],
+  figures: [],
+  note: 'Only the encyclopedia prints a year for the Theban king, giving Seqenenra Taa, also called Ta’o, as c. 1580 BCE. Wikipedia names him Seqenenre Tao, the predecessor and father of Kamose, and says he had already been engaged in conflict with the Hyksos, for unknown reasons, only to fall in battle. Encyclopaedia Britannica records his death as the moment Kamose became ruler of the southernmost third of Egypt. The march on Avaris, the insulting message and the mummy evidence are the encyclopedia’s report of Manetho, and the card keeps the single printed year while marking the rest as the encyclopedia’s reporting.',
+  mapNote: 'The point marks Avaris, the Hyksos capital in the eastern delta, toward which the encyclopedia says Seqenenra Taa marched. No battlefield is named or located, and the mound of the capital preserves no tomb of the king, so the campaign stays a single anchor at the city he marched upon.',
+  levels: {
+    primary: {
+      cause: 'The Hyksos king of the delta sent the Theban king a rude message about a pool at his city. Seqenenra Taa took it as an insult to his throne.',
+      what: 'He marched his soldiers against the Hyksos capital of Avaris. He was killed in the battle, and his mummy still shows the wounds of fighting.',
+      consequence: 'The Thebans were defeated in that fight. His son Kamose inherited the war and carried it on.',
+    },
+    secondary: {
+      cause: 'The Hyksos state of the fifteenth dynasty held the delta from Avaris, while the Theban seventeenth dynasty held the south. According to the encyclopedia’s report of Manetho, the Hyksos king Apepi sent a message to the Theban king Seqenenra Taa, telling him to do away with the hippopotamus pool east of the city, because they prevented him sleeping day and night.',
+      what: 'The message most likely had to do with the Theban practice of hippopotamus hunting, offensive to the Hyksos who revered the hippopotamus through their worship of Set. Instead of complying, Taa interpreted it as a challenge to his autonomy and marched on Avaris. His mummy shows he was killed in battle, and the events that follow suggest the Thebans were defeated in this engagement.',
+      consequence: 'The defeat left the war unfinished. Taa’s son Kamose took up the cause, complaining that he was tired of paying the Asiatics taxes and dealing with foreigners to the north and south in his own land, and launched a massive strike against the Hyksos.',
+    },
+    university: {
+      cause: 'The war that opened the dynasty’s fall is remembered through the encyclopedia’s report of Manetho. It prints the Theban king as Seqenenra Taa, also known as Ta’o, c. 1580 BCE, and tells how Apepi of the Hyksos sent a message to Thebes about a hippopotamus pool, which Taa read as a challenge and answered by marching on Avaris. Wikipedia names him Seqenenre Tao, the predecessor and father of Kamose, who fell in battle, and Britannica marks his death as the moment Kamose became ruler of the southernmost third of Egypt.',
+      what: 'No battlefield is named, and no year is printed by the biographical notices, so the card carries the encyclopedia’s single date, c. 1580 BCE, and anchors the march at Avaris, the capital its report names. The evidence for the death in battle is the mummy itself, and the Theban defeat is inferred from the events that follow, in which the son must complete the work.',
+      consequence: 'The death of Seqenenra Taa left the Theban dynasty a war it had not finished. His son Kamose pushed the frontier north in his third year, and Kamose’s brother Ahmose would take Avaris and end the fifteenth dynasty. The march of the father is the first blow of a war that outlived him by a generation.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'A mean note came from the northern king. The Theban lord Taa burned with rage.',
+    what: 'He marched on the enemy city. Taa fell fighting there.',
+    consequence: 'The south lost that day. Young Kamose took up the fight.',
+  },
+};
+
+export const kamoseKush: EraEvent = {
+  id: 'kamose_kush',
+  date: '-1554',
+  precision: 'year',
+  title: 'Kamose strikes Kush and cuts the Hyksos road',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: 'No record prints a year for the campaign against Kush. Wikipedia places it before the third regnal year, because the Hyksos king appealed to his Kushite counterpart to avenge the damage Kamose had inflicted upon both their states, and Wikipedia gives the reign as c. 1555-1550 BC. Encyclopaedia Britannica prints no year either, and runs the Seventeenth Dynasty c. 1630-1540 BCE. The card shelves the campaign at 1554 BC, the opening of the printed reign span. Britannica adds that Kamose’s name appears in Nubia at the Second Nile Cataract, beside his brother Ahmose’s, so the penetration into Kushite territory is possible rather than documented.',
+  mapNote: 'The point marks Thebes, where the Karnak stelae recounting the campaigns against the Kushites were erected and from which the king’s forces sailed. No battlefield in Nubia is named, and the Second Cataract where his name appears has no mapped mound here, so the campaign stays anchored at its Theban base.',
+  levels: {
+    primary: {
+      cause: 'South of Egypt lies Nubia, held by the kingdom of Kush. The Hyksos king in the delta wanted friends, and Kush was the great kingdom to the south.',
+      what: 'Kamose marched his soldiers south against Kush before his third year. He inflicted damage on the kingdom, and its ruler was driven to seek the Hyksos as an ally.',
+      consequence: 'When the Hyksos sent a letter asking Kush to attack Egypt, Kamose captured the messenger and seized the desert oasis that guarded the route.',
+    },
+    secondary: {
+      cause: 'The kingdom of Kush held Nubia south of the First Cataract of the Nile, a power Britannica places beside the Hyksos state as a second neighbour pressing the Theban kingdom. Wikipedia records that Kamose campaigned against the Kushites prior to his third year, because the Hyksos king directly appealed to his Kushite counterpart to attack his Theban rival and avenge the damage which Kamose had inflicted upon both their states.',
+      what: 'During the northern campaign, north of Nefrusy, Kamose’s soldiers captured a courier carrying a letter from the Hyksos king Apopi at Avaris to the ruler of Kush, requesting urgent support against Kamose. Britannica places the capture about 100 miles downstream from Cusae and describes the missive as urging the Kushite prince to attack Egypt from the rear. Kamose then ordered a detachment to occupy and destroy the Bahariya Oasis, which controlled the north–south desert route.',
+      consequence: 'The alliance was thwarted before it could form. Kamose states in his second stele that his intention in returning the letter was for the messenger to inform Apopi of the Theban victories, and Britannica adds that Kamose’s name appears in Nubia at the Second Nile Cataract beside his brother Ahmose’s.',
+    },
+    university: {
+      cause: 'The Kush front is the southern half of a two-front war, and the records treat it differently. Wikipedia states the campaign against the Kushites as prior to the third year, inferred from the Hyksos appeal to avenge damage already inflicted; Britannica prints no campaign year, places Kush south of the First Cataract, and reports the king’s name at the Second Nile Cataract beside his brother Ahmose’s, concluding only that penetration into Kushite territory is possible.',
+      what: 'The second stela, found at Thebes and now in the Luxor Museum, recounts a Hyksos messenger captured with a letter from Apophis appealing for aid from the king of Kush against Kamose while travelling through the western desert roads to Nubia. Britannica describes the same capture as a missive urging the Kushite prince to attack Egypt from the rear, and records the detachment sent to seize the Bahariya Oasis. No battlefield in Nubia is named by either record, so the card anchors the campaign at Thebes, where the Karnak stelae recount it.',
+      consequence: 'The Kush front shows the Theban strategy: strike the ally, secure the desert route, and fight the Hyksos without a second enemy. The damage inflicted before the third year forced Apopi to seek help, and the captured letter proved the alliance. The campaign carried Kamose’s name into Nubia at the Second Nile Cataract, though Britannica records little else of how far the southern march ran.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'Kush held the rich lands south of Egypt. The Hyksos wanted it as an ally.',
+    what: 'Kamose marched south and struck Kush first. Then he caught the Hyksos messenger.',
+    consequence: 'He seized the desert oasis and cut the road. The Hyksos ally never came.',
+  },
+};
+
+export const kamoseHyksos: EraEvent = {
+  id: 'kamose_hyksos',
+  date: '-1553',
+  precision: 'year',
+  title: 'Kamose sails north against the Hyksos',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Hyksos'],
+  figures: [],
+  note: 'No record prints a year for the northern campaign. Wikipedia gives the reign as c. 1555-1550 BC and ascribes three years as the highest attested regnal year, while some scholars favour approximately five; Encyclopaedia Britannica runs the Seventeenth Dynasty c. 1630-1540 BCE and says most scholars agree he did not rule more than five years. The card shelves the third-year campaign at 1553 BC, the third year on the longer of the two reign lengths the records allow. The encyclopedia judges the claim that Avaris was destroyed an exaggeration, since the Hyksos still held Lower Egypt in the three years following the offensive and Avaris still stood as their stronghold.',
+  mapNote: 'The march runs from Thebes, where the fleet sailed north, to Avaris, the Hyksos capital in the eastern delta, past which Kamose sailed. The stronghold at Nefrusy and the courier captured north of it are named by the records but have no accepted mound, so they stay off the line.',
+  levels: {
+    primary: {
+      cause: 'Kamose ruled Thebes while the Hyksos held the north from their capital at Avaris. His father had fallen in the first war, and the king of the delta still taxed the southern kingdom.',
+      what: 'In his third year Kamose sailed north out of Thebes with his fleet. He took the Hyksos stronghold at Nefrusy, captured a courier carrying a letter from the Hyksos king, and sailed past Avaris itself.',
+      consequence: 'The king returned to Thebes in triumph. The Hyksos kept the delta, but the frontier of the south moved north and the war passed to his brother Ahmose.',
+    },
+    secondary: {
+      cause: 'Thebes held the southern third of Egypt while the Hyksos state of the fifteenth dynasty held the delta from Avaris. Kamose’s father Seqenenre Tao had opened the war and fallen in battle, and the young king inherited a frontier that taxed him and blocked his river. The records place a council of the king before the march, when the prospect of war against the north was weighed.',
+      what: 'In his third year Kamose sailed north out of Thebes and first reached Nefrusy, just north of Cusae, manned by a garrison loyal to the Hyksos. North of Nefrusy his soldiers captured a courier bearing a letter from the Hyksos king Apopi to his ally in Kush, asking for urgent support. He sent a detachment to seize the Bahariya Oasis, then sailed past the Hyksos capital itself, taunting the enemy king.',
+      consequence: 'Kamose sailed back up the Nile to Thebes for a victory celebration, having pushed the frontier northward from Cusae. The encyclopedia judges the claim that Avaris was destroyed an exaggeration, since the Hyksos still held Lower Egypt in the three years that followed and Avaris remained their stronghold.',
+    },
+    university: {
+      cause: 'The northern campaign is known from the Karnak stelae and the Carnarvon Tablet, and the records frame its year differently. Wikipedia gives the reign as c. 1555-1550 BC with three years the highest attested regnal year, while some scholars favour approximately five; Encyclopaedia Britannica runs the Seventeenth Dynasty c. 1630-1540 BCE and agrees he did not rule more than five years. No record prints a year for the march, so the card shelves it at 1553 BC, the third year on the longer reckoning.',
+      what: 'The stelae give the order of the march: Thebes, Nefrusy north of Cusae, the captured courier with the letter from Apopi to the ruler of Kush, and the Bahariya Oasis detachment sent to thwart the alliance. Britannica adds that the fleet captured Hyksos ships laden with weapons and that the king sailed past the capital itself. Wikipedia notes that Kamose never claims in his second stela to have attacked Avaris itself, only what belonged to Avaris, which is why the card carries the capital as a point reached rather than a city taken.',
+      consequence: 'The campaign moved the frontier but did not break the Hyksos state. The encyclopedia notes the exaggeration of the claims: Avaris still stood, and the Hyksos held Lower Egypt for three years more. The war therefore passed to Ahmose, who took the capital and ended the fifteenth dynasty; the march of 1553 is the opening act of that closing drama.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'Kamose ruled the south of Egypt. The Hyksos held the north from their great city.',
+    what: 'He sailed north with his fleet. He took their fortress and passed their capital.',
+    consequence: 'He returned home in triumph. The war passed to his brother Ahmose.',
+  },
+};
+
+export const burnaBuriashEgypt: EraEvent = {
+  id: 'burna_buriash_egypt',
+  date: '-1350',
+  precision: 'year',
+  title: 'Burna-Buriash II exchanges letters with Egypt',
+  kind: 'diplomacy',
+  fronts: ['africa', 'asia'],
+  countries: ['Babylon', 'Egypt'],
+  figures: ['akhenaten'],
+  note: 'The Wikipedia article gives the Kassite reign as c. 1360 to 1333 BC and prints the correspondence with Amenhotep III, Amenhotep IV and Tutankhaten in nine Amarna letters, EA 6 to 14, including the underweight-gold complaint of EA 10; no single letter carries a printed year. The archived Britannica prints the same reign range and the correspondence with Amenhotep III and Akhenaton over the lapis lazuli trade. The year used here is c. 1350 BC, a round year within the reign; the letters span the reign rather than one season.',
+  mapNote: 'The point marks Babylon, the Kassite capital from which Burna-Buriash II wrote to the pharaohs; a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Burna-Buriash II ruled Babylonia from about 1360 to 1333 BC, and his court sought kinship and gold with Egypt.',
+      what: 'He wrote to the pharaohs as a brother, exchanged horses and lapis lazuli for ivory, ebony and gold, and complained when the gold came underweight.',
+      consequence: 'The friendly house of Amenhotep III cooled into reproach, and the letters outlived both courts.',
+    },
+    secondary: {
+      cause: 'The Kassite dynasty ruled Babylonia from its new capital, and Babylon’s scribes kept the old language of kinship with Egypt; Burna-Buriash II wrote of the mutual declaration of friendship his ancestors had made with Egypt’s kings, an inherited courtesy rather than a new alliance.',
+      what: 'The Wikipedia article preserves the exchange in nine Amarna letters, EA 6 to 14: greetings, gift lists, a lapis-lazuli necklace for the newborn princess Meritaten, and then EA 10, in which the king complains that the gold sent was underweight and reproaches the pharaoh for detaining his messenger two years. He also tests the pharaoh with a feigned ignorance of the distance between Babylon and Egypt, a four-month journey by caravan.',
+      consequence: 'The marriage alliance never closed, the gold never satisfied, and the friendly opening of the reign hardened into the reproaches of EA 10; the letters kept at Amarna are now the working record of Kassite diplomacy with Egypt.',
+    },
+    university: {
+      cause: 'Babylon under the Kassite dynasty sat at the far end of the Late Bronze Age diplomatic system, the circles of great kingship in which Egypt, Hatti, Babylonia and the eastern kingdoms addressed one another as brothers; the Amarna letters are its surviving minutes. Burna-Buriash II reigned through the reigns of Amenhotep III, Akhenaton and Tutankhaten, and his court in Babylon managed the lapis lazuli routes from the east while the pharaohs answered with the gold and ivory of Egypt.',
+      what: 'The nine letters EA 6 to 14, preserved at Amarna, carry the whole arc: the formula of ancestors’ friendship, the gift exchanges of horses and lapis lazuli against ivory, ebony and gold, the lapis-lazuli necklace sent for the birth of Meritaten, the feigned ignorance of the four-month caravan distance used to press for gold, and EA 10’s complaint that the gold was underweight and the messenger detained two years. The archived Britannica compresses the same relationship into a trade interest in lapis lazuli and a correspondence with Amenhotep III and Akhenaton; the Wikipedia article adds the marriage alliance in the making and the souring that follows.',
+      consequence: 'No war came of the friction: the Kassite kingdom held its ground, the correspondence continued through Tutankhaten, and the letters remained the working records of two courts that insisted on equality. The same language of brotherhood that opened the reign ended in EA 10’s reproach over underweight gold — the courtesy fully intact and the gold measurably short.',
+    },
+  },
+  story: {
+    cause: 'Babylon and Egypt were brother kings. Gold moved slowly.',
+    what: 'Letters crossed the desert. The gold came back underweight.',
+    consequence: 'Kassite Babylon kept its dignity. The letters survived.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Burna-Buriash_II', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Burnaburiash', publisher: 'Britannica' },
+  ],
+};
+
+export const zimriLimMari: EraEvent = {
+  id: 'zimri_lim_mari',
+  date: '-1775',
+  precision: 'year',
+  title: 'Zimri-Lim takes the throne of Mari',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Mari'],
+  figures: ['zimri_lim'],
+  note: 'The Wikipedia article gives the reign as ca. 1775 to 1761 BC and says Zimri-Lim seized Mari after the death of Shamshi-Adad, whose line had ousted Zimri-Lim’s family; the archived World History Encyclopedia article prints the same range, 1775 to 1761 BCE, and calls the height of Mari the reign of Zimri-Lim. The year used here is 1775 BC, the opening of the reign both records print. The palace archives were left by the Babylonian conquerors who looted the palace at the end of the reign.',
+  mapNote: 'Mari on the Euphrates, the river city whose royal palace and extensive tablets made the reign one of the best-documented in ancient history; the point marks the site, and a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Zimri-Lim’s family had been ousted from Mari by Shamshi-Adad, and he grew up under the protection of the king of Aleppo.',
+      what: 'After Shamshi-Adad’s death Zimri-Lim seized Mari and became its king, resisting Eshnunna and quelling the revolt of the Benjaminite tribes.',
+      consequence: 'His palace became the heart of the kingdom, and its archives made the reign one of the best documented in ancient history.',
+    },
+    secondary: {
+      cause: 'Mari sat on the Euphrates between the Tigris lands and the steppe, the hinge of the Jazira’s trade and of the letters between great kings; Shamshi-Adad of Ekallatum had taken it for his son, and the city’s old dynasty had taken refuge with Aleppo.',
+      what: 'The Wikipedia article prints the reign as ca. 1775 to 1761 BC: Zimri-Lim seized Mari after Shamshi-Adad’s death, held the Jazira as suzerain, faced the growing ambitions of the Babylonian king, and likely died during the capture of Mari in 1761 BC, which preceded the city’s destruction. The archived World History Encyclopedia article prints the same range and adds the alliance with Hammurabi of Babylon, who then turned on him and destroyed the city circa 1761.',
+      consequence: 'The palace he ruled from became the administrative heart of the kingdom, its storerooms and its queen Shibtu’s household documented by the extensive tablets the Babylonian conquerors left behind when they looted the palace at the end of the reign.',
+    },
+    university: {
+      cause: 'Mari was the hinge of the middle Euphrates, the river city whose position on the trade routes between the Jazira, Aleppo and Babylonia made it the prize of every western power; Shamshi-Adad I of Ekallatum had built the first Assyrian kingdom by taking it, and his sons held it after him. The old dynasty of Mari, of whom Zimri-Lim was a member, fled to Aleppo, and the city waited for the opportunity that Shamshi-Adad’s death opened.',
+      what: 'The Wikipedia article gives the reign as ca. 1775 to 1761 BC and the seizure after Shamshi-Adad’s death, with Zimri-Lim resisting Eshnunna, quelling the Benjaminite tribes and ruling the Jazira as suzerain; the palace was the heart of the administration, with storerooms, a large female staff under Queen Shibtu and the extensive cuneiform archives the Babylonian conquerors left when they looted the palace at the end of the reign. The archived World History Encyclopedia article prints the height of Mari under Zimri-Lim, 1775 to 1761 BCE, and the alliance with Hammurabi of Babylon that ended in the city’s destruction circa 1761; the archived Livius article on the Babylonian empire records the same arc: Hammurabi and Zimrilim waged war against Aššur together, then the Babylonians attacked their ally and Mari was sacked.',
+      consequence: 'The archives are the point: a reign otherwise known mostly from its enemies’ lists is instead one of the best-documented in ancient history, because the palace texts survived in the hands of the conquerors who destroyed it. Hammurabi’s sack ended the city, but not the record; Mari’s name outlived its walls, and the tablets are still read.',
+    },
+  },
+  story: {
+    cause: 'Shamshi-Adad took Mari. His line pushed Zimri-Lim into exile.',
+    what: 'After Shamshi-Adad died, Zimri-Lim seized the city. He kept the palace and the archives.',
+    consequence: 'Mari reached its height. Hammurabi would end it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Zimri-Lim', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/', publisher: 'World History Encyclopedia' },
+    { url: 'https://www.livius.org/articles/place/babylonian-empire/', publisher: 'Livius.org' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/article/106/history-of-assyria/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const telepinuEdict: EraEvent = {
+  id: 'telipinu_edict',
+  date: '-1500',
+  precision: 'year',
+  title: 'Telepinu’s Edict fixes succession for the Hittite throne',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Hittites'],
+  figures: [],
+  note: 'The Wikipedia article and the archived Britannica both give the reign of Telepinu as c. 1525 to 1500 BC, and neither prints a year for the Edict attributed to him; the card uses c. 1500 BC, the closing year of the range both print. Britannica adds that Telipinus seized the throne during a dynastic power struggle, and that the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC.',
+  mapNote: 'Hattusa, the Hittite capital in Anatolia, is the seat of the throne whose succession the Edict fixed. Neither publisher prints the place of issue; the point marks the capital of the Old Kingdom, the same ground the earlier Hittite cards pin.',
+  levels: {
+    primary: {
+      cause: 'Royal murders had torn the Hittite kingdom for decades, and the empire had shrunk to its heartland.',
+      what: 'Telepinu, the last king of the Old Kingdom, drew up an Edict that dictated the laws of succession for the Hittite throne.',
+      consequence: 'The Edict set the throne by rank: a son of the first rank first, then a son of the second rank.',
+    },
+    secondary: {
+      cause: 'At the start of his reign the empire had contracted to its core, losing the conquests of Hattusili I and Mursili I, and the previous decades had been filled with royal murders.',
+      what: 'The Wikipedia article prints the Edict’s rule in translation: let a prince, a son of the first rank only, be installed as king; if no first-rank prince exists, let a son of the second rank become king; if there is no male issue, let an antiyant-husband taken for a first-rank daughter become king. The archived Britannica prints the frame: Telipinus seized the throne during a dynastic power struggle, and during his reign he attempted to end lawlessness and to regulate the royal succession.',
+      consequence: 'Britannica adds that the Edict designated the pankus, a general assembly, as high court in cases of constitutional crimes, and that in the case of murder even the king was subject to its jurisdiction. The initiative seems to have been successful: the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC.',
+    },
+    university: {
+      cause: 'The Old Kingdom’s reach had been won under Hattusili I and Mursili I — Arzawa in the west, Mitanni in the east, the Kaskian lands in the north, Kizzuwatna in the south — and by Telepinu’s reign all of it was lost, the empire contracted to its core territories. The royal house itself was the danger: Wikipedia prints that Telepinu ruled as husband of the daughter of Huzziya I, the preceding king, a member of the house whose murders the Edict then regulated, while Britannica prints that he seized the throne during a dynastic power struggle.',
+      what: 'The Edict of Telepinu is the surviving answer, and Britannica calls its stipulations one of the best sources available for a study of the Hittite Old Kingdom. Wikipedia prints the succession rule: a prince of the first rank only is to be installed as king; failing a first-rank prince, a son of the second rank becomes king; failing male issue, an antiyant-husband taken for a first-rank daughter becomes king. Britannica prints the court the Edict raised: the pankus, a general assembly, as high court in cases of constitutional crimes, with the king himself subject to its jurisdiction in murder.',
+      consequence: 'Neither publisher prints a year for the Edict; both print the reign, c. 1525 to 1500 BC, and the card dates the law to c. 1500 BC, the closing year of that shared range. What Britannica adds is the afterlife: the stipulations of the edict were generally observed until the end of the New Kingdom, c. 1400 to 1190 BC, after which historical records fail until the beginning of the 14th century BC. The law outlived the kingdom that fixed it, though the season of the decree itself stays a round year at the reign’s end.',
+    },
+  },
+  story: {
+    cause: 'Kings had been killed to seize the throne. The realm barely held its core.',
+    what: 'Telepinu wrote a law deciding who inherits the crown.',
+    consequence: 'The order bound the royal house for centuries.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Telipinu', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Telipinus-Hittite-king', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const amarnaLetters: EraEvent = {
+  id: 'amarna_letters',
+  date: '-1350',
+  precision: 'year',
+  title: 'The Amarna letters bind Egypt to the great kings of Asia',
+  kind: 'diplomacy',
+  fronts: ['africa', 'asia'],
+  countries: ['Egypt', 'Babylon', 'Assyria', 'Mitanni'],
+  figures: ['akhenaten'],
+  note: 'The Wikipedia article counts more than three hundred diplomatic tablets, most of them in Akkadian cuneiform, with correspondence from the reigns of Amenhotep III and Akhenaten, and names Tushratta of Mitanni, Abdi-Heba of Jerusalem and Rib-Hadda of Byblos among the writers. The archived World History Encyclopedia article on Hatti dates the whole run to at most thirty years, from ca. 1365 to 1335. The card uses c. 1350 BC, a round year inside that shared window; the archive spans reigns rather than a single season.',
+  mapNote: 'The point marks Amarna in Egypt, the ruined city where the clay tablets of the correspondence were stored and later dug out; it is the same ground the earlier Akhenaten card pins.',
+  levels: {
+    primary: {
+      cause: 'Egypt kept a wide correspondence, and foreign kings wrote to Pharaoh for gold, grain and soldiers.',
+      what: 'The Amarna letters are over three hundred clay tablets of state correspondence, written in cuneiform rather than Egyptian.',
+      consequence: 'The bundle carries the voices of Babylonia, Assyria, Mitanni and the city kings of Canaan in one archive.',
+    },
+    secondary: {
+      cause: 'The diplomacy of the fourteenth century before the common era ran through correspondence between the Egyptian court and the ruling houses of Babylonia, Assyria and Mitanni, together with the city kings of Syria and Canaan, who looked to Pharaoh for grain, gold and troops when raiders pressed their borders.',
+      what: 'The Wikipedia article counts more than three hundred diplomatic letters among the tablets, most of them in Akkadian, the language of diplomacy then, with one long letter in Hurrian. The archived World History Encyclopedia dates the whole run to at most thirty years, from about 1365 to 1335, and names Mitanni, Babylonia, Assyria and Hatti among the correspondents.',
+      consequence: 'Rib-Hadda of Byblos pleaded for military help in over fifty-eight letters; Abdi-Heba of Jerusalem wrote against the raiders at his city; Tushratta of Mitanni appears among the writers the tablets name. The bundle shows a society of great kings addressing one another as brothers.',
+    },
+    university: {
+      cause: 'Before the tablets surfaced, the diplomacy of the Late Bronze Age was known mostly from the monuments of Egypt and from the debts, marriages and truces kings recorded there; the correspondence itself, stored as state papers at Akhetaten, preserved the actual voices of the other courts, including the complaints of vassals whose cities were being harried from across the frontier.',
+      what: 'The Wikipedia article prints the make of the archive: over 300 diplomatic letters, the remainder literary and educational school tablets; most written in a variety of Akkadian sometimes called Canaanite-Akkadian, with one long letter, EA 24, in a late dialect of Hurrian. The archived World History Encyclopedia prints the frame: correspondence between the Egyptian pharaoh and the kings of Mitanni, Babylonia, Assyria and Hatti, covering at most thirty years from ca. 1365 to 1335, most of it in Babylonian, with two letters in Hittite and one each in Hurrian and Assyrian.',
+      consequence: 'The tablets name the players the older histories had left anonymous: Tushratta of Mitanni, Labaya of Shechem, Abdi-Heba of Jerusalem and Rib-Hadda of Byblos, who in over 58 letters pleaded for Egyptian military help. Local diggers found the tablets around 1887 in the ruined city of Amarna and sold them into the antiquities market; the archive now anchors the diplomacy of the age, from the gold complaints of the Kassite kings to the pressure on the Canaanite coast.',
+    },
+  },
+  story: {
+    cause: 'Egypt and the great kings of Asia kept in touch by letter. Their clerks wrote the drafts on clay.',
+    what: 'Clay tablets from Amarna carry the diplomacy of the age. Over three hundred letters link Pharaoh to the great kings.',
+    consequence: 'The archive slept at Amarna until diggers found it. The letters now speak from museum cases.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Amarna_letters', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const hammurabiEshnunna1762: EraEvent = {
+  id: 'hammurabi_eshnunna_1762',
+  date: '-1762',
+  precision: 'year',
+  title: 'Hammurabi occupies Eshnunna in his thirty-first year',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Babylon', 'Eshnunna'],
+  figures: ['hammurabi'],
+  note: 'The Wikipedia article on Eshnunna prints the occupation in 1762 BC, in Year 31 of Hammurabi of Babylon, and says the Babylonians returned the titular deity of Assur, which Eshnunna had taken when it captured that city. The Wikipedia life of Hammurabi places the move just after the Elamite troops withdrew from Eshnunna. The archived World History Encyclopedia sequences the same conquests — Mari, then Ashur, then Eshnunna — and prints that by 1755 BCE Hammurabi ruled all of Mesopotamia. The card uses 1762, the year the Eshnunna record prints.',
+  mapNote: 'The point marks Eshnunna in the Diyala valley of Iraq, the city-state Hammurabi occupied in his thirty-first year; the ground the Elamite wars of the same reign also touch.',
+  levels: {
+    primary: {
+      cause: 'Elamite troops had pressed toward Babylon, and Eshnunna stood in the way of both powers.',
+      what: 'In 1762 BC, in the thirty-first year of his reign, Hammurabi occupied the city of Eshnunna.',
+      consequence: 'Babylon returned the chief god of Assur to that city, which Eshnunna had earlier taken.',
+    },
+    secondary: {
+      cause: 'The kingdom of Elam, with its heartland in the south-west of what is now Iran, moved to expand into the Mesopotamian plain and struck first at Eshnunna; Babylon and its allies in Mari and the north repelled the Elamites with difficulty, and the invaders withdrew from the city.',
+      what: 'The Wikipedia article on Eshnunna prints the year-name: in 1762 BC, in Year 31 of Hammurabi of Babylon, the Babylonians occupied the city, and Hammurabi returned the titular deity of Assur, which Eshnunna had removed when it captured Assur. The life of Hammurabi adds that, in the wake of the Elamite withdrawal, he sought to bring Eshnunna under his control.',
+      consequence: 'The archived World History Encyclopedia prints the same run of conquests from another angle: from Mari, Hammurabi marched on Ashur, took the region of Assyria and finally Eshnunna, so that by 1755 BCE he ruled all of Mesopotamia. The occupation closed the road east.',
+    },
+    university: {
+      cause: 'Eshnunna, a Sumerian city of the Diyala valley under the god Tishpak, had long balanced between Elam and Babylon; its kings had married into Elam, and its later kings fought both ways. When Elam moved to seize the trade routes of the plain, the balance broke: the alliance of Hammurabi with Mari pressed the Elamites back, and the year-names of his court recorded the withdrawal of the Elamite troops from Eshnunna.',
+      what: 'The record the Wikipedia article prints is a year-name: the year Hammurabi took Eshnunna, in Year 31, when the Babylonians occupied the city and returned the titular deity of Assur, which Eshnunna had carried off when it captured Assur. The same article prints the diplomacy around the move: a Mari letter shows Hammurabi weighing whether to annex Eshnunna outright or install a local king, and the archived World History Encyclopedia prints the later frame, the march from Mari through Ashur to Eshnunna, by which 1755 BCE all Mesopotamia answered to Babylon.',
+      consequence: 'The fate of Silli-Sin, the last king the Eshnunna record names, is unknown; the city passed into the Babylonian kingdom that now reached from the lower rivers toward the upper. The god of Assur, returned to its shrine, marked the transfer of lordship from the Diyala kingdom to Babylon, and the conquest set the frame for the wars that followed.',
+    },
+  },
+  story: {
+    cause: 'Elam had pressed into the east. Eshnunna stood between the invaders and Babylon.',
+    what: 'In his thirty-first year Hammurabi moved on Eshnunna. The Babylonians occupied the city.',
+    consequence: 'He sent the god of Assur home. Eshnunna had taken it when it seized that city.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eshnunna', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+export const hammurabiAccession1792: EraEvent = {
+  id: 'hammurabi_accession_1792',
+  date: '-1792',
+  precision: 'year',
+  title: 'Hammurabi takes the throne of Babylon',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: ['hammurabi'],
+  note: 'Wikipedia prints the reign as c. 1792 to c. 1750 BC and says Hammurabi was preceded by his father, Sin-muballit; its dating section places the middle chronology at 1792 to 1750 BC. The archived World History Encyclopedia prints the same span, reigned 1792-1750 BCE, and says Hammurabi assumed the throne from his father, Sin-Muballit; its Babylon article says the prince ascended upon the abdication of his father. The shorter World History timeline prints 1795 BCE for the start of the reign. The card uses 1792, the year the Wikipedia record and the longer World History account both print.',
+  mapNote: 'The point marks Babylon on the Euphrates in Iraq, the seat Hammurabi ruled from after his father abdicated; the same ground the sack-of-Babylon cards pin.',
+  levels: {
+    primary: {
+      cause: 'The Amorite king of Babylon had a son who would inherit, and the throne changed hands.',
+      what: 'Hammurabi became king of Babylon in 1792 BC, succeeding his father Sin-Muballit.',
+      consequence: 'The new reign began with a small kingdom surrounded by older rival powers.',
+    },
+    secondary: {
+      cause: 'The city of Babylon, under the Amorite dynasty, had grown under Sin-Muballit with public works but had not expanded the kingdom or competed with the rival city of Larsa; the succession therefore handed Hammurabi a throne whose reach stopped at the walls of its own city.',
+      what: 'The Wikipedia article prints the reign as c. 1792 to c. 1750 BC and names Sin-muballit as predecessor; its dating section prints the middle chronology, 1792 to 1750 BC. The archived World History Encyclopedia prints the same span and says Hammurabi assumed the throne from his father; its Babylon article adds that he ascended upon the abdication of his father.',
+      consequence: 'From that throne Hammurabi later conquered the kingdoms of Larsa, Eshnunna and Mari, bringing almost all of Mesopotamia under Babylonian rule; the accession year is the starting point the chronologies reckon from.',
+    },
+    university: {
+      cause: 'The Amorite family that ruled Babylon traced its rise to the years before 1984 BC, when its members already held the throne; Sin-Muballit, the fifth king, completed public works but could not expand the kingdom or compete with Larsa. The middle chronology, which the Wikipedia dating section calls generally the most accurate, places the accession at 1792 BC, against high and low reckonings of 1848 and 1728 BC.',
+      what: 'The Wikipedia article prints the king as the sixth of the First Dynasty of Babylon, reigning from c. 1792 BC to c. 1750 BC, preceded by his father Sin-muballit; a map caption prints the Babylonian territory upon his ascension at c. 1792 BC. The archived World History Encyclopedia prints the same reign, 1792-1750 BCE, and the manner of it: the obscure Amorite prince ascended the throne upon the abdication of his father, King Sin-Muballit, and fairly quickly transformed the city into one of the most powerful in Mesopotamia.',
+      consequence: 'The shorter World History timeline prints 1795 BCE for the start of the reign and dates the walls of Babylon to c. 1792; the divergence is a chronology question, not a question of the event. What every account shares is the transfer itself: a father abdicating, a son taking the throne of Babylon, and a kingdom that within two decades would answer to one king from the lower rivers to the middle Euphrates.',
+    },
+  },
+  story: {
+    cause: 'Sin-Muballit ruled Babylon, but the kingdom stayed small. It could not expand against its rivals.',
+    what: 'Hammurabi ascended the throne when his father abdicated. The middle reckoning dates it 1792 BC.',
+    consequence: 'Rivals in Larsa, Eshnunna and Mari soon felt his hand. The kingdom began to push outward.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/babylon/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   hammurabiLarsa,
   hammurabiMari,
+  hammurabiCode1750,
   thutmoseMitanni,
   idrimiAlalakh,
   saushtatarAshur,
@@ -2191,6 +2716,17 @@ export const ANTIQUITY_2000_1200_EVENTS: EraEvent[] = [
   tutankhamunMemphis,
   thutmoseIEuphrates,
   mursiliArzawa,
+  codeHammurabi,
+  untashDurUnash,
+  seqenenraAvaris,
+  kamoseKush,
+  kamoseHyksos,
+  burnaBuriashEgypt,
+  zimriLimMari,
+  telepinuEdict,
+  amarnaLetters,
+  hammurabiEshnunna1762,
+  hammurabiAccession1792,
 ];
 
 export const anitta: EraFigure = {
@@ -2235,11 +2771,215 @@ export const ANTIQUITY_2000_1200_FIGURES: EraFigure[] = [
   mursiliIi,
 ];
 
+const codeHammurabiPlace: EraLine = {
+  id: "code_hammurabi_place",
+  name: "Babylon",
+  from: "-1750",
+  to: "-1750",
+  domain: 'land',
+  mover: "Babylon",
+  summary: "Hammurabi ruled from Babylon, where his code of laws was set up; the stele was later carried off to Susa as plunder.",
+  waypoints: [{ name: "Babylon", lat: 32.5447132, lng: 44.4318143 }],
+  sources: codeHammurabi.sources,
+};
+
+const untashDurUnashPlace: EraLine = {
+  id: "untash_dur_unash_place",
+  name: "Chogha Zanbil",
+  from: "-1250",
+  to: "-1250",
+  domain: 'land',
+  mover: "Elam",
+  summary: "Untash-Napirisha founded the religious city Dur-Untash, known today as Chogha Zanbil, southeast of Susa.",
+  waypoints: [{ name: "Chogha Zanbil", lat: 32.0090841, lng: 48.5216566 }],
+  sources: untashDurUnash.sources,
+};
+
+const seqenenraAvarisPlace: EraLine = {
+  id: 'seqenenra_avaris_place',
+  name: 'Avaris',
+  from: '-1580',
+  to: '-1580',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary:
+    'Seqenenra Taa marched on the Hyksos capital Avaris and was killed in battle; the encyclopedia’s mummy evidence and the Theban defeat left the war unfinished.',
+  waypoints: [{ name: 'Avaris', lat: 30.7860137, lng: 31.8228480 }],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+  ],
+};
+
+const kamoseKushPlace: EraLine = {
+  id: 'kamose_kush_place',
+  name: 'Thebes',
+  from: '-1554',
+  to: '-1554',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary:
+    'Kamose campaigned against Kush before his third year and captured the Hyksos courier bearing the letter to the ruler of Kush; the Karnak stelae recounting the campaign were erected at Thebes.',
+  waypoints: [{ name: 'Thebes', lat: 25.702096, lng: 32.647186 }],
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+  ],
+};
+
+const kamoseHyksosMarch: EraLine = {
+  id: 'kamose_hyksos_march',
+  name: 'Thebes to Avaris',
+  from: '-1553',
+  to: '-1553',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Egypt',
+  summary:
+    'In his third year Kamose sailed north from Thebes against the Hyksos, took the stronghold at Nefrusy, captured a Hyksos courier, and sailed past the Hyksos capital Avaris itself.',
+  waypoints: [
+    { name: 'Thebes', lat: 25.702096, lng: 32.647186 },
+    { name: 'Avaris', lat: 30.7860137, lng: 31.8228480 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Kamose', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Kamose',
+      publisher: 'Encyclopaedia Britannica',
+    },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/Hyksos/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+const burnaBuriashEgyptPlace: EraLine = {
+  id: 'burna_buriash_egypt_place',
+  name: 'Burna-Buriash II writes to Egypt',
+  from: '-1350',
+  to: '-1350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Burna-Buriash II wrote to the pharaohs from Babylon, the Kassite capital; the nine Amarna letters of the exchange are its surviving minutes.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Burna-Buriash_II', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Burnaburiash', publisher: 'Britannica' },
+  ],
+};
+
+const zimriLimMariPlace: EraLine = {
+  id: 'zimri_lim_mari_place',
+  name: 'Zimri-Lim seizes Mari',
+  from: '-1775',
+  to: '-1775',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Mari',
+  summary: 'Zimri-Lim seized Mari after Shamshi-Adad’s death and ruled from its royal palace; the point marks the Euphrates city.',
+  waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Zimri-Lim', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/20260714011421/https://www.worldhistory.org/article/2900/12-great-cities-of-ancient-mesopotamia/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const telepinuEdictPlace: EraLine = {
+  id: 'telipinu_edict_place',
+  name: 'Hattusa',
+  from: '-1500',
+  to: '-1500',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Hittites',
+  summary: 'Telepinu, last king of the Hittite Old Kingdom, drew up the Edict fixing succession for the throne around 1500 BC; the point marks Hattusa, the capital.',
+  waypoints: [{ name: 'Hattusa', lat: 40.0215368, lng: 34.6092255 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Telipinu', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Telipinus-Hittite-king', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const amarnaLettersPlace: EraLine = {
+  id: 'amarna_letters_place',
+  name: 'Amarna',
+  from: '-1350',
+  to: '-1350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'The Amarna letters, a clay archive of state correspondence, are marked by a single point at Amarna in Egypt, the ruined city where the tablets were stored.',
+  waypoints: [{ name: 'Amarna', lat: 27.659703, lng: 30.9039095 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Amarna_letters', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/hatti/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const hammurabiEshnunnaPlace: EraLine = {
+  id: 'hammurabi_eshnunna_place',
+  name: 'Eshnunna',
+  from: '-1762',
+  to: '-1762',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Hammurabi occupied Eshnunna in his thirty-first year; the point marks the Diyala city-state in what is now Iraq.',
+  waypoints: [{ name: 'Eshnunna', lat: 33.4854617, lng: 44.7286194 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eshnunna', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const hammurabiAccessionPlace: EraLine = {
+  id: 'hammurabi_accession_place',
+  name: 'Babylon',
+  from: '-1792',
+  to: '-1792',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary: 'Hammurabi took the throne of Babylon in 1792 BC; the single point marks the city of the Amorite dynasty on the Euphrates.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/babylon/', publisher: 'World History Encyclopedia' },
+  ],
+};
+
+const hatshepsutPuntPlace: EraLine = {
+  id: 'hatshepsut_punt_place',
+  name: 'Thebes',
+  from: '-1470',
+  to: '-1470',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Egypt',
+  summary: 'The Punt expedition planted its living myrrh trees at Dayr al-Baḥrī and carved the voyage in the temple reliefs; the point marks Thebes, the city that holds that sanctuary.',
+  waypoints: [{ name: 'Thebes', lat: 25.702096, lng: 32.647186 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hatshepsut', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Hatshepsut', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   kaneshKarumPlace,
   anittaHattusaPlace,
   hammurabiLarsaPlace,
   hammurabiMariPlace,
+  hammurabiCode1750Place,
   thutmoseMitanniPlace,
   idrimiAlalakhPlace,
   saushtatarAshurPlace,
@@ -2261,6 +3001,18 @@ export const ANTIQUITY_2000_1200_LINES: EraLine[] = [
   uluburun1320Place,
   durKurigalzuPlace,
   tutankhamunMemphisMarch,
+  codeHammurabiPlace,
+  untashDurUnashPlace,
+  seqenenraAvarisPlace,
+  kamoseKushPlace,
+  kamoseHyksosMarch,
+  burnaBuriashEgyptPlace,
+  zimriLimMariPlace,
+  telepinuEdictPlace,
+  amarnaLettersPlace,
+  hammurabiEshnunnaPlace,
+  hammurabiAccessionPlace,
+  hatshepsutPuntPlace,
 ];
 
 export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
@@ -2269,6 +3021,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
   { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
   { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
+  { lineId: 'hammurabi_code_1750_place', eventId: 'hammurabi_code_1750', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
@@ -2293,4 +3046,17 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'dur_kurigalzu_place', eventId: 'dur_kurigalzu', at: 0 },
   { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 0 },
   { lineId: 'tutankhamun_memphis_march', eventId: 'tutankhamun_memphis', at: 1 },
+  { lineId: 'code_hammurabi_place', eventId: 'code_hammurabi', at: 0 },
+  { lineId: 'untash_dur_unash_place', eventId: 'untash_dur_unash', at: 0 },
+  { lineId: 'seqenenra_avaris_place', eventId: 'seqenenra_avaris', at: 0 },
+  { lineId: 'kamose_kush_place', eventId: 'kamose_kush', at: 0 },
+  { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 0 },
+  { lineId: 'kamose_hyksos_march', eventId: 'kamose_hyksos', at: 1 },
+  { lineId: 'burna_buriash_egypt_place', eventId: 'burna_buriash_egypt', at: 0 },
+  { lineId: 'zimri_lim_mari_place', eventId: 'zimri_lim_mari', at: 0 },
+  { lineId: 'telipinu_edict_place', eventId: 'telipinu_edict', at: 0 },
+  { lineId: 'amarna_letters_place', eventId: 'amarna_letters', at: 0 },
+  { lineId: 'hammurabi_eshnunna_place', eventId: 'hammurabi_eshnunna_1762', at: 0 },
+  { lineId: 'hammurabi_accession_place', eventId: 'hammurabi_accession_1792', at: 0 },
+  { lineId: 'hatshepsut_punt_place', eventId: 'hatshepsut_punt_expedition', at: 0 },
 ];

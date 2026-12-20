@@ -508,6 +508,48 @@ export const nechoIi: EraFigure = {
   ],
 };
 
+export const jerusalem597: EraEvent = {
+  id: 'jerusalem_597',
+  date: '-597',
+  precision: 'year',
+  title: 'Nebuchadnezzar captures Jerusalem and carries off its king',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Babylonia', 'Judah'],
+  figures: ['nebuchadnezzar_ii'],
+  note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
+  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  levels: {
+    primary: {
+      cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
+      what: 'In 597 BC Nebuchadnezzar took Jerusalem, captured its king, and carried him off to Babylon; the chronicle says he collected the city’s massive tribute and went back.',
+      consequence: 'A king of Babylon’s choosing ruled in Judah, and the deportation opened the road to the final war that destroyed the city.',
+    },
+    secondary: {
+      cause: 'The challenge had opened years before the march: Judah’s king Jehoiakim had begun openly to defy Babylonian authority, counting on Egypt to lend support to his cause, and the king of Babylon answered with a march.',
+      what: 'The dynasty history dates the capture to the month of Addaru, early in 597 BC, on the second day: the city was taken, the king captured, and the captive carried to Babylonia. The life names the deportee Jehoiachin; the dynasty history prints Jeconiah, the son who replaced his father during the siege. A king of the victor’s choice was installed, the massive tribute collected, and the army went home.',
+      consequence: 'The captive king survived in Babylonia, fed at the palace and still titled king of the land of Judah in the latest records of the dynasty history; the uncle Zedekiah, installed by the victor, ruled in his place until the revolt that brought the destruction.',
+    },
+    university: {
+      cause: 'The two accounts agree on the capture and disagree on the details around it. The dynasty history frames the war as the answer to a vassal who had begun openly to challenge Babylonian authority while counting on Egypt, and it quotes the Babylonian Chronicle for the march itself; the life ties the same capture to a campaign season that began with an attack on the Arab tribes of northwestern Arabia made in preparation for the occupation of Judah.',
+      what: 'The chronicle, quoted by the dynasty history, is the oldest dated witness: the seventh year, the month of Kislimu, the king of Akkad musters his troops, marches to the Levant, and quarters facing the city of Judah; in Addaru, early in 597 BC, on the second day, he takes the city, captures the king, installs a king of his choice, collects its massive tribute, and returns to Babylon. The life names the deportee Jehoiachin; the dynasty history prints Jeconiah, son of Jehoiakim, who had replaced his father during the siege, and adds that the captive survived in Babylonia, fed at the palace, titled king of the land of Judah. Zedekiah, the captive’s uncle, was installed in his place as king of Judah.',
+      consequence: 'The capture did not end Judah’s defiance; it postponed it. The installed king revolted, and the city that had paid the tribute was destroyed and its temple razed in the war that followed. What the 597 campaign establishes is the mechanism: a vassal who counts on a foreign protector is brought to heel, his king is carried off, and the empty throne is filled by the overlord’s choice — a template his Assyrian predecessors had used before him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Judah’s king turned against Babylon. He counted on Egypt’s help.',
+    what: 'Nebuchadnezzar marched and took Jerusalem in 597. The king was carried off to Babylon.',
+    consequence: 'A new king ruled Judah. The tribute went to Babylon.',
+  },
+};
+
 export const jerusalem587: EraEvent = {
   id: 'jerusalem_587',
   date: '-587',
@@ -706,6 +748,171 @@ export const memphis671: EraEvent = {
   },
 };
 
+export const taharqaMemphis690: EraEvent = {
+  id: 'taharqa_memphis_690',
+  date: '-690',
+  precision: 'year',
+  title: 'Taharqa crowned king at Memphis',
+  kind: 'succession',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: "Both records place the coronation at Memphis and the year at 690 BC: Wikipedia gives the reign as 690 to 664 BC and quotes the Kawa stela in which Taharqa says he received the crown in Memphis after the Falcon flew to heaven, while Livius.org prints that he was crowned king in c.690 in Memphis. The stela never names the predecessor; the identification of Shabaka is the modern reading, and the silence has fed the view that Taharqa seized the throne rather than inherited it. The map keeps the single Memphis point already drawn for the Assyrian capture of 671 BC.",
+  mapNote:
+    'Memphis is where Taharqa received the crown, the ancient capital of the Egyptian kingdom; the single point already drawn for the Assyrian capture of 671 BC marks the same city.',
+  levels: {
+    primary: {
+      cause: 'The Kushite kingdom ruled Egypt from the south, and its king Shabaka was dead. Taharqa, a prince of that royal house, moved north to claim the throne.',
+      what: 'Taharqa received the crown at Memphis, the ancient capital of the Egyptian kingdom, and ruled both Egypt and Kush under one king.',
+      consequence: 'His dynasty held the two lands for twenty-six years, and its kings restored old temples and raised new ones from Nubia to the delta.',
+    },
+    secondary: {
+      cause: 'Kush ruled Egypt from its southern capital, and the throne changed hands when Shabaka died. The Kawa stela says Taharqa received the crown after the falcon flew to heaven, yet the stone leaves the dead king unnamed, and the silence has fed the reading that he seized the throne rather than inherited it.',
+      what: 'Taharqa, son of Piye the first Kushite pharaoh, came north and was crowned at Memphis. From that city he ruled Egypt and Nubia as one kingdom, restoring old temples and raising new sanctuaries, among them the rock-cut temple at Kawa above the river.',
+      consequence: 'Taharqa reigned to 664 BC and became the best known of the Kushite rulers. His pyramids at Nuri and his temples in the two lands outlived the dynasty, and when Assyria finally broke its power in Egypt, the monuments he had raised still stood.',
+    },
+    university: {
+      cause: 'The accession of Taharqa sits on contested ground. The Kawa stela V, the fullest native account of his reign, states that he received the crown in Memphis after the falcon flew to heaven, but it leaves the predecessor unnamed, and scholars have read the silence as evidence that Taharqa took the throne in irregular fashion rather than by inheritance. The Serapeum stele fixes the length of the reign at twenty-six years and a fraction, giving 690 to 664 BC, and the crown was received at the ancient capital of the Egyptian kingdom.',
+      what: 'The coronation at Memphis bound the Kushite dynasty to the oldest symbols of Egyptian kingship, and Taharqa ruled the two lands as one kingdom, with authority running from the Egyptian delta into the Kushite heartland near the fourth cataract. His building programme is the best documented part of the reign: temples restored in Egypt and Nubia, new sanctuaries such as Kawa, and the first Kushite pyramid raised at Nuri for the southern royal cemetery.',
+      consequence: 'The dynasty ended in war. Esarhaddon of Assyria took Memphis in 671 BC and carried the royal family off as hostages, Taharqa fled south, and though he reoccupied Memphis in 669 BC, his last years were spent holding the two lands against Assyria. He died in 664 BC, was buried at Nuri, and his monuments kept the memory of Kushite Egypt alive long after the Assyrians had driven his successors out of the delta.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+  story: {
+    cause: 'Shabaka died. Taharqa, a Kushite prince, came north to Egypt for its throne.',
+    what: 'He took the throne at Memphis, the old capital. Egypt and Kush answered to one king.',
+    consequence: 'His family ruled on for a generation. New temples rose in the two lands.',
+  },
+};
+
+export const taharqaMemphis669: EraEvent = {
+  id: 'taharqa_memphis_669',
+  date: '-669',
+  precision: 'year',
+  title: 'Taharqa reoccupies Memphis',
+  kind: 'invasion',
+  fronts: ['africa'],
+  countries: ['Egypt', 'Kush'],
+  figures: [],
+  note: "The two records agree on the year and the city: Wikipedia says that in 669 BC Taharqa reoccupied Memphis as well as the Delta and recommenced intrigues with the king of Tyre, and Livius.org says that Taharqo fought back, reoccupied Memphis in 669 and forced the princes into submission. The event sits between the Assyrian capture of Memphis in 671 BC and the withdrawal that Esarhaddon’s death broke off; the sources split on the year of that death, 668 on the Wikipedia page and 669 in the Britannica life behind the 671 card, so no year is claimed here. The map keeps the single Memphis point already drawn for that earlier capture.",
+  mapNote:
+    'Memphis is the city Taharqa reoccupied in 669 BC, the capital the Assyrians had taken two years before; the single point already drawn for that capture marks it.',
+  levels: {
+    primary: {
+      cause: 'Esarhaddon of Assyria had taken Memphis in 671 BC and carried the royal family away as hostages. Taharqa, the Kushite king, had fled south, but he was still fighting for the two lands.',
+      what: 'In 669 BC Taharqa reoccupied Memphis and the delta, and forced the local princes back into submission.',
+      consequence: 'The Assyrians returned, and the recovery did not last; Egypt was finally lost to the Kushite house.',
+    },
+    secondary: {
+      cause: 'After the Assyrian capture of Memphis in 671 BC, Esarhaddon left native princes as governors in the delta and carried Taharqa’s relatives off to Assyria as hostages. The Kushite king withdrew south, but his authority never left the field, and he kept working for a return.',
+      what: 'In 669 BC Taharqa reoccupied Memphis and the delta and recommenced his intrigues with the king of Tyre, fanning revolt in Lower Egypt. The governors he had displaced submitted, and for a season the Kushite rule was whole again.',
+      consequence: 'Esarhaddon led his army to Egypt again, but death broke off the campaign and command passed to Ashurbanipal. The Assyrians defeated Taharqa once more and pushed south as far as Thebes, and the delta never returned to Kushite hands.',
+    },
+    university: {
+      cause: 'The reoccupation of 669 BC reverses the settlement Esarhaddon imposed after the capture of Memphis in 671. The Assyrian king left native governors in the delta, among them Necho of Sais, and drew hostages and tribute from the Kushite court; the horses and gold headdresses sent back to Assyria are recorded on cuneiform tablets. Taharqa’s return therefore reads as an attempt to undo that settlement before the Assyrian grip could harden.',
+      what: 'Taharqa reoccupied Memphis and the delta in 669 BC and recommenced his intrigues with Tyre, fanning revolt in Lower Egypt while the Assyrians held the strong points they had taken. The episode shows the Kushite capacity to rally the delta again even after the royal family had been carried off, and it forced Assyria to campaign a third time.',
+      consequence: 'The reversal was short. Esarhaddon died during the campaign, and his successor Ashurbanipal carried the war to its end, taking Memphis, sacking Thebes, and handing Egypt to the Assyrian-backed house of Necho. Taharqa’s line held Kush itself, and the two lands still remembered the Kushite kings long after the delta had slipped from their hands.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+  story: {
+    cause: 'Assyria had taken Memphis. The Kushite king Taharqa was in the south, ready to strike back.',
+    what: 'In 669 BC Taharqa retook Memphis and the delta. The local princes submitted to him again.',
+    consequence: 'The recovery was short. Assyria came again, and Egypt was lost for good.',
+  },
+};
+
+export const ashkelon604: EraEvent = {
+  id: 'ashkelon_604',
+  date: '-604',
+  precision: 'year',
+  title: 'Nebuchadnezzar captures Ashkelon',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Babylonia', 'Ashkelon'],
+  figures: ['nebuchadnezzar_ii'],
+  note: "Wikipedia prints the name Ascalon and dates the conquest to 604 BC: the Babylonian Chronicle records the city’s king captured and taken to Babylon, the city plundered and levelled to the ground, with modern excavation confirming destruction at this horizon. The archived Britannica life prints Ashkelon and places expeditions in Syria and Palestine from June to December of 604, with the submission of local states including Judah. The two names are the same coastal city. The map reuses the cached Nominatim town row for Ashkelon, the same coordinates the high-medieval Ascalon pin uses.",
+  mapNote:
+    'Ashkelon is the great port city on the Mediterranean coast that Nebuchadnezzar captured in 604 BC; the point marks its modern site in Israel.',
+  levels: {
+    primary: {
+      cause: 'Egypt had been broken at Carchemish, and Babylonian power now pressed on the coast. Ashkelon, a great port city, stood in the way.',
+      what: 'In 604 BC Nebuchadnezzar marched into the Levant and captured Ashkelon. The chronicle says the city’s king was taken to Babylon, and the city itself was plundered and levelled.',
+      consequence: 'The coastal cities submitted, and further Babylonian campaigns followed in the three succeeding years.',
+    },
+    secondary: {
+      cause: "Nebuchadnezzar had defeated the Egyptian army at Carchemish in 605 BC and taken the throne of Babylon in the same season. His father Nabopolassar’s death opened the reign, and the Levantine states, Judah among them, submitted and paid tribute, while the great port cities of the coast still held out.",
+      what: 'The Babylonian Chronicle records that in 604 BC Nebuchadnezzar campaigned in the Levant and conquered Ascalon, whose king was captured and taken to Babylon while the city was plundered and levelled to the ground. The campaign followed oaths of fealty from the rulers of Phoenicia, and excavation has confirmed that the city was destroyed at this point.',
+      consequence: 'The fall of Ashkelon opened the Levantine coast to Babylon. The submission of the local states, Judah among them, is recorded for the same season, and further campaigns to extend Babylonian control followed in the three succeeding years.',
+    },
+    university: {
+      cause: 'The Babylonian Chronicle preserves brief accounts of Nebuchadnezzar’s military activities in his first eleven years as king, and the entry for 604 BC is the fullest notice of his early Levantine policy. Egypt had been broken at Carchemish the year before, and the rulers of the coast had sworn fealty, but the great port cities remained the weak point of Babylonian control, and the chronicle’s account of the siege of an unnamed city shows how much of this reign rests on fragmentary stones.',
+      what: 'The chronicle says that in 604 BC Nebuchadnezzar campaigned in the Levant and conquered Ashkelon, whose king was captured and taken to Babylon while the city was plundered and levelled to the ground; modern excavation at the site has confirmed destruction at this horizon. The archived Britannica life places the expedition between June and December of 604, records the submission of the local states, Judah among them, and names the capture of the city. The campaign followed oaths of fealty from the rulers of Phoenicia.',
+      consequence: 'The fall of the port turned the Levantine shore over to Babylonian control, and the fate of its king, captured and carried to Babylon, became a standing image of the young reign. The chronicle’s brief entry for 604 anchors the modern chronology of Nebuchadnezzar’s early wars, from the fealty of Phoenicia to the clash with Egypt in 601 BC, when the Babylonian army suffered heavy losses and some vassals, Judah among them, slipped away.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Babylon had beaten Egypt at Carchemish. The coast now looked to the new king.',
+    what: 'In 604 BC Nebuchadnezzar took Ashkelon. Its king was carried off to Babylon.',
+    consequence: 'The coastal cities submitted. Babylon held the road to Egypt.',
+  },
+};
+
+export const babylon648: EraEvent = {
+  id: 'babylon_648',
+  date: '-648',
+  precision: 'year',
+  title: 'The siege of Babylon ends the civil war',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: ['ashurbanipal'],
+  note: 'Wikipedia dates the rebellion to 652 and the death of Shamash-shum-ukin to Ashurbanipal’s siege of Babylon in 648; the survey prints the fall of the city as 648/647 BCE and names Kandalu, an Assyrian official, placed on the Babylonian throne. The tradition of suicide by fire or self-immolation in the palace is reported as traditional belief, while the contemporary records say only that he met a cruel death and that the gods consigned him to fire and destroyed his life.',
+  mapNote: 'The point sits at Babylon, the city the siege closed and the fire gutted; the line marks where the civil war ended.',
+  levels: {
+    primary: {
+      cause: 'Ashurbanipal and his brother Shamash-shum-ukin ruled Assyria and Babylon as partners, but the brother grew restless and gathered enemies of the crown.',
+      what: 'In 652 BC the revolt opened; Ashurbanipal marched south, and the war ended with the siege of Babylon, the fall of the city, and the death of the rebel king in 648 BC.',
+      consequence: 'Babylon answered to Assyria alone, and the civil war drained the two kingdoms that had fought as one.',
+    },
+    secondary: {
+      cause: 'Esarhaddon had decreed that his youngest son Shamash-shum-ukin should be king of Babylon, and Ashurbanipal ordered a great coronation festival for his ascension, with the statue of the god Marduk returned to the people. The partnership did not hold: the brother took Assyrian villages and outposts and claimed them in the name of Babylon.',
+      what: 'In 652 BCE he openly rebelled, and when Ashurbanipal marched his army to the region the war that followed ended at Babylon. The city fell, and a great fire also spread within Babylon. The manner of the rebel’s death is preserved as tradition: the belief that he stepped into the flames or set himself and his family on fire in his palace, against the older records, which say only that he met a cruel death and that the gods consigned him to fire and destroyed his life.',
+      consequence: 'The survey says Ashurbanipal then set an Assyrian government official named Kandalu on the throne of Babylon, ending the rebel line without restoring a king of the rebel’s own house.',
+    },
+    university: {
+      cause: 'The dossier of the civil war is thin where it matters most. The dynasty history dates the rebellion to 652 and the king’s death to the siege of Babylon in 648; the survey prints the fall of the city as 648/647 BCE. The coalition the brother assembled is named only in general terms, and the manner of his death survives as tradition rather than as a text.',
+      what: 'Three details survive the silence. The first is the fire, which also spread within Babylon at the time of the city’s fall. The second is the appointment: the survey says Ashurbanipal set an Assyrian government official named Kandalu on the throne of Babylon, turning the rebel’s capital into a province answered from Nineveh. The third is the timing: at the same time Babylon fell, Elam erupted in civil war, the king of Elam had died and factions fought for the throne, and Ashurbanipal drove his army again into Elam, where Elamite cities burned.',
+      consequence: 'The civil war is the hinge between the empire’s height and its fall. Ashurbanipal came out of it the stronger king, but the war had broken the partnership that held Babylonia, and the rebel’s capital answered now to an Assyrian official. At the same time Babylon fell, Elam erupted in civil war, and Ashurbanipal drove his army again into Elam, where Elamite cities burned.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ashurbanipal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+  story: {
+    cause: 'The brother kings quarrelled. Shamash-shum-ukin rebelled against Assyria.',
+    what: 'Ashurbanipal besieged Babylon. The city fell in 648, and the rebel king died.',
+    consequence: 'The civil war ended. Babylon answered to Assyria now.',
+  },
+};
+
 export const susa647: EraEvent = {
   id: 'susa_647',
   date: '-647',
@@ -860,6 +1067,45 @@ const ashurNineveh612: EraLine = {
   ],
 };
 
+const jerusalem597Place: EraLine = {
+  id: 'jerusalem_597_place',
+  name: 'Jerusalem',
+  from: '-597',
+  to: '-597',
+  domain: 'land',
+  mover: 'Babylonia',
+  summary:
+    'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+const josiahReformPlace: EraLine = {
+  id: 'josiah_reform_place',
+  name: 'Jerusalem',
+  from: '-621',
+  to: '-621',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Josiah’s renewal centred on the temple in Jerusalem, where a book found during repairs turned the king’s reign.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Josiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
 const jerusalem587Place: EraLine = {
   id: 'jerusalem_587_place',
   name: 'Jerusalem',
@@ -952,6 +1198,78 @@ const memphis671Place: EraLine = {
   ],
 };
 
+const taharqaMemphis690Place: EraLine = {
+  id: 'taharqa_memphis_690_place',
+  name: 'Memphis',
+  from: '-690',
+  to: '-690',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kush',
+  summary: 'Taharqa received the crown at Memphis in 690 BC and ruled Egypt and Kush as one kingdom.',
+  waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+};
+
+const taharqaMemphis669Place: EraLine = {
+  id: 'taharqa_memphis_669_place',
+  name: 'Memphis',
+  from: '-669',
+  to: '-669',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kush',
+  summary: 'Taharqa reoccupied Memphis and the delta in 669 BC, reversing the Assyrian capture of 671.',
+  waypoints: [{ name: 'Memphis', lat: 29.8544582, lng: 31.2615188 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Taharqa', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/dynasty/25-dynasty-nubians/', publisher: 'Livius' },
+  ],
+};
+
+const ashkelon604Place: EraLine = {
+  id: 'ashkelon_604_place',
+  name: 'Ashkelon',
+  from: '-604',
+  to: '-604',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylonia',
+  summary:
+    'Nebuchadnezzar captured Ashkelon in 604 BC; its king was taken to Babylon and the city was plundered.',
+  waypoints: [{ name: 'Ashkelon', lat: 31.673851, lng: 34.5752428 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261005134210/https://www.britannica.com/biography/Nebuchadnezzar-II',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+const babylon648Place: EraLine = {
+  id: 'babylon_648_place',
+  name: 'Babylon',
+  from: '-648',
+  to: '-648',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'The siege of Babylon ended the civil war in 648 BC; the city fell and a great fire spread within it.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ashurbanipal', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Ashurbanipal/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 const susa647Place: EraLine = {
   id: 'susa_647_place',
   name: 'Susa',
@@ -1019,7 +1337,7 @@ export const elamKassite1158: EraEvent = {
   countries: ['Elam', 'Babylon'],
   figures: [],
   note: 'The chronology is not settled. Wikipedia gives the reign as about 1184 to 1155 BC on the middle chronology and dates the invasion of Kassite Babylonia to 1158 BC, while Britannica dates the destruction of the Kassite dynasty to about 1155 BC. Both accounts agree the campaign was led by Shutruk-Nahhunte and that the Kassite line ended in it.',
-  mapNote: 'The raid fell on the cities of the Babylonian plain, Babylon, Sippar and Eshnunna, carried out from the Elamite highland capital at Susa, whose later burning by Assyria is shown on this map.',
+  mapNote: 'The march runs from Susa, the Elamite highland capital, to Babylon on the plain; the raid fell on Babylon, Sippar and Eshnunna, and the later Assyrian burning of Susa is shown by its own line.',
   levels: {
     primary: {
       cause: 'A king of Elam, whose capital was Susa, went to war with the Kassite kings of Babylonia. His wife came from the Kassite royal family, and a change of king in Babylon gave him a reason to march.',
@@ -1477,7 +1795,762 @@ export const babylon626Place: EraLine = {
   sources: babylon626.sources,
 };
 
+export const tiglathPileserReforms: EraEvent = {
+  id: 'tiglath_pileser_reforms',
+  date: '-745',
+  precision: 'year',
+  title: 'Tiglath-Pileser III seizes the throne and remakes Assyria',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The dynasty history dates the reign 745 to 727 BC and records a revolt around the accession; many historians read him as a usurper who took the throne from Ashur-nirari V, his brother or father, while others read the same records as legitimate inheritance. He used the name Pulu as a young co-regent, and the eponym list makes him eponym holder only in his third regnal year, an anomaly the dynasty history connects to the disturbed accession. The place article prints his full title list, beginning with the great king and ending with king of the four corners of the world. The life of the king adds that in 729 or 728 BC he united the kingdoms of Assyria and Babylonia, and that his campaigns brought Syria and Palestine under his control.',
+  mapNote: 'The point sits at Ashur, the old city on the Tigris that gave the kingdom its name; the provinces and the moved populations belonged to the whole realm.',
+  levels: {
+    primary: {
+      cause: 'Assyria had been weak for generations, hemmed in by its enemies, and the throne changed hands in a revolt.',
+      what: 'Tiglath-Pileser III took the kingship in 745 BC, then remade the state: provinces replaced conquests, governors answered to the king, and conquered peoples were moved across the empire.',
+      consequence: 'The remaking opened the last and most remarkable age of Assyrian expansion, and the provinces he created outlived him.',
+    },
+    secondary: {
+      cause: 'Before Tiglath-Pileser, Assyria had been politically and militarily weak, restricted to its heartland after the collapse of the old empire. The throne passed to him amid a rebellion in 745 BC, and the chronology of the dynasty history prints his reign as 745 to 727 BC.',
+      what: 'He reorganised the territorial governorships, dividing larger provinces and appointing Assyrian officials answerable to him. His reign saw the beginning of frequent mass deportations: groups were moved from troublesome border regions to break local identities and supply labour where the empire needed them. In the Levant his campaigns brought Syria and Palestine under his control and ended the kingdom of Aram-Damascus, and in 729 BC he conquered Babylonia, becoming the first king to rule both kingdoms as sovereign.',
+      consequence: 'The reorganisation held. The provinces he created, staffed from the imperial centre, outlasted many of the conquests that made them, and the deportation policy continued under his successors until the empire itself fell.',
+    },
+    university: {
+      cause: 'The sources disagree about how he took the throne, not about when. The dynasty history records a revolt around the accession and notes that many historians conclude he was a usurper who seized the kingship from Ashur-nirari V, who was either his brother or his father, while others read the same records as legitimate inheritance. He had used the name Pulu as a young co-regent under previous kings, and in the last two years of his life he won the kingship of Babylon, under which name he is also known in that city.',
+      what: 'The royal inscriptions quoted by the dynasty history run the full imperial list: the great king, the mighty king, king of the universe, king of Assyria, king of Sumer and Akkad, king of the four corners of the world. The administrative revolution is the better attested half: governorships were reorganised, larger provinces divided, and Assyrian officials appointed to oversee local rulers. Mass deportation began with this reign, first to reduce local identities in conquered regions and second to recruit and move labourers, and it became common practice under his successors. The Levantine campaigns annexed territory and ended the kingdom of Aram-Damascus, and in 729 BC he conquered Babylonia.',
+      consequence: 'The reign is the hinge of the neo-Assyrian age. The expansion that followed ran on the provincial machine he built and on the labour that machine moved, and it carried the kingdom beyond the heartland its rivals had long held. The deportation policy outlived the empire itself, and the imperial titles he claimed became standard for the great kings who followed him.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tiglath-pileser-III',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Assyria was weak, and a rebellion emptied the throne. Tiglath-Pileser seized it.',
+    what: 'He remade the kingdom into provinces. Whole peoples moved to new homes.',
+    consequence: 'Assyria entered its most remarkable age under his remake.',
+  },
+};
+
+export const josiahReform: EraEvent = {
+  id: 'josiah_reform',
+  date: '-621',
+  precision: 'year',
+  title: 'Josiah launches a renewal centred on the temple of Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'The biography dates the renewal to about 621; the life of Josiah counts the 18th year of the reign, and both accounts print the reign as c. 640 to 609, so the year used here follows the biography inside that shared span. The book is named the Book of the Law by the life of Josiah, quoting 2 Kings, and found by Hilkiah the high priest during the ordered temple repairs; the biography calls it a book believed to contain covenantal provisions of premonarchic times. The reinstitution of the Passover is on the life of Josiah alone, and the label Deuteronomic Reform belongs to the biography. A seal of Nathan-melech, an official under Josiah, was discovered in situ in Jerusalem, the only extra-biblical find the life of Josiah prints.',
+  mapNote: 'The point sits at Jerusalem, the capital the renewal centred on and the city where the book was found; the temple repairs belong to the same campaign.',
+  levels: {
+    primary: {
+      cause: 'The Assyrian Empire was beginning to disintegrate and Egypt was still recovering from Assyrian rule, a power vacuum in which Jerusalem could govern itself, and King Josiah turned to the worship of his own house.',
+      what: 'In the 18th year of his reign a book found during temple repairs gave a decisive turn to his rule: the shrines were purged of foreign cults, and worship was centralised in Jerusalem.',
+      consequence: 'The renewal bore Josiah’s name and left a mark on religious tradition that outlived the king and the kingdom.',
+    },
+    secondary: {
+      cause: 'Josiah had become king at age eight after his father’s assassination, his reign running c. 640 to 609; the empire that had kept Judah in vassalage was collapsing, and the biography ties the renewal to the years when Assyrian authority could no longer be asserted in Jerusalem.',
+      what: 'The life of Josiah counts the 18th year of the reign: Hilkiah the high priest, sent to repair the temple with tax money, found a scroll during the work, the Book of the Law of 2 Kings, whose provisions on the covenant impressed the king deeply and gave a decisive turn to the reforms. The temple was purged of foreign cults and dedicated wholly to the worship of Yahweh, other shrines and idols were destroyed, worship was centralised in Jerusalem, and the reforms reached north, even to the bones of the dead priests of Bethel.',
+      consequence: 'Josiah also reinstituted Passover celebrations, on the life of Josiah alone, and the biography labels the whole program the Deuteronomic Reform; the king died in 609 at Megiddo, and the renewal outlived him.',
+    },
+    university: {
+      cause: 'The life of Josiah is candid that the evidence for the renewal is biblical: no direct reference to Josiah appears in contemporary texts from Egypt or Babylon, no inscriptions bear his name, and the accuracy of the depictions of the reforms is widely debated. The frame around the book is political: the Assyrian Empire beginning to disintegrate, Egypt still recovering, and a power vacuum in which Jerusalem governed itself.',
+      what: 'The book is the hinge. The life of Josiah names it the Book of the Law and tells the finding scene: Hilkiah the high priest, clearing the treasure room during the king’s ordered repairs, allegedly discovered a scroll described in 2 Kings 22:8 as a scroll of the Teaching, and the biography adds that its covenantal provisions of premonarchic times gave a decisive turn to the reforms. The temple lost its foreign cults and was dedicated wholly to the worship of Yahweh; the local sanctuaries were abolished and sacrifice concentrated at Jerusalem; the north felt the reach of the program, with the bones of the Bethel priests exhumed and burned on their altars. The Passover was reinstituted, and the biography labels the age’s answer the Deuteronomic Reform.',
+      consequence: 'The reform is the reason Josiah is studied at all: the biography says a reformation bears his name and left an indelible mark on religious tradition, and the life of Josiah measures the same reign by the book. The king died at Megiddo in 609, and the book-driven renewal outlived the kingdom that produced it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Josiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Josiah',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'Assyria was fading, and Judah governed itself. King Josiah looked inward.',
+    what: 'A book was found in the temple. Josiah purged the shrines and kept one worship.',
+    consequence: 'The renewal bore his name. Jerusalem kept the worship.',
+  },
+};
+
+export const carthage814: EraEvent = {
+  id: 'carthage_814',
+  date: '-814',
+  precision: 'year',
+  title: 'Settlers from Tyre found Carthage',
+  kind: 'rising',
+  fronts: ['mediterranean'],
+  countries: ['Tyre', 'Carthage'],
+  figures: [],
+  note: 'The founding year is traditional. Timaeus, quoted by Livius, gives 814 or 813 BC, and Justin gives 825 BC. Excavation dating once looked younger than the texts, because the oldest pottery seemed to postdate the foundation, but radiocarbon dates applied from the 1990s place the oldest finds in the last quarter of the ninth century BC. Wikipedia credits the legendary queen Dido, also called Elissa, a fugitive from Tyre; Livius reads the first settlers as merchants and farmers rather than refugees.',
+  mapNote: 'Carthage on the coast of North Africa, east of the Lake of Tunis, is the site of the Phoenician foundation; the line runs from Tyre in Phoenicia, which the sources name as the home of the first settlers.',
+  levels: {
+    primary: {
+      cause: 'Tyre on the Phoenician coast was a trading city with colonies to spare, and its merchants sought new ground across the central Mediterranean.',
+      what: 'Settlers from Tyre crossed the sea and founded a new city on the African coast near modern Tunis, which the tradition dates to 814 BC.',
+      consequence: 'Carthage grew into the leading Phoenician city of the west and later built an empire of its own, rivalled only by Rome.',
+    },
+    secondary: {
+      cause: 'Tyre was among the great trading cities of Phoenicia, and its merchants ran family enterprises with fleets of their own. The search for new ground and safe trading posts pushed settlement westward across the central sea to the coast of North Africa.',
+      what: 'The first settlers came from Tyre, and legend made their leader the princess Elissa, also called Dido, who fled her brother the king after his murder of her husband. Timaeus dates the foundation to 814 or 813 BC, and Justin gives 825 BC. The city took a Phoenician name meaning the new city, because it was younger than nearby Utica.',
+      consequence: 'After Tyre fell to Babylon in 585 BC, Carthage led the Phoenician colonies of the west and built a maritime empire, whose struggle with Sicily and then Rome shaped the western Mediterranean for centuries.',
+    },
+    university: {
+      cause: 'Phoenician expansion was a network of family trading houses rather than a single royal programme, and Tyre held a practical monopoly over its western routes in the early first millennium BC. The settlement of Carthage grew out of that network: a colonial foundation that stayed tied to the mother city by trade, language, and cult, and that later inherited Tyre’s leading position once Babylon destroyed the old Phoenician capital in 585 BC.',
+      what: 'The chronology of the foundation is the contested part. Timaeus of Tauromenion gives 814 or 813 BC and Justin 825 BC, and for a time the excavations seemed to contradict the texts, because the oldest pottery looked younger than the traditional date. Radiocarbon dating applied from the 1990s placed the earliest finds in the last quarter of the ninth century BC, which reconciles the material record with the ancient chronology, though the figure of 814 remains a traditional anchor rather than a measured date. The legend of Elissa or Dido, a fugitive princess who bought as much land as an oxhide could cover and cut it into strips, belongs to the same foundation story; Livius reads the settlers as merchants and farmers rather than refugees.',
+      consequence: 'The colony became the head of the western Phoenician network after 585 BC and built a maritime dominion of its own, whose wars with Sicilian Greek cities and then with Rome decided the fate of the western Mediterranean. The foundation therefore matters less as a single date than as the opening move of a Carthaginian civilisation that outlived its mother city by three centuries.',
+    },
+  },
+  story: {
+    cause: 'Merchants of Tyre wanted new ground across the sea.',
+    what: 'They crossed the water. They built a new city on the African coast.',
+    consequence: 'The new city grew strong. It led the Phoenician towns of the west for ages.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Carthage',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.livius.org/articles/place/carthage/',
+      publisher: 'Livius.org',
+    },
+  ],
+};
+
+export const solon594: EraEvent = {
+  id: 'solon_594',
+  date: '-594',
+  precision: 'year',
+  title: 'Solon is chosen archon and remakes the laws of Athens',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'The year of the archonship rests on Diogenes Laertius via Sosicrates and is confirmed, the older encyclopedia notes, by statements in the Aristotelian Constitution of Athens; historians have also suggested 592, 591 and even 590 BC. The content of the reforms is argued: the Constitution of Athens says the Seisachtheia cancelled all debts public and private, whereas Androtion denies this and reads it as a reduction of interest rates and a debasement of the coinage.',
+  mapNote: 'Athens in Attica, the city whose laws Solon remade as chief magistrate in 594 BC; the reforms belong to the city itself, so a single site is marked and no route is drawn.',
+  levels: {
+    primary: {
+      cause: 'Athens was torn between rich landowners and poor farmers bound to the land, and the old law of Draco answered only part of the distress.',
+      what: 'In 594 BC the Athenians chose Solon as chief magistrate and gave him power to settle the crisis. He cancelled debts, freed the enslaved, and rewrote the laws.',
+      consequence: 'The shaking off of burdens eased the crisis without giving either side all it wanted. Athens kept arguing, but Solon’s laws stood as the base Athens built on.',
+    },
+    secondary: {
+      cause: 'In the late seventh century BC the distress in Attica reached its height: small farmers mortgaged their harvests and themselves, and Draco’s code, remembered for its severity, had proved inadequate for the poorer classes. Both sides summoned Solon, a poet and statesman of moderate standing, to find a remedy.',
+      what: 'Chosen archon in 594 BC, Solon received powers to settle the body politic. He repealed all of Draco’s laws except those on homicide, cancelled debts in the act later called the Seisachtheia, and opened the sovereign assembly to classes that had held no political existence before, while the archonship and treasurership stayed with the wealthiest. He also left Athens for ten years, visiting Egypt and Cyprus.',
+      consequence: 'The reforms met opposition and were not a democracy: offices stayed with the top classes, and the office of general was not yet part of them. Yet the debt relief earned Solon the name first champion of the people, and Demosthenes credited his laws with starting a golden age.',
+    },
+    university: {
+      cause: 'The evidence for Solon is late and scattered: his poems survive in fragments with interpolations, and documentation is scarce, so the reforms are reconstructed from later authors who disagree on details. The distress that called him in is real enough in the tradition — debt bondage, sold harvests, and a code of Draco remembered as harsh — but the shape of the answer is argued from the Constitution of Athens, Plutarch, and fragments rather than from a Solonian archive.',
+      what: 'The date of the archonship is usually fixed at 594 BC on the evidence of Diogenes Laertius drawing on Sosicrates, confirmed by the Constitution of Athens, though 592, 591 and 590 have been suggested. The central act, the Seisachtheia or shaking off of burdens, is disputed in its content: the Constitution says it cancelled all debts public and private, while Androtion, an elder contemporary, denies this and reads it as a reduction of interest rates and a debasement of the coinage, and the Constitution denies any connection between the coinage reform and relief of debtors. Solon’s classification of citizens by wealth opened the assembly and some offices to the second and third classes, while the archonship and treasurership stayed with the richest.',
+      consequence: 'What stands is a settlement, not a democracy: Solon gave the poorest a body against bondage and opened the assemblies, but kept the highest offices for the wealthy, and the office of general is not connected with his reform at all. His laws outlived the crisis. Aristotle called him the first champion of the people, Demosthenes tied a golden age to his codes, and later Athens counted its constitution back to the archon of 594 BC.',
+    },
+  },
+  story: {
+    cause: 'Poor farmers owed everything. The old law punished them. Athens called a wise man to judge.',
+    what: 'Solon became chief judge of the city. He wiped the debt boards. Enslaved people went free.',
+    consequence: 'The land eased. Athens argued on. Later Greeks honoured the wise judge.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Solon',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const nabonidus556: EraEvent = {
+  id: 'nabonidus_556',
+  date: '-556',
+  precision: 'year',
+  title: 'Nabonidus becomes the last native king of Babylon',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Babylon'],
+  figures: [],
+  note: 'Wikipedia gives the reign as 25 May 556 BC to 13 October 539 BC and says Nabonidus was proclaimed king, to his own apparent surprise, after the deposition and murder of Labashi-Marduk in a plot likely led by his son Belshazzar. The Iranica account of the Babylonian chronicles says the Nabonidus Chronicle narrates events beginning with the accession of 556 BC, and that the chronicle was composed, at least in part, under Cyrus, in a tone hostile to Nabonidus.',
+  mapNote: 'Babylon on the Euphrates is where Nabonidus was proclaimed king in 556 BC, opening the last reign of the Neo-Babylonian empire; the city kept its temples and its throne through the change.',
+  levels: {
+    primary: {
+      cause: 'The Neo-Babylonian throne had passed to Labashi-Marduk after Assyria fell, but his reign was short, and Babylon needed a king of stronger standing.',
+      what: 'In 556 BC Nabonidus was proclaimed king in Babylon. He began a reign of seventeen years, the last reign of the empire, and the last rule of a native Mesopotamian dynasty.',
+      consequence: 'The reign ended with the fall of Babylon to Cyrus in 539 BC. Nabonidus was the last native ruler of Mesopotamia, and with him closed thousands of years of Sumero-Akkadian kingship.',
+    },
+    secondary: {
+      cause: 'Nabonidus came to the throne after Labashi-Marduk, a short reign that ended quickly, in a plot likely led by Nabonidus’ own son Belshazzar. Nabonidus made no genealogical claims of kinship to previous kings, and his origins and title to the throne remain unclear in the surviving records, though he is known to have had a prominent career of some kind before he became king.',
+      what: 'The Nabonidus Chronicle, composed at least in part under Cyrus and hostile in tone, narrates events beginning with the accession of Nabonidus in 556 BC and ending after the Persian conquest of 539 BC. Wikipedia gives the reign as 25 May 556 to 13 October 539 BC. The king raised the status of the moon god Sîn, spent years in self-imposed exile at Tayma in Arabia from 552 to 543/542 BC, and left Belshazzar as regent in Babylonia.',
+      consequence: 'The reign closed the line of native Mesopotamian kings. In 539 BC Cyrus defeated the Babylonians at Opis, took Sippar, and occupied Babylon without a battle, and the chronicle records that the rites of the temples went on without interruption. Nabonidus was taken prisoner, and the last chapter of Sumero-Akkadian rule began with a conquest that left the city’s institutions intact.',
+    },
+    university: {
+      cause: 'Nabonidus is the hardest throne of the Neo-Babylonian house to place. He made no genealogical claim to the Chaldean dynasty, and the chronicle that records his accession was written, at least in part, under his conqueror Cyrus, in a tone hostile to him. What survives is a career of some kind before the kingship, a long reign broken by a self-chosen exile at Tayma in Arabia, and religious policies that later tradition read as unorthodoxy.',
+      what: 'The chronology rests on the Nabonidus Chronicle, which Iranica summarises as narrating events from the accession of 556 BC to the Persian conquest of 539 BC, with a campaign of Cyrus in the ninth regnal year, 547 BC, probably against Lydia, and a defeat at Opis in the seventeenth year. Wikipedia dates the reign 25 May 556 to 13 October 539 BC and names Belshazzar among his children, acting as regent during the years at Tayma. The king’s devotion to Sîn, set against the older Babylonian cult of Marduk, is the trait later sources single out, and his mother Adad-guppi came from Harran, where she served as a priestess of the moon god.',
+      consequence: 'The fall of 539 BC ended the last native dynasty of the region, and the chronicle’s notice that temple rites continued without interruption marks the Persian entry as a change of overlordship rather than a sack. Nabonidus himself was taken prisoner, and his fate after 539 is uncertain, with one tradition placing his death after 522 BC in Carmania. The reign is therefore the hinge between the old Mesopotamian temple economies and the Persian provincial order that replaced them, and the king’s religious unorthodoxy became a later proof that even the last native kings could be judged from the inside.',
+    },
+  },
+  story: {
+    cause: 'A new king sat on Babylon’s throne. The old royal house had no kin of his.',
+    what: 'In 556 BC Babylon accepted him as king. His reign was the last of its kind.',
+    consequence: 'Foreigners took the city in 539 BC. The temples kept their rites. The old line ended.',
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Nabonidus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/',
+      publisher: 'Encyclopaedia Iranica',
+    },
+  ],
+};
+
+export const gyges680: EraEvent = {
+  id: 'gyges_680',
+  date: '-680',
+  precision: 'year',
+  title: 'Gyges seizes the Lydian throne and founds the Mermnad dynasty',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Lydia'],
+  figures: [],
+  note: 'Wikipedia places the reign at c. 680–644 BC; the 1911 Britannica prints Geizer’s 687–652 and Winckler’s 690–657, and says the Assyrian inscriptions show the Lydian chronology of Herodotus about twenty years in excess. The accession year used here sits at the head of the tighter modern pair, and no source prints a year for the founding of the dynasty as a separate act.',
+  mapNote: 'Sardis in Lydia is the seat of the Mermnad dynasty Gyges founded; the citadel mound at Sart still carries the capital’s remains, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Gyges fell from the Lydian king’s favour and feared the punishment that awaited him.',
+      what: 'He seized the throne, won Delphi’s backing, and founded the Mermnad dynasty at Sardis.',
+      consequence: 'Lydia became a military power under a new royal line that ruled for generations.',
+    },
+    secondary: {
+      cause: 'Gyges rose during the turmoil after the Cimmerian invasions, and the oracle of Apollo at Delphi confirmed his kingship immediately after he seized the throne, which he sealed with lavish offerings of gold and silver.',
+      what: 'He attacked the Ionian cities of Miletus, Smyrna, and Colophon to fill the power vacuum, could not take Miletus, and made peace with the city instead, while the Troad was conquered and Colophon captured from the Greeks.',
+      consequence: 'The consolidations made Lydia a military power, and in his later years Gyges sent an embassy to Assur-bani-pal at Nineveh, hoping for help against the barbarians who had overrun Asia Minor.',
+    },
+    university: {
+      cause: 'The documentation for Gyges is unusually rich for early Lydia: Greek tradition preserves the rise and the legends around it, the Assyrian annals name a Gu(g)gu king of Luddi whom scholars identify with him, and Delphi kept his dedications into the classical age, where Herodotus still saw most of the silver at Delphi coming from them.',
+      what: 'The 1911 Britannica prints two modern reign pairs, 687–652 and 690–657, and notes that the chronology of the Lydian kings given by Herodotus runs about twenty years long against the Assyrian records; the Wikipedia record places the reign at c. 680–644. Gyges attacked Miletus, Smyrna, and Colophon, held the Troad, and in his later years sent an embassy to Assur-bani-pal at Nineveh for help against the invaders.',
+      consequence: 'In 644 BC the Cimmerians returned under their king Lygdamis, Sardis was sacked, and Gyges was killed; Assyrian records blamed his defeat on his decision to act independently from Assyria, and the dynasty he founded nevertheless outlasted him by generations, carrying Lydia to the height of wealth and power that later Greek tradition remembered for centuries.',
+    },
+  },
+  story: {
+    cause: 'A favourite fell from the king’s grace. The throne looked empty.',
+    what: 'Gyges seized it. Delphi said he should rule.',
+    consequence: 'Lydia grew strong under his line. Sardis kept his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gyges_of_Lydia', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gyges',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const omriSamaria: EraEvent = {
+  id: 'omri_samaria',
+  date: '-880',
+  precision: 'year',
+  title: 'Omri makes Samaria the capital of Israel',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: [],
+  note: 'Neither source prints a year for the building, and the middle of the reign 885–874 BC on the Wikipedia record is used; the 1911 Britannica calls Omri the first great king of Israel after the separation of the two kingdoms and records the purchase of Samaria, which became the capital of his dynasty.',
+  mapNote: 'Samaria in the hill country of Israel is the city Omri built and made his capital; the site keeps the remains of the omrid capital, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'After years of rivalry the northern kingdom needed a stable capital, and Omri held the throne alone.',
+      what: 'He built Samaria and established it as his capital, the seat of the House of Omri.',
+      consequence: 'The city carried the northern kingdom’s royal power for generations, and Assyria remembered the land as the house of Omri.',
+    },
+    secondary: {
+      cause: 'Omri was elected king by the army at Gibbethon after Zimri’s short and violent reign, and after fresh disturbance and rivalry with Tibni ben Ginath he remained in sole possession of the throne of Israel.',
+      what: 'The biblical compiler records briefly his purchase of Samaria, which became the capital of his dynasty; the 1911 Britannica adds that the inscription of Mesha throws welcome light upon his conquest of Moab, and that the land continued to be known to the Assyrians as the house of Omri down to the time of Sargon.',
+      consequence: 'Israel under Omri and his son Ahab held a strong position in the region, and the reputation of the dynasty outlived the biblical narrative’s silence about other actions of his reign.',
+    },
+    university: {
+      cause: 'The record for Omri is thin in the Bible itself and full elsewhere: the Mesha inscription speaks of his conquest of Moab, the Assyrians kept calling the land the house of Omri down to the time of Sargon, and the capital he chose outlived the dynasty, so a king the compiler treats briefly stands at the head of a remembered line.',
+      what: 'The Wikipedia record gives the reign as 885–874 BC and credits Omri with the construction of Samaria and establishing it as his capital, while calling him a successful military campaigner who extended the northern kingdom of Israel. The 1911 Britannica prints the same arc: election at Gibbethon, the fall of Zimri, the defeat of Tibni, the purchase of Samaria, and the Moabite inscription as later confirmation.',
+      consequence: 'Samaria remained the capital of the northern kingdom after Omri, and the house name outlived both the city’s royal age and the kingdom itself when Assyria ended it; that persistence is how a king the Bible treats briefly kept his place in later memory, in the Assyrian records, and in the history of the land he had extended.',
+    },
+  },
+  story: {
+    cause: 'The army chose a new king. The old capital was not enough.',
+    what: 'Omri built a new city. He called it Samaria.',
+    consequence: 'Kings ruled from there for ages. Assyria knew his house.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Omri',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const hezekiahTunnel: EraEvent = {
+  id: 'hezekiah_tunnel',
+  date: '-701',
+  precision: 'year',
+  title: 'Hezekiah’s tunnel brings water into Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'Neither source prints a construction year; the Wikipedia record ties the tunnel to Jerusalem’s preparation for the impending siege by the Assyrians under Sennacherib, and the 1911 Britannica fixes the crisis of 701 BC as the earliest date that could safely be chosen in the reign, so 701 BC is used.',
+  mapNote: 'Jerusalem in Judah is the city whose water supply the tunnel secured, drawing from the spring of Shiloam to the pool within the city; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'Jerusalem faced a siege, and the water outside the walls could fall into enemy hands.',
+      what: 'Hezekiah cut a tunnel through the rock and brought the water of Shiloam into the city, safely inside the walls.',
+      consequence: 'The supply held through the crisis, and the tunnel’s inscription still records the two teams that met in the middle.',
+    },
+    secondary: {
+      cause: 'Sennacherib had come to the throne in 705, vassal kings plotted across the west, and Judah was drawn into a general rising; the Assyrian king turned against Hezekiah, who had imprisoned Padi, its vassal king of Ekron.',
+      what: 'The biblical text says the waters of Shiloam were gathered by the aqueduct into the pool; the Wikipedia record adds that by diverting the waters of the Gihon, Hezekiah prevented the enemy forces under Sennacherib from gaining access to water, while the Siloam inscription says the tunnel was carved out of the living rock by two teams, one starting at each end and then meeting in the middle.',
+      consequence: 'The tunnel kept its place in memory as a work of Hezekiah, and the 1911 Britannica notes the common belief that he constructed the conduit of Siloam, famous for its Hebrew inscription.',
+    },
+    university: {
+      cause: 'The tunnel sits at the meeting point of text and stone: the Bible describes a water works in Hezekiah’s reign, the Siloam inscription commemorates the carving, and the channel itself can still be measured by anyone who walks it today, with the engineers managing to convey the water from the spring to the pool across a very slight gradient.',
+      what: 'The engineering is recorded by the channel itself: according to the Siloam inscription, the tunnel was carved out of the living rock by two teams, one starting at each end of the tunnel and then meeting in the middle, with several directional errors made during its construction. The 1911 Britannica, cautious about the biblical chronology, fixes the crisis of 701 BC as the earliest safe date in Hezekiah’s reign and treats the securing of a good water supply for Jerusalem as part of his preparations before the invasion.',
+      consequence: 'Scholarship has weighed the dating and the older Canaanite channel, and recent work has discredited the idea that the tunnel was formed by natural processes; the conduit of Siloam remains famous for its Hebrew inscription, and the city’s water story still tells of a siege met with engineering rather than with surrender, and of a king who moved his people’s water inside the walls.',
+    },
+  },
+  story: {
+    cause: 'An army came against the city. The water stood outside.',
+    what: 'Hezekiah cut a tunnel through rock. The water ran inside.',
+    consequence: 'Jerusalem held. The stone still tells the story.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah%27s_tunnel', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const solomonTemple: EraEvent = {
+  id: 'solomon_temple',
+  date: '-966',
+  precision: 'year',
+  title: 'Solomon builds the temple at Jerusalem',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel', 'Judah'],
+  figures: [],
+  note: 'The Wikipedia record prints the reign as c. 970–931 BCE and marks it hypothesised, and no source prints a year for the temple itself; the year used here places the building early in that reign, following the traditional fourth-year count of the biblical text.',
+  mapNote: 'Jerusalem is the city where Solomon built the temple, the permanent home gathered for the Ark of the Covenant; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'David gathered materials for a house of the Ark, and the building passed to his son.',
+      what: 'Solomon built the temple at Jerusalem, with help and materials sent by Hiram of Tyre.',
+      consequence: 'The temple became the centre of worship for the kingdom and for later ages.',
+    },
+    secondary: {
+      cause: 'Solomon succeeded David on the regnal pair the Wikipedia record prints as c. 970–931 BCE and marks hypothesised, and his reign gathered the traditions of wisdom, wealth, and building into a single figure remembered across the region.',
+      what: 'The temple account occupies considerable space in the book of Kings, and the 1911 Britannica notes that the description of the magnificent temple of Jerusalem appears in more elaborate form in the chronicler’s later work; the palace and the temple stood adjoining, separated only by a wall.',
+      consequence: 'The 1911 Britannica sets the whole reign as the age under which the throne of Israel reached its highest glory, and later tradition magnified the figure far beyond the builders’ record.',
+    },
+    university: {
+      cause: 'The temple sits between text and silence: the biblical books give a detailed building account, while excavations in Jerusalem have uncovered no monumental architecture from the era and no remains of the temple or the palace, a gap the Wikipedia record states plainly, so the building is known from literature first and from archaeology only through later traces.',
+      what: 'The Wikipedia record says Solomon is described as undertaking the construction of the temple with the help of an architect also named Hiram, and other materials sent from King Hiram of Tyre, while David had collected materials for a permanent home for the Ark. The 1911 Britannica stresses that the temple and palace were adjoining buildings and that the temple did not originally hold the prominence later ascribed to it.',
+      consequence: 'The temple gave Jerusalem its cultic centre and its name in later history; the 1911 Britannica finds the biblical records full of incongruous elements that make a just estimate of the reign difficult, and the Wikipedia record keeps the debate open between minimal and maximal readings of the building and its place in the united monarchy.',
+    },
+  },
+  story: {
+    cause: 'David stored the materials. His son took the work.',
+    what: 'Solomon built the temple. Hiram of Tyre sent cedar.',
+    consequence: 'The house stood at Jerusalem. Writers prized it for ages.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solomon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solomon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const jehu842: EraEvent = {
+  id: 'jehu_842',
+  date: '-842',
+  precision: 'year',
+  title: 'Jehu seizes the throne of Israel',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Israel'],
+  figures: [],
+  note: 'The Wikipedia record prints the reign as 28 years, c. 841–814 BCE on Thiele’s count and c. 842–815 on Albright’s; the year used here follows the later of the two accessions, and the coup sits beside the expedition against Hazael in 842 at which the Assyrian records name Ya-u-a son of Omri paying tribute.',
+  mapNote: 'Samaria is the capital Jehu’s line ruled from and the city where the record says he was buried; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Jehoram of Israel fell at Ramoth-Gilead, and Jehu, a military commander, was anointed king by a son of the prophets.',
+      what: 'He killed the kings of Israel and Judah, exterminated the royal family, and seated a new dynasty at Samaria.',
+      consequence: 'The house of Jehu ruled for four generations, and Assyrian records still called the land the house of Omri.',
+    },
+    secondary: {
+      cause: 'Jehoram was wounded at Ramoth-Gilead and tended at Jezreel by Ahaziah of Judah, and the writer of Kings says Elisha’s school sent a student to anoint Jehu captain over the people of Israel.',
+      what: 'Jehu drove through Jezreel, killed Jehoram, pursued Ahaziah, and ended the line of Ahab with Jezebel’s death; the 1911 Britannica records that he slew both kings and proceeded to exterminate the whole of the royal family, while the royal princes of Judah shared the fate.',
+      consequence: 'In 842 Shalmaneser II received tribute of silver and gold from Ya-u-a son of Omri, Tyre, and Sidon on an expedition against Hazael, and the Israelite story reads the whole rising as a religious revolution inspired by Elijah.',
+    },
+    university: {
+      cause: 'The Jehu record is unusually double: the books of Kings give a prophetic drama of anointing, slaughter at Jezreel, and the fall of Jezebel, while the Black Obelisk of Shalmaneser III carries the only known ancient Near Eastern portrayal of an Israelite or Judaean monarch, and the Assyrian annals tie the scene to tribute paid in 842.',
+      what: 'The Wikipedia record says Jehu was anointed king by one of the sons of the prophets at the behest of Elisha, that he killed Jehoram and Ahaziah, and that his descendants Jehoahaz, Jehoash, Jeroboam II, and Zachariah ruled Israel for 102 years; the 1911 Britannica adds that Israelite historians viewed the events as a great religious revolution inspired by Elijah and initiated by Elisha.',
+      consequence: 'The dynasty held the throne for four generations and survived the Omri name in Assyrian usage, yet the Book of Hosea ties punishment to the massacre at Jezreel; Samaria kept the royal seat until the Assyrian conquest ended the northern kingdom, and the city remained a provincial capital under foreign rule long after the house of Jehu passed from it.',
+    },
+  },
+  story: {
+    cause: 'The king fell in battle. A commander was anointed.',
+    what: 'Jehu took the throne. The royal family fell.',
+    consequence: 'His line ruled long. Assyria knew his name.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Jehu', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehu',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const hezekiahReform: EraEvent = {
+  id: 'hezekiah_reform',
+  date: '-715',
+  precision: 'year',
+  title: 'Hezekiah purges Judah and renews the temple cult',
+  kind: 'rising',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'No source prints a year for the purge; the Wikipedia record gives sole rule c. 716/15–687/86 BCE and places the renewal early in the reign, while the 1911 Britannica dates the reforms attributed to the early reign much later, so the year used here opens the reign on the modern count.',
+  mapNote: 'Jerusalem is the city where the temple stood and where the high places and the bronze serpent were destroyed; a single point is marked at the city.',
+  levels: {
+    primary: {
+      cause: 'Idols and high places had spread through Judah, and the worship of Jerusalem needed a single centre.',
+      what: 'Hezekiah destroyed the high places and the bronze serpent, purged the temple, and centralised worship at Jerusalem.',
+      consequence: 'The renewed cult bound the kingdom to one temple, and the Passover drew the tribes back to Jerusalem.',
+    },
+    secondary: {
+      cause: 'Hezekiah ruled Judah as sole ruler from c. 716/15, after the northern kingdom had fallen to Assyria, and the biblical record places his renewal in the early part of the reign, with the temple purified and the priesthood reformed.',
+      what: 'He destroyed the high places and the bronze serpent recorded as made by Moses, which had become objects of idolatrous worship, centralised the worship of the sole God at the temple, and resumed the Passover pilgrimage, inviting the tribes of Israel to keep it; the Wikipedia record ties the whole program to consolidating power and temple resources in a turbulent time.',
+      consequence: 'The 1911 Britannica cautions that the reforms attributed to the early reign were doubtless much later and must not be overestimated, fixing the crisis of 701 as the earliest safe date in the reign.',
+    },
+    university: {
+      cause: 'The renewal is a test case for how Judah’s history is written: the books of Kings and Chronicles date it to Hezekiah’s early reign and tie it to the prophet Isaiah, while the 1911 Britannica reads the same texts as projecting a later movement backwards, and the archaeological record offers no decisive marker either way.',
+      what: 'The Wikipedia record says Hezekiah purified and repaired Solomon’s temple, purged its idols, and reformed the priesthood, destroyed the high places and the bronze serpent, centralised worship at the temple in Jerusalem, and resumed the Passover pilgrimage; the 1911 Britannica, working from the same biblical books, finds the Deuteronomic language of the account and dates the movement to a later age, while still naming the crisis of 701 as the reign’s fixed point.',
+      consequence: 'The two readings leave the temple at the centre either way: Judah’s cult stayed unified at Jerusalem through the siege of Sennacherib, and the renewal remained a landmark in later memory, quoted by reformers and readers who saw in Hezekiah’s purge a pattern for their own age, long after the high places had returned and the temple stood again.',
+    },
+  },
+  story: {
+    cause: 'Many shrines burned with incense. One temple called.',
+    what: 'Hezekiah broke the idols. He kept the Passover.',
+    consequence: 'Jerusalem’s worship stood renewed. Later reformers remembered it.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const harran609: EraEvent = {
+  id: 'harran_609',
+  date: '-609',
+  precision: 'year',
+  title: 'Harran serves as the last capital of the Neo-Assyrian Empire',
+  kind: 'invasion',
+  fronts: ['anatolia_and_levant', 'asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The Wikipedia record places Harran as the final capital of the Neo-Assyrian Empire for 612–609 and prints no single year for the transfer; the year used here closes that range, and the 1911 Britannica gives no Assyrian capital date at all, printing instead the road junction and the moon-temple.',
+  mapNote: 'Harran in upper Mesopotamia sits where the road from Damascus joins the highway between Nineveh and Carchemish; the site served as the last Assyrian seat, so a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Nineveh had fallen, and the Assyrian king carried the broken empire south to the road junction.',
+      what: 'Harran served as the final capital of the Neo-Assyrian Empire for a few years after 612.',
+      consequence: 'With Harran the Assyrian state ended, and the moon-city passed to newer powers.',
+    },
+    secondary: {
+      cause: 'The empire collapsed between Babylon and Media after 612, and the last Assyrian king held the remnant of the state at Harran, the town the Wikipedia record calls the final capital for 612–609.',
+      what: 'The town stood where the road from Damascus joins the highway between Nineveh and Carchemish, and the 1911 Britannica gives it considerable military and commercial value from that position; its moon-temple of Sin had been rebuilt by kings including Assur-bani-pal and Nabonidus, and many Mesopotamian rulers consulted and renovated it.',
+      consequence: 'The last capital held only a few years; the 1911 Britannica records the town later as a ruin and the seat of a sect called the Haranite Sabaeans, its old commerce gone with the empire.',
+    },
+    university: {
+      cause: 'Harran is rare among Assyrian seats: it is attested as a strategic position as early as the time of Tiglath Pileser I, about 1100 BC, restored by Sargon II, and only at the very end raised to capital rank, which is why the moon-city outlived every empire that tried to hold it, and kept its name on the road.',
+      what: 'The Wikipedia record says Harran briefly served as the final capital of the Neo-Assyrian Empire, 612–609, while the 1911 Britannica prints the older layers: Terah halting there after leaving Ur, the road junction of some military and commercial value, the chief home of the moon-god Sin with a temple rebuilt by Assur-bani-pal and Nabonidus, and the odoriferous gum among its specialties.',
+      consequence: 'After the empire ended the town kept its name and its moon-cult long enough to be noted as the seat of the Haranite Sabaeans; the 1911 Britannica saw it wholly in ruins by the period of Arab ascendancy, the last capital of Assyria remembered only as a road junction and a ruined moon-city on the highway.',
+    },
+  },
+  story: {
+    cause: 'Nineveh had fallen. The king ran south with what remained.',
+    what: 'Harran took the crown. The road met there.',
+    consequence: 'The empire ended at Harran. The moon-city stayed.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Harran', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const damascus732: EraEvent = {
+  id: 'damascus_732',
+  date: '-732',
+  precision: 'year',
+  title: 'Tiglath-Pileser III reduces Damascus',
+  kind: 'battle',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Damascus', 'Assyria'],
+  figures: [],
+  note: 'The 1911 Britannica dates the reduction to 732 and names Rezon (Raṣun, Rezin) as king at the time; the Wikipedia record ties the subjugation to the wide-scale campaign of Tiglath-Pileser III quelling revolts throughout Syria, with a later revolt in 727 put down by Assyrian forces.',
+  mapNote: 'Damascus is the Aramean kingdom that Tiglath-Pileser III reduced in 732, the city on the desert road that kept its name through every power that followed; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Rezin of Damascus joined the revolt against Assyria, and Ahaz of Judah bought help from Tiglath-Pileser instead.',
+      what: 'Tiglath-Pileser invaded Syria and in 732 reduced Damascus, ending the independent Aramean kingdom.',
+      consequence: 'The city became an Assyrian provincial centre and kept the spice and incense trade.',
+    },
+    secondary: {
+      cause: 'In 734 Ahaz became king of Judah, and Rezin, the king of Damascus, came up against him while the Edomites and the Philistines revolted; Ahaz sent gifts to Tiglath-Pileser III and asked for protection.',
+      what: 'The 1911 Britannica says Tiglath-Pileser invaded Syria and in 732 succeeded in reducing Damascus; the Wikipedia record adds that after the wide-scale campaign of quelling revolts throughout Syria, Damascus became subjugated by Assyrian rule, with stability and the benefit of the spice and incense trade with Arabia following.',
+      consequence: 'Nothing more is heard of Damascus for a long period except the abortive rising under Sargon in 720, after which the city served the empire as a provincial centre on the trade roads.',
+    },
+    university: {
+      cause: 'Damascus carries one of the oldest city claims in the region, and the 1911 Britannica notes the popular belief that it is the oldest city in the world still inhabited, a belief it says has much to recommend it; the Assyrian records make the city the hinge of western politics from Hazael through Rezin to the provincial age.',
+      what: 'The Wikipedia record says that in 727 a revolt took place in the city but was put down by Assyrian forces, after Tiglath-Pileser III had quelled revolts throughout Syria and Damascus became subjugated; the 1911 Britannica prints the same sequence for 732, names Rezon (Raṣun, Rezin) as the king at the time, and records David’s earlier expedition against the city, which garrisoned it.',
+      consequence: 'The reduction ended the independent Aramean kingdom and fixed the city inside the Assyrian system, yet Damascus kept its population, its trades, and its name under every later power, from Sargon’s rising in 720 to the Roman and Arab periods the 1911 Britannica goes on to describe, long after the kingdom was gone from the map.',
+    },
+  },
+  story: {
+    cause: 'Rezin rose against Assyria. Ahaz called the king.',
+    what: 'Tiglath-Pileser came with his army. Damascus fell in 732.',
+    consequence: 'The kingdom ended. The old city lived on.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Damascus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Damascus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const athaliah841: EraEvent = {
+  id: 'athaliah_841',
+  date: '-841',
+  precision: 'year',
+  title: 'Athaliah seizes the throne of Judah',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Judah'],
+  figures: [],
+  note: 'The Wikipedia infobox gives the reign as c. 841–835 BC with queen-mother tenure c. 842–841; the year used here opens the reign, and the 1911 Britannica prints the same arc from 2 Kings and Chronicles without dates.',
+  mapNote: 'Jerusalem is the city where Athaliah seized the throne of Judah and where Jehoiada crowned Joash in the temple; a single point is marked there.',
+  levels: {
+    primary: {
+      cause: 'Ahaziah of Judah died after Jehu’s massacre, and Athaliah, his mother, moved against the royal children.',
+      what: 'She seized the throne of Judah, killed the claimants, and reigned as queen for six years.',
+      consequence: 'The hidden Joash was crowned by Jehoiada, and Athaliah was killed outside the temple.',
+    },
+    secondary: {
+      cause: 'Jehu killed Jezebel and the rest of Athaliah’s extended family, and upon hearing of Ahaziah’s death she seized the throne of Judah and killed all possible claimants to the throne, including the sons of Ahaziah.',
+      what: 'One infant escaped the purge: Joash, son of Ahaziah and Zibiah, was concealed in the temple by his aunt Jehosheba, wife of the priest Jehoiada, and raised in secret; the 1911 Britannica says the sole survivor was concealed there, and that they raised the revolution in favour of Joash.',
+      consequence: 'Six years later Jehoiada crowned Joash king in Solomon’s temple; Athaliah was killed by the captains outside the temple under Jehoiada’s orders, and the house of Omri lost Judah with it.',
+    },
+    university: {
+      cause: 'Athaliah is the only queen regnant the records give Judah, and her story sits at the hinge of two dynastic collapses: the house of Omri in Israel under Jehu, and the house of David in Judah, whose heir alone survives to the throne, which is why the later books read her reign as the near-end of David’s line.',
+      what: 'The Wikipedia record says Athaliah, of the house of Omri, seized the throne on Ahaziah’s death, killed the claimants, and used her power to establish the Baalist cult in Judah; the 1911 Britannica prints the same story from 2 Kings and Chronicles, adds the concealment of Joash by Jehosheba and the priest Jehoida, and notes that the story later became the subject of a tragedy by Racine and was treated by Handel and Mendelssohn.',
+      consequence: 'The purge ended with Athaliah’s death outside the temple and the coronation of the boy Joash, and the Davidic line held Judah through the reigns that followed; the 1911 Britannica’s note on the story’s afterlife shows how far the six-year reign travelled, from the books of Kings to the stage and the oratorio of later ages.',
+    },
+  },
+  story: {
+    cause: 'The royal family fell. One child was hidden.',
+    what: 'Athaliah took the throne. Joash grew in the temple.',
+    consequence: 'The priest crowned the boy. The queen died.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Athaliah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Athaliah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const tiglathPileserBabylon729: EraEvent = {
+  id: 'tiglath_pileser_babylon_729',
+  date: '-729',
+  precision: 'year',
+  title: 'Tiglath-Pileser III takes Babylonia and its kingship',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria', 'Babylon'],
+  figures: [],
+  note: 'Wikipedia prints that in 729 Tiglath-Pileser captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians; the 1911 Britannica prints that the next year Tiglath-Pileser entered Babylonia, but it was not until 729 B.C. that the Chaldaean prince Ukin-zer (Chinzirus) was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. The year 729 is the year both records give.',
+  mapNote: 'Babylon: the city Tiglath-Pileser captured in 729 BC, where the Chaldaean prince Ukin-zer was driven out and he was acknowledged as the city’s legitimate ruler. The point marks the same Babylon ground the earlier Babylonian cards pin.',
+  levels: {
+    primary: {
+      cause: 'The Chaldaean prince Ukin-zer held Babylon, and Tiglath-Pileser of Assyria had entered the country to reduce the tribes and win the priests.',
+      what: 'In 729 Ukin-zer was driven from Babylon, and Tiglath-Pileser was acknowledged as the city’s legitimate ruler, proclaiming himself king of Babylon.',
+      consequence: 'He became the first Assyrian king recognised as king of Babylon, joining the two oldest crowns under one ruler.',
+    },
+    secondary: {
+      cause: 'Tiglath-Pileser’s first task, the 1911 Britannica prints, was to reduce the Aramaean tribes to order and so win the gratitude of the Babylonian priests; the next year he entered Babylonia, where the Chaldaean prince Ukin-zer held the city.',
+      what: 'It was not until 729 B.C., the 1911 Britannica records, that Ukin-zer was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. Wikipedia prints the same year with the wider claim: he captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians.',
+      consequence: 'The dual kingship changed the map of the Near East: Babylonia, long outside Assyrian rule since the fall of the older dynasty, passed to the Assyrian king, who ruled as sovereign of both countries.',
+    },
+    university: {
+      cause: 'Tiglath-Pileser III, or IV, was, in the words of the 1911 Britannica, a successful general who usurped the Assyrian throne in 745 B.C. after the fall of the older dynasty, changing his name of Pulu (Pul) to that of the famous conqueror of earlier times; in Babylonia he continued to be known as Pulu. His first task was to reduce the Aramaean tribes to order and so win the gratitude of the Babylonian priests, and the next year he entered Babylonia, the country whose priests and chronicles remembered a king by the older name.',
+      what: 'The decisive year is 729 in both records. The 1911 Britannica prints that it was not until 729 B.C. that the Chaldaean prince Ukin-zer, called Chinzirus, was driven from Babylon and Tiglath-Pileser acknowledged as its legitimate ruler. Wikipedia prints the same year and the same act with the wider consequence: Tiglath-Pileser captured Babylon and proclaimed himself as both king of Assyria and king of Babylon, the first Assyrian king to be recognised as such by the Babylonians, becoming the first ruler of the two countries in his own person.',
+      consequence: 'The capture made Assyria a bi-national monarchy and gave the Assyrian kings a claim, echoed later in the titles of their successors, to the kingship of Babylon, the oldest crown of the region. The 1911 Britannica closes the notice with the king’s death in the early part of Tebet 727 B.C., after he had built two palaces, one at Nineveh and the other at Calah; the Babylonian kingship he had won in 729 outlasted him by generations.',
+    },
+  },
+  story: {
+    cause: 'A rival prince held Babylon. Tiglath-Pileser marched into the country.',
+    what: 'In 729 the prince was driven out. Tiglath-Pileser was named its ruler.',
+    consequence: 'Two old crowns passed to one king. Assyria gained Babylon.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const tiglathPileserThrone745: EraEvent = {
+  id: 'tiglath_pileser_throne_745',
+  date: '-745',
+  precision: 'year',
+  title: 'Tiglath-Pileser III usurps the Assyrian throne',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The 1911 Britannica prints that Tiglath-Pileser III, or IV, a successful general, usurped the Assyrian throne on the 13th of Iyyar 745 B.C. after the fall of the older dynasty, and changed his name of Pulu (Pul) to that of the famous conqueror of earlier times; Wikipedia prints that if Tiglath-Pileser became king in 745 the eponym chronology follows, and it records a revolt in Nimrud, the capital of the Assyrian Empire, in 746/745 as part of the accession turmoil. The year 745 is the year both records give for the usurpation.',
+  mapNote: 'Nineveh: the great city of Assyria and the seat of the throne Tiglath-Pileser usurped in 745 BC. Neither record prints the city of the usurpation; the 1911 Britannica notes the palace he later built at Nineveh, and Wikipedia places the 746/745 BC revolt at Nimrud. The point marks Nineveh as the throne’s seat.',
+  levels: {
+    primary: {
+      cause: 'The older dynasty had fallen, the court was in revolt at the capital, and a successful general named Tiglath-Pileser stood in the line of succession.',
+      what: 'On the 13th of Iyyar in 745 B.C., the 1911 Britannica prints, he usurped the Assyrian throne and took the name of the famous earlier conqueror.',
+      consequence: 'The usurper ruled for two decades, and his new name carried the old conqueror’s fame into a new reign.',
+    },
+    secondary: {
+      cause: 'The 1911 Britannica prints that Tiglath-Pileser III, or IV, was a successful general who rose after the fall of the older dynasty; Wikipedia connects the accession with a revolt in Nimrud, the capital of the Assyrian Empire, in 746/745, and with the replacement of numerous officials and governors after 745.',
+      what: 'He usurped the throne on the 13th of Iyyar 745 B.C., the 1911 Britannica records, and changed his name of Pulu (Pul) to that of the famous conqueror of earlier times; in Babylonia, the same notice adds, he continued to be known as Pulu. Wikipedia’s eponym discussion prints the year 745 as the year he became king.',
+      consequence: 'The usurpation began a reign of massive expansion and centralization, the 1911 Britannica’s notice of palaces at Nineveh and Calah marking the builder-king, and some researchers considering his reign the actual transition of Assyria into an empire.',
+    },
+    university: {
+      cause: 'The accession sits on a chronologists’ fault. The 1911 Britannica prints the traditional date without hesitation: Tiglath-Pileser III, or IV, a successful general, usurped the Assyrian throne on the 13th of Iyyar 745 B.C. after the fall of the older dynasty, and changed his name of Pulu, the name by which he was known in Babylonia, to that of the famous conqueror of earlier times. Wikipedia’s article preserves the modern argument: the Eponym Chronicle suggests Ashur-nirari ruled until 744, with Tiglath-Pileser counted from 745, and the chronicle confirms a revolt in Nimrud, the capital of the empire, the year before Tiglath-Pileser became king, with numerous officials and governors replaced after 745.',
+      what: 'The story the two records tell together is a general’s seizure at a moment of revolt. The throne passed to him in the year both records print, 745, and the capital he had to secure was the city the Wikipedia article names as the empire’s seat at the time, Nimrud, where the revolt of 746/745 burned. He took the throne name of the famous earlier conqueror, Tiglath-Pileser, while Babylonia knew him by the older Pulu, and the eponym lists, by the Wikipedia discussion, place his regnal years from 745 or 744 depending on the reading of Ashur-nirari’s ten-year reign.',
+      consequence: 'The usurper became an empire-builder. Because of the massive expansion and centralization of Assyrian territory and the establishment of a standing army, some researchers, as the Wikipedia article prints it, consider Tiglath-Pileser’s reign to mark the actual transition of Assyria into an empire. The 1911 Britannica closes his notice with two palaces, one at Nineveh and the other at Calah, and a death in the early part of Tebet 727 B.C.; the throne he seized in 745 passed to Shalmaneser and then, by the article’s family table, to Sargon II.',
+    },
+  },
+  story: {
+    cause: 'The old dynasty fell. The empire’s cities rose in revolt.',
+    what: 'A general seized the throne in 745. He took an older king’s name.',
+    consequence: 'The usurper ruled for twenty years. Assyria became an empire.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const tiglathPileserBabylon729Place: EraLine = {
+  id: 'tiglath_pileser_babylon_729_place',
+  name: 'Babylon',
+  from: '-729',
+  to: '-729',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'In 729 BC Tiglath-Pileser drove the Chaldaean prince Ukin-zer from Babylon and was acknowledged as the city’s legitimate ruler.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const tiglathPileserThrone745Place: EraLine = {
+  id: 'tiglath_pileser_throne_745_place',
+  name: 'Nineveh',
+  from: '-745',
+  to: '-745',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'In 745 BC Tiglath-Pileser usurped the Assyrian throne on the 13th of Iyyar, taking the name of the famous earlier conqueror.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tiglath-Pileser', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const essarhaddonNineveh680: EraEvent = {
+  id: 'essarhaddon_nineveh_680',
+  date: '-680',
+  precision: 'year',
+  title: 'Esarhaddon claims the Assyrian throne at Nineveh',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Assyria'],
+  figures: [],
+  note: 'The archived Britannica prints that Sennacherib was murdered in 681 by one or more of Esarhaddon’s brothers, that the rebel leaders fled, and that Esarhaddon continued on to Nineveh, where he claimed the throne without opposition. The Wikipedia article gives the accession as 680 BC and the reign 680 to 669, and counts a six-week war of succession raised by Arda-Mulissu and Nabu-sharru-usur before Esarhaddon could ascend; its page illustrates his recognition as king at Nineveh. The year used here is 680 BC, the accession year both records converge on.',
+  mapNote: 'Nineveh, the Assyrian capital on the Tigris, is where Esarhaddon claimed the throne in 680 BC after his father’s murder; the point marks the capital on the Tigris, and a single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Sennacherib was murdered in 681 BC by one or more of his sons, and the empire’s succession fell open.',
+      what: 'Esarhaddon marched against the rebels, and the leaders fled; he then went on to Nineveh and claimed the throne.',
+      consequence: 'The accession at 680 BC began a twelve-year reign that conquered Egypt and handed the empire to two sons.',
+    },
+    secondary: {
+      cause: 'The assassination at Nineveh in 681 BC left the Neo-Assyrian Empire with a contested succession: Esarhaddon was proclaimed heir by his father Sennacherib, but other sons, among them Arda-Mulissu and Nabu-sharru-usur, drew the sword in the palace and in the streets.',
+      what: 'The archived Britannica records that Esarhaddon marched quickly, that the rebel leaders fled, and that he continued on to Nineveh, where he claimed the throne without opposition. The Wikipedia article gives the accession as 680 BC and counts a six-week war of succession before Esarhaddon could ascend; its account of the royal proclamation has the brothers drawing swords in the middle of Nineveh and the gods looking on with wrath.',
+      consequence: 'Esarhaddon ruled twelve years, conquered Egypt, and in 672 bound his vassals and sons to a planned succession that his two heirs carried out smoothly at his death in 669, a transition neither record doubts.',
+    },
+    university: {
+      cause: 'The assassination of Sennacherib in 681 BC threw the Neo-Assyrian Empire’s succession into the open: the elder sons who had been designated or expected to rule instead drew the sword against the heir Esarhaddon, whom Sennacherib had proclaimed and appointed governor of Babylon after sacking that city. The empire’s southern provinces were already restless, and a Chaldean chief attacked the Assyrian governor at Ur in the south.',
+      what: 'The two records agree on the shape and differ on the texture. The archived Britannica prints the quick march, the flight of the rebel leaders, and the acclamation at Nineveh without opposition. The Wikipedia article prints the regnal arithmetic — accession 681 by one reckoning, reign 680 to 669 — and a six-week war of succession; it quotes Esarhaddon’s own proclamation, in which the brothers “drew their swords, godlessly, in the middle of Nineveh” and Ashur, Shamash, Bel, Nabu and Ishtar looked on with wrath, before naming the sons who would inherit. The year used here is 680 BC, the accession year of the Wikipedia table and the year the Britannica narrative implies.',
+      consequence: 'Esarhaddon held the throne twelve years: he took Egypt, rebuilt Babylon to win the south, and in 672 proclaimed the succession of Ashurbanipal over Assyria and Shamash-shumu-ukin over Babylonia, binding vassals including the Median ruler Ramataia of Urakazabarna with treaties and oaths. At his death in 669 the arrangement held long enough for the transfer, though Shamash-shumu-ukin’s Babylon would rise in revolt under Ashurbanipal.',
+    },
+  },
+  story: {
+    cause: 'Sennacherib was murdered. His sons drew swords in Nineveh.',
+    what: 'Esarhaddon marched. Brothers rose and fell in six weeks.',
+    consequence: 'He claimed the throne at Nineveh. Two sons inherited later.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Britannica' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
+  harran609,
+  damascus732,
+  athaliah841,
+  solomonTemple,
+  jehu842,
+  hezekiahReform,
+  gyges680,
+  omriSamaria,
+  hezekiahTunnel,
   qarqar853,
   babylon689,
   babylon626,
@@ -1485,8 +2558,12 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   jerusalem701,
   lachish701,
   memphis671,
+  taharqaMemphis690,
+  taharqaMemphis669,
+  ashkelon604,
   thebes663,
   susa647,
+  babylon648,
   halys585,
   olympia776,
   pheidonOlympia668,
@@ -1494,10 +2571,19 @@ export const ANTIQUITY_1200_600_EVENTS: EraEvent[] = [
   nineveh612,
   carchemish605,
   jerusalem587,
+  jerusalem597,
   elamKassite1158,
   sardis546,
   ecbatana550,
   megiddo609,
+  tiglathPileserReforms,
+  josiahReform,
+  carthage814,
+  solon594,
+  nabonidus556,
+  tiglathPileserBabylon729,
+  tiglathPileserThrone745,
+  essarhaddonNineveh680,
 ];
 
 export const ANTIQUITY_1200_600_FIGURES: EraFigure[] = [
@@ -1572,20 +2658,365 @@ const carchemish605Place: EraLine = {
  */
 export const elamKassitePlace: EraLine = {
   id: 'elam_kassite_place',
-  name: 'Babylon',
+  name: 'Susa to Babylon',
   from: '-1158',
   to: '-1158',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Elam',
-  summary: "The Elamite army under Shutruk-Nahhunte fell on the Babylonian plain and the Kassite line ended at Babylon, where he set his eldest son on the throne.",
-  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  summary:
+    'Shutruk-Nakhunte’s Elamite army advanced from Susa into Babylonia; the Kassite line ended at Babylon, where he set his eldest son on the throne.',
+  waypoints: [
+    { name: 'Susa', lat: 32.2003687, lng: 48.2489839 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Shutruk-Nahhunte', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2023/https://www.worldhistory.org/Elam/', publisher: 'World History Encyclopedia' },
   ],
 };
 
+const tiglathPileserReformsPlace: EraLine = {
+  id: 'tiglath_pileser_reforms_place',
+  name: 'Ashur',
+  from: '-745',
+  to: '-745',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Tiglath-Pileser III remade Assyria after taking the throne in 745 BC; the anchor point is Ashur, the old city at the heart of the kingdom.',
+  waypoints: [{ name: 'Ashur', lat: 35.4548366, lng: 43.2607784 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Tiglath-Pileser_III', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Tiglath-pileser-III',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+/**
+ * Tyre to Carthage (-814), a sea march: Livius names Tyre as the home of the first
+ * settlers and Carthage as their foundation, and Wikipedia names Dido/Elissa of Tyre
+ * as the legendary founder. Coordinates reuse the cached Nominatim rows for Tyre
+ * (South Governorate) and Carthage (Tunis).
+ */
+const carthage814Place: EraLine = {
+  id: 'carthage_814_place',
+  name: 'Tyre to Carthage',
+  from: '-814',
+  to: '-814',
+  domain: 'sea',
+  routeKind: 'march',
+  mover: 'Tyre',
+  summary:
+    'Settlers from Tyre crossed the central Mediterranean and founded Carthage on the coast of North Africa, the colony the tradition dates to 814 BC.',
+  waypoints: [
+    { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+    { name: 'Carthage', lat: 36.8548083, lng: 10.3309924 },
+  ],
+  sources: [
+    { url: 'https://www.livius.org/articles/place/carthage/', publisher: 'Livius.org' },
+    { url: 'https://en.wikipedia.org/wiki/Carthage', publisher: 'Wikipedia' },
+  ],
+};
+
+/**
+ * Solon (-594), pinned at Athens: both the archon year and the reforms belong to the
+ * city itself, so a single site is marked. Coordinates reuse the cached Nominatim row
+ * for Athens, Attica.
+ */
+const solon594Place: EraLine = {
+  id: 'solon_594_place',
+  name: 'Athens',
+  from: '-594',
+  to: '-594',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Solon was chosen archon of Athens in 594 BC and used his powers to cancel debts and rewrite the laws of the city.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Nabonidus (-556), pinned at Babylon: the accession and the last reign of the
+ * Neo-Babylonian empire belong to the city. Coordinates reuse the Babylon row already
+ * shipped in other chapters of this atlas.
+ */
+const nabonidus556Place: EraLine = {
+  id: 'nabonidus_556_place',
+  name: 'Babylon',
+  from: '-556',
+  to: '-556',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Babylon',
+  summary:
+    'Nabonidus was proclaimed king in Babylon in 556 BC, opening the last reign of the Neo-Babylonian empire.',
+  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Nabonidus', publisher: 'Wikipedia' },
+    { url: 'https://www.iranicaonline.org/articles/babylonian-chronicles/', publisher: 'Encyclopaedia Iranica' },
+  ],
+};
+
+/**
+ * Gyges' Sardis (-680), pinned at the citadel mound: the Mermnad seat. The
+ * coordinate reuses the cached Nominatim row for Sardis, Sart, Salihli.
+ */
+const gyges680Place: EraLine = {
+  id: 'gyges_680_place',
+  name: 'Sardis',
+  from: '-680',
+  to: '-680',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lydia',
+  summary:
+    'Gyges seized the Lydian throne and founded the Mermnad dynasty with Sardis as its seat, the citadel city on the Hermus plain.',
+  waypoints: [{ name: 'Sardis', lat: 38.4884501, lng: 28.0401682 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gyges_of_Lydia', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gyges',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Omri's Samaria (-880), pinned at the hill-country capital: the omrid seat.
+ * The coordinate reuses the Samaria row already shipped by this chapter.
+ */
+const omriSamariaPlace: EraLine = {
+  id: 'omri_samaria_place',
+  name: 'Samaria',
+  from: '-880',
+  to: '-880',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Omri built Samaria and established it as his capital, the seat of the House of Omri in the northern kingdom of Israel.',
+  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Omri',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Hezekiah's tunnel (-701), pinned at Jerusalem: the city the water works
+ * served. The coordinate reuses the Jerusalem row already shipped by the
+ * siege and reform lines of this chapter.
+ */
+const hezekiahTunnelPlace: EraLine = {
+  id: 'hezekiah_tunnel_place',
+  name: 'Jerusalem',
+  from: '-701',
+  to: '-701',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Hezekiah’s tunnel brought the water of Shiloam inside the walls of Jerusalem ahead of the Assyrian siege under Sennacherib.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah%27s_tunnel', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Solomon's temple (-966), pinned at Jerusalem: the city the biblical text
+ * and the 1911 Britannica both name as the temple's site. The coordinate
+ * reuses the Jerusalem row already shipped by this chapter.
+ */
+const solomonTemplePlace: EraLine = {
+  id: 'solomon_temple_place',
+  name: 'Jerusalem',
+  from: '-966',
+  to: '-966',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Solomon built the temple at Jerusalem, gathering the materials his father had stored and the cedar and help sent by Hiram of Tyre.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solomon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solomon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Jehu's Samaria (-842), pinned at the northern capital: the seat of the
+ * house of Jehu and the burial place the record names. The coordinate reuses
+ * the Samaria row already shipped by this chapter.
+ */
+const jehu842Place: EraLine = {
+  id: 'jehu_842_place',
+  name: 'Samaria',
+  from: '-842',
+  to: '-842',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Israel',
+  summary:
+    'Jehu seized the throne of Israel after the fall of Jehoram at Ramoth-Gilead, and his line ruled from Samaria for four generations.',
+  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Jehu', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Jehu',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Hezekiah's renewal (-715), pinned at Jerusalem: the city of the temple he
+ * purged. The coordinate reuses the Jerusalem row already shipped by this
+ * chapter.
+ */
+const hezekiahReformPlace: EraLine = {
+  id: 'hezekiah_reform_place',
+  name: 'Jerusalem',
+  from: '-715',
+  to: '-715',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Hezekiah destroyed the high places and the bronze serpent, and centralised the worship of Jerusalem at the temple.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hezekiah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hezekiah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Harran's last-capital year (-609), pinned at the road junction: the final
+ * Assyrian seat. The coordinate reuses the cached Nominatim row for the
+ * Harran district of Şanlıurfa.
+ */
+const harran609Place: EraLine = {
+  id: 'harran_609_place',
+  name: 'Harran',
+  from: '-609',
+  to: '-609',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Harran served as the final capital of the Neo-Assyrian Empire after the fall of Nineveh, on the road junction between Damascus and the upper highway.',
+  waypoints: [{ name: 'Harran', lat: 36.8710059, lng: 39.0251364 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Harran', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Harran',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Damascus reduced (-732), pinned at the Aramean capital: the hinge of western
+ * politics. The coordinate reuses the cached Nominatim city row for Damascus.
+ */
+const damascus732Place: EraLine = {
+  id: 'damascus_732_place',
+  name: 'Damascus',
+  from: '-732',
+  to: '-732',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary:
+    'Tiglath-Pileser III reduced Damascus in 732, ending the independent Aramean kingdom and fixing the city inside the Assyrian system.',
+  waypoints: [{ name: 'Damascus', lat: 33.5130695, lng: 36.3095814 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Damascus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Damascus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Athaliah's usurpation (-841), pinned at Jerusalem: the temple where Joash
+ * was hidden and crowned. The coordinate reuses the Jerusalem row already
+ * shipped by this chapter.
+ */
+const athaliah841Place: EraLine = {
+  id: 'athaliah_841_place',
+  name: 'Jerusalem',
+  from: '-841',
+  to: '-841',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Judah',
+  summary:
+    'Athaliah seized the throne of Judah after Jehu’s massacre, and six years later Joash was crowned in the temple by the priest Jehoiada.',
+  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Athaliah', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Athaliah',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const essarhaddonNineveh680Place: EraLine = {
+  id: 'essarhaddon_nineveh_680_place',
+  name: 'Esarhaddon claims the throne at Nineveh',
+  from: '-680',
+  to: '-680',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Assyria',
+  summary: 'Esarhaddon claimed the Assyrian throne at Nineveh in 680 BC after his father’s murder; the point marks the capital on the Tigris.',
+  waypoints: [{ name: 'Nineveh', lat: 36.3415843, lng: 43.1291386 }],
+  sources: [
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Esarhaddon', publisher: 'Britannica' },
+    { url: 'https://en.wikipedia.org/wiki/Esarhaddon', publisher: 'Wikipedia' },
+  ],
+};
+
 export const ANTIQUITY_1200_600_LINES: EraLine[] = [
+  harran609Place,
+  damascus732Place,
+  athaliah841Place,
+  solomonTemplePlace,
+  jehu842Place,
+  hezekiahReformPlace,
+  gyges680Place,
+  omriSamariaPlace,
+  hezekiahTunnelPlace,
   olympia776Place,
   elamKassitePlace,
   megiddo609Place,
@@ -1595,23 +3026,37 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   lachish701Place,
   lachishJerusalem701,
   memphis671Place,
+  taharqaMemphis690Place,
+  taharqaMemphis669Place,
+  ashkelon604Place,
   thebes663Place,
   susa647Place,
+  babylon648Place,
   ashur614Place,
   nineveh612Place,
   ashurNineveh612,
   jerusalem587Place,
+  jerusalem597Place,
   samaria720Place,
   sardis546Place,
   ecbatana550Place,
   babylon689Place,
   babylon626Place,
+  tiglathPileserReformsPlace,
+  josiahReformPlace,
+  carthage814Place,
+  solon594Place,
+  nabonidus556Place,
+  tiglathPileserBabylon729Place,
+  tiglathPileserThrone745Place,
+  essarhaddonNineveh680Place,
 ];
 
 export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'olympia_776_place', eventId: 'olympia_776', at: 0 },
   { lineId: 'olympia_776_place', eventId: 'pheidon_olympia_668', at: 0 },
   { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 0 },
+  { lineId: 'elam_kassite_place', eventId: 'elam_kassite_1158', at: 1 },
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
@@ -1624,8 +3069,13 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
+  { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
+  { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
+  { lineId: 'ashkelon_604_place', eventId: 'ashkelon_604', at: 0 },
   { lineId: 'susa_647_place', eventId: 'susa_647', at: 0 },
+  { lineId: 'babylon_648_place', eventId: 'babylon_648', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 0 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 1 },
   { lineId: 'qarqar_853_place', eventId: 'qarqar_853', at: 2 },
@@ -1635,4 +3085,22 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ecbatana_550_place', eventId: 'ecbatana_550', at: 0 },
   { lineId: 'babylon_689_place', eventId: 'babylon_689', at: 0 },
   { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
+  { lineId: 'tiglath_pileser_reforms_place', eventId: 'tiglath_pileser_reforms', at: 0 },
+  { lineId: 'josiah_reform_place', eventId: 'josiah_reform', at: 0 },
+  { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 0 },
+  { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 1 },
+  { lineId: 'solon_594_place', eventId: 'solon_594', at: 0 },
+  { lineId: 'nabonidus_556_place', eventId: 'nabonidus_556', at: 0 },
+  { lineId: 'gyges_680_place', eventId: 'gyges_680', at: 0 },
+  { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 0 },
+  { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
+  { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
+  { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },
+  { lineId: 'hezekiah_reform_place', eventId: 'hezekiah_reform', at: 0 },
+  { lineId: 'harran_609_place', eventId: 'harran_609', at: 0 },
+  { lineId: 'damascus_732_place', eventId: 'damascus_732', at: 0 },
+  { lineId: 'athaliah_841_place', eventId: 'athaliah_841', at: 0 },
+  { lineId: 'tiglath_pileser_babylon_729_place', eventId: 'tiglath_pileser_babylon_729', at: 0 },
+  { lineId: 'tiglath_pileser_throne_745_place', eventId: 'tiglath_pileser_throne_745', at: 0 },
+  { lineId: 'essarhaddon_nineveh_680_place', eventId: 'essarhaddon_nineveh_680', at: 0 },
 ];

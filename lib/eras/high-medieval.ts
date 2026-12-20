@@ -1792,6 +1792,38 @@ const harran1104Point: { line: EraLine; links: EraEpisode['links'] } = {
   links: [{ lineId: 'harran_1104_place', eventId: 'harran_1104', at: 0 }],
 };
 
+const rugen1169Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'rugen_1169_place',
+    name: 'Rügen',
+    from: '1169',
+    to: '1169',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'Denmark',
+    summary: 'In 1169 Danish king Valdemar I captured Rügen, and the power of the Wends on the island ended.',
+    waypoints: [{ name: 'Rügen', lat: 54.4529015, lng: 13.3882344 }],
+    sources: rugen1169.sources,
+  },
+  links: [{ lineId: 'rugen_1169_place', eventId: 'rugen_1169', at: 0 }],
+};
+
+const bremule1119Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'bremule_1119_place',
+    name: 'Gaillardbois-Cressenville',
+    from: '1119',
+    to: '1119',
+    domain: 'land',
+    routeKind: 'site',
+    mover: 'England',
+    summary: 'In 1119 the English army of King Henry I defeated the French king Louis VI at the Battle of Brémule in Normandy.',
+    waypoints: [{ name: 'Gaillardbois-Cressenville', lat: 49.3444658, lng: 1.4056342 }],
+    sources: bremule1119.sources,
+  },
+  links: [{ lineId: 'bremule_1119_place', eventId: 'bremule_1119', at: 0 }],
+};
+
 const ourique1139Point: { line: EraLine; links: EraEpisode['links'] } = {
   line: {
     id: 'ourique_1139_place',
@@ -2103,6 +2135,45 @@ const ucles1108Point: { line: EraLine; links: EraEpisode['links'] } = {
     sources: ucles1108.sources,
   },
   links: [{ lineId: 'ucles_1108_place', eventId: 'ucles_1108', at: 0 }],
+};
+
+const peipus1242Place: EraLine = {
+  id: 'peipus_1242_place',
+  name: 'Lake Peipus',
+  from: '1242',
+  to: '1242',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Novgorod',
+  summary: 'In 1242 Alexander Nevsky’s Novgorodian forces defeated the Livonian Order on the ice of Lake Peipus.',
+  waypoints: [{ name: 'Lake Peipus', lat: 58.4281515, lng: 27.4760543 }],
+  sources: peipus1242.sources,
+};
+
+const campaldino1289Place: EraLine = {
+  id: 'campaldino_1289_place',
+  name: 'Campaldino',
+  from: '1289',
+  to: '1289',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Florence',
+  summary: 'In 1289 the Florentine Guelphs defeated the Arezzo Ghibellines at Campaldino in Tuscany.',
+  waypoints: [{ name: 'Campaldino', lat: 43.7351174, lng: 11.7491801 }],
+  sources: campaldino1289.sources,
+};
+
+const meloria1284Place: EraLine = {
+  id: 'meloria_1284_place',
+  name: 'Meloria',
+  from: '1284-08',
+  to: '1284-08',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Pisa',
+  summary: 'On 6 August 1284 the Pisan fleet defeated the Genoese fleet off the islet of Meloria in the Ligurian Sea.',
+  waypoints: [{ name: 'Meloria', lat: 43.5480211, lng: 10.2191406 }],
+  sources: meloria1284.sources,
 };
 
 export const HIGH_MEDIEVAL = {
@@ -2464,9 +2535,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Brémule',
       monthLabel: '1119',
       events: [bremule1119],
-      lines: [],
+      lines: [bremule1119Point.line],
       figures: [henryIEngland, louisVi],
-      links: [],
+      links: bremule1119Point.links,
     },
     {
       id: 'constantinople-1261',
@@ -2491,9 +2562,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Lake Peipus',
       monthLabel: '1242',
       events: [peipus1242],
-      lines: [],
+      lines: [peipus1242Place],
       figures: [alexanderNevsky],
-      links: [],
+      links: [{ lineId: 'peipus_1242_place', eventId: 'peipus_1242', at: 0 }],
     },
     {
       id: 'milan-1162',
@@ -2725,9 +2796,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Capture of Rügen',
       monthLabel: '1169',
       events: [rugen1169],
-      lines: [],
+      lines: [rugen1169Point.line],
       figures: [valdemarI],
-      links: [],
+      links: rugen1169Point.links,
     },
     {
       id: 'tarain-1191',
@@ -2851,9 +2922,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Campaldino',
       monthLabel: '1289',
       events: [campaldino1289],
-      lines: [],
+      lines: [campaldino1289Place],
       figures: [],
-      links: [],
+      links: [{ lineId: 'campaldino_1289_place', eventId: 'campaldino_1289', at: 0 }],
     },
     {
       id: 'tyre-1124',
@@ -2905,9 +2976,9 @@ export const HIGH_MEDIEVAL = {
       title: 'Battle of Meloria',
       monthLabel: 'August 1284',
       events: [meloria1284],
-      lines: [],
+      lines: [meloria1284Place],
       figures: [],
-      links: [],
+      links: [{ lineId: 'meloria_1284_place', eventId: 'meloria_1284', at: 0 }],
     },
     {
       id: 'ascalon-1153',

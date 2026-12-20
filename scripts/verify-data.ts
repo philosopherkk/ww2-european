@@ -98,23 +98,31 @@ const ERA_STORY_GAPS = new Set<string>();
 const BOUNDARY_EVENT_IDS = new Set([
   'babylon_539',
   'granicus_334',
+  'halicarnassus_334',
   'ticinus_218',
   'trebia_218',
   'trasimene_217',
   'raphia_217',
   'cannae_216',
+  'capua_211',
+  'tarentum_212',
   'syracuse_212',
   'carthago_nova_209',
+  'baecula_208',
   'metaurus_207',
   'ilipa_206',
   'zama_202',
+  'carthage_peace_201',
   'actium_31',
 ]);
 
 const BOUNDARY_LINE_IDS = new Set([
   'babylon_539_place',
   'granicus_334_march',
+  'halicarnassus_334_place',
   'cannae_216_place',
+  'capua_211_place',
+  'tarentum_212_place',
   'raphia_217_place',
   'ilipa_206_place',
   'syracuse_212_place',
@@ -123,6 +131,7 @@ const BOUNDARY_LINE_IDS = new Set([
   'metaurus_207_place',
   'zama_202_march',
   'carthago_nova_baecula208',
+  'carthage_peace_201_place',
   'actium_31_place',
 ]);
 

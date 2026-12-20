@@ -135,6 +135,49 @@ export const thermopylae480: EraEvent = {
   },
 };
 
+export const artemision480: EraEvent = {
+  id: 'artemision_480',
+  date: '-480',
+  precision: 'year',
+  title: 'Battle of Artemisium',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens', 'Persia'],
+  figures: ['themistocles'],
+  note: "Both records fix the year at 480 BC, the ground at Artemision the promontory on the north coast of Euboea, and the fighting at three days: Britannica’s event page calls it a Persian naval victory in which the Greek fleet held its own and then withdrew southward on news of Thermopylae, and the Wikipedia lead prints a series of naval engagements over three days simultaneous with the land battle. The month is not shared: the Wikipedia lead says August or September while its own infobox prints 21–23 July, the same split the thermopylae_480 card already records, so the card keeps the year. The map reuses the Artemision point already drawn for the retreat to Salamis, the cached Nominatim cape row.",
+  mapNote:
+    'Artemision is the promontory at the strait off Euboea where the Greek fleet held the Persians for three days in 480 BC; the point marks the cape.',
+  levels: {
+    primary: {
+      cause: 'The Persian king had brought his fleet south against Greece. The Greek alliance met it at the strait beside the promontory of Artemision.',
+      what: 'In 480 BC the fleets fought three days of close naval action off Artemision. The Greeks held, and then withdrew when the land war was lost.',
+      consequence: 'The Persian navy won the day and the strait. Euboea fell away, and the Greek fleet saved itself for the fight at Salamis.',
+    },
+    secondary: {
+      cause: 'The Athenian general Themistocles had urged the alliance to block the pass at Thermopylae and the navy at the straits of Artemision at once, so the Persian fleet could not turn the land position from the sea. The plan was adopted, and the ships took station off the promontory while the army held the shore road.',
+      what: 'The engagements ran across three days of fighting in the strait. The Greek fleet held its own against the Persians and was not beaten from its station, yet when the fall of the land position became known, it withdrew southward, and the Persians gained control of the waters off Euboea.',
+      consequence: 'The naval stand bought the alliance the time the land war had spent, and the fleet passed unbroken down the coast to Salamis, where it would soon meet the Persian navy again. Euboea was lost, Attica was next, but the ships that mattered to the Greek cause had not been destroyed in the strait.',
+    },
+    university: {
+      cause: 'The strait at Artemision was the hinge of the Greek plan. The congress adopted the design of holding Thermopylae with hoplites and Artemision with the fleet at the same time, because a Persian navy loose in the Aegean could feed its army and turn the pass from behind. The ships therefore fought before the land battle was joined, and the two fronts answered to one council. The ground is the cape itself, a low headland at the north end of Euboea where the strait narrows.',
+      what: 'The fight ran across three days of close action in a narrow sea, with losses on both sides and the station not forced. Britannica’s event page calls the result a Persian naval victory, and the record of the battle credits the withdrawal to the news from the pass rather than to a defeat in the water. The fleet passed south to Chalcis and then on to Salamis, the anchorage opposite Athens where the alliance would stand again.',
+      consequence: 'Artemision stands as the naval half of the same summer that the pass made famous on land. The fleet that fought there was not destroyed, and within the year it would decide the war at Salamis, while the Persian advance spent itself on Attica. The strait was never the decisive ground; the victory in the water belonged to the year rather than to the cape. But the stand kept the alliance’s navy intact through its worst week, and the ships that met Xerxes again at Salamis were the ships that had held Artemision.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Artemisium', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Artemisium',
+      publisher: 'Britannica',
+    },
+  ],
+  story: {
+    cause: 'The Persian fleet came down the coast. The Greek navy waited for it at the strait.',
+    what: 'The fleets fought for three days off Artemision. The Greeks held, then sailed away.',
+    consequence: 'The ships survived to fight again. Salamis came within the year.',
+  },
+};
+
 export const salamis480: EraEvent = {
   id: 'salamis_480',
   date: '-480',
@@ -891,6 +934,60 @@ const thermopylae480Place: EraLine = {
     { url: 'https://www.livius.org/articles/battle/thermopylae-480-bce/', publisher: 'Livius' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=37', publisher: 'Perseus Digital Library' },
     { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=201', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+const artemision480Place: EraLine = {
+  id: 'artemision_480_place',
+  name: 'Artemision',
+  from: '-480',
+  to: '-480',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'The Greek fleet held the Persians for three days off Artemision in 480 BC, then withdrew to Salamis.',
+  waypoints: [{ name: 'Artemision', lat: 39.0383309, lng: 23.3177589 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Artemisium', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Artemisium',
+      publisher: 'Britannica',
+    },
+  ],
+};
+
+const melos416Place: EraLine = {
+  id: 'melos_416_place',
+  name: 'Melos',
+  from: '-416',
+  to: '-416',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Athens besieged Melos in 416 BC, took the island city, and killed the men after it yielded.',
+  waypoints: [{ name: 'Melos', lat: 36.7093441, lng: 24.5068338 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Melos', publisher: 'Wikipedia' },
+    { url: 'https://www.perseus.tufts.edu/hopper/text?doc=Thuc.+5.116', publisher: 'Perseus Digital Library' },
+  ],
+};
+
+const cyzicus410Place: EraLine = {
+  id: 'cyzicus_410_place',
+  name: 'Cyzicus',
+  from: '-410',
+  to: '-410',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary:
+    'Athens destroyed the Spartan fleet off Cyzicus on the Propontis coast in 410 BC.',
+  waypoints: [{ name: 'Cyzicus', lat: 40.3879552, lng: 27.8705481 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Cyzicus', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/cyzicus/', publisher: 'Livius' },
   ],
 };
 
@@ -2494,6 +2591,898 @@ export const hippocratesGeneral: EraFigure = {
   ],
 };
 
+/**
+ * The Ionian revolt’s opening (-499), pinned at Miletus: Aristagoras raises
+ * the standard of revolt after the failed Naxos expedition. The coordinate
+ * reuses the cached Nominatim row for Ancient Miletus already used by the
+ * 494 BC sea-battle line.
+ */
+export const ionianRevolt499: EraEvent = {
+  id: 'ionian_revolt_499',
+  date: '-499',
+  precision: 'year',
+  title: 'Aristagoras raises the Ionian revolt against Darius',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Miletus', 'Persia'],
+  figures: ['darius_i'],
+  note: 'The Wikipedia article dates the incitement to 499 BC after the failed Naxos expedition, and the 1911 Britannica article on Aristagoras prints the raising of the revolt at Miletus with the regency for Histiaeus; the year used here is the revolt itself, which both records place at the opening of the longer war.',
+  mapNote: 'Miletus in Ionia is the city where Aristagoras raised the standard of revolt in 499 BC; a single point is marked at the ancient site on the Aegean coast, the same ground the 494 BC sea battle already uses.',
+  levels: {
+    primary: {
+      cause: 'Aristagoras ruled Miletus under Persia, and after a failed expedition against Naxos he feared the king’s displeasure.',
+      what: 'He stirred the Ionian cities into open rebellion against Darius in 499 BC.',
+      consequence: 'The revolt drew in Athens and Eretria, and set the stage for Persia’s later invasion of Greece.',
+    },
+    secondary: {
+      cause: 'Histiaeus was held at the Persian court as a hostage-prince, and his kinsman Aristagoras governed Miletus in his absence; when the joint expedition against Naxos failed and Aristagoras feared removal by the satrap Artaphernes, he looked for a war that could save him.',
+      what: 'In 499 BC Aristagoras raised the standard of revolt at Miletus, and the Ionian cities rose with him; the rebels burned Sardis, the Persian provincial capital, and Athens and Eretria sent ships to their aid.',
+      consequence: 'Persia crushed the revolt within a decade, but the burning of Sardis gave Darius a grievance that carried his armies toward Greece and made the Ionian rising the opening act of the longer war.',
+    },
+    university: {
+      cause: 'The Ionian revolt is where the Greek–Persian wars stop being a frontier quarrel and become a war of purposes: a provincial governor of Miletus, facing removal after a failed expedition against Naxos, chose rebellion, and the cities of Ionia followed a state that had given Greek thought Thales, Anaximander, and Hecataeus. The 1911 Britannica prints the regency and the quarrel with the Persian commander Megabates; the Wikipedia article prints the same sequence with Artaphernes and the fear of removal that drove Aristagoras to fire the revolt.',
+      what: 'Both records agree on the core: Aristagoras, regent for Histiaeus, persuaded the Persians to join an attack on Naxos, quarrelled with Megabates who warned the islanders, and then, sensing Persian suspicion, raised the standard of revolt at Miletus in 499 BC. The rising spread, Sardis burned, and Athens and Eretria sent aid; Persia spent the next years recovering the coast city by city until the revolt failed and Aristagoras died in Thrace in 497.',
+      consequence: 'The rising ended in failure, but its consequences outlasted it: the aid Athens and Eretria gave the rebels, and the burning of Sardis, became for Darius the immediate cause of the invasion of Greece, and the Ionian cities stayed under Persian rule for the rest of the fifth century. The revolt also taught the Greek world that Persia could be resisted, a lesson that shaped the war that followed.',
+    },
+  },
+  story: {
+    cause: 'A governor feared the king. He chose rebellion.',
+    what: 'Aristagoras rose at Miletus in revolt. The Ionian cities followed.',
+    consequence: 'Sardis burned. Persia came for revenge on Greece.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ionian_Revolt', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * The liberation of Thebes (-379), pinned at the Boeotian city: Pelopidas’
+ * surprise revolt and the surrender of the Spartan garrison. The coordinate
+ * is the accepted Nominatim town row for Thebes, Greece.
+ */
+export const thebes379: EraEvent = {
+  id: 'thebes_379',
+  date: '-379',
+  precision: 'year',
+  title: 'Pelopidas frees Thebes from its Spartan garrison',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Thebes', 'Sparta'],
+  figures: [],
+  note: 'The Wikipedia article on Pelopidas dates the surprise revolt and the surrender of the Spartan garrison to 379 BC, and the 1911 Britannica article on Thebes places the expulsion three years after the Spartan seizure of the citadel in 382; the year used here is 379, which both records support.',
+  mapNote: 'Thebes in Boeotia is the city whose citizens expelled the Spartan garrison from the citadel in 379 BC; the point sits at the modern Greek city the records name as the ancient Thebes.',
+  levels: {
+    primary: {
+      cause: 'Sparta had held the Theban citadel since a coup in 382, and the democratic faction waited for a chance.',
+      what: 'In 379 BC Pelopidas and his friends rose in a surprise revolt and killed the pro-Spartan leaders.',
+      consequence: 'The Spartan garrison surrendered, and Thebes returned to democratic rule under her own citizens.',
+    },
+    secondary: {
+      cause: 'A Spartan force had seized the Theban citadel by a treacherous coup in 382 and ruled through pro-Spartan aristocrats; Pelopidas, who had fled to Athens, led a conspiracy to win the city back for the exiles and their democratic sympathisers.',
+      what: 'In 379 BC the democratic faction rose in a surprise revolt, killed many Theban aristocrats who supported Spartan rule, and an army gathered by Pelopidas forced the Spartan garrison to surrender; a democratic constitution was set up in place of the traditional oligarchy.',
+      consequence: 'The expulsion began the Theban rise: in the wars that followed, the Theban army trained and led by Epaminondas and Pelopidas proved itself the best in Greece, and Thebes held for a season the hegemony Sparta had prized.',
+    },
+    university: {
+      cause: 'The liberation of Thebes is the moment a third-rate Boeotian city became the spearhead that would break Spartan invincibility: a small conspiratorial circle, backed by Athens, struck at the garrison Sparta had held since 382, and the success gave Thebes the confidence and the command that produced Epaminondas, the Sacred Band, and Leuctra ten years later.',
+      what: 'The two records tell one story from opposite ends. The Wikipedia article follows Pelopidas: after the Spartan seizure of the citadel in 382 he fled to Athens, led the conspiracy, and in 379 his democratic faction rose in surprise revolt, killed the pro-Spartan aristocrats, and the garrison surrendered to his army. The 1911 Britannica gives the city’s view: power curtailed in 382 by a treacherous coup, the garrison expelled three years later, and a democratic constitution definitely set up.',
+      consequence: 'The victory made Thebes a great power for a season: her armies under Epaminondas and Pelopidas beat Sparta at Leuctra in 371, the hegemony passed to Thebes, and the balance that had kept Greece quiet since 382 was broken for good. Sparta never recovered her hold on Boeotia, and the liberation of the citadel stood as the deed from which the Theban rise began.',
+    },
+  },
+  story: {
+    cause: 'Sparta had held the citadel since 382. Thebes waited.',
+    what: 'Pelopidas rose in surprise revolt. The garrison surrendered.',
+    consequence: 'Thebes won her freedom. Sparta lost her grip.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pelopidas', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Thebes_(Greece)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Arginusae (-406), pinned at Mytilene: the islands are unidentified, and
+ * both records name Mytilene as the harbour where Conon’s fleet was shut up
+ * before the victory freed it. The coordinate reuses the cached Nominatim
+ * city row for Mytilene, Lesbos.
+ */
+export const arginusae406: EraEvent = {
+  id: 'arginusae_406',
+  date: '-406',
+  precision: 'year',
+  title: 'Athens wins at Arginusae and tries her generals',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: ['conon'],
+  note: 'The Wikipedia article dates the battle to 406 BC off the Arginusae Islands east of Lesbos and prints the losses and the trials that followed, and the 1911 Britannica article on Conon confirms the victory, the rescue of the blockaded fleet, and the trials; the islands are not identified with any modern site, so the point is marked at Mytilene, the harbour both records name.',
+  mapNote: 'The Arginusae islands are unidentified; the point sits at Mytilene on Lesbos, the harbour where the defeated Athenian fleet under Conon had been shut up before the victory freed it.',
+  levels: {
+    primary: {
+      cause: 'The Athenian fleet under Conon was shut up at Mytilene by the Spartan Callicratidas, and Athens raised a great relief fleet.',
+      what: 'At Arginusae in 406 BC eight Athenian generals defeated the Spartan fleet, and Callicratidas fell in the battle.',
+      consequence: 'The victory saved the blockaded fleet, but the generals were tried and executed for failing to recover the dead.',
+    },
+    secondary: {
+      cause: 'Callicratidas had shut up the Athenian fleet under Conon at Mytilene after the Spartan victory; Athens answered by raising a large fleet at Samos, and the new command was given not to one general but to eight, all equal in authority.',
+      what: 'The eight sailed to the Arginusae Islands east of Lesbos and found Callicratidas with his fleet; the Spartans lost some seventy ships and the Athenians twenty-five, and Callicratidas was killed when his ship rammed an opposing one, but a storm after the victory prevented the generals from rescuing the survivors of the disabled Athenian ships.',
+      consequence: 'When the storm kept the victors from the wrecks and a great number of sailors drowned, Athens tried the generals as a group for neglect; six of the eight were executed, and the trial taught commanders that victory could not save them from the assembly.',
+    },
+    university: {
+      cause: 'Arginusae is the battle that won the sea and lost its commanders: an untried collegial command of eight equal generals beat the Spartan fleet east of Lesbos, and the same victory produced the storm, the drowned sailors, and the mass trial of the strategoi, a scene that showed what collegial command without accountability could cost in the last year of the war.',
+      what: 'The article prints the mechanics: Conon shut up at Mytilene, the fleet raised at Samos and grown to a hundred and fifty triremes, eight co-equal generals chosen in place of a single commander, the battle off the Arginusae Islands with the Spartans at a hundred and forty ships, the Spartan loss and the death of Callicratidas, and the storm that kept the victors from the wrecks. The 1911 Britannica’s Conon confirms the rescue and adds that Conon, absent from the fight, was not tried with the other generals.',
+      consequence: 'The victory kept the Aegean in Athenian hands for another year and saved Conon’s fleet, but the mass trial of the generals showed the danger of collegial command without accountability; Sparta for its part pressed for peace after the battle, since traditionalists knew that a continuation would lift Lysander; the peace offer came, but the war ran another year before Aegospotami ended it.',
+    },
+  },
+  story: {
+    cause: 'Sparta blockaded the Athenian fleet. Athens raised more ships.',
+    what: 'Arginusae saw a great victory. The storm came.',
+    consequence: 'Six generals faced the assembly. Athens executed them.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arginusae', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conon_(general)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const ionianRevolt499Place: EraLine = {
+  id: 'ionian_revolt_499_place',
+  name: 'Miletus',
+  from: '-499',
+  to: '-499',
+  domain: 'land',
+  mover: 'Miletus',
+  summary: 'In 499 BC Aristagoras raised the standard of revolt at Miletus, and the Ionian cities rose against Darius.',
+  waypoints: [{ name: 'Miletus', lat: 37.5318313, lng: 27.2798246 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ionian_Revolt', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const thebes379Place: EraLine = {
+  id: 'thebes_379_place',
+  name: 'Thebes',
+  from: '-379',
+  to: '-379',
+  domain: 'land',
+  mover: 'Thebes',
+  summary: 'In 379 BC Pelopidas’ democratic faction rose in surprise revolt and the Spartan garrison in Thebes surrendered.',
+  waypoints: [{ name: 'Thebes', lat: 38.3200705, lng: 23.3175613 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pelopidas', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Thebes_(Greece)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const arginusae406Place: EraLine = {
+  id: 'arginusae_406_place',
+  name: 'Mytilene',
+  from: '-406',
+  to: '-406',
+  domain: 'sea',
+  mover: 'Athens',
+  summary: 'In 406 BC an Athenian fleet of eight generals defeated Sparta off the Arginusae Islands, rescuing the fleet blockaded at Mytilene.',
+  waypoints: [{ name: 'Mytilene', lat: 39.1037355, lng: 26.5547880 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Arginusae', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Conon_(general)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const cyrusSardis547: EraEvent = {
+  id: 'cyrus_sardis_547',
+  date: '-547',
+  precision: 'year',
+  title: 'Cyrus defeats Croesus and takes Sardis',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Lydia', 'Persia'],
+  figures: ['cyrus_ii'],
+  note: 'Wikipedia’s article on the siege dates it to December 547 BC and places the field at Sardis in Lydia, which it equates with modern Sart in Manisa Province; the archived Britannica biography of Croesus gives the storming of the city as 546 and says Cyrus caught Croesus by surprise after an inconclusive battle at Pteria. The year 547 used here follows the dated Wikipedia account, and the Britannica year of 546 is recorded as the same campaign in the other chronology.',
+  mapNote: 'Sardis in Lydia: the capital Croesus held and Cyrus took after a short siege. The point marks the citadel site, which Wikipedia places beside the modern village of Sart near Salihli; Britannica sets the ruined capital about 80 km east of present İzmir.',
+  levels: {
+    primary: {
+      cause: 'Croesus of Lydia marched west against Persia after consulting the Delphic oracle, and Cyrus answered the invasion.',
+      what: 'Cyrus pursued the retreating Lydian king to Sardis, besieged the capital for fourteen days, and took the city with Croesus inside it.',
+      consequence: 'Lydia passed under Persian rule, and the wealthy kingdom became a province of the Achaemenid Empire.',
+    },
+    secondary: {
+      cause: 'Croesus, who ruled Sardis from about 560 to 546 BC and grew rich from gold, asked the Delphic oracle whether he should march against the Persians and was told that a great empire would be destroyed; he read the answer as his own, and invaded the land of Cyrus.',
+      what: 'Cyrus followed the defeated Lydian king back to his capital. According to the Wikipedia account of the siege, the city fell when a soldier found a section of the wall that was neither garrisoned nor sacred, and Cyrus took Sardis after a short siege, capturing Croesus with the city.',
+      consequence: 'The conquest ended the Mermnad kingdom of Lydia. Britannica dates the storming to 546 BC and Wikipedia to December 547, but both make Sardis the prize: its treasure and its place on the road to the Aegean passed to Persia, and Croesus lived on in Cyrus’ retinue.',
+    },
+    university: {
+      cause: 'The campaign that ended Lydia begins with a question asked at Delphi. Croesus, whose wealth in gold and silver made his name a proverb, had sent rich gifts to the oracle and, according to Herodotus as retold by Britannica, been told that if he marched against the Persians he would destroy a great empire. Reading the answer as a promise of victory over the emerging Achaemenid state, he moved west, made alliances, and invaded the king’s land; the war that followed was decided not at the frontier but at the capital he had left behind.',
+      what: 'The decisive movements are few and the sources are close. Croesus fought an inconclusive battle at Pteria and fell back to Sardis to gather his confederacy; Cyrus followed him, and according to the Wikipedia account of the siege the Lydian capital was invested for fourteen days and taken when a soldier found an unguarded and unhallowed section of wall. Herodotus’ narrative, which both modern sources retell, has the city fall by an accident rather than an assault, and Britannica compresses the whole into a surprise storming after a short siege. Croesus was captured with the city, and the legend that Cyrus ordered him burned on a pyre that the gods extinguished belongs to the same Herodotean tradition.',
+      consequence: 'The fall of Sardis ended the Mermnad dynasty and made Lydia a province of the Achaemenid Empire, with its famous wealth, its minting tradition, and its roads passing to Persia. Britannica dates the storming to 546 BC and Wikipedia to December 547, a season apart in the two chronologies, but the outcome is agreed: the richest kingdom of western Asia Minor became a satrapy, Croesus lived on at the Persian court, and the road to the Aegean now lay open.',
+    },
+  },
+  story: {
+    cause: 'Croesus of Lydia marched against Persia. The oracle seemed to favour him.',
+    what: 'Cyrus chased him to Sardis. The walls fell after a short siege.',
+    consequence: 'Lydia became a Persian province. Croesus lived on beside Cyrus.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sardis_(547_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const solonLaws594: EraEvent = {
+  id: 'solon_laws_594',
+  date: '-594',
+  precision: 'year',
+  title: 'Solon gives Athens a new body of laws',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia fixes the archonship at 594 BC on the authority of Diogenes Laertius; the 1911 Britannica says the date of Solon’s archonship has been usually fixed at 594 B.C. and confirms it from the Aristotelian Constitution of Athens, while noting that historians have also suggested 592, 591 and even 590. The year 594 used here is the date both records fix.',
+  mapNote: 'Athens: the city where Solon was chosen archon in 594 BC and exercised unprecedented powers to settle the crisis between the classes. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Athens was torn between rich landowners and poor farmers losing their land and freedom over debts.',
+      what: 'The citizens chose Solon as archon with powers to settle the crisis, and he rewrote the laws and cancelled the debts.',
+      consequence: 'Debt bondage ended, offices opened to wealth rather than birth, and Athens kept Solon’s laws for generations.',
+    },
+    secondary: {
+      cause: 'In Attica, land and liberty were slipping away from small farmers: debts could take a man’s body, and Draco’s harsh code had done nothing to calm the poorer classes. Both sources agree the distress reached its height before Solon was called in unanimously to remedy it.',
+      what: 'Solon was chosen archon in 594 BC, by Wikipedia following Diogenes Laertius and by the 1911 Britannica as the usual fixed date. He shook off the burdens, cancelling debts and freeing the enslaved, reorganised the classes so that office followed wealth rather than birth, and rewrote most of Draco’s laws.',
+      consequence: 'The settlement held: Athens kept Solon’s laws, the classes he created shaped its politics, and he left for ten years rather than rule. Later tradition ranked him among the Seven Sages, and his laws remained the foundation of the Athenian constitution.',
+    },
+    university: {
+      cause: 'The crisis Solon was called in to settle was structural. In Attica land belonged to families and could not be sold, but loans taken against it could, and a defaulting farmer could lose his liberty under a law Draco had written in harsh terms. By the later tradition the distress of the poorer classes reached its height, the rich would not reform, and both sides looked to a neutral figure to carry a settlement through. Solon, a poet and merchant of an old but not wealthy family, was that figure: summoned unanimously by the classes, he was made archon with powers to bind the city.',
+      what: 'What Solon did is known through later sources that agree in outline. The seisachtheia, the shaking off of burdens, cancelled the debts that had enslaved Athenians and recovered those sold abroad; he reorganised citizen life into four classes founded on wealth rather than birth, so that the highest offices fell to the richest while the lower classes gained a share they had not held. He rewrote most of Draco’s laws and gave the new laws the stability of oaths sworn to observe them. The 1911 Britannica prints the unlimited powers and the class scheme; Wikipedia prints the same acts with the date of the archonship fixed at 594 BC.',
+      consequence: 'The settlement held because it was moderate: Solon refused to redistribute land, the richer party was content, and the poorer party kept its freedom. He left Athens for ten years rather than rule, and on his return the constitution he had written stood. Later Athens ranked him among the Seven Sages, treated his laws as the foundation of its constitution, and kept the memory of the archonship of 594 BC as the moment the city chose law over violence — a date the 1911 Britannica calls the usual fixed one and modern historians still debate by a year or two.',
+    },
+  },
+  story: {
+    cause: 'Farmers in Attica were losing their fields and freedom over unpaid loans.',
+    what: 'Solon took supreme power as archon. He wiped the debts and wrote new rules.',
+    consequence: 'Bondage ended. The city lived under his code for years.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const aristidesOstracism482: EraEvent = {
+  id: 'aristides_ostracism_482',
+  date: '-482',
+  precision: 'year',
+  title: 'The ostracism of Aristides',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia’s Themistocles dates the ostracism to 482 BC and calls it the direct contest between the two leaders; the 1911 Britannica prints the same rivalry as terminated in 483–82 by the ostracism of Aristides; the Wikipedia article on Aristides gives a date variously printed between 485 and 482 BC. The year 482 used here is the one the Themistocles article fixes and the outer bound of the others.',
+  mapNote: 'Athens: the city where the citizens wrote the name of Aristides on a shard of pottery and sent him into ten years of exile, the contest between him and Themistocles ending the way the sources print it.',
+  levels: {
+    primary: {
+      cause: 'Athens was split between Aristides the Just and Themistocles, and the rivalry threatened the city.',
+      what: 'The citizens used the new institution of ostracism and voted Aristides into ten years of exile.',
+      consequence: 'Aristides left, Themistocles’ navy policy advanced, and ostracism became a regular tool of Athenian politics.',
+    },
+    secondary: {
+      cause: 'As the Persian danger loomed again, Athens divided between Aristides, named the Just for his fairness, and Themistocles, the advocate of a great fleet. The 1911 Britannica says the rivalry turned on naval expansion; Wikipedia’s Themistocles says tension built over the winter into a direct contest.',
+      what: 'In 482 BC, by the Themistocles article, the citizens wrote names on shards of pottery and voted. Aristides was sent into exile for ten years; the story an illiterate voter asked him to write the name he could not read is told of this very vote.',
+      consequence: 'The ostracism removed Aristides but left his policy intact: Themistocles’ fleet was built and saved Greece at Salamis. Aristides lived to see Themistocles ostracised in turn, and the institution became a regular part of Athenian constitutional life.',
+    },
+    university: {
+      cause: 'Ostracism was new. The institution, by which a citizen could be exiled for ten years by a vote of shards, had been given to Athens in the wake of the tyranny’s fall, and its first great use fell on the man his opponents considered too dangerous to keep. Aristides, the Just, and Themistocles led the old camps of the city: the one of landed quiet, the other of the fleet. The 1911 Britannica says the rivalry turned on naval expansion; Wikipedia’s Themistocles says the tension built over the winter until the vote became a direct contest between them.',
+      what: 'The vote of 482 BC, as the Themistocles article dates it, is the first ostracism remembered by name. The citizen wrote the name he wished gone on a shard of pottery, and Aristides received the majority. The story attached to the vote is told by the Wikipedia article on Aristides: an illiterate voter, not knowing the man, asked him to write the name Aristides on his own shard, and Aristides, asked whether he was tired of being called the Just, answered that he was. He was sent into exile for ten years.',
+      consequence: 'The consequence outlived the man. With Aristides gone, the fleet policy advanced unmolested: the ships won on the Laurion silver were completed, and that fleet saved Greece at Salamis. Aristides lived to see his rival ostracised in 472 or 471 BC and met his return with generosity. The institution itself outlasted both men: ostracism became a regular tool of Athenian politics, and the vote of 482 BC remained the first remembered by name.',
+    },
+  },
+  story: {
+    cause: 'Athens divided. Aristides and Themistocles led the rival camps.',
+    what: 'Citizens wrote names on pottery shards. Aristides was voted into exile.',
+    consequence: 'He left for ten years. The fleet policy survived him.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Aristides', publisher: 'Wikipedia' },
+  ],
+};
+
+const cyrusSardis547Place: EraLine = {
+  id: 'cyrus_sardis_547_place',
+  name: 'Sardis',
+  from: '-547',
+  to: '-547',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Persia',
+  summary: 'In 547 BC Cyrus pursued Croesus to Sardis, invested the Lydian capital for fourteen days, and took it with the king inside.',
+  waypoints: [{ name: 'Sardis', lat: 38.4976846, lng: 28.0432623 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Sardis_(547_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Croesus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const solonLaws594Place: EraLine = {
+  id: 'solon_laws_594_place',
+  name: 'Athens',
+  from: '-594',
+  to: '-594',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 594 BC the Athenians chose Solon archon with powers to settle the crisis, and he cancelled debts and rewrote the laws.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Solon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Solon',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const aristidesOstracism482Place: EraLine = {
+  id: 'aristides_ostracism_482_place',
+  name: 'Athens',
+  from: '-482',
+  to: '-482',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 482 BC the citizens voted Aristides into ten years of exile by ostracism, the contest between him and Themistocles.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Aristides', publisher: 'Wikipedia' },
+  ],
+};
+
+export const themistoclesOstracism471: EraEvent = {
+  id: 'themistocles_ostracism_471',
+  date: '-471',
+  precision: 'year',
+  title: 'Themistocles is ostracised and leaves Athens',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: ['themistocles'],
+  note: 'Wikipedia prints that Themistocles was ostracised in either 472 or 471 BC and went into exile in Argos; the 1911 Britannica prints that some time between 476 and 471 he was ostracized and retired to Argos. The year 471 used here is the year the Wikipedia article prints and the outer bound of the Britannica range.',
+  mapNote: 'Athens: the city where the citizens wrote his name on a shard of pottery and sent him into exile, the second great ostracism of the rivalry with Aristides after the vote of 482 BC that removed Aristides.',
+  levels: {
+    primary: {
+      cause: 'Themistocles had won Salamis and the walls, but his enemies accused him of bribes and boasting, and the people began to lose confidence in him.',
+      what: 'The citizens voted his ostracism, in either 472 or 471 BC as Wikipedia prints it, and he went into exile in Argos.',
+      consequence: 'The architect of the navy that saved Greece left Athens, and his name became a byword for exile until the city needed him again.',
+    },
+    secondary: {
+      cause: 'The 1911 Britannica prints that accusations of boastfulness and of readiness to take bribes, recorded by Diodorus and Plutarch, eroded his standing, and that some time between 476 and 471 he was ostracized.',
+      what: 'Wikipedia prints the vote in either 472 or 471 BC and the exile in Argos; the Britannica adds that the Spartans further accused him of treasonable intrigue after his retirement from Athens.',
+      consequence: 'The ostracism removed the champion of the fleet just as Persia remained a threat; the Britannica records his death at Magnesia at sixty-five with a splendid memorial raised by the Magnesians.',
+    },
+    university: {
+      cause: 'The Britannica prints the charge in full: Diodorus and Plutarch refer to an accusation levelled against Themistocles, partly owing to his boastfulness, it is said because he built near his own house a sanctuary to Artemis Aristoboulē of good counsel, and partly to his alleged readiness to take bribes; the notice concludes that some time between 476 and 471 he was ostracized.',
+      what: 'Wikipedia prints the same fall twice: in either 472 or 471 BC he was ostracised, and eventually, in either 472 or 471 BC, he was ostracised. The two records agree on the early 470s and on Argos as the first place of exile; the Britannica follows the story south, where the Spartans accused him of treasonable intrigue, and then east, where the Persian king received him and he settled at Magnesia on the Maeander, the Magnesians worshipping him as a hero.',
+      consequence: 'The vote ended the career of the commander of Salamis, yet the institution itself, which the same rivalry had used against Aristides in 482, outlived him; Athens later recalled the ostracised against the Persian threat, and the Britannica prints his death at Magnesia at the age of sixty-five with a splendid memorial raised by the people of the town, though it is said that his bones were secretly transferred to Attica.',
+    },
+  },
+  story: {
+    cause: 'Themistocles saved Greece at Salamis. His enemies accused him of bribes.',
+    what: 'In 471 BC the citizens voted him into exile. He left for Argos.',
+    consequence: 'The saviour of Greece became an outcast. Athens later missed him.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const philipIIThrone359: EraEvent = {
+  id: 'philip_ii_throne_359',
+  date: '-359',
+  precision: 'year',
+  title: 'Philip II seizes the throne of Macedon',
+  kind: 'succession',
+  fronts: ['greece_and_aegean'],
+  countries: ['Macedon'],
+  figures: ['philip_ii_macedon'],
+  note: 'The 1911 Britannica prints that Philip II, son of Amyntas II and the Lyncestian Eurydice, reigned 359–336, that pretenders sprang up after Perdiccas fell in 360–359, and that Philip seized the throne and drove back his rivals; Wikipedia prints that in 359 BC Perdiccas III died against the Illyrians and Philip succeeded in taking the kingdom for himself. The year 359 is the year both records give.',
+  mapNote: 'Aigai: the point marks the site of the ancient Macedonian capital that Wikipedia names, at the modern village of Vergina; neither record prints the city of the proclamation, so the point sits at the capital the sources name.',
+  levels: {
+    primary: {
+      cause: 'The king fell fighting northerners, his heir was a child, and strong men armed for the crown.',
+      what: 'Philip, guardian of the child king, took the crown in 359 BC and beat back every claimant.',
+      consequence: 'A guardianship became a kingship, and the realm gained a soldier ruler who would remake its armies.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that in 359 BC, perhaps in May, Perdiccas III died in battle against the Illyrians, and that before leaving he had appointed Philip regent for his infant son Amyntas IV.',
+      what: 'Philip succeeded in taking the kingdom for himself; the 1911 Britannica prints that various pretenders sprang up, the kingdom fell into confusion, and Philip seized the throne and drove back his rivals.',
+      consequence: 'The Britannica prints his reign as 359–336, and the throne he seized in the confusion became the base from which Macedon later intervened in the long wars of the Greek cities.',
+    },
+    university: {
+      cause: 'The Britannica opens the notice with the regnal facts: Philip II, 382–336 B.C., king of Macedonia, the son of Amyntas II and the Lyncestian Eurydice, reigned 359–336; it prints that after Perdiccas fell before an onset of the hill tribes, leaving only an infant son, various pretenders sprang up and the kingdom fell into confusion.',
+      what: 'Into that confusion Philip walked: Wikipedia prints that he had been appointed regent for the infant Amyntas IV and succeeded in taking the kingdom for himself, while the Britannica prints that he seized the throne and drove back his rivals and began the great task of his life. The Illyrian and Paeonian wars that followed secured the frontier while he rebuilt the phalanx, and the Britannica remembers the years he spent at Thebes, where the boy observed and learnt much of the warfare of the Greek cities.',
+      consequence: 'The seizure ended the regency and made Macedon a kingdom with a king of its own; the Britannica’s regnal dates run from 359 to 336, closing with the assassination at Aigai that Wikipedia prints for October 336 BC, and the throne Philip took in the confusion passed to his son Alexander, who would carry the Macedonian army across the Hellespont into the Persian empire.',
+    },
+  },
+  story: {
+    cause: 'The king died against the Illyrians. His son was an infant.',
+    what: 'The regent Philip took the throne in 359 BC. He drove back his rivals.',
+    consequence: 'A regency became a kingdom. Macedon gained a soldier king.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philip_II_of_Macedon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Philip_II.,_king_of_Macedonia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const themistoclesOstracism471Place: EraLine = {
+  id: 'themistocles_ostracism_471_place',
+  name: 'Athens',
+  from: '-471',
+  to: '-471',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 471 BC the citizens ostracised Themistocles, the commander of Salamis, and he went into exile in Argos.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Themistocles', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Themistocles',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const philipIIThrone359Place: EraLine = {
+  id: 'philip_ii_throne_359_place',
+  name: 'Aigai',
+  from: '-359',
+  to: '-359',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 359 BC Philip II seized the throne of Macedon after the death of Perdiccas III and drove back his rivals.',
+  waypoints: [{ name: 'Aigai', lat: 40.4871136, lng: 22.3172749 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Philip_II_of_Macedon', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Philip_II.,_king_of_Macedonia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const peaceNicias421: EraEvent = {
+  id: 'peace_nicias_421',
+  date: '-421-03',
+  precision: 'month',
+  title: 'Athens and Sparta sign the Peace of Nicias',
+  kind: 'treaty',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: [],
+  note: 'Wikipedia prints that the Peace of Nicias was a peace treaty signed between Athens and Sparta in March 421 BC that ended the first half of the Peloponnesian War, with Nicias and King Pleistoanax as the signatories; the 1911 Britannica prints that in 421 Sparta and Athens concluded a defensive alliance, and that peace was signed in March 421 on the basis of each side surrendering what it had acquired. The month and the year are the ones both records give.',
+  mapNote: 'Athens: the city where the treaty with Sparta was signed and sworn in March 421 BC, Nicias for Athens and King Pleistoanax for Sparta; the point marks the Athenian side, the same ground the earlier Athenian cards pin.',
+  levels: {
+    primary: {
+      cause: 'The war had ground on through the years, and both Athens and Sparta were weary of it, the peace parties rising in both cities.',
+      what: 'In March 421 BC Athens and Sparta signed the Peace of Nicias, Nicias for Athens and King Pleistoanax for Sparta, and the first half of the war ended.',
+      consequence: 'The two cities kept the treaty through the years that followed, until the truce broke and the war began again.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that both poleis were probably weary by 421 and willing to let the war end in a deadlock; the 1911 Britannica prints that a more permanent agreement followed, the peace parties at Athens and Sparta being in the ascendant.',
+      what: 'The treaty was signed in March 421, the Britannica prints, on the basis of each side surrendering what it had acquired by the war, not including cities acquired by capitulation; Wikipedia prints the same March 421 BC date and names Nicias and King Pleistoanax as the signatories.',
+      consequence: 'The Britannica counts the years that followed as official peace, from 421 to 413, with only scattered fighting; Wikipedia prints that the militant factions in both cities gained power shortly after the truce was signed.',
+    },
+    university: {
+      cause: 'The 1911 Britannica prints the long road to the treaty: Nicias fortified Minoa at the mouth of the harbour of Megara, led a predatory expedition along the north-west coast in 426 without achieving any positive victory, and failed in a plot with the democratic party in Megara to seize that town; the doubling of the tribute in 425 pressed hardly on the allies, and the brilliant campaigns of Brasidas shook the Athenian position in the north.',
+      what: 'The Britannica prints the treaty in its own section head, From 421 to 413: peace was signed in March 421 on the basis of each side’s surrendering what had been acquired by the war, not including those cities which had been acquired by capitulation, and, the notice adds, it was to last for fifty years, its weak points numerous. Wikipedia prints the same March 421 BC date, names Nicias and King Pleistoanax as the signatories, and prints the long list of Athenian representatives who signed, Lampon and Nicias and Demosthenes among them.',
+      consequence: 'The Britannica counts the span that followed: in 419 and 417 there is practically no fighting, the Mantinean War of 418 a disconnected episode, in 420 only obscure battles in Thrace, in 416 only the expedition to Melos, and from 421 to 413 official peace; Wikipedia prints that the militant factions in both cities gained power shortly after the truce was signed, and that the six cities named neutral in the treaty were a temporary compromise against Athenian revenge.',
+    },
+  },
+  story: {
+    cause: 'The war had dragged on. Athens and Sparta were both weary of it.',
+    what: 'In March 421 BC the two cities signed a peace. Nicias led the Athenian side.',
+    consequence: 'The peace held for eight years. Then the war began again.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Peace_of_Nicias', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const peaceNicias421Place: EraLine = {
+  id: 'peace_nicias_421_place',
+  name: 'Athens',
+  from: '-421-03',
+  to: '-421-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In March 421 BC Athens and Sparta signed the Peace of Nicias, the treaty that ended the first half of the Peloponnesian War.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Peace_of_Nicias', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const peloponnesianWar431: EraEvent = {
+  id: 'peloponnesian_war_431',
+  date: '-431',
+  precision: 'year',
+  title: 'The Peloponnesian War begins',
+  kind: 'invasion',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens'],
+  figures: [],
+  note: 'The 1911 Britannica article and the livius concept page agree on 431 BC and on Archidamus leading the invasion of Attica. The former adds a herald and the siege of Oenoe; the latter names Archidamus II and dates a second invasion to 430. The card keeps the year and fixes no day.',
+  mapNote: 'Athens is the city whose farmland the Spartan king Archidamus invaded when the long war between Sparta and Athens opened in 431 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 431 BC Sparta led her Peloponnesian allies to war against Athens, and the fighting opened in the Athenian countryside.',
+      what: 'King Archidamus marched a Spartan army into Attica and began to waste the farms, while the Athenians kept to their city and their walls.',
+      consequence: 'The struggle grew into a war that lasted until 404 BC, when Athens surrendered and lost her empire.',
+    },
+    secondary: {
+      cause: 'After the Persian wars the two great Greek powers had divided the Greek world between them, and their rivals grew jealous. Sparta and her allies demanded that Athens undo her empire, Athens refused, and the quarrel passed into war in 431 BC.',
+      what: 'Archidamus assembled the Spartan host, sent a herald ahead to announce his coming, and marched into Attica, besieging the frontier town of Oenoe. Pericles counselled the Athenians to abandon the country, drive the people behind the long walls, and trust their fleet for supplies.',
+      consequence: 'The invader wasted much of the Attic farmland in the years that followed, while Athenian squadrons raided Peloponnesian shores. The war settled into a long contest of walls, harbours and sea power that would exhaust both sides.',
+    },
+    university: {
+      cause: 'The outbreak belongs to the long rivalry between the land power of the Peloponnese and the sea power of Athens. Thucydides traced the immediate quarrels to Corinth and the revolt of Potidaea, but the deeper cause was the growth of the Athenian empire and the fear it bred among the Peloponnesian states. When Sparta voted for war, her allies followed, and in 431 BC the Spartan king Archidamus II carried the army into Attica.',
+      what: 'The campaign of 431 set the pattern the war would keep. Archidamus ravaged the Attic farmland with method, but Pericles held his citizens inside the Long Walls and let the country be wasted rather than risk the hoplite army in a pitched battle. Athenian squadrons answered with raids along the Peloponnesian coast, and the two sides measured strength not in set pieces but in harvests, walls and command of the sea. Plague would soon thicken the cost.',
+      consequence: 'The opening invasion fixed the shape of the years that followed. Attica was wasted season after season, the countryside emptied into the city, and the burden fell on sea trade and the imperial treasury. When peace came in 404 BC it came with the long walls destroyed, the fleet reduced, and an oligarchy planted by Sparta, a settlement the first spring of the war had already made possible.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+    { url: 'https://www.livius.org/articles/concept/peloponnesian-war/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: 'Sparta and Athens fell to war in 431 BC.',
+    what: 'The Spartan king led his army into Athenian farmland.',
+    consequence: 'The two powers would fight a long and costly war.',
+  },
+};
+
+export const corinthianWar395: EraEvent = {
+  id: 'corinthian_war_395',
+  date: '-395',
+  precision: 'year',
+  title: 'The Corinthian War breaks out',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Sparta', 'Athens', 'Corinth', 'Thebes', 'Argos'],
+  figures: ['agesilaus_ii'],
+  note: 'Wikipedia dates the war 395–387 BC and the Britannica article 395 to 386 BCE; both agree on 395 BC as the opening year, on the coalition of Thebes, Athens, Corinth and Argos, and on the Persian backing. The card keeps the opening year and does not fix the closing one.',
+  mapNote: 'Corinth is the Isthmian city where the anti-Spartan league met in 395 BCE, and the war took its name from it.',
+  levels: {
+    primary: {
+      cause: 'Spartan mastery after the great war weighed heavily on Greece, and Corinth, Thebes, Argos and Athens resolved to throw it off. Their league opened war in 395 BC.',
+      what: 'The four powers made an alliance and set their war council at Corinth, which gave the war its name, and they struck while Agesilaus was away campaigning in Asia.',
+      consequence: 'The fighting ran on for years. Sparta was strained but not beaten, and the league finally made peace in 387 BC under pressure from Persia.',
+    },
+    secondary: {
+      cause: 'The cities that had helped Sparta win the great war found the victory harsh. Corinth and Thebes had not been rewarded as they expected, and Athens resented the Spartan settlement. With the Spartan king Agesilaus campaigning in Asia against Persia, the disaffected powers saw their moment, and in 395 BC they combined.',
+      what: 'Thebes, Athens, Corinth and Argos forged their alliance with the goal of ending Spartan hegemony over Greece, and the Achaemenid Empire counted itself among their backers, supplying treasure for the fight. The allies held their war council at Corinth on the Isthmus, and the conflict took its name from that city.',
+      consequence: 'Sparta held her ground on land, winning at Nemea and Coronea, but her fleet was destroyed off Cnidus by the Persian squadron fighting for the allies. Sparta gave up her dream of sea power, and the war dragged on until Persian gold changed sides.',
+    },
+    university: {
+      cause: 'The war belongs to the collapse of Spartan hegemony after the Peloponnesian War. Sparta’s former allies had not been rewarded as they expected, and Athens, though defeated, remained a great sea power. The dissatisfaction ran deepest at Corinth and Thebes, and it was the absence of the Spartan king that opened the moment: Agesilaus II was campaigning in Asia Minor against the Great King when the anti-Spartan league was formed.',
+      what: 'The coalition comprised Thebes, Athens, Corinth and Argos, and it counted the Achaemenid Empire among its backers, a Persia willing to pay for war against the power that had once threatened Greece. The war council sat at Corinth, and the conflict takes its name from that city. Sparta answered with commanders of the old war, among them Lysander and Antalcidas, while the allies found leadership in the sailor Conon, the Persian satrap Pharnabazus and the soldier Iphicrates.',
+      consequence: 'The war ended under Persian pressure, as it had begun. Sparta won on land at Nemea and Coronea, but her fleet was ruined off Cnidus and Athens rebuilt her sea power. When Persia withdrew its subsidies and turned to Sparta, the allies had no choice but peace. The King’s Peace of 387 BC, dictated by Artaxerxes II, closed the war and returned the Greek cities of Asia to Persian rule.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Corinthian-War',
+      publisher: 'Britannica',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Corinthian_War', publisher: 'Wikipedia' },
+  ],
+  story: {
+    cause: 'The Greek cities grew weary of Spartan control.',
+    what: 'They joined an alliance at the city of Corinth.',
+    consequence: 'So began a long war against the Spartan power.',
+  },
+};
+
+export const thirtyTyrants404: EraEvent = {
+  id: 'thirty_tyrants_404',
+  date: '-404',
+  precision: 'year',
+  title: 'The Thirty Tyrants rule Athens',
+  kind: 'rising',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens', 'Sparta'],
+  figures: ['thrasybulus'],
+  note: 'Wikipedia gives the rule as 404 to 403 BC and calls it eight months long; Xenophon describes the choice of the thirty men to frame the laws without a year of his own. The card keeps 404 BC as the opening year, and the end in 403 BC follows the encyclopedia account.',
+  mapNote: 'Athens is the city where a board of thirty men, backed by Sparta, ruled for eight months after the great war ended.',
+  levels: {
+    primary: {
+      cause: 'Athens surrendered to Sparta in 404 BC, and the terms demanded a government shaped to Sparta’s liking. A board of thirty men was set over the city.',
+      what: 'The Thirty governed with Spartan support and a garrison at the Piraeus. Many citizens were killed or driven out, and the rule grew cruel and afraid.',
+      consequence: 'The regime lasted barely a year. Exiles led by Thrasybulus rose against it, Critias fell in the fighting, and the democracy was restored in 403 BC.',
+    },
+    secondary: {
+      cause: 'When Athens surrendered in 404 BC the peace terms broke her defences, recalled her exiles and left her government to be shaped by Sparta. The new order was an oligarchy, and its leaders were the men Sparta trusted after the long war.',
+      what: 'The Thirty drew their authority from Lysander and from the Spartan garrison that held the harbour of Piraeus. They governed by decree and by fear, with a board of Eleven prison magistrates and ten rulers set over the harbour. Opposition was tried and punished, wealthy citizens were killed for their property, and many democrats fled into exile.',
+      consequence: 'The rule lasted about eight months. In 403 BC exiles under Thrasybulus rose against the government, the fighting killed Critias its ringleader, and the Thirty fell. An amnesty followed, though the Thirty, the Eleven and the ten of Piraeus were named as exceptions.',
+    },
+    university: {
+      cause: 'The regime of the Thirty belongs to the settlement that ended the Peloponnesian War. Sparta had won, and she used her victory to remake the Athenian constitution in the form she trusted least: a narrow oligarchy answerable to herself. Xenophon records that the thirty men were chosen to frame the laws, and the encyclopedia account describes the surrender terms that made such a government possible, including the destruction of the long walls and the reduction of the fleet.',
+      what: 'With Lysander’s backing and a Spartan garrison at Piraeus the Thirty governed by decree and by fear. Their instruments included the Eleven, the prison magistrates, and ten rulers placed over the harbour. The killing of citizens and the confiscation of property marked the rule, and the name by which history calls them, the Thirty Tyrants, reflects the judgment passed on them. Theramenes, one of their own number, was accused of conspiracy by Critias and forced to drink hemlock before the end.',
+      consequence: 'The end came quickly once the exiles gathered. Thrasybulus and his men took up position against the government, and the fighting at the city’s edge killed Critias, the ringleader. The Thirty fell, and a democracy was set up again in 403 BC under a compromise that granted amnesty to all but the worst offenders. The episode left Athens with a lasting distrust of imposed oligarchies, and a memory Sparta could not wholly control.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Thirty_Tyrants', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0206%3Abook%3D2%3Achapter%3D3',
+      publisher: 'Perseus Digital Library',
+    },
+  ],
+  story: {
+    cause: 'Athens lost the war, and Sparta chose her rulers.',
+    what: 'Thirty men governed the city with cruel power.',
+    consequence: 'After a year the democracy returned to Athens.',
+  },
+};
+
+const peloponnesianWar431Place: EraLine = {
+  id: 'peloponnesian_war_431_place',
+  name: 'Athens',
+  from: '-431',
+  to: '-431',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: 'In 431 BC the Spartan king Archidamus led his army into Attica, opening the invasion that began the great war.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: peloponnesianWar431.sources,
+};
+
+const corinthianWar395Place: EraLine = {
+  id: 'corinthian_war_395_place',
+  name: 'Corinth',
+  from: '-395',
+  to: '-395',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Corinth',
+  summary: 'In 395 BC Thebes, Athens, Corinth and Argos formed their anti-Spartan alliance at Corinth, and the war took the city’s name.',
+  waypoints: [{ name: 'Corinth', lat: 37.9385413, lng: 22.9273768 }],
+  sources: corinthianWar395.sources,
+};
+
+const thirtyTyrants404Place: EraLine = {
+  id: 'thirty_tyrants_404_place',
+  name: 'Athens',
+  from: '-404',
+  to: '-404',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Sparta',
+  summary: 'In 404 BC Sparta set an oligarchy of thirty citizens over Athens, a rule that lasted barely eight months.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: thirtyTyrants404.sources,
+};
+
+export const naxosSiege499: EraEvent = {
+  id: 'naxos_siege_499',
+  date: '-499',
+  precision: 'year',
+  title: 'The failed siege of Naxos',
+  kind: 'siege',
+  fronts: ['greece_and_aegean'],
+  countries: ['Miletus', 'Persia', 'Naxos'],
+  figures: ['darius_i'],
+  note: 'Wikipedia titles the siege 499 BC and calls it the opening act of the Greco-Persian Wars; the 1911 Britannica article on Aristagoras dates the attempt to 500 BC and adds Megabates, the Persian commander who warned the inhabitants. The card keeps 499 BC, the year the rising that followed is dated here.',
+  mapNote: 'Naxos is the Cycladic island whose chief town the Milesian tyrant Aristagoras tried to take for Darius in 499 BCE.',
+  levels: {
+    primary: {
+      cause: 'Aristagoras, the tyrant of Miletus, sought to conquer the island of Naxos for Darius. In 499 BC he led the expedition against it.',
+      what: 'The attack failed. The inhabitants, warned beforehand, held out, and Aristagoras had to raise the siege.',
+      consequence: 'The failure left Aristagoras under Persian suspicion, and he raised the standard of revolt in Ionia.',
+    },
+    secondary: {
+      cause: 'Exiled Naxian aristocrats asked Aristagoras to help them return to their island, and he saw a chance to strengthen his own position at Miletus. With the leave of Darius and the satrap Artaphernes, he prepared an expedition against Naxos.',
+      what: 'The expedition sailed under Persian support, but the Persian commander Megabates quarrelled with Aristagoras and warned the inhabitants, so the Naxians were ready. The attack failed, and the Milesian force went away without having taken the town.',
+      consequence: 'Aristagoras returned under Persian suspicion, and, egged on by Histiaeus, he raised the standard of revolt in Ionia. The failed siege thus stood at the opening of the longer war that followed.',
+    },
+    university: {
+      cause: 'The siege belongs to the opening moves of the Greco-Persian Wars. Aristagoras, who acted as regent at Miletus while Histiaeus was at the Persian court, had both Persian leave and a local pretext: the exiled Naxian families who wanted to be restored. The expedition therefore carried the name of Darius himself, and the failure that followed helped turn a provincial tyrant into the author of the Ionian revolt.',
+      what: 'The attempt carried the name of Darius and the forces of Miletus, but the Persian commander warned the island beforehand and the element of surprise was lost. The siege is remembered as the first act of the long wars that followed: a failed conquest that helped unseat a tyrant and ignite the rising in Ionia.',
+      consequence: 'The sequel is the point. Aristagoras, suspected by Persia and encouraged by Histiaeus, raised the standard of revolt, and the Ionian cities rose behind him. The siege that failed thus became the opening of the longer struggle between the Greek cities and the Persian Empire, a struggle that would run for some fifty years and exhaust both powers.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Naxos_(499_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+  story: {
+    cause: 'A Milesian tyrant wanted to conquer an island.',
+    what: 'He attacked Naxos with Persian help, but failed.',
+    consequence: 'His failure pushed the Ionian cities to revolt.',
+  },
+};
+
+const naxosSiege499Place: EraLine = {
+  id: 'naxos_siege_499_place',
+  name: 'Naxos',
+  from: '-499',
+  to: '-499',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Miletus',
+  summary: 'In 499 BC Aristagoras led a failed expedition against the island of Naxos, the opening act of the Greco-Persian Wars.',
+  waypoints: [{ name: 'Naxos', lat: 37.1020709, lng: 25.3762458 }],
+  sources: naxosSiege499.sources,
+};
+
+export const delianLeague478: EraEvent = {
+  id: 'delian_league_478',
+  date: '-478',
+  precision: 'year',
+  title: 'The Delian League is formed',
+  kind: 'diplomacy',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia founds the league in 478 BC under Athenian hegemony and names Delos as its meeting place; the 1911 Britannica article speaks of Athens at the head of the Delian League. The card keeps 478 BC and draws the point at Athens, the leading power.',
+  mapNote: 'Athens is the city that led the Delian League, the confederacy of Greek states formed in 478 BCE to carry the war against Persia onward.',
+  levels: {
+    primary: {
+      cause: 'The victory over Persia was not the end of the fighting. In 478 BC Athens led the forming of a new confederacy to carry the war to the enemy.',
+      what: 'City-states joined the Delian League by giving ships or money. Athenian commanders led the combined fleet, and the congresses met on Delos.',
+      consequence: 'The league outlived the war it was born for. Athenian power rose on it, and the free confederacy ended as an empire.',
+    },
+    secondary: {
+      cause: 'The Persians still held Asia Minor and their fleets still ruled the Aegean, and the allies knew the war could end only abroad. Athens, whose ships had done the heaviest work, was chosen to lead, and in 478 BC the confederacy was formed with its meetings on Delos.',
+      what: 'Members gave ships or money according to their means, and the combined forces sailed under Athenian command. The sanctuary of Apollo on Delos received the congresses, and the body’s modern name comes from that island, though its members knew it as the Athenians and their allies.',
+      consequence: 'Athenian generals carried the war to Persian coasts and islands, and the contributions paid for walls, fleets and buildings at home. What began as a war fund became an empire, and the allies who had voted to stay found their league ruled from Athens.',
+    },
+    university: {
+      cause: 'The league belongs to the settlement after Plataea, when the common danger had not passed. The Achaemenid Empire still held Asia Minor, its fleets still crossed the Aegean, and the Greek world had learned that the war could be finished only at sea and on the Persian coasts. Victory needed a standing confederacy with money and ships, and Athens, the leading naval power of the age, took the hegemony that the league gave her.',
+      what: 'On the encyclopedia’s reckoning the confederacy numbered between 150 and 330 members, bound by a dual offensive and defensive alliance of autonomous states. Its official meeting place was Delos, within the sanctuary of Apollo, and the body’s modern name derives from that island while its members called it simply the Athenians and their allies. Ships and money were the price of membership, Athenian strategoi led the combined forces, and the rival Peloponnesian League watched the new power grow.',
+      consequence: 'What began as a fund for the war became the instrument of an Athenian empire. The tribute paid for the walls and the fleets of Athens, and the confederacy whose congresses met on Delos ended under Athenian control. The great war that followed pitted the league’s hegemony against the Peloponnesian League, and the confederacy of the islands and coasts was the first prize.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Delian_League', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peloponnesian_War',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+  story: {
+    cause: 'The Greeks had beaten Persia and would not rest.',
+    what: 'Athens led a new league of many Greek states.',
+    consequence: 'The league kept the war against Persia alive.',
+  },
+};
+
+export const periclesDeath429: EraEvent = {
+  id: 'pericles_death_429',
+  date: '-429',
+  precision: 'year',
+  title: 'The death of Pericles',
+  kind: 'succession',
+  fronts: ['greece_and_aegean'],
+  countries: ['Athens'],
+  figures: [],
+  note: 'Wikipedia gives the death as 429 BC, in the plague, with several family members; the livius article records the deposition of 430 and the quick rehabilitation, and dates the death to 429 as well. The card keeps the year and fixes no day.',
+  mapNote: 'Athens is the city where Pericles, the leader of its democracy, died of the plague in 429 BCE.',
+  levels: {
+    primary: {
+      cause: 'In 429 BC a plague broke out in Athens while the war with Sparta was in its second year. Pericles, the leader of the city, caught it and died.',
+      what: 'The disease spread through the crowded city, and many citizens died. Pericles was among them, and with him several members of his family.',
+      consequence: 'Athens lost the one man who had guided it through the war’s opening years. His death weakened the city and opened the way to new leaders.',
+    },
+    secondary: {
+      cause: 'Pericles had led Athens from the walls and the fleet through the opening years of the war, and his authority grew with the danger. Then the plague struck the crowded city in 429 BC, and the man who had counselled the strategy died of it.',
+      what: 'Pericles succumbed to the plague in 429 BC, and the loss weakened the city-state in the middle of its long conflict with Sparta. His death ended a leadership that had shaped the war’s first phase, and the citizens who mourned him lost their steady hand.',
+      consequence: 'The city kept its walls and its fleet, and the war went on, but the guidance of the opening years was gone. Cleon and other commanders rose in the assembly, and the democracy entered the later phase of the war without the man who had shaped it.',
+    },
+    university: {
+      cause: 'The death of Pericles belongs to the second year of the war, when plague and invasion pressed on the city together. He had been the architect of the strategy that kept the population behind the Long Walls, trusted the fleet for supplies, and refused a pitched battle with the Spartan hoplites. His authority had survived the fines and the suspicion of the war’s early disasters, and he was again in command when the plague came.',
+      what: 'He died in 429 BC, and with him several members of his family, the plague having done its work in the crowded city. The city-state was weakened in the middle of its protracted conflict with Sparta, and the leadership that had carried it through the first phase passed to other hands. The year is the firm point; the accounts used here give no day, and the card fixes none.',
+      consequence: 'Athens kept its walls and its fleet, and the war went on, but the guidance of the opening years was gone. Cleon and other commanders rose in the assembly, and the democracy entered the later phase of the war without the man who had shaped it. The years that followed tested the strategy he had left behind, and the cost of the war rose with it.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pericles', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/pericles/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: 'The plague came to Athens in the war’s second year.',
+    what: 'The plague killed Pericles along with his family.',
+    consequence: 'Athens lost its leading citizen in a single year.',
+  },
+};
+
+const delianLeague478Place: EraLine = {
+  id: 'delian_league_478_place',
+  name: 'Athens',
+  from: '-478',
+  to: '-478',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 478 BC Athens led the founding of the Delian League, a confederacy of Greek city-states that carried the war against Persia onward.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: delianLeague478.sources,
+};
+
+const periclesDeath429Place: EraLine = {
+  id: 'pericles_death_429_place',
+  name: 'Athens',
+  from: '-429',
+  to: '-429',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Athens',
+  summary: 'In 429 BC Pericles, the leader of Athens, died of the plague in the second year of the great war.',
+  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  sources: periclesDeath429.sources,
+};
+
 export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   sphacteria425,
   eurymedon466,
@@ -2512,6 +3501,7 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   cunaxa401,
   marathon490,
   thermopylae480,
+  artemision480,
   salamis480,
   plataea479,
   gaugamela331,
@@ -2530,6 +3520,21 @@ export const ANTIQUITY_600_300_EVENTS: EraEvent[] = [
   cyzicus410,
   tanagra457,
   delium424,
+  ionianRevolt499,
+  thebes379,
+  arginusae406,
+  cyrusSardis547,
+  solonLaws594,
+  aristidesOstracism482,
+  themistoclesOstracism471,
+  philipIIThrone359,
+  peaceNicias421,
+  peloponnesianWar431,
+  corinthianWar395,
+  thirtyTyrants404,
+  delianLeague478,
+  periclesDeath429,
+  naxosSiege499,
 ];
 
 const chaeronea338Place: EraLine = {
@@ -2801,6 +3806,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   aegospotami405Place,
   eretriaMarathon490,
   thermopylae480Place,
+  artemision480Place,
   salamis480Place,
   artemisionSalamis480,
   plataea479Place,
@@ -2808,6 +3814,8 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   gaugamela331Place,
   chaeronea338Place,
   syracuse415Place,
+  melos416Place,
+  cyzicus410Place,
   brasidasAcanthusAmphipolis,
   athens404Place,
   mytilene427Place,
@@ -2815,6 +3823,21 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   cnidus394Place,
   coronea394Place,
   tanagra457Place,
+  ionianRevolt499Place,
+  thebes379Place,
+  arginusae406Place,
+  cyrusSardis547Place,
+  solonLaws594Place,
+  aristidesOstracism482Place,
+  themistoclesOstracism471Place,
+  philipIIThrone359Place,
+  peaceNicias421Place,
+  peloponnesianWar431Place,
+  corinthianWar395Place,
+  thirtyTyrants404Place,
+  delianLeague478Place,
+  periclesDeath429Place,
+  naxosSiege499Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -2844,6 +3867,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'eretria_marathon_490', eventId: 'marathon_490', at: 1 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 0 },
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
+  { lineId: 'artemision_480_place', eventId: 'artemision_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
   { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
@@ -2857,6 +3881,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
+  { lineId: 'melos_416_place', eventId: 'melos_416', at: 0 },
+  { lineId: 'cyzicus_410_place', eventId: 'cyzicus_410', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 0 },
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
@@ -2867,4 +3893,19 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cnidus_394_place', eventId: 'cnidus_394', at: 0 },
   { lineId: 'coronea_394_place', eventId: 'coronea_394', at: 0 },
   { lineId: 'tanagra_457_place', eventId: 'tanagra_457', at: 0 },
+  { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 0 },
+  { lineId: 'thebes_379_place', eventId: 'thebes_379', at: 0 },
+  { lineId: 'arginusae_406_place', eventId: 'arginusae_406', at: 0 },
+  { lineId: 'cyrus_sardis_547_place', eventId: 'cyrus_sardis_547', at: 0 },
+  { lineId: 'solon_laws_594_place', eventId: 'solon_laws_594', at: 0 },
+  { lineId: 'aristides_ostracism_482_place', eventId: 'aristides_ostracism_482', at: 0 },
+  { lineId: 'themistocles_ostracism_471_place', eventId: 'themistocles_ostracism_471', at: 0 },
+  { lineId: 'philip_ii_throne_359_place', eventId: 'philip_ii_throne_359', at: 0 },
+  { lineId: 'peace_nicias_421_place', eventId: 'peace_nicias_421', at: 0 },
+  { lineId: 'peloponnesian_war_431_place', eventId: 'peloponnesian_war_431', at: 0 },
+  { lineId: 'corinthian_war_395_place', eventId: 'corinthian_war_395', at: 0 },
+  { lineId: 'thirty_tyrants_404_place', eventId: 'thirty_tyrants_404', at: 0 },
+  { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
+  { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
+  { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
 ];

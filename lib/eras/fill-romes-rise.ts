@@ -552,6 +552,101 @@ const carthagoNovaBaecula208: EraLine = {
   sources: carthagoNova209.sources,
 };
 
+export const baecula208: EraEvent = {
+  id: 'baecula_208',
+  date: '-208',
+  precision: 'year',
+  title: 'Scipio defeats Hasdrubal at Baecula',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: ['scipio_africanus'],
+  note: 'Encyclopaedia Britannica and Wikipedia both date the battle to 208 BC and place it at Baecula on the upper Baetis, the modern Guadalquivir. The site is disputed inside the evidence: the battle article prints coordinates near Santo Tomé, while the Britannica biography brackets Baecula with Bailén, some sixty kilometres to the west, so the campaign line keeps the printed figures and the disagreement is left standing. Hasdrubal’s retreat over the western Pyrenees into Gaul and on to Italy is recorded without a named town between them, so no second pin is added and the battle stays anchored to the march that ends there.',
+  mapNote: 'Baecula on the upper Baetis, the Carthaginian winter base in southern Spain that Scipio attacked in 208 BC, shown as the far end of the march from Carthago Nova.',
+  levels: {
+    primary: {
+      cause: 'Hasdrubal Barca held the Carthaginian heartland of southern Spain and had wintered his army at Baecula on the upper Baetis. Scipio marched south to crush him before he could reinforce Hannibal.',
+      what: 'Hasdrubal drew up on a steep plateau guarded by ravines and the river. Scipio attacked in front of him, carried the position, and broke the Carthaginian line.',
+      consequence: 'Heavy Carthaginian losses fell on the field, and Hasdrubal slipped away with the wreck of his army. He took the war over the Pyrenees and into Italy.',
+    },
+    secondary: {
+      cause: 'After Rome lost Carthago Nova in 209 BC, Scipio Africanus pushed south through Iberia to remove the Carthaginian base. Hasdrubal Barca, who had wintered his army at Baecula on the upper Baetis, faced the Roman approach. Reinforcing Hannibal in Italy was the prize, and Scipio meant to destroy Hasdrubal’s army before it could leave Spain.',
+      what: 'Hasdrubal chose a strong defensive position on a high, steep plateau south of Baecula, protected by ravines on the flanks and the river to the front and rear. Scipio attacked anyway. The Carthaginian line was broken, and many of Hasdrubal’s soldiers were killed or captured as the route north opened.',
+      consequence: 'Hasdrubal escaped with the remains of his army, mainly Celtiberian mercenaries and Gallic warriors, and led them over the western passes of the Pyrenees into Gaul and on to Italy, trying to join his brother Hannibal. Rome held the initiative in southern Spain.',
+    },
+    university: {
+      cause: 'The Battle of Baecula falls in the Roman campaign of 208 BC, after the fall of Carthago Nova and before Hasdrubal’s march into Italy. Encyclopaedia Britannica styles it a defeat of Hasdrubal Barca at Baecula, bracketed with Bailén in Baetica, while the battle account places it on the upper Baetis, the modern Guadalquivir, near Santo Tomé. The two identifications are some sixty kilometres apart, and the card leaves the disagreement standing. Scipio, holding the initiative after Carthago Nova, forced a battle with the Carthaginian field army before it could reinforce Hannibal.',
+      what: 'Hasdrubal drew his army up on a high, steep plateau south of Baecula, a position protected by ravines on the flanks and by the river to the front and rear, and expected the attack. Scipio assaulted the position regardless. The fighting broke the Carthaginian line, and the ancient accounts counted heavy losses, with Livy and Polybius giving different figures for the killed and captured. Hasdrubal himself escaped with the remnants, described as mainly Celtiberian mercenaries and Gallic warriors.',
+      consequence: 'The battle cost Carthage southern Spain and a field army. Hasdrubal carried the wreck of his force over the western Pyrenees passes into Gaul and subsequently into Italy, attempting to join his brother Hannibal, and was stopped and destroyed at the Metaurus the following year. For Rome, Baecula secured the Iberian base and kept the initiative, and the campaign that followed moved the war out of Spain and toward the heart of the Hannibalic effort.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Baecula', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Scipio_Africanus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Scipio-Africanus', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Hasdrubal held southern Spain with a strong army. Scipio marched to crush him.',
+    what: 'Scipio stormed the steep plateau. The Carthaginian line broke and was cut apart.',
+    consequence: 'Hasdrubal fled north with the wreck. Rome held the road to Italy.',
+  },
+};
+
+export const carthagePeace201: EraEvent = {
+  id: 'carthage_peace_201',
+  date: '-201',
+  precision: 'year',
+  title: 'Rome dictates the peace that ends the Second Punic War',
+  kind: 'treaty',
+  fronts: ['africa'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: [],
+  note: 'Encyclopaedia Britannica and Wikipedia both date the peace to 201 BC, the year the Second Punic War ended, and both give the same shape of terms: Carthage ceded Spain, surrendered its fleet, paid a large indemnity and gave up an independent foreign policy. Wikipedia prints the indemnity as 10,000 silver talents over 50 years and the fleet limit as ten warships; Britannica states the cession of Spain and the surrender of the navy without those exact figures. The card states the shared terms and leaves the precise numbers to the longer accounts.',
+  mapNote: 'Carthage, the African capital that accepted the terms Rome dictated in 201 BC, ending the Second Punic War and stripping Carthage of its overseas territories and its independent foreign policy.',
+  levels: {
+    primary: {
+      cause: 'The Second Punic War ended with Rome victorious and Carthage spent. Scipio Africanus had invaded Africa and won at Zama, and Carthage had to accept the terms Rome offered.',
+      what: 'The peace stripped Carthage of its overseas territories and some of its African ones. It surrendered its fleet, paid an indemnity, and gave up its independent foreign policy.',
+      consequence: 'Carthage survived but was crippled, unable to act as an independent power. Rome was left master of the western Mediterranean.',
+    },
+    secondary: {
+      cause: 'After Scipio Africanus invaded Carthaginian territory in Africa and defeated the forces there, Carthage sued for peace. The war that had begun with Hannibal in Spain now reached the African capital, and the Carthaginians sent envoys to accept the terms Rome dictated.',
+      what: 'The peace treaty stripped Carthage of all of its overseas territories and some of its African ones. An indemnity of 10,000 silver talents was to be paid over 50 years. Carthage was forbidden to possess war elephants, and its fleet was restricted to ten warships.',
+      consequence: 'Carthage lost its empire, its navy and the right to wage war abroad without Roman leave. It remained a city, but no longer a power that could challenge Rome in the Mediterranean.',
+    },
+    university: {
+      cause: 'The peace of 201 BC closed a war that had begun in 218 BC with Hannibal’s advance from Spain. Encyclopaedia Britannica dates the conflict 218 to 201 and records that the Carthaginians accepted Scipio’s terms; Wikipedia frames it as a war between Rome and Carthage from 218 to 201 and lists the settlement among its consequences. Both place the decision with Scipio Africanus, who had carried the war to Africa after Zama, and both present the result as a dictated peace rather than a negotiated settlement between equals.',
+      what: 'The terms are consistent across the two accounts. Carthage kept its African heartland but lost all overseas territory, including Spain, and surrendered its fleet. It undertook to pay a large indemnity, which Wikipedia quantifies as 10,000 silver talents across 50 years, and it was forbidden war elephants. Its navy was cut to ten warships, enough only for policing, and it forfeited the right to conduct foreign policy independently, which placed its external affairs under Roman influence.',
+      consequence: 'The settlement ended the Second Punic War and fixed the balance of power in the western Mediterranean for over a generation. Carthage, though it soon recovered economically, could no longer build an independent empire or army, and its inability to defend itself after the peace contributed to the Roman demand for its destruction in 146 BC. For Rome, the peace secured Iberia, the fleet and a client status that shaped the following century.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Punic-War', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Carthage had lost the war. Scipio had beaten it in Africa.',
+    what: 'Rome dictated harsh terms. Carthage gave up Spain, its fleet, and its independence.',
+    consequence: 'Carthage survived but could no longer challenge Rome. The sea passed to Rome.',
+  },
+};
+
+const carthagePeace201Place: EraLine = {
+  id: 'carthage_peace_201_place',
+  name: 'Carthage',
+  from: '-201',
+  to: '-201',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary: 'Carthage accepted the terms Rome dictated in 201 BC, ending the Second Punic War: it ceded Spain, surrendered its fleet, paid an indemnity and gave up its independent foreign policy.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Second-Punic-War', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
 export const syracuse212: EraEvent = {
   id: 'syracuse_212',
   date: '-212',
@@ -997,6 +1092,22 @@ export const thapsus46: EraEvent = {
     what: "The famous fighter beat the rescue row. He kept the ground.",
     consequence: "He became master of that land’s fights. A stubborn man in another town took his own life.",
   },
+};
+
+const thapsus46Place: EraLine = {
+  id: 'thapsus_46_place',
+  name: 'Thapsus',
+  from: '-46',
+  to: '-46',
+  domain: 'land',
+  mover: 'Roman Republic',
+  summary:
+    'In 46 BC Caesar besieged the African seaport of Thapsus and defeated the relieving army of Metellus Scipio there, after which Roman Africa fell to him within three weeks.',
+  waypoints: [{ name: 'Thapsus', lat: 35.6191155, lng: 11.0424054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Thapsus', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Thapsus', publisher: 'Encyclopaedia Britannica' },
+  ],
 };
 
 /**
@@ -1537,14 +1648,17 @@ export const athens86: EraEvent = {
 
 const athens86Place: EraLine = {
   id: 'athens_86_place',
-  name: 'Athens',
+  name: 'Piraeus to Athens',
   from: '-86-03-01',
   to: '-86-03-01',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 86 BC Sulla took Athens on the Kalends of March, after investing the Piraeus, and the city was sacked.',
-  waypoints: [{ name: 'Athens', lat: 37.9755648, lng: 23.7348324 }],
+  summary: 'In 86 BC Sulla invested the Piraeus, the port of Athens, and took the city on the Kalends of March.',
+  waypoints: [
+    { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: athens86.sources,
 };
 
@@ -1761,11 +1875,797 @@ export const pharnaces: EraFigure = {
   sources: zela47.sources,
 };
 
-export const ROMES_RISE_EVENTS: EraEvent[] = [munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105];
+/**
+ * Capua's fall (-211), pinned at the Campanian city: the defection after
+ * Cannae and the siege that ended it. The coordinate reuses the cached
+ * Nominatim administrative row for Capua, Caserta.
+ */
+export const capua211: EraEvent = {
+  id: 'capua_211',
+  date: '-211',
+  precision: 'year',
+  title: 'Capua falls to Rome after defecting to Hannibal',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Capua', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The siege article dates the defection after Cannae in 216 BC and the fall to Rome in 211 BC, and the 1911 Britannica agrees on the fall and on the punishment that followed; the year used here is the fall, the point both records print.',
+  mapNote: 'Capua in Campania is the city that went over to Hannibal and fell to Rome in 211 BC; a single point is marked at the modern town of Capua.',
+  levels: {
+    primary: {
+      cause: 'Capua had grown rich on Italian roads and waters, and after Cannae it looked for a new master.',
+      what: 'The city went over to Hannibal, held out through a long siege, and fell to Rome in 211 BC.',
+      consequence: 'Rome abolished its magistrates and civic rights, and made its territory state land.',
+    },
+    secondary: {
+      cause: 'The defection of Capua to Hannibal after Cannae was perhaps the most significant of his gains in Italy, and the Romans treated its recapture as a priority from the first.',
+      what: 'Hannibal made Capua his winter quarters in 215 BC after the city demanded that one of the consuls always be chosen from it; the Romans besieged the city in 211, Hannibal broke the siege lines in several assaults, and when a relief force failed its feint toward Rome, Capua fell unrelieved.',
+      consequence: 'Rome severely punished the city: its magistrates and communal organization were abolished, the citizens who were not killed lost their civic rights, and its whole territory became Roman state land.',
+    },
+    university: {
+      cause: 'Capua carries the weight of a whole argument about alliance: the largest city of Campania after Rome stood outside the alliance it had once led, and the siege that followed is described by Polybius, Livy, and Appian, with the sources agreeing on the year of the fall while dividing over the assaults and the relief.',
+      what: 'The siege article prints the sequence: Hannibal had made Capua his winter quarter in 215 BC and campaigned from there against Nola and Casilinum; the Romans besieged the city in 211; Hannibal assaulted the siege lines; a relief force marched from Capua toward Rome and its feint failed; and Capua unrelieved fell to the Romans shortly afterwards. The 1911 Britannica compresses the same arc into the demand for a consul, the transfer of allegiance, the long siege, and the punishment.',
+      consequence: 'The punishment made an example: magistrates and communal organization abolished, civic rights lost, territory declared ager publicus. Capua never regained its place among the allies, and the city that had drawn so many peoples to her side by her defection became the standing warning of the war about what happened to allies who changed sides.',
+    },
+  },
+  story: {
+    cause: 'A rich city changed sides. Rome came for it.',
+    what: 'Hannibal shielded the city. Rome sent its armies.',
+    consequence: 'Capua fell and was punished. Its rights were gone.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capua_(ancient_city)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Tarentum's defection (-212), pinned at the great harbour: the city that went
+ * over to Hannibal. The coordinate reuses the cached Nominatim row for
+ * Taranto, the modern city the war article names beside the ancient site.
+ */
+export const tarentum212: EraEvent = {
+  id: 'tarentum_212',
+  date: '-212',
+  precision: 'year',
+  title: 'Tarentum goes over to Hannibal',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Carthage', 'Rome'],
+  figures: ['hannibal'],
+  note: 'The 1911 Britannica dates the going over to 212 and the retaking by Fabius to 209, with thirty thousand citizens sold as slaves; the Wikipedia war article names Tarentum with Capua among the southern cities that allied with Hannibal or were betrayed to him. The year used here is the defection of 212.',
+  mapNote: 'Tarentum on the Apulian heel is the major port that went over to Hannibal in 212; the point sits at modern Taranto, the city the war article names beside the ancient site.',
+  levels: {
+    primary: {
+      cause: 'Tarentum was the great port of Magna Graecia, and after Cannae Rome lost its hold on the southern cities.',
+      what: 'The city went over to Hannibal in 212 BC and stayed with him through the war.',
+      consequence: 'It suffered severely when Rome retook it in 209, and its citizens were sold into slavery.',
+    },
+    secondary: {
+      cause: 'Tarentum had kept nominal liberty as an ally of Rome after Pyrrhus, and its harbour and walls made it the prize of the southern war; the war article counts it with Capua among the cities that allied with Hannibal or fell when pro-Carthaginian factions betrayed their defences.',
+      what: 'In 212 the city went over to Hannibal, and it held for years; the 1911 Britannica says it suffered severely when it was retaken and plundered by Fabius in 209, who sold thirty thousand citizens as slaves, after which the city fell into decay until a colony revived it in 123 BC.',
+      consequence: 'The loss cost Rome its second city of the south and gave Hannibal a fortified harbour; the recapture cost Tarentum its freedom and a great part of its free population, and the war article notes the Roman army took the city by treachery.',
+    },
+    university: {
+      cause: 'Tarentum is the longest case in the Italian war of a city that changed masters: Spartan foundation, Pyrrhic war, Roman alliance, Hannibalic defection, Fabian recapture, colonial revival. Each layer is printed by one of the two records, and together they explain why the southern wars lasted as long as they did in Italy and why their end was so dearly bought.',
+      what: 'The 1911 Britannica gives the arc: war with Rome from the mob’s attack on the Roman fleet in the harbour, the summons of Pyrrhus, the surrender of the Epirote garrison in 272, nominal liberty as Rome’s ally, the going over to Hannibal in 212, the retaking and plunder by Fabius in 209 with thirty thousand citizens sold as slaves, and the colony of Neptunia in 123 BC. The Wikipedia war article places Tarentum with Capua among the southern cities that joined Hannibal, and records the Roman capture by treachery in 209.',
+      consequence: 'The fate of Tarentum set the pattern for the southern war: cities that changed sides were retaken at cost, and the cost was taught. After 209 the harbour city declined from its Greek height, though Augustan age writers still found it a favourite place of resort, and the Roman colony of Neptunia gave the old Spartan name a new life.',
+    },
+  },
+  story: {
+    cause: 'The great harbour changed sides. Hannibal gained it.',
+    what: 'Tarentum joined Hannibal in the war. Rome came back.',
+    consequence: 'The city was retaken. Its people were sold.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tarentum_(Italy)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+/**
+ * Perusia's siege (-41), pinned at the Umbrian city: the veterans' war. The
+ * coordinate reuses the cached Nominatim administrative row for Perugia, the
+ * city the 1911 Britannica ties to the ancient site.
+ */
+export const perusia41: EraEvent = {
+  id: 'perusia_41',
+  date: '-41',
+  precision: 'year',
+  title: 'Octavian besieges Perusia',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Rome'],
+  figures: ['octavian'],
+  note: 'The siege article dates the siege to the winter of 41–40 BC and the surrender to starvation when relief stopped coming; the 1911 Britannica article on Perugia identifies the modern city with the ancient site by its terrace walls and the Augusta Perusia inscription, and prints no war dates.',
+  mapNote: 'Perusia in Umbria is the city that Octavian besieged in the winter of 41–40 BC; the point sits at modern Perugia, the city the 1911 Britannica ties to the ancient site.',
+  levels: {
+    primary: {
+      cause: 'Octavian promised land to his veterans, and the struggle over that land turned the army toward Rome.',
+      what: 'Octavian besieged Perusia through the winter of 41–40 BC until the city starved into surrender.',
+      consequence: 'The lives of the leaders were spared, and the alliance of Octavian and Antony was renewed.',
+    },
+    secondary: {
+      cause: 'After Philippi in 42 BC, land for the veterans was promised, and the struggle over that land brought Octavian into open conflict with Lucius Antonius and Fulvia, the brother and wife of Antony.',
+      what: 'The war article says that during the winter of 41–40 BC Octavian’s army laid siege to the city, finally causing it to surrender due to starvation when the besieged realized reinforcements from Italy or the East were not coming; the lives of Fulvia and Lucius Antonius were spared, and Antonius was sent to govern a Spanish province as a gesture to his brother.',
+      consequence: 'Fulvia was exiled to Sicyon and died there in 40 BC, and the renewed alliance of Octavian and Antony carried the two men toward the final war of the republic, with Perusia remembered as the price of the veterans’ land.',
+    },
+    university: {
+      cause: 'Perusia is the war where the republic’s armies fought for land rather than for foreign ground: Octavian’s own veterans besieged the Italian city that held out for Antony’s cause, and the siege became a test of what a general could demand after Philippi and what an army would follow its general for land so suddenly.',
+      what: 'The war article gives the mechanics: the siege of the winter of 41–40 BC, the starvation surrender when relief stopped coming, the spared lives of Fulvia and Lucius Antonius, and Fulvia’s exile to Sicyon where she died in 40 BC; the result is printed as a victory for Octavian and a renewed alliance with Antony. The 1911 Britannica’s Perugia article supplies the site: terrace walls of the Etruscan period, the Arco di Augusto bearing the inscription Augusta Perusia, and the later loggias of the modern city.',
+      consequence: 'The siege ended the Italian war of the veterans and bound Octavian closer to Antony before the breach with the East; Perusia paid dearly, and the city that had sheltered Lucius Antonius passed into the story of the second triumvirate as the warning of what land promises can cost an Italian city in a winter.',
+    },
+  },
+  story: {
+    cause: 'The veterans wanted their land. The city held out.',
+    what: 'Octavian laid siege to Perusia. Winter brought starvation.',
+    consequence: 'The city starved into surrender. Its leaders lived.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Perusine_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perugia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const capua211Place: EraLine = {
+  id: 'capua_211_place',
+  name: 'Capua',
+  from: '-211',
+  to: '-211',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary:
+    'Capua went over to Hannibal after Cannae, endured a long siege, and fell to Rome in 211 BC, losing its magistrates and civic rights.',
+  waypoints: [{ name: 'Capua', lat: 41.1079984, lng: 14.2097176 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Capua_(ancient_city)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const tarentum212Place: EraLine = {
+  id: 'tarentum_212_place',
+  name: 'Taranto',
+  from: '-212',
+  to: '-212',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary:
+    'Tarentum went over to Hannibal in 212 BC, and was retaken and plundered by Fabius in 209 after holding for years.',
+  waypoints: [{ name: 'Taranto', lat: 40.5488156, lng: 17.0805801 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Second_Punic_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Tarentum_(Italy)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const perusia41Place: EraLine = {
+  id: 'perusia_41_place',
+  name: 'Perugia',
+  from: '-41',
+  to: '-41',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rome',
+  summary:
+    'Octavian besieged Perusia through the winter of 41–40 BC until starvation forced the city to surrender.',
+  waypoints: [{ name: 'Perugia', lat: 43.1070321, lng: 12.4029962 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Perusine_War', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perugia',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+export const carthago146: EraEvent = {
+  id: 'carthago_146',
+  date: '-146',
+  precision: 'year',
+  title: 'The destruction of Carthage',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Roman Republic', 'Carthage'],
+  figures: [],
+  note: 'Wikipedia’s article on the destruction of Carthage dates the final assault to early 146 BC and records that the Romans destroyed the city over one week, killing its inhabitants and selling 50,000 prisoners into slavery on the last day; the 1911 Britannica prints that the third Punic War lasted three years and the city fell in 146, with temples, houses and fortifications levelled to the ground and the site dedicated to the infernal gods. The year 146 is the year both records give.',
+  mapNote: 'Carthage in North Africa: the city Rome destroyed at the end of the third Punic War, its buildings levelled and its site forbidden to human habitation. The point marks the same ground as the earlier Carthaginian cards, the Byrsa site on the coast near modern Tunis.',
+  levels: {
+    primary: {
+      cause: 'Rome had fought Carthage a third time, and the senate resolved that the old rival must not stand again.',
+      what: 'After a siege the Romans entered the city and, over one week, destroyed it systematically and killed its inhabitants.',
+      consequence: 'Carthage ended as a forbidden ruin, and all human habitation across the vast ruined area was expressly forbidden.',
+    },
+    secondary: {
+      cause: 'The third Punic War lasted three years, and Carthage had risen again after the first war’s settlement. The 1911 Britannica records a heroic resistance before the fall; the Roman commanders were Scipio Aemilianus and Manius Manilius, according to the Wikipedia article’s infobox.',
+      what: 'In early 146 BC the Romans launched their final assault, by Wikipedia, and over one week systematically destroyed the city, killing its inhabitants; only on the last day did they take prisoners, 50,000, who were sold into slavery. The 1911 Britannica prints that in the city itself temples, houses and fortifications were levelled to the ground.',
+      consequence: 'The city that had contested the western Mediterranean for centuries became a ruin dedicated with solemn imprecations to the infernal gods. The 1911 Britannica notes that the site was expressly forbidden habitation, and twenty-four years later the Roman senate decided to plant a Latin colony on the ground.',
+    },
+    university: {
+      cause: 'Carthage had been destroyed once before in the Roman mind’s eye, and the 1911 Britannica prints the old distrust: the city’s resumption of its place as mistress of Africa and its independent spirit reawakened the jealousy of Rome. The third Punic War lasted three years, and after a heroic resistance the city fell in 146. The Wikipedia article frames the end as a siege and subsequent destruction, with Scipio Aemilianus and Manius Manilius among the commanders, and dates the final assault to the early months of 146 BC.',
+      what: 'The end came in a week. According to the Wikipedia account, the Romans launched their final assault in early 146 BC and over one week systematically destroyed the city and killed its inhabitants, taking 50,000 prisoners into slavery only on the last day. The 1911 Britannica’s description is of levelled temples, houses and fortifications, a site dedicated with solemn imprecations to the infernal gods, and a ban on all human habitation across the ruined area. The two records agree on the outcome: the capital of the old Carthaginian world was erased rather than occupied.',
+      consequence: 'The destruction closed three generations of Roman fear. The 1911 Britannica records that twenty-four years after the destruction the senate decided to plant a Latin colony on the site, and that the walls of Carthage were rebuilt only in the age of Theodosius II, hastily renewed before Genseric appeared before them. For the map the point stands on the Byrsa ground, the same site the earlier Punic War cards pin, and the city never again held the rank it had held before 146.',
+    },
+  },
+  story: {
+    cause: 'Rome fought Carthage a third time. The old rival must not stand.',
+    what: 'The Romans stormed the city. For a week they destroyed it.',
+    consequence: 'Carthage became a forbidden ruin. No one might build on the ground.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Destruction_of_Carthage', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const caesar44: EraEvent = {
+  id: 'caesar_44',
+  date: '-44-03-15',
+  precision: 'day',
+  title: 'The assassination of Caesar',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: ['julius_caesar'],
+  note: 'Wikipedia’s article on the assassination dates it to the Ides of March of 44 BC, when the conspirators gathered for a scheduled Senate meeting at the Theatre of Pompey; the 1911 Britannica prints that Caesar returned to Rome in September and six months later, on the 15th of March 44 BC, was murdered in the senate house at the foot of Pompey’s statue. Both records fix the same day, and the date is used here with day precision.',
+  mapNote: 'Rome: the city where Caesar was murdered in the senate house at the foot of Pompey’s statue on 15 March 44 BC. The point marks the city itself, the same ground the Roman cards of the later republic pin.',
+  levels: {
+    primary: {
+      cause: 'Caesar’s power had grown into a dictatorship, and a group of senators believed the republic could not survive him.',
+      what: 'On the Ides of March of 44 BC the conspirators attacked Caesar as he came to the Senate meeting at the Theatre of Pompey.',
+      consequence: 'Caesar died in the senate house, and the murder did not restore the republic it was meant to save.',
+    },
+    secondary: {
+      cause: 'Caesar’s dictatorship had become, as the 1911 Britannica puts it, more undisguised with time, and the honours conferred upon him were designed to raise him above the rest of humanity. The last Senate meeting before the Ides fell on the 15th, and so the conspirators chose that day, according to Wikipedia.',
+      what: 'On the Ides of March of 44 BC about sixty conspirators, by Eutropius as cited in the Wikipedia article, gathered at the scheduled meeting in the Curia of Pompey and attacked Caesar on the steps outside the theatre. The 1911 Britannica prints that he was murdered in the senate house at the foot of Pompey’s statue.',
+      consequence: 'Seneca remarked, as the 1911 Britannica records, that among Caesar’s murderers were more of his friends than of his enemies. The deed aimed at a man left the structure it defended broken: the civil strife of the Roman world continued after the Ides.',
+    },
+    university: {
+      cause: 'The conspiracy that killed Caesar was woven in the months when Pompey was absent in the East, and the 1911 Britannica prints that there can be no doubt Caesar was cognizant of some at least of its threads. His power was exercised under the form of dictatorship, and the honours he allowed to be heaped upon him made that form more undisguised. The old republican sentiment found its organ in the band of senators who had seen the state reduced to one man’s will; the conspirators numbered about sixty, by Eutropius as cited in the Wikipedia article.',
+      what: 'The deed fell on the Ides of March. The last Senate meeting before that date was on the 15th, and so the conspirators chose the day, when Caesar would attend a scheduled meeting in the Curia of Pompey, atop the steps outside the Theatre of Pompey, according to the Wikipedia account. The 1911 Britannica fixes the same day from the other side: Caesar returned to Rome in September, and six months later, on the 15th of March 44 BC, he was murdered in the senate house at the foot of Pompey’s statue. Plutarch, as the Wikipedia article records, preserved the warning of the seer that Caesar’s life would be in danger no later than the Ides of March.',
+      consequence: 'The assassination solved nothing. Seneca’s remark, printed by the 1911 Britannica, that more of Caesar’s murderers were his friends than his enemies marks the confusion of the cause: a regime no one could name, and men who believed a deed would restore a constitution the deed had made impossible to restore. The republic’s civil wars ran on after the Ides, and the conspirators themselves ended in the conflicts that followed, the 1911 Britannica recording that most of the republican leaders were later killed.',
+    },
+  },
+  story: {
+    cause: 'Caesar’s power frightened the old republic. Senators plotted his death.',
+    what: 'On 15 March 44 BC the blow fell in the senate house.',
+    consequence: 'Caesar died. The murder did not save the republic it aimed at.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Julius_Caesar', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const catiline63: EraEvent = {
+  id: 'catiline_63',
+  date: '-63',
+  precision: 'year',
+  title: 'Cicero exposes the Catilinarian conspiracy',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia’s article on the Catilinarian conspiracy dates the exposure to November 63, when Cicero’s revelation caused Catiline to flee from Rome to his army in Etruria; the 1911 Britannica prints that a plan to murder Cicero in his own house on the morning of the 7th of November was frustrated, and that Catiline was once more rejected for the consulship in 63. The year 63 is the year both records give for the exposure and the flight.',
+  mapNote: 'Rome: the city where Cicero exposed the conspiracy in November 63 and where Catiline fled to join his army in Etruria. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Catiline had been rejected for the consulship and planned to seize the state by force instead of winning it at the polls.',
+      what: 'In November 63 Cicero exposed the conspiracy from the speaker’s platform, and Catiline fled from Rome to his army in Etruria.',
+      consequence: 'The plot was uncovered inside the city, and Rome’s consuls held the capital while the conspirator marched for Etruria.',
+    },
+    secondary: {
+      cause: 'Catiline had stood for the consulship three times by 63 BC and was rejected every time, according to Wikipedia; the conspiracy was formed after his defeat in the consular elections. The 1911 Britannica prints that the orator’s warning of the impending danger was so impressive that Catiline was once more rejected in 63.',
+      what: 'In November 63 Cicero exposed the conspiracy, by Wikipedia, causing Catiline to flee from Rome and eventually to his army in Etruria. The 1911 Britannica records the counter-move before the exposure: a plan to murder Cicero in his own house on the morning of the 7th of November was frustrated.',
+      consequence: 'The exposure split the conspiracy: its leader left the city for the banners in Etruria, and the consuls held Rome. The 1911 Britannica notes that one of the new consuls, Cicero, was mysteriously able to thwart all the schemes of the conspirators.',
+    },
+    university: {
+      cause: 'The conspiracy was an attempted coup, by Wikipedia, by Lucius Sergius Catilina — Catiline — to overthrow the consuls of 63 BC, Marcus Tullius Cicero and Gaius Antonius Hybrida, and forcibly assume control of the state. Catiline had stood for the consulship three times by 63 BC and been rejected every time; the plot was formed after his defeat in the consular elections, held in early autumn 63. The 1911 Britannica’s account opens with the same rejection: the orator had given so impressive a warning of the danger impending that Catiline was once more rejected, and the consuls were invested with absolute authority.',
+      what: 'The crisis broke in November. A plan to murder Cicero in his own house on the morning of the 7th of November was frustrated, the 1911 Britannica prints, and one of the new consuls, Cicero, was mysteriously able to thwart all the schemes of the conspirators. Then, in November 63, Cicero exposed the conspiracy from the platform, by Wikipedia, causing Catiline to flee from Rome and eventually to his army in Etruria. The city that had feared a night attack found the conspiracy’s author marching for the banners instead.',
+      consequence: 'The exposure moved the crisis from the city to the field: Catiline joined the army in Etruria, and the consuls held Rome with absolute authority. The affair left its mark on the age’s memory — the 1911 Britannica’s bibliography carries the modern studies of the struggle, von Stern’s Catilina und die Parteikämpfe in Rom 66-63 among them — and the frustrated plot of the 7th of November remained the episode Roman writers told longest: the night the city was saved from within.',
+    },
+  },
+  story: {
+    cause: 'Catiline failed at the polls. He turned to violence instead.',
+    what: 'Cicero named the plot from the platform. Catiline ran for Etruria.',
+    consequence: 'The city stayed safe under its consuls. The plotter marched to war.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Catilinarian_conspiracy', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Catiline', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const carthago146Place: EraLine = {
+  id: 'carthago_146_place',
+  name: 'Carthage',
+  from: '-146',
+  to: '-146',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 146 BC the Romans destroyed Carthage after a siege, levelling temples and houses and forbidding all human habitation of the site.',
+  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Destruction_of_Carthage', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const caesar44Place: EraLine = {
+  id: 'caesar_44_place',
+  name: 'Rome',
+  from: '-44-03-15',
+  to: '-44-03-15',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'On 15 March 44 BC Caesar was murdered in the senate house at the foot of Pompey’s statue.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Julius_Caesar', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const catiline63Place: EraLine = {
+  id: 'catiline_63_place',
+  name: 'Rome',
+  from: '-63',
+  to: '-63',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In November 63 Cicero exposed the Catilinarian conspiracy, and Catiline fled from Rome to his army in Etruria.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Catilinarian_conspiracy', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Catiline', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const avaricum52: EraEvent = {
+  id: 'avaricum_52',
+  date: '-52',
+  precision: 'year',
+  title: 'Siege of Avaricum',
+  kind: 'siege',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Republic', 'Gaul'],
+  figures: [],
+  note: 'Wikipedia dates the siege to 52 BC and places Avaricum in the lands of the Bituriges Cubi, near what is now the city of Bourges, the largest and best-fortified town in their territory. The Livius account of the siege, drawn from Caesar book 7, prints the same year and equates Avaricum with modern Bourges, and prints the council in which the Bituriges begged that the “almost the fairest city in all Gaul” should not be burnt. The Thayer translation of Caesar book 7 prints the defence by river and marsh with a single narrow approach, and the fall after the assault: of a population near forty thousand, barely eight hundred reached Vercingetorix.',
+  mapNote: 'Avaricum, the Bituriges stronghold the sources equate with modern Bourges, taken by assault after siege works of some twenty-five days in 52 BC; the point marks the city that stands on the site.',
+  levels: {
+    primary: {
+      cause: 'In 52 BC the Gauls rose under Vercingetorix, and Caesar marched against the great Bituriges stronghold called Avaricum.',
+      what: 'Caesar built siege works against the town and stormed the wall after a long siege; the place was taken and destroyed.',
+      consequence: 'The fall of Avaricum gave Rome its first great victory of the revolt, and the Gauls lost the town called the finest in Gaul.',
+    },
+    secondary: {
+      cause: 'Vercingetorix had planned a war of foraging and attrition, ordering the villages burnt, but the Bituriges begged to keep Avaricum, the strongest town in their country, surrounded by river and marsh with a single narrow approach.',
+      what: 'Caesar camped on the narrow way in and built a siege terrace, while the Gauls sallied by night to burn his works; a tunnel fire was beaten back, and the next day the wall was carried by assault.',
+      consequence: 'The town was sacked; of a population put at forty thousand, barely eight hundred escaped to Vercingetorix, and the massacre settled the argument about whether to fight in the field or burn the towns.',
+    },
+    university: {
+      cause: 'Avaricum stood in the lands of the Bituriges Cubi, the largest and best-fortified town of their territory, on a hill flanked by river and marsh with one narrow way in. Vercingetorix’s strategy for 52 BC was to deny forage and harry the Roman supply parties with cavalry, and he had urged that the oppida be burnt; the Bituriges won leave to defend their city instead, and garrisoned it with chosen troops.',
+      what: 'Caesar’s army built a siege terrace over twenty-five days under constant sortie and countermining, and when a night tunnel was fired the Gauls poured out only to be beaten back to the wall. The next morning the legions moved under cover of their sheds and carried the defences. The massacre that followed is printed by Caesar himself: of some forty thousand people, scarcely eight hundred reached the camp of Vercingetorix, who took the survivors in silently at night.',
+      consequence: 'The sack of Avaricum checked the strategy of burning towns that Vercingetorix had pressed, and his standing with his own people rose after the defeat, a paradox the sources single out. Rome gained its first major victory of the revolt and a store of grain and slaves; the Gauls lost the town reputed the finest in Gaul, and the road south to Gergovia and Alesia opened.',
+    },
+  },
+  story: {
+    cause: 'The Gauls chose a chief. One strong town stood in their land.',
+    what: 'Rome built a mound against the wall. The town fell after a long siege.',
+    consequence: 'Few survivors left the town. The chief’s standing grew anyway.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Avaricum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/sources/content/caesar/caesar-on-the-siege-of-bourges/', publisher: 'Livius.org' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7c*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+export const chaeronea86: EraEvent = {
+  id: 'chaeronea_86',
+  date: '-86',
+  precision: 'year',
+  title: 'Sulla beats Archelaus at Chaeronea',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Roman Republic', 'Pontus'],
+  figures: ['lucius_cornelius_sulla'],
+  note: 'Wikipedia prints the battle at Chaeronea in Boeotia in 86 BC, fought by the Roman forces of Sulla against Archelaus, and gives the Pontic loss as all but ten thousand saved, with the Roman dead put by Sulla at fourteen or fifteen, figures the article calls wholly unconvincing. The historyofwar account dates the fall of Athens to 1 March 86 and prints the same rout, with Archelaus escaping north to Chalcis. The victory and the flight are shared; the casualty arithmetic is not.',
+  mapNote: 'Chaeronea in Boeotia, where Sulla routed Archelaus in 86 BC; the point marks the ancient town site, where the citadel and theatre ruins stand beside the plain the battle article prints.',
+  levels: {
+    primary: {
+      cause: 'In 86 BC Sulla met Archelaus, the general of Mithridates, with the Pontic army that held Boeotia after the fall of Athens.',
+      what: 'The Romans routed the Pontic army on the plain near Chaeronea, and Archelaus fled with the remnant to Chalcis.',
+      consequence: 'The victory broke Mithridates’ invasion of Greece and bought Rome the East for a generation.',
+    },
+    secondary: {
+      cause: 'Archelaus had held Athens and its fleets after the Roman civil wars, and Sulla landed in Greece with five legions to drive him out; the Pontic king’s army in Boeotia now numbered near three times Sulla’s own.',
+      what: 'Sulla watched the ground and refused battle until the numbers of the enemy could not tell, then closed on Archelaus’ camp; the scythed chariots were useless on the plain, the wings on both sides broke, and the centre was driven among the rocks with little loss to Rome.',
+      consequence: 'Not more than ten thousand of the great army saved themselves; Archelaus reached Chalcis and crossed to Asia, and the invasion of Greece ended as a field force, though the war dragged on for three more years.',
+    },
+    university: {
+      cause: 'The First Mithridatic War began with the proscriptions and the massacre of Italians in Asia; by 87 BC Sulla was in Greece besieging Athens, held by Archelaus. When the city and its Piraeus fell in the spring of 86, Archelaus withdrew north and joined the second Pontic army coming down through Thessaly, and Sulla followed him into Boeotia.',
+      what: 'The battle near Chaeronea is fought by the sources as a set piece of Sulla’s generalship: he watched the ground, refused Archelaus’ challenges, moved to a broad plain where the enemy’s numbers could not tell, and carried the field with cavalry and the reserve. The Pontic loss is printed as near all but ten thousand of an army the accounts put between sixty and one hundred and twenty thousand; the Roman dead, Sulla’s own report of fourteen or fifteen, is called wholly unconvincing by the modern article.',
+      consequence: 'Chaeronea decided the war in Greece: Archelaus fled to Chalcis and then to Asia, the Pontic fleet surrendered, and Mithridates was driven out of his Asian conquests. The victory made Sulla’s name, and the legions he commanded after it carried him back to Italy in the next civil war, when he marched on Rome and held it as its master.',
+    },
+  },
+  story: {
+    cause: 'A great king’s general held Athens. Rome sent Sulla east.',
+    what: 'The two armies met near a Boeotian town. The enemy broke and ran.',
+    consequence: 'The invasion of Greece ended. Rome kept the East for a while.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_chaeronea_86_bc.html', publisher: 'History of War' },
+  ],
+};
+
+export const ilerda49: EraEvent = {
+  id: 'ilerda_49',
+  date: '-49-07',
+  precision: 'month',
+  title: 'Caesar takes the Pompeian armies at Ilerda',
+  kind: 'battle',
+  fronts: ['iberia'],
+  countries: ['Roman Republic', 'Pompeian Spain'],
+  figures: [],
+  note: 'Wikipedia dates the fighting June to August 49 BC and prints the surrender after 30 July, when Caesar had completely surrounded the armies of Afranius and Petreius; its map equates Ilerda with modern-day Lleida. The historyofwar account titles the battle May to 2 July and prints the same equating, Ilerda as modern Lerida or Lleida on the Sicoris. Appian’s civil war account, in the Thayer translation, spells the town Ilerta and prints the bridge over the Sicoris, the flood that cut off many men, and the surrender of the Pompeian camps. July is taken as the month the ranges share.',
+  mapNote: 'Ilerda on the Sicoris, modern Lleida, where Caesar shut in the armies of Afranius and Petreius in 49 BC and received their surrender; the point marks the city.',
+  levels: {
+    primary: {
+      cause: 'In 49 BC Caesar crossed into Spain to bring the legions held there for Pompey into his civil war.',
+      what: 'He shut in the armies of Afranius and Petreius near Ilerda, and they surrendered after a summer of hunger and blockade.',
+      consequence: 'The surrender won Caesar the Spanish war without a great battle, and the legions passed to his side.',
+    },
+    secondary: {
+      cause: 'Afranius and Petreius held Spain for Pompey with six legions and camped south of Ilerda on the west bank of the Sicoris, with the stone bridge by the city for forage and water.',
+      what: 'Caesar’s bridge was carried away by a flood and many men were cut off; hunger and weather pressed both sides until Afranius and Petreius, surrounded by the end of July, asked for terms.',
+      consequence: 'Caesar accepted the surrender in front of both armies and let the men go unharmed; the Pompeian cause in Spain ended without a battle, and the legions came over to him.',
+    },
+    university: {
+      cause: 'The war of 49 BC opened with Caesar’s crossing of the Rubicon and the flight of the consular government; Spain, held for the Pompeians by Afranius and Petreius with six legions, was the first theatre Caesar had to clear before Italy was secure, and the legions of Spain could otherwise fall behind him in any campaign.',
+      what: 'The campaign near Ilerda is a war of water and hunger more than of steel: Caesar’s bridge over the Sicoris was carried away by a flood, foraging was cut, and Appian prints the camp supplies failing until the situation was in no wise different from that of a siege. When the Pompeians tried to break out to the interior, Caesar blocked their passage and let one division go unharmed after it surrendered its shields, a clemency that loosened the whole army’s will to fight.',
+      consequence: 'By the end of July Afranius and Petreius asked for terms, and Caesar accepted the surrender of both armies in front of their own men. Spain passed to Caesar without a great battle, the legions came over, and the Pompeian government in Greece had to replace its Spanish base with provinces it could not yet hold.',
+    },
+  },
+  story: {
+    cause: 'Two generals held Spain for Pompey. Caesar came for their legions.',
+    what: 'The river flooded. The bridges broke. Hunger shut the armies in their camp.',
+    consequence: 'The generals gave themselves up. Caesar won the war without a fight.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilerda', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_ilerda.html', publisher: 'History of War' },
+    { url: 'https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/2*.html', publisher: 'University of Chicago' },
+  ],
+};
+
+const avaricum52Place: EraLine = {
+  id: 'avaricum_52_place',
+  name: 'Avaricum',
+  from: '-52',
+  to: '-52',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 52 BC Caesar took Avaricum by assault after siege works of some weeks; the point marks modern Bourges, the city the sources equate with the Bituriges stronghold.',
+  waypoints: [{ name: 'Avaricum', lat: 47.0811658, lng: 2.399125 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Avaricum', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/sources/content/caesar/caesar-on-the-siege-of-bourges/', publisher: 'Livius.org' },
+  ],
+};
+
+const chaeronea86Place: EraLine = {
+  id: 'chaeronea_86_place',
+  name: 'Chaeronea',
+  from: '-86',
+  to: '-86',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 86 BC Sulla routed Archelaus, the general of Mithridates, on the plain near Chaeronea in Boeotia; the point marks the ancient town site.',
+  waypoints: [{ name: 'Chaeronea', lat: 38.4935165, lng: 22.8412238 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_chaeronea_86_bc.html', publisher: 'History of War' },
+  ],
+};
+
+const ilerda49Place: EraLine = {
+  id: 'ilerda_49_place',
+  name: 'Ilerda',
+  from: '-49-07',
+  to: '-49-07',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Republic',
+  summary: 'In 49 BC Caesar shut in the Pompeian armies near Ilerda, modern Lleida, on the Sicoris, and received their surrender.',
+  waypoints: [{ name: 'Lleida', lat: 41.6147605, lng: 0.6267842 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilerda', publisher: 'Wikipedia' },
+    { url: 'https://www.historyofwar.org/articles/battles_ilerda.html', publisher: 'History of War' },
+  ],
+};
+
+export const spartacusRevolt73: EraEvent = {
+  id: 'spartacus_revolt_73',
+  date: '-73',
+  precision: 'year',
+  title: 'Spartacus leads the revolt from the gladiator school at Capua',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia says the revolt began in 73 BC with the escape of around 70 slave gladiators from a gladiator school in Capua, and that within two years some 120,000 men, women and children had joined the host. The 1911 Britannica prints that Spartacus, a Thracian by birth who had served in the Roman army and been sold as a slave, broke out of a training school at Capua with a band of fellow-gladiators and took refuge on Mt Vesuvius, naming Crixus and Oenomaus as his lieutenants. Both records place the outbreak at Capua in 73; the Britannica adds the mountain refuge, which the card treats as the next move rather than a separate place.',
+  mapNote: 'Capua: the Campanian city where Spartacus and his fellow-gladiators broke out of the training school in 73 BCE, lighting the Third Servile War. The point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Spartacus, a Thracian gladiator sold as a slave, was condemned to the arena at Capua, where a school held him and his fellows.',
+      what: 'In 73 BC Spartacus and about seventy fellow gladiators broke out of the school at Capua and defeated the small Roman force sent against them.',
+      consequence: 'The escape lit a revolt; within two years some 120,000 men, women and children had joined the rebel army in Italy.',
+    },
+    secondary: {
+      cause: 'Spartacus had served in the Roman army, deserted, been taken prisoner and sold as a slave, and was destined for the arena. At Capua a gladiator school held him with his fellows, and the games that supplied the arena kept slaves under armed guard in Campania.',
+      what: 'In 73 BC Spartacus and a band of fellow-gladiators broke out of the training school at Capua, easily defeated the small Roman force sent to recapture them, and took refuge on the mountain slopes. Crixus and Oenomaus, two Celts who like Spartacus had been gladiators, became his lieutenants.',
+      consequence: 'The breakout opened the Third Servile War, the last and greatest of the slave wars against Rome. Desperate men swarmed to the rebel standard, and within two years the able-bodied adults of the host numbered some 120,000, while the Roman army that seemed powerless to suppress the revolt had to raise larger forces.',
+    },
+    university: {
+      cause: 'The Third Servile War grew out of the machinery of the games. Gladiatorial entertainment in the late Republic depended on slaves trained in schools, and a school at Capua held Spartacus, a Thracian who had served in the Roman army, deserted, been captured and sold for the arena. The conditions of that confinement, and the desperation of the condemned men held there, supplied the fuse for a rising that would shake the Republic in its Italian heartland.',
+      what: 'In 73 BC Spartacus and his companions broke out of the Capuan school, destroyed the small detachment sent to recapture them, and withdrew to the strong ground of Mount Vesuvius above the country around Capua. From that foothold the rebels recruited heavily, and the host grew until the able-bodied adults alone numbered some 120,000 within two years of the breakout, when the Roman commanders found that the flight of a school of seventy gladiators had become an armed insurrection.',
+      consequence: 'The breakout marked the opening of the Third Servile War, the gravest of the servile risings that troubled the final decades of the Republic. Rome had to commit consular armies to Italy itself, and the war would run two more years before Spartacus fell in Lucania. For the slave host the flight from the arena had become a war, and for a while a state in arms, feared alike by the senators and the slave markets of Italy.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'A gladiator named Spartacus was a slave. The arena at Capua waited for him.',
+    what: 'He and his friends fought their way out. The soldiers sent against them ran.',
+    consequence: 'More slaves joined the fight. The whole land knew the revolt.',
+  },
+};
+
+export const vesuvius73: EraEvent = {
+  id: 'vesuvius_73',
+  date: '-73',
+  precision: 'year',
+  title: 'The Romans fail to starve out Spartacus on Vesuvius',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia prints a Praetorian defeat at Mount Vesuvius in 73 BC and says the rebels, after recruiting in the region surrounding Capua, retired to a more defensible position on the mountain. The 1911 Britannica names the Roman commander and the scale, a hastily collected force of 3000 men under C. Claudius Pulcher that endeavoured to starve out the rebels, and says the rebels clambered down the precipices and put the Romans to flight. The two records agree on the mountain, the year and the Roman failure; the Britannica alone names Pulcher and the 3000.',
+  mapNote: 'Mount Vesuvius: the mountain where Spartacus took refuge after breaking out from Capua in 73 BCE, and where the Roman blockade under Claudius Pulcher was put to flight. The point marks the mountain itself.',
+  levels: {
+    primary: {
+      cause: 'After the breakout from Capua, Spartacus retired with his rebels to Mount Vesuvius, strong ground where they could hold off pursuit.',
+      what: 'A hastily collected Roman force of 3000 men under C. Claudius Pulcher tried to starve the rebels out, but they clambered down the precipices and put the Romans to flight.',
+      consequence: 'The failed blockade left the rebels master of their mountain foothold, and swarms of desperate men soon joined them from the surrounding country.',
+    },
+    secondary: {
+      cause: 'The rebels had withdrawn from the Campanian plain to Mount Vesuvius, a defensible position above the country around Capua. There they maintained themselves as captains of brigands while Rome gathered what force it could against them in the first months of the war.',
+      what: 'A hastily collected force of 3000 men under C. Claudius Pulcher was sent to starve the rebels out of their strong ground. The enterprise failed: the besieged clambered down the precipices of Mount Vesuvius and, coming out against the besiegers, put the Romans to flight.',
+      consequence: 'The blockade added a Roman defeat to the rebel cause, and the survivors carried news back to the capital that the rising could not be choked off in its first fastness. The mountain fastness held, the rebel numbers grew unbroken, and the war spread over the country around.',
+    },
+    university: {
+      cause: 'Rome’s first answer to the rising was blockade rather than open battle. The rebels, withdrawn from the Campanian plain to Mount Vesuvius, had chosen ground that want of supply could hardly reach, and a hastily collected force gathered to contain them undertook to starve the host into surrender without ever closing at the sword. The design assumed a multitude without organisation; the mountain proved otherwise, and the blockade became the first Roman defeat of the war.',
+      what: 'The attempt is recorded as a Roman failure. Claudius Pulcher’s 3000 men endeavoured to starve the rebels out of their mountain, but the enterprise miscarried: the besieged clambered down the precipices of Vesuvius and, coming out against the besiegers, put the Romans to flight. The mountain that was to have starved the revolt had fed its reputation instead, and the foothold on the slope survived the attempt unbroken.',
+      consequence: 'The failure taught both sides the measure of the rising. The force gathered to choke the revolt in its cradle was itself defeated, and the rebels emerged from the mountain with their numbers unbroken and their reputation made. Swarms of hardy and desperate men now joined the standard, the war spread over Campania and beyond, and the Republic learned that the slave host could fight as well as flee.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The rebels climbed a high mountain. Rome sent soldiers to watch them.',
+    what: 'The Romans tried to wait them out. The rebels came down and attacked.',
+    consequence: 'The Romans ran away. The rebels held the mountain.',
+  },
+};
+
+const spartacusCapuaVesuviusMarch: EraLine = {
+  id: 'spartacus_capua_vesuvius_march',
+  name: 'Capua to Vesuvius',
+  from: '-73',
+  to: '-73',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Rebels',
+  summary: 'In 73 BC Spartacus and a band of fellow-gladiators broke out of the training school at Capua and took refuge on Mount Vesuvius.',
+  waypoints: [
+    { name: 'Capua', lat: 41.1079984, lng: 14.2097176 },
+    { name: 'Mount Vesuvius', lat: 40.8213963, lng: 14.4261967 },
+  ],
+  sources: spartacusRevolt73.sources,
+};
+
+export const crixusGarganus72: EraEvent = {
+  id: 'crixus_garganus_72',
+  date: '-72',
+  precision: 'year',
+  title: 'Crixus is defeated and killed near Mount Garganus',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia says the consular armies were at first successful: Gellius engaged a group of about 30,000 slaves under the command of Crixus near Mount Garganus and killed two thirds of the rebels, including Crixus. The 1911 Britannica prints that the senate dispatched both consuls against the rebels in 72, that the slaves under Crixus were defeated at Mt Garganus in Apulia by the praetor Q. Arrius, and that Spartacus then overthrew both consuls and pressed toward the Alps. The two records agree on the place, the year, and the destruction of Crixus’s host; they differ over the Roman commander, Gellius in one account and Arrius in the other.',
+  mapNote: 'Mount Garganus: the Apulian promontory where Crixus’s host was destroyed in 72 BC and two thirds of the rebels perished with their leader. The point marks the promontory itself.',
+  levels: {
+    primary: {
+      cause: 'Crixus commanded a slave host of some thirty thousand in Italy, while the senate sent both consular armies against the rebels.',
+      what: 'Near Mount Garganus a Roman army engaged Crixus’s followers and killed two thirds of the host, including Crixus himself.',
+      consequence: 'The defeat destroyed two thirds of the host and removed its second leader in the war.',
+    },
+    secondary: {
+      cause: 'In 72 BC the senate dispatched both consuls against the rebels in Italy, and Crixus, commanding a great column of slaves, was met by a Roman army upon the Apulian promontory.',
+      what: 'The fight fell near Mount Garganus, where the Romans came upon Crixus’s followers and cut two thirds of them to pieces. Crixus perished in the battle, and the column that had borne his command was broken.',
+      consequence: 'With Crixus dead the rebel cause lost a leader of the first rank, and the Roman commanders, now successful, carried the war on into the campaigns of the following year, when Spartacus himself faced the consuls.',
+    },
+    university: {
+      cause: 'The Third Servile War had by 72 BC reached a point where the senate thought only the consuls themselves equal to it, and the rebel host had divided into great bodies under its leaders. Crixus, one of the two Celtic gladiators who had broken out from the school at Capua with Spartacus, commanded a column of some thirty thousand slaves, and the Roman high command now sought a decisive engagement with the separate armies.',
+      what: 'The engagement fell near Mount Garganus, the long promontory that runs into the Adriatic from the Apulian plain. There the Romans came upon Crixus’s column and destroyed two thirds of it, Crixus falling with the greater part of his men. The column that had borne his command ceased to exist as a fighting force, and its destruction removed from the slave army one of the two great bodies into which the rebel host had been divided.',
+      consequence: 'The destruction of Crixus’s column was a severe loss to the rebel cause, and the Roman armies, now emboldened, carried the war into the campaigns that followed. Spartacus himself met the consular armies and overthrew them one after the other and pressed toward the Alps, though the war would not end until Crassus took it in hand.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Crixus led a great host of slaves in southern Italy.',
+    what: 'Roman soldiers attacked his camp near Mount Garganus.',
+    consequence: 'Crixus died there. Two thirds of his men fell.',
+  },
+};
+
+const crixusGarganus72Place: EraLine = {
+  id: 'crixus_garganus_72_place',
+  name: 'Mount Garganus',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 72 BC a Roman army engaged Crixus’s slave host near Mount Garganus in Apulia and killed two thirds of it, Crixus himself among the dead.',
+  waypoints: [{ name: 'Mount Garganus', lat: 41.7234694, lng: 15.8237734 }],
+  sources: crixusGarganus72.sources,
+};
+
+export const mutina72: EraEvent = {
+  id: 'mutina_72',
+  date: '-72',
+  precision: 'year',
+  title: 'Spartacus defeats Cassius near Mutina',
+  kind: 'battle',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia prints, from Plutarch’s account, that Spartacus’s army continued northwards to the region around Mutina (modern Modena), where a Roman army of some ten thousand soldiers led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar his progress and was defeated. The 1911 Britannica prints that Gaius Cassius, governor of Cisalpine Gaul, and the praetor Gnaeus Manlius, who attempted to stop Spartacus, were defeated at Mutina, and that Spartacus then pressed towards the Alps. The 1911 Britannica’s Modena article equates the two names, printing that Modena is the ancient Mutina in the territory of the Boii. The two accounts agree on the place, the year, and the Roman defeat; they differ over the order of the northern campaigns, and the Britannica alone names Manlius.',
+  mapNote: 'Mutina: the Cisalpine city where Cassius’s army of ten thousand was defeated by Spartacus’s host in 72 BC. The point marks the modern city of Modena, which both records equate with ancient Mutina.',
+  levels: {
+    primary: {
+      cause: 'Spartacus led the rebel host northwards towards Cisalpine Gaul after the defeat of Crixus in Apulia.',
+      what: 'Near Mutina a Roman army of some ten thousand men, led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar Spartacus’s progress and was defeated.',
+      consequence: 'The road to Cisalpine Gaul lay open, and the rebel host passed beyond the reach of the armies the senate had sent against it.',
+    },
+    secondary: {
+      cause: 'After Crixus fell in Apulia, Spartacus pressed northwards with the main body of the slave army, and the senate, which had hoped to trap the rebels between the consular armies, relieved both consuls of their command.',
+      what: 'Spartacus’s army continued northwards to the region around Mutina, where a Roman army of some ten thousand soldiers, led by the governor of Cisalpine Gaul, Gaius Cassius Longinus, attempted to bar the rebel progress. The attempt failed: Cassius’s army was defeated, and the slave host won the road it sought.',
+      consequence: 'The praetor Gnaeus Manlius, who attempted to stop the rebels, was defeated with Cassius at Mutina, and Spartacus pressed towards the Alps; the senate then entrusted the conduct of the war to Crassus.',
+    },
+    university: {
+      cause: 'The northward campaign was the last great movement of the rebel army before its destruction. Crixus had fallen in Apulia; the army of Lentulus had been defeated in turn, and the senate had recalled both consuls to Rome. In Cisalpine Gaul the governor, Gaius Cassius Longinus, held a force of some ten thousand men, and the road through the Po valley lay before the rebels.',
+      what: 'Spartacus’s army reached the region around Mutina, in the Cisalpine plain, where Cassius drew up his ten thousand to bar the passage of the rebels. The encounter ended as the others had ended: the Roman army was defeated, and the slave host passed on, master of the road it had sought. The Roman armies sent against Spartacus had now been defeated one after another.',
+      consequence: 'The defeat of Cassius and Manlius at Mutina is the last that the older authorities record of the northern attempt. After it the rebel army turned back towards Rome, and then, instead of attacking the capital, passed on again to Lucania, where the war was entrusted to Crassus and ended with the destruction of the host.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Modena', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Spartacus marched north with his rebel army into the Cisalpine country.',
+    what: 'The Romans tried to stop him at Mutina.',
+    consequence: 'The Roman army was defeated. Spartacus kept going.',
+  },
+};
+
+const mutina72Place: EraLine = {
+  id: 'mutina_72_place',
+  name: 'Mutina',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In 72 BC Spartacus’s host defeated the army of Cassius near Mutina, the Cisalpine city that the records equate with modern Modena.',
+  waypoints: [{ name: 'Mutina', lat: 44.6458885, lng: 10.9255707 }],
+  sources: mutina72.sources,
+};
+
+export const nola72: EraEvent = {
+  id: 'nola_72',
+  date: '-72',
+  precision: 'year',
+  title: 'The slave hosts raid Nola in Campania',
+  kind: 'rising',
+  fronts: ['italy'],
+  countries: ['Roman Republic'],
+  figures: [],
+  note: 'Wikipedia dates the widening of the raiding territory to the winter of 73–72 BC, when the rebels trained, armed, and equipped their new recruits and extended their raids to the towns of Nola, Nuceria, Thurii, and Metapontum. The 1911 Britannica prints that Nola and Nuceria in Campania, and Thurii and Metapontum in Lucania, were plundered, and that the senate at last dispatched both consuls against the rebels in 72. The two records agree on Nola and on the season of the raid; the Britannica alone prints the plunder of the Lucanian towns, and the year 72 is kept here as the later year of the winter range.',
+  mapNote: 'Nola: the Campanian town plundered by the slave hosts in the winter of 73–72 BC, when their raiding territory widened across Italy. The point marks the town itself.',
+  levels: {
+    primary: {
+      cause: 'In the winter of 73–72 BC the rebel host, swollen by new recruits, extended its raiding across Italy.',
+      what: 'The raiding territory now included the towns of Nola and Nuceria in Campania, and the slave hosts plundered Nola.',
+      consequence: 'The raid brought the war to the doors of Campania, and Rome answered by sending both consuls against the rebels.',
+    },
+    secondary: {
+      cause: 'During the winter of 73–72 BC the rebels trained, armed, and equipped their new recruits, and their raiding territory widened to include the towns of Nola, Nuceria, Thurii, and Metapontum, far and wide across the peninsula.',
+      what: 'The slave hosts struck into Campania and plundered Nola, and carried their arms as far as Nuceria. The raid was part of a widening circle of plunder that reached from the Campanian towns to the Greek cities of Lucania.',
+      consequence: 'The plunder of Nola and Nuceria marked the widening of the war: the senate answered it by dispatching both consuls against the rebels in 72 BC, and the war entered its closing year.',
+    },
+    university: {
+      cause: 'The winter of 73–72 BC was the season in which the rebel army reforged itself: new recruits were trained, armed, and equipped, and the raiding territory was pushed outward from the mountain fastnesses of Campania. The hosts that issued from the winter camps carried war into the organised towns of the peninsula, and Nola, in the Campanian plain, was among the first of the towns to feel the change.',
+      what: 'The slave hosts struck into Campania and plundered Nola, and the same winter carried their arms to Nuceria, while in the south the Greek towns of Thurii and Metapontum in Lucania shared the same fate. The towns named by the ancient authorities lie far apart, from the Campanian plain to the Gulf of Taranto, and the distance between them indicates that the rebel army moved in separated bodies under different leaders.',
+      consequence: 'The raid on Nola answered nothing that Rome had yet attempted against the rebels. The praetorian forces sent against them had been beaten or eluded, and the senate dispatched both consuls against the rebel hosts in 72 BC; yet the closing act belonged to Crassus, to whom the senate entrusted the conduct of the war, and it ended with the destruction of the rebel host in the field.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Third_Servile_War', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Spartacus', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The slave army grew strong through the winter.',
+    what: 'Raiders struck the town of Nola in Campania.',
+    consequence: 'Nola was plundered. Rome answered with both consuls.',
+  },
+};
+
+const nola72Place: EraLine = {
+  id: 'nola_72_place',
+  name: 'Nola',
+  from: '-72',
+  to: '-72',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rebels',
+  summary: 'In the winter of 73–72 BC the slave hosts plundered Nola, the Campanian town at the edge of the widening rebel raiding country.',
+  waypoints: [{ name: 'Nola', lat: 40.9210826, lng: 14.5327402 }],
+  sources: nola72.sources,
+};
+
+export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, munda45, dyrrhachium48, zela47, athens86, aquaeSextiae102, vercellae101, colline82, forumGallorum43, mutina43, saguntum219, ilipa206, ticinus218, numantia133, gergovia52, syracuse212, trasimene217, trebia218, metaurus207, cynoscephalae197, zama202, philippi42, alesia52, thermopylae191, carthagoNova209, magnesia190, thapsus46, arausio105, carthago146, caesar44, catiline63, baecula208, carthagePeace201, avaricum52, chaeronea86, ilerda49, spartacusRevolt73, vesuvius73, crixusGarganus72, mutina72, nola72];
+
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
+
 
 export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 0 },
@@ -1797,4 +2697,22 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'demetrias_thermopylae191', eventId: 'thermopylae_191', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'carthago_nova_209', at: 1 },
+  { lineId: 'capua_211_place', eventId: 'capua_211', at: 0 },
+  { lineId: 'tarentum_212_place', eventId: 'tarentum_212', at: 0 },
+  { lineId: 'perusia_41_place', eventId: 'perusia_41', at: 0 },
+  { lineId: 'carthago_146_place', eventId: 'carthago_146', at: 0 },
+  { lineId: 'caesar_44_place', eventId: 'caesar_44', at: 0 },
+  { lineId: 'catiline_63_place', eventId: 'catiline_63', at: 0 },
+  { lineId: 'carthage_peace_201_place', eventId: 'carthage_peace_201', at: 0 },
+  { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
+  { lineId: 'thapsus_46_place', eventId: 'thapsus_46', at: 0 },
+  { lineId: 'avaricum_52_place', eventId: 'avaricum_52', at: 0 },
+  { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
+  { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 1 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'vesuvius_73', at: 1 },
+  { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
+  { lineId: 'mutina_72_place', eventId: 'mutina_72', at: 0 },
+  { lineId: 'nola_72_place', eventId: 'nola_72', at: 0 },
 ];

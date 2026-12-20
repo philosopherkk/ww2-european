@@ -528,6 +528,45 @@ export const gaza332: EraEvent = {
   },
 };
 
+export const siwa331: EraEvent = {
+  id: 'siwa_331',
+  date: '-331',
+  precision: 'year',
+  title: 'Alexander consults the oracle of Ammon at Siwa',
+  kind: 'diplomacy',
+  fronts: ['africa'],
+  countries: ['Macedon', 'Egypt'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia places Alexander’s advance on Egypt in later 332 BC and prints that he sacrificed at Memphis and consulted the oracle of Amun-Ra at the Siwa Oasis in the Libyan desert, where he was pronounced the son of the deity Amun; it prints no year for the journey itself. Britannica sends the expedition inland from Paraetonium to the oracle of Amon at Sīwah, calls the journey difficult, and has Alexander return to Tyre in spring 331, which sets the journey in the winter of 332–331. The card uses 331, the year the winter closes. The horned coinage and the son-of-Zeus-Ammon title are on the Wikipedia page only; the priest’s salutation and the secret reply are on the Britannica page only. The 1911 article calls the journey one of the two memorable actions of the winter 332–331 that Alexander spent in Egypt.',
+  mapNote: 'Alexander crossed the Libyan desert to the oracle of Ammon at the Siwa Oasis in the winter that closed in 331 BC, and the priest there pronounced him the son of the god.',
+  levels: {
+    primary: {
+      cause: 'Alexander had taken Egypt and needed the Egyptians to accept him as pharaoh. The oldest crown sat at an oracle deep in the desert, and he set out to claim it.',
+      what: 'At Siwa the priest of Amun-Ra pronounced him the son of the god. The king asked about the success of his expedition and kept the answer to himself.',
+      consequence: 'Alexander afterwards called himself the son of Zeus-Ammon. The desert journey gave his Egyptian crown a religious seal that no battle had supplied.',
+    },
+    secondary: {
+      cause: 'The invasion had reached the Nile in 332 BC and Alexander was welcomed there as a liberator. Yet the title of pharaoh carried a religious weight that no Macedonian victory could supply, and the shrine of Amun-Ra at Siwa, in the Libyan desert, was the place where a king could still be pronounced in the old fashion. The crossing of the sand was long and waterless, and later tradition magnified its hardship.',
+      what: 'Wikipedia prints the sacrifice at Memphis first and the pronunciation at Siwa afterwards. Britannica prints the route inland from Paraetonium, the priest’s traditional salutation naming Alexander son of Amon, and a question about the success of the expedition whose answer the king revealed to no one. The two records agree on the shape of the journey and differ on what they print around it.',
+      consequence: 'The visit fixed a claim that no battle could fix. After Alexander’s death coins showed him with horns, and the horns of Ammon became a symbol of his divinity. The Greeks read the oracle’s message as one addressed to all pharaohs, and the story that Alexander was the son of Zeus grew from this single winter journey.',
+    },
+    university: {
+      cause: 'The campaign in Egypt began in later 332 BC. Alexander was welcomed as a liberator, but the Egyptian crown required a religious act that a field army could not perform. Siwa lay far to the west in the Libyan desert, and its oracle of Amun-Ra held a dynastic credential older than any Macedonian line. By travelling to it Alexander placed himself inside a succession the desert had already conferred, and the hardship of the crossing, which later writers magnified, became part of the story of his kingship before he turned towards Mesopotamia.',
+      what: 'The accounts agree on the shape and differ on the detail. Wikipedia prints the sacrifice at Memphis, the consultation at Siwa, the pronunciation as son of Amun, the later title son of Zeus-Ammon, and coinage showing Alexander with horns after his death. Britannica prints the route inland from Paraetonium, the traditional salutation of a pharaoh, the question about the success of the expedition, and the silence that followed, and it calls the journey difficult and later embroidered with flattering legends. Neither record prints the cost of the crossing in water or in days.',
+      consequence: 'The oracle visit turned a conquest into a coronation. Egypt received a pharaoh pronounced by its oldest god, and the Greek world received a king who could be called divine without offence to either tradition. The pronunciation travelled: Zeus-Ammon appeared on coinage after Alexander’s death, and the horns of Ammon became a symbol of his divinity. The incident fed the later story that he was the son of Zeus, which ancient biographers treated as deification. What the journey proved was not military but religious, and it is why the point sits on the map as a destination rather than a battle.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Alexander_the_Great', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
+  ],
+  story: {
+    cause: 'Alexander needed Egypt to name him pharaoh. The old crown waited in the desert.',
+    what: 'He crossed the sand to Siwa. The priest of Ammon called him the god’s son.',
+    consequence: 'The king now claimed divine parentage. His Egyptian crown gained a blessing no army gave.',
+  },
+};
+
 export const persianGate330: EraEvent = {
   id: 'persian_gate_330',
   date: '-330',
@@ -631,6 +670,23 @@ const tyre332Place: EraLine = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/battle/tyre-332-bce', publisher: 'Livius.org' },
+  ],
+};
+
+const siwa331Place: EraLine = {
+  id: 'siwa_331_place',
+  name: 'Siwa Oasis',
+  from: '-331',
+  to: '-331',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary:
+    'Alexander crossed the Libyan desert to the oracle of Ammon at Siwa, and the priest pronounced him the son of the god.',
+  waypoints: [{ name: 'Siwa Oasis', lat: 29.2034664, lng: 25.5192273 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Alexander_the_Great', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Alexander-the-Great', publisher: 'Encyclopaedia Britannica' },
   ],
 };
 
@@ -1218,6 +1274,320 @@ export const caudine321: EraEvent = {
   },
 };
 
+export const ecbatana330: EraEvent = {
+  id: 'ecbatana_330',
+  date: '-330',
+  precision: 'year',
+  title: 'Alexander takes Ecbatana and its treasury',
+  kind: 'siege',
+  fronts: ['asia'],
+  countries: ['Media', 'Persia'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s article on Ecbatana says that in 330 BC when Darius III faced Alexander the city stood in ruins and that Alexander captured its treasury and looted all the gold and silver decorations of the palace, and it identifies the city with the current city of Hamadan. The archived Britannica article on Ecbatana says the city was taken from the last Achaemenian ruler by Alexander the Great in 330 bce. The 1911 Britannica article on Alexander places the seizure of new masses of treasure at Ecbatana during the pursuit after Gaugamela. The year 330 is the year both modern records give.',
+  mapNote: 'Ecbatana, the Median capital and Achaemenid summer residence: the city Alexander entered and from whose treasury he drew vast wealth during the pursuit of Darius. The point marks the citadel mound inside modern Hamadan, the identification the Wikipedia and Britannica articles print.',
+  levels: {
+    primary: {
+      cause: 'Darius had fled north from Babylon, and Alexander pursued him into the old Median heartland.',
+      what: 'Alexander entered Ecbatana, which had not been defended, seized its royal treasury, and carried off its gold and silver.',
+      consequence: 'The Achaemenid summer capital and its stores passed to Alexander, funding the rest of the campaign.',
+    },
+    secondary: {
+      cause: 'After Gaugamela, Darius III withdrew into the Iranian interior and made Ecbatana, the summer residence of the Persian kings, his base. Wikipedia’s article on the city records that when Darius faced Alexander in 330 BC the city lay in ruins, and that the king had ordered hundreds of hiding places built within it for his treasures.',
+      what: 'Alexander took the city without a battle. According to Wikipedia he captured the treasury of Ecbatana and looted all the gold and silver decorations of the palace, and the archived Britannica records the city as taken from the last Achaemenian ruler by Alexander in 330 BC.',
+      consequence: 'Ecbatana’s wealth, the store Cyrus had carried off from Astyages two centuries earlier, passed again into conquering hands. The 1911 Britannica prints new masses of treasure seized at Ecbatana during the pursuit, and the city remained an Achaemenid and later Parthian royal residence.',
+    },
+    university: {
+      cause: 'Ecbatana had been the capital of the Medes since Deioces, chosen according to Herodotus in 678 BC, and after Cyrus took it in 550 BC it became the summer residence and treasury of the Achaemenid kings. When Darius III fled from the plain of Gaugamela he withdrew to this interior base, and Wikipedia’s article on the city records that he ordered hundreds of hiding places built within it for his treasures and assets. The city that had changed hands twice, from the Medes to Cyrus and now from Darius to Alexander, was the hinge of the Persian collapse.',
+      what: 'The capture reads as an entry rather than a siege. Wikipedia prints that in 330 BC Alexander the Great captured the treasury of Ecbatana and looted all the gold and silver decorations of the palace, while the archived Britannica compresses the event into the statement that the city was taken from the last Achaemenian ruler by Alexander the Great in 330 BC. The 1911 Britannica’s account of the pursuit places new masses of treasure seized at Ecbatana once the occupation of the Median capital was organised, and then the onward chase after Darius.',
+      consequence: 'The treasury of Ecbatana solved the pay and supply problems of the invading army and marked the fall of the Achaemenid capital system: Susa, Persepolis, Ecbatana and Babylon opened in turn. The city kept its weight as a royal residence under the Seleucids and became the main mint of the Parthians, and its citadel mound still lies inside modern Hamadan, the identification both modern records print.',
+    },
+  },
+  story: {
+    cause: 'Darius fled north. Alexander followed him into Media.',
+    what: 'Ecbatana opened its gates. The king’s treasury fell to Alexander.',
+    consequence: 'The wealth funded the campaign. The capital passed to the invader.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ecbatana', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+export const halicarnassus334: EraEvent = {
+  id: 'halicarnassus_334',
+  date: '-334',
+  precision: 'year',
+  title: 'Alexander besieges Halicarnassus',
+  kind: 'siege',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Macedon', 'Persia'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s siege article dates the siege to 334 BC in its infobox and places it at modern-day Bodrum in Turkey, with Orontobates and Memnon of Rhodes entrenched in the city and Memnon setting it on fire when it was lost; the Wikipedia article on the city itself prints the capture at the siege of 333 BC. The 1911 Britannica article on Alexander calls Halicarnassus the place where Alexander first encountered stubborn resistance and where Memnon and the satraps of Caria had rallied what land forces Persia still held in the west; it prints no separate year for the siege, which falls within the crossing of 334. The year 334 used here is the one the siege article’s infobox fixes.',
+  mapNote: 'Halicarnassus in Caria: the city Memnon held for Persia and Alexander took with his engines, after the Persians set it ablaze in retreat. The point marks the site in modern Bodrum, the equation both the Wikipedia siege article and the city article print.',
+  levels: {
+    primary: {
+      cause: 'Memnon of Rhodes held Halicarnassus for Persia with the land forces the empire still had in the west.',
+      what: 'Alexander attacked the city with his siege engines, and when the Persians saw the city was lost they set it on fire and withdrew.',
+      consequence: 'Caria opened to Alexander, and the city he took burned much of itself under Memnon’s retreat.',
+    },
+    secondary: {
+      cause: 'When Alexander crossed into Asia in the spring of 334, Memnon of Rhodes gathered what land forces Persia still owned in the west and entrenched himself in Halicarnassus with Orontobates, the Carian satrap, according to the Wikipedia siege article.',
+      what: 'Alexander besieged the city. The 1911 Britannica prints that here he first encountered stubborn resistance; the siege article records his engines, Memnon’s catapults answering until the Macedonians fell back, and the city set ablaze by the retreating Persians when it was lost.',
+      consequence: 'Halicarnassus fell to Alexander in 334 BC by the Wikipedia infobox, and Caria submitted. The fire Memnon ordered destroyed much of the city, and the siege marked the first hard place the Macedonians had met in Asia.',
+    },
+    university: {
+      cause: 'Halicarnassus was the capital of Herodotus and the home of the Hecatomnid dynasty, whose Mausoleum later gave its name to the word mausoleum; by 334 it belonged to the Persian Empire, and Memnon of Rhodes, a mercenary leader in Persian pay, had made it the rallying place for the land forces the Great King still held in western Asia Minor. The 1911 Britannica prints that at Halicarnassus Alexander first encountered stubborn resistance, and that here Memnon and the satraps of Caria had rallied what land forces yet belonged to Persia in the west.',
+      what: 'The siege is the first set piece Alexander fought in Asia. The Wikipedia article prints Orontobates and Memnon entrenched in the city, Alexander’s arrival with his siege train, Memnon’s catapults answering until the Macedonians fell back, and the city set on fire by the retreating Persians when Memnon realised it was lost, the wind spreading the flames through much of the town. The 1911 Britannica gives the same episode without a year, placing it within the campaign of the crossing of 334; the Wikipedia infobox dates the siege to 334 BC, and the city article prints the capture at the siege of Halicarnassus.',
+      consequence: 'The fall of Halicarnassus opened Caria to Alexander: Ada of Caria handed him the fortress of Alinda, and the coast cities followed. The city burned in its fall, and its ancient rulers’ memory survived in the Mausoleum; for the map the point stands at modern Bodrum, the equation both Wikipedia articles print and the town row of Nominatim confirms.',
+    },
+  },
+  story: {
+    cause: 'Memnon held Halicarnassus for Persia. Alexander came against it.',
+    what: 'The engines battered the walls. The Persians set the city on fire.',
+    consequence: 'Caria opened to Alexander. The first stubborn place had fallen.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Halicarnassus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const hephaestion324: EraEvent = {
+  id: 'hephaestion_324',
+  date: '-324',
+  precision: 'year',
+  title: 'Hephaestion dies at Ecbatana',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Macedon'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia’s biography of Hephaestion gives his death place as Ecbatana and his death date as autumn 324 BC, and prints that he died suddenly there around age thirty-two and that Alexander was overwhelmed with grief; the 1911 Britannica article on Alexander prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning, without a year of its own. The autumn of 324 used here is the Wikipedia date.',
+  mapNote: 'Ecbatana: the Median capital where Hephaestion, Alexander’s closest companion, died in the autumn of 324 BC. The point marks the same citadel mound inside modern Hamadan as the Ecbatana capture card.',
+  levels: {
+    primary: {
+      cause: 'Hephaestion, second in command of the army, fell ill at Ecbatana during the campaign with Alexander.',
+      what: 'He died there suddenly, and Alexander, who loved him above all his companions, was overwhelmed with grief.',
+      consequence: 'Alexander mourned him with heroic rites, and the news spread grief through the army as the pursuit of Darius continued.',
+    },
+    secondary: {
+      cause: 'Hephaestion had been Alexander’s companion from youth, his finest captain, and the man in whom the kingship of Asia trusted him rested; the 1911 Britannica’s account of the pursuit and the Wikipedia biography both place his last years at Alexander’s side in the Iranian interior.',
+      what: 'At Ecbatana, in the autumn of 324 BC by the Wikipedia infobox, Hephaestion died suddenly around the age of thirty-two. Alexander was overwhelmed with grief; the 1911 Britannica prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning.',
+      consequence: 'Alexander ordered heroic rites for the dead and took the ashes toward Babylon; he himself died eight months later, still planning lasting monuments to Hephaestion’s memory, and the grief at Ecbatana became the sorrow that closed the campaign.',
+    },
+    university: {
+      cause: 'Hephaestion of Pella was not merely Alexander’s friend but his second in command, the officer through whom the Macedonian army was governed in the lands it had conquered, and the man whose shadow lengthened over the whole of the campaign. Wikipedia’s biography prints his death place as Ecbatana and gives the Bosworth citation for the sudden death around age thirty-two; the 1911 Britannica’s narrative of the pursuit places the same death at the Median capital and marks the moment Alexander’s mourning entered the campaign narrative.',
+      what: 'The death happened at Ecbatana in the autumn of 324 BC, by the Wikipedia infobox, and the biography prints that Hephaestion died suddenly there around age thirty-two and that Alexander was overwhelmed with grief. The 1911 Britannica prints that at Ecbatana the death of Hephaestion for a time plunged Alexander into a passion of mourning. The ashes were taken to Babylon for heroic rites, and Alexander, the biography prints, was still planning lasting monuments to his memory at his own death eight months later.',
+      consequence: 'The mourning at Ecbatana belongs to the closing chapter of the campaign: the army that had followed Alexander from Pella buried its dearest son in the Persian capital system, and the hero rites and the Babylon ashes tied the Macedonian hero cult to the place of the Median kings. Alexander himself died eight months later, and the questions the death of Hephaestion had raised in grief were settled in blood at Babylon.',
+    },
+  },
+  story: {
+    cause: 'Hephaestion, Alexander’s closest friend, fell ill at Ecbatana.',
+    what: 'He died suddenly in autumn. Alexander’s grief overwhelmed the court.',
+    consequence: 'Heroic rites followed. The army mourned its dearest captain.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hephaestion', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const ecbatana330Place: EraLine = {
+  id: 'ecbatana_330_place',
+  name: 'Ecbatana',
+  from: '-330',
+  to: '-330',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 330 BC Alexander entered Ecbatana without a battle, seized the royal treasury, and looted the gold and silver of the palace.',
+  waypoints: [{ name: 'Ecbatana', lat: 34.80639, lng: 48.51611 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Ecbatana', publisher: 'Wikipedia' },
+    { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ecbatana', publisher: 'Encyclopaedia Britannica' },
+  ],
+};
+
+const halicarnassus334Place: EraLine = {
+  id: 'halicarnassus_334_place',
+  name: 'Halicarnassus',
+  from: '-334',
+  to: '-334',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 334 BC Alexander besieged Halicarnassus, held by Memnon for Persia, and the city burned when the Persians withdrew.',
+  waypoints: [{ name: 'Halicarnassus', lat: 37.0343987, lng: 27.4306510 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Halicarnassus', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const hephaestion324Place: EraLine = {
+  id: 'hephaestion_324_place',
+  name: 'Ecbatana',
+  from: '-324',
+  to: '-324',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In the autumn of 324 BC Hephaestion died at Ecbatana, and Alexander, overwhelmed with grief, ordered heroic rites for his companion.',
+  waypoints: [{ name: 'Ecbatana', lat: 34.80639, lng: 48.51611 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hephaestion', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const pyrrhusArgos272: EraEvent = {
+  id: 'pyrrhus_argos_272',
+  date: '-272',
+  precision: 'year',
+  title: 'Pyrrhus is killed at Argos',
+  kind: 'battle',
+  fronts: ['greece_and_aegean'],
+  countries: ['Epirus', 'Macedon'],
+  figures: [],
+  note: 'Wikipedia prints that Pyrrhus seized the Macedonian throne from Antigonus II Gonatas in 274 BC, invaded the Peloponnese in 272 BC, and was killed during a street battle at Argos, an Argive soldier’s old mother throwing a tile from a rooftop that knocked him from his horse; the 1911 Britannica prints his life as c. 318–272 B.C., and that at the invitation of a political faction he went to Argos, where, during a fight by night in the streets, he was struck on the head by a huge tile, fell from his horse, and was put to death by one of the soldiers of Antigonus. The year 272 is the year both records give for his death.',
+  mapNote: 'Argos: the city where Pyrrhus was killed in street fighting in 272 BC, struck down by a tile thrown from a rooftop and finished by a soldier of Antigonus; the point marks the modern Greek city of the same name.',
+  levels: {
+    primary: {
+      cause: 'Pyrrhus had crossed into the Peloponnese and attacked Sparta, but the attack failed, and the city of Argos was split by factions.',
+      what: 'In the street fighting at Argos in 272 BC, Pyrrhus was struck by a tile thrown from a roof, unhorsed, and killed.',
+      consequence: 'The king who had beaten Rome lay dead in a Greek street, and Epirus passed back toward the hands of Antigonus.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that Pyrrhus seized the Macedonian throne from Antigonus II Gonatas in 274 BC and invaded the Peloponnese in 272 BC, and that the Epirote assault on Sparta was thwarted; the Britannica prints that in 273 he was invited into Peloponnesus by Cleonymus to settle the dispute about the royal succession at Sparta by force of arms.',
+      what: 'In Argos, the Britannica prints, at the invitation of a political faction, he went to the city and, during a fight by night in the streets, was struck on the head by a huge tile; Wikipedia prints that an Argive soldier’s old mother, watching from a rooftop, threw a tile that knocked him from his horse and broke part of his spine.',
+      consequence: 'The Britannica closes the notice with his fall from his horse and his death by the hand of one of the soldiers of Antigonus; Wikipedia leaves open whether he lived after the battle and prints that he was killed during a street battle at Argos.',
+    },
+    university: {
+      cause: 'The 1911 Britannica prints the frame of the life: Pyrrhus, c. 318–272 B.C., king of Epirus, son of Aeacides, and a member of the royal family of the Molossians; and it prints that in 273 Cleonymus invited him into Peloponnesus, to settle by force of arms a dispute about the royal succession at Sparta, the assault being repulsed with great loss.',
+      what: 'On the manner of the end the records part company. The Britannica tells of a faction’s invitation carrying the king to Argos, of a night quarrel in its streets, of a huge tile falling on his head, of his fall from the horse, and of the finishing blow dealt by one of Antigonus’s soldiers. Wikipedia keeps the Argive rooftop, the old mother of a fighting man, the tile, the shattered spine, and the paralysis, and prints no moment of dying, its lead saying only that the street fighting at Argos cost the king his life.',
+      consequence: 'The Britannica draws the wider result: after his death Macedonia had, for a time at least, nothing to fear, and the liberty of Greece was quite at the mercy of that power. Wikipedia records the venture that closed it: the Epirote assault on Sparta thwarted, and the king killed during a street battle at Argos.',
+    },
+  },
+  story: {
+    cause: 'Pyrrhus attacked Sparta and failed. The city of Argos split into factions.',
+    what: 'In the streets of Argos a tile fell from a roof. Pyrrhus was unhorsed and killed.',
+    consequence: 'The king who beat Rome was dead. Epirus lost its conqueror.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Pyrrhus_of_Epirus', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pyrrhus',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const pyrrhusArgos272Place: EraLine = {
+  id: 'pyrrhus_argos_272_place',
+  name: 'Argos',
+  from: '-272',
+  to: '-272',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Epirus',
+  summary: 'In 272 BC Pyrrhus was killed in street fighting at Argos, struck by a tile thrown from a rooftop.',
+  waypoints: [{ name: 'Argos', lat: 37.6349668, lng: 22.7285084 }],
+  sources: pyrrhusArgos272.sources,
+};
+
+export const hyphasisMutiny326: EraEvent = {
+  id: 'hyphasis_mutiny_326',
+  date: '-326',
+  precision: 'year',
+  title: 'The Macedonian army mutinies at the Hyphasis and turns back',
+  kind: 'rising',
+  fronts: ['asia'],
+  countries: ['Macedon', 'India'],
+  figures: ['alexander_iii'],
+  note: 'Wikipedia prints that the Beas marks the easternmost border of Alexander’s conquests in 326 BC, that his troops mutinied there refusing to go any further east, and that Alexander, after shutting himself in his tent for three days, gave in and raised twelve colossal altars to mark the limit; the 1911 Britannica prints that the Hyphasis (Beas) was reached and here the Macedonian army refused to go any farther. The Britannica does not print a year for the mutiny itself; its narrative places the refusal after the spring of 326 crossing into the Punjab, and the card dates the mutiny to 326 on Wikipedia’s explicit year.',
+  mapNote: 'Hyphasis: the river the Greeks called Hyphasis and the Beas is today, where in 326 BC the Macedonian army refused to go farther east; Wikipedia places the mutiny at Mukerian, and the point marks that town on the river’s course.',
+  levels: {
+    primary: {
+      cause: 'The march had carried the army to the easternmost water of the plan, and at the Beas the soldiers would not take one step more toward the Ganges.',
+      what: 'In 326 BC the Macedonian army mutinied at the Hyphasis and refused to go farther east; Alexander gave in after three days.',
+      consequence: 'The eastward push ended; the army turned home, and the altars raised at the river marked the limit of the conquests.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that the Beas marks the easternmost border of Alexander’s conquests in 326 BC and that his troops mutinied there, refusing to go any further east; the Britannica prints the same refusal in its narrative: the Hyphasis (Beas) was reached, and here the Macedonian army refused to go any farther.',
+      what: 'Wikipedia prints the three days in the tent and the yielding: when the mutiny did not cease Alexander gave in, raising twelve colossal altars to mark the limit and glory of the expedition; the Britannica prints the refusal as a single fact of the march, the Macedonian army refusing to go any farther.',
+      consequence: 'Wikipedia prints that the river still marks the easternmost border of the conquests; the Britannica prints the sequence that led to the refusal: the Punjab crossed, the petty towns stormed, and then the Hyphasis reached.',
+    },
+    university: {
+      cause: 'The Britannica prints the road: Perdiccas and Hephaestion had built a bridge over the Indus, and by this in the spring of 326 Alexander passed into the Punjab; Porus had saved his honour at the Hydaspes and was won as an ally; Alexander moved close under the hills, crossed the Hydraotes (Ravi), met hostile tribes again, and the storming of petty towns began anew, until the Hyphasis was reached.',
+      what: 'Wikipedia prints the mutiny and its end: the troops mutinied at Mukerian in 326 BC, refusing to go any further east; Alexander shut himself in his tent for three days, and when the mutiny did not cease he gave in, raising twelve colossal altars to mark the limit and glory of the expedition; the Britannica prints the refusal in one sentence, and prints the mortification of a king before whose imagination new vistas had just opened eastwards.',
+      consequence: 'The Britannica prints the sequel: Alexander reached Patala in the high summer that followed the refusal, and the narrative of the advance ends at that water; Wikipedia prints the lasting mark: the Beas still stands as the easternmost border of the conquests, the troops mutinied at Mukerian in 326 BC, and the altars raised at the river’s bank mark the point where the eastward push closed and the army turned its face home.',
+    },
+  },
+  story: {
+    cause: 'The march had gone on for years. At the great river the soldiers stopped.',
+    what: 'They refused to go farther east. Alexander shut himself in his tent for three days.',
+    consequence: 'He gave in and turned back. The river marked the end.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Hyphasis', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Alexander_the_Great',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const hyphasisMutiny326Place: EraLine = {
+  id: 'hyphasis_mutiny_326_place',
+  name: 'Hyphasis',
+  from: '-326',
+  to: '-326',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Macedon',
+  summary: 'In 326 BC the Macedonian army mutinied at the Hyphasis, the river now called the Beas, and refused to go farther east.',
+  waypoints: [{ name: 'Hyphasis', lat: 31.9519585, lng: 75.6139939 }],
+  sources: hyphasisMutiny326.sources,
+};
+
+export const utica240: EraEvent = {
+  id: 'utica_240',
+  date: '-240',
+  precision: 'year',
+  title: 'The siege of Utica during the mercenary revolt',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Carthage'],
+  figures: [],
+  note: 'The Wikipedia article prints the siege without a year: Utica refused to join the rebellion, the Libu forces led by Spendius and Matho laid siege to Utica and nearby Hippocritae, and the Carthaginian generals Hanno and Hamilcar raised it. The Livius place article prints the revolt as 240 to 238 BCE and places the siege of Utica within that window, crediting Hamilcar Barca and Hanno the Great with the relief. The card uses 240 BCE, the opening of the Livius window. Both accounts end the same way: after the relief, Utica sided with the rebels, and the revolt was suppressed.',
+  mapNote: 'Utica, the old Punic city in North Africa, is marked at its ruined site inland in the Bizerte governorate; the Wikipedia article places the remains away from the coast where the city once lay, and the point marks the ruins. A single point is marked.',
+  levels: {
+    primary: {
+      cause: 'Utica refused to join the revolt of Carthage’s mercenaries, and the rebel forces came against the city.',
+      what: 'The Libu forces under Spendius and Matho laid siege to Utica and nearby Hippocritae, and the Carthaginian generals Hanno and Hamilcar raised the siege.',
+      consequence: 'Utica defected to the rebels after the relief, and the revolt was suppressed in the end.',
+    },
+    secondary: {
+      cause: 'The revolt broke out after Carthage lost Sicily in the First Punic War. Utica, the old Punic city that had refused to join the rebellion, stood as a loyal point near the rebel lands, and the Libu forces under Spendius and Matho turned against it and the nearby Hippocritae.',
+      what: 'The Wikipedia article prints the course: Utica refused to participate, so the Libu forces laid siege to Utica and nearby Hippocritae; the Carthaginian generals Hanno and Hamilcar came to the city’s defence and managed to raise the siege. After the relief came the severest blow: the defection of Hippacritae and Utica, cities that had never shown Carthage hostility. The Livius place article prints the same relief: Hamilcar Barca and Hanno the Great liberated Utica, after which Utica sided with the rebels.',
+      consequence: 'The relief did not hold the city. The defection of Hippacritae and Utica followed, the two cities the accounts single out as the severest blow to Carthage, and the Livius place article prints the end of the whole revolt: after Utica sided with the rebels, the revolt was suppressed.',
+    },
+    university: {
+      cause: 'Carthage lost Sicily to Rome in the First Punic War, and the mercenaries it had hired turned on their employers. The revolt spread through the Libyan towns, and Utica — the old Punic city the Livius place article calls perhaps the oldest settlement in Africa — refused to join it. Loyalty to Carthage placed the city against the rebel Libu forces under Spendius and Matho, and the war for the African towns began at Utica’s gates.',
+      what: 'The two accounts agree on the shape. The Wikipedia article prints the siege of Utica and nearby Hippocritae by the Libu forces under Spendius and Matho, the relief by the Carthaginian generals Hanno and Hamilcar, and then the defection of Hippacritae and Utica as the severest blow, the cities having never given Carthage a sign of hostility. The Livius place article prints the same relief by Hamilcar Barca and Hanno the Great within a revolt it dates 240 to 238 BCE, and records that Utica sided with the rebels after being liberated.',
+      consequence: 'The relief won the field but not the city: Utica changed sides after the siege was raised, and the revolt ran its course through the African towns before suppression. The Livius article dates the whole rising 240 to 238 BCE, the window the card uses for its year. Utica outlived the war it nearly lost: after Carthage’s fall the city became an important Roman colony for seven centuries, and its ruins stand inland, not on the coast where the city once lay.',
+    },
+  },
+  story: {
+    cause: 'Hired soldiers turned on Carthage. One African city stayed loyal.',
+    what: 'Spendius and Matho attacked the walls. Hamilcar and Hanno drove them off.',
+    consequence: 'The victory proved hollow. The town joined the uprising anyway.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utica,_Tunisia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/utica/', publisher: 'Livius.org' },
+  ],
+};
+
 export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   caudine321,
   sellasia222,
@@ -1226,6 +1596,7 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   issus333,
   tyre332,
   gaza332,
+  siwa331,
   persianGate330,
   salamis306,
   hydaspes326,
@@ -1237,19 +1608,44 @@ export const ALEXANDERS_WORLD_EVENTS: EraEvent[] = [
   heraclea280,
   asculum279,
   beneventum275,
+  pyrrhusArgos272,
+  hyphasisMutiny326,
+  ecbatana330,
+  halicarnassus334,
+  hephaestion324,
+  utica240,
 ];
 
 export const ALEXANDERS_WORLD_FIGURES: EraFigure[] = [porus, ptolemyIv, antiochusIii, cleomenesIii, philopoemen];
+
+const utica240Place: EraLine = {
+  id: 'utica_240_place',
+  name: 'Utica',
+  from: '-240',
+  to: '-240',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Carthage',
+  summary: 'In 240 BCE the rebel siege of Utica was raised by the Carthaginian generals Hanno and Hamilcar; the point marks the Punic city’s ruined site inland in Bizerte.',
+  waypoints: [{ name: 'Utica', lat: 37.0565361, lng: 10.0621410 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Utica,_Tunisia', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/place/utica/', publisher: 'Livius.org' },
+  ],
+};
 
 export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   sellasia222Place,
   athens307Place,
   asculum279Place,
   beneventum275Place,
+  pyrrhusArgos272Place,
+  hyphasisMutiny326Place,
   granicus334March,
   issus333Place,
   tyre332Place,
   gaza332March,
+  siwa331Place,
   persianGate330Place,
   susaPersepolis330,
   salamis306Place,
@@ -1260,6 +1656,10 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   rhodes305Place,
   susaOpis324,
   tarentumHeraclea280,
+  ecbatana330Place,
+  halicarnassus334Place,
+  hephaestion324Place,
+  utica240Place,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -1267,6 +1667,8 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'sellasia_222_place', eventId: 'sellasia_222', at: 1 },
   { lineId: 'athens_307_place', eventId: 'athens_307', at: 0 },
   { lineId: 'beneventum_275_place', eventId: 'beneventum_275', at: 0 },
+  { lineId: 'pyrrhus_argos_272_place', eventId: 'pyrrhus_argos_272', at: 0 },
+  { lineId: 'hyphasis_mutiny_326_place', eventId: 'hyphasis_mutiny_326', at: 0 },
   { lineId: 'asculum_279_place', eventId: 'asculum_279', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 0 },
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 1 },
@@ -1280,6 +1682,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'tyre_332_place', eventId: 'tyre_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 0 },
   { lineId: 'gaza_332_march', eventId: 'gaza_332', at: 1 },
+  { lineId: 'siwa_331_place', eventId: 'siwa_331', at: 0 },
   { lineId: 'persian_gate_330_place', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 0 },
   { lineId: 'susa_persepolis_330', eventId: 'persian_gate_330', at: 1 },
@@ -1289,4 +1692,8 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 1 },
   { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
+  { lineId: 'ecbatana_330_place', eventId: 'ecbatana_330', at: 0 },
+  { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
+  { lineId: 'hephaestion_324_place', eventId: 'hephaestion_324', at: 0 },
+  { lineId: 'utica_240_place', eventId: 'utica_240', at: 0 },
 ];

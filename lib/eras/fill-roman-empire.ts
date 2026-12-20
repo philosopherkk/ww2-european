@@ -1284,6 +1284,792 @@ const bedriacum69Place: EraLine = {
   sources: bedriacum69.sources,
 };
 
+export const alexandria_298: EraEvent = {
+  id: 'alexandria_298',
+  date: '0298-03',
+  precision: 'month',
+  title: 'Siege of Alexandria',
+  kind: 'siege',
+  fronts: ['africa'],
+  countries: ['Roman Empire', 'Egypt'],
+  figures: [],
+  note: 'The Wikipedia biography of Diocletian dates the usurpation to July or August 297, the death of Domitianus to December, and the fall of Alexandria to March 298, and names Aurelius Achilleus as the organiser of the city’s defence. Livius’s chronology dates the insurrection to 296, gives the same Achilleus as Domitianus’s successor, and compresses the campaign into one line: Diocletian suppresses the rising in Egypt and sacks Alexandria. A further Wikipedia article on Domitianus adds that the revolt may have been sparked by a new tax edict, which it calls uncertain.',
+  mapNote: 'Alexandria in Egypt: the city that held for Domitius Domitianus, was besieged by Diocletian, and fell in March 298. The point marks the city itself, whose right to mint was later taken away.',
+  levels: {
+    primary: {
+      cause: 'A revolt against Diocletian broke out in Egypt over taxes, and a usurper named Domitius Domitianus took the purple and won much of the province for his cause.',
+      what: 'Diocletian marched south, crushed the rebels in the Thebaid, and shut Alexandria up in a siege that lasted until the spring of 298.',
+      consequence: 'The city fell in 298, its right to mint coins was taken away as punishment, and a census and a triumphal column marked the province’s return to firm imperial control.',
+    },
+    secondary: {
+      cause: 'Diocletian’s attempts to bring the Egyptian tax system into line with imperial standards stirred discontent, and after the general Galerius left the region a revolt swept it. The usurper Domitius Domitianus declared himself emperor in July or August 297, and much of Egypt, Alexandria included, recognised his rule.',
+      what: 'Diocletian came into Egypt in person and first put down the rebels in the Thebaid during the autumn of 297, then turned on Alexandria. Domitianus died in December, by which time the countryside was imperial, but the city itself held out under its corrector Aurelius Achilleus until probably March 298.',
+      consequence: 'Alexandria paid for the revolt. It lost the ability to mint independently, and later in 298 a triumphal column, now known as Pompey’s Pillar, was erected in the city to honour Diocletian. A census completed the reorganisation of the province.',
+    },
+    university: {
+      cause: 'The rising was a tax province’s revolt against a fiscal settlement it did not recognise. Diocletian had made Egypt’s administration the target of his reorganisation, and the work of that reorganisation fell on a province whose wealth ran to grain and to a privileged Alexandria. When the usurper Domitius Domitianus took the purple in the summer of 297, the revolt was not a foreign invasion but a contest inside the province over who might levy and keep its revenue. Livius’s chronology dates the insurrection to 296 and names Achilleus as Domitianus’s successor, which shows how thin and how contested the surviving record is.',
+      what: 'The campaign reads as a race between a march and a siege. Diocletian moved into Egypt and broke the rebels in the Thebaid during the autumn of 297, which cut the city off from the countryside and its grain. Domitianus died in December, and with him the immediate question of who held the province, yet Alexandria under Aurelius Achilleus kept its walls until probably March 298. The chronology is softer than the outcome: the Wikipedia account gives months, while Livius compresses the whole affair into the line that Diocletian suppressed the rising in Egypt and sacked Alexandria.',
+      consequence: 'The settlement after the siege was administrative rather than destructive. Alexandria lost the right to mint independently, a census reorganised the province, and a triumphal column was raised to Diocletian in 298. The episode shows the tetrarchy’s method: a revolt was answered in person, its city was punished, and its revenue was returned to the imperial ledger.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Diocletian',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.livius.org/articles/person/diocletian/',
+      publisher: 'Livius.org',
+    },
+  ],
+  story: {
+    cause: 'Egypt rose against the emperor over taxes. A usurper called Domitianus won the province for himself.',
+    what: 'Diocletian came with his army. He broke the rebels inland, then shut the city in a siege.',
+    consequence: 'The city fell in spring. Its mint was taken away, and Egypt was counted again.',
+  },
+};
+
+export const rome_408: EraEvent = {
+  id: 'rome_408',
+  date: '0408-09',
+  precision: 'month',
+  title: 'Siege of Rome (408–409)',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Visigoths'],
+  figures: ['alaric_i'],
+  note: 'The Wikipedia article on Alaric dates the first blockade to September 408, calls the ending an agreed ransom, and has Alaric bypass Ravenna and menace Rome with a strict blockade. Britannica’s Alaric gives the same sequence: Stilicho’s murder in August 408, the massacre of barbarian families at Rome, the siege of 408 ended by a Senate subsidy, and the second surrounding of the city in 409. Both place the third siege and the sack in 410, which belongs to a separate card.',
+  mapNote: 'Rome in 408 and 409: the city Alaric blockaded twice while the Senate bought him off with a subsidy, and the point marks the city itself.',
+  levels: {
+    primary: {
+      cause: 'Alaric’s Goths were still in Italy after Stilicho’s murder, and the court at Ravenna would not grant the land and supplies the troops had asked for.',
+      what: 'In September 408 Alaric menaced Rome with a strict blockade, and the Senate bought him off with a subsidy and help in his talks with Honorius; in 409, when the emperor stayed hard, he surrounded the city again.',
+      consequence: 'Each siege ended in money and promises rather than a battle, and each left Alaric stronger in Italy. The third approach in 410 ended with the city opened and sacked.',
+    },
+    secondary: {
+      cause: 'Stilicho, the general who had managed the Goths, was murdered in August 408, and an anti-barbarian party took power in Rome; it incited the troops to massacre the families of barbarians serving in the Roman army. Alaric, already in Italy, moved across the Julian Alps, bypassed the marsh-guarded court at Ravenna, and turned on the city that had refused his requests for land and supplies.',
+      what: 'The first siege began in September 408, when Alaric menaced Rome with a strict blockade. It ended without a battle: the Senate granted him another subsidy and assistance in his negotiations with the emperor. Honorius remained intransigent, so in 409 Alaric surrounded Rome again, and this time he also proclaimed the senator Priscus Attalus as a rival emperor before marching on Ravenna to press his demands.',
+      consequence: 'The sieges bought Alaric money, supplies and a puppet, but not the peace he wanted. Honorius kept the eastern throne and refused the west’s terms; Alaric kept his army in Italy and deposed Attalus in the summer of 410, then came back for a third siege that ended with the sack.',
+    },
+    university: {
+      cause: 'The sieges of 408 and 409 are the political history of an army that would not disband. Alaric’s Goths had entered Italy as foederati, were cheated of the land they had been promised, and after Stilicho’s murder in August 408 found Rome itself turning against the barbarian soldiers in its service. Britannica records the massacre of their wives and children at Rome; the Wikipedia account has Alaric crossing the Julian Alps with routes and supplies that Stilicho had once arranged for him, which is a sharper charge about how Italy had been used and discarded. The court at Ravenna, behind its marshes and port, could ignore the city’s Senate; the Senate could neither feed nor defend the city alone, and so it bought.',
+      what: 'What makes these sieges unusual is that no decisive battle was fought at the walls. The first blockade of September 408 ended when the Senate granted Alaric another subsidy and help in his negotiations with Honorius, a ransom rather than a defeat. The second began in 409 after the emperor stayed intransigent, and it widened into a succession crisis: Alaric proclaimed Priscus Attalus, marched on Ravenna, extracted concessions from Honorius, then refused them and demanded the emperor’s deposition. The fighting was therefore a pressure instrument, and the third approach in 410, after negotiations broke down and Attalus was deposed, is the one that ended at the walls with the city opened from inside.',
+      consequence: 'The result for 408 and 409 was a Rome that paid and stayed unpunished, and an emperor whose refusal hardened into policy. Alaric left Italy only to return; each round added precedent. By the summer of 410 he had deposed Attalus and come a third time, and the city he had blockaded twice was opened to him. The episode also shows what blockade could and could not do: it pressed the city, but the Senate still chose to buy rather than fight.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Alaric_I',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20261106032022/https://www.britannica.com/biography/Alaric',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'The Gothic king wanted land and pay. The court at Ravenna said no.',
+    what: 'He shut the city with his men. Rome paid him to leave, then was besieged again.',
+    consequence: 'No battle decided either siege. The third came in 410, and the city fell.',
+  },
+};
+
+export const romulus_476: EraEvent = {
+  id: 'romulus_476',
+  date: '0476-09',
+  precision: 'month',
+  title: 'Deposition of Romulus Augustulus',
+  kind: 'succession',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Italy'],
+  figures: [],
+  note: 'The Wikipedia article gives the days: Orestes proclaimed Romulus on 31 October 475, Odoacer beat Orestes at Ticinum on 28 August 476, and Ravenna fell on 4 September with the deposition. Britannica’s biography keeps the same sequence but is thinner on place names, and its Odoacer article adds that Odoacer was proclaimed king by his troops, recognised Zeno’s overlordship, and executed Orestes at Placentia, now Piacenza. The Wikipedia article matches the eastern recognition with the regalia sent to Zeno.',
+  mapNote: 'Ravenna in 476: the capital where Odoacer took the city, deposed the boy emperor Romulus, and sent the western regalia east to Zeno.',
+  levels: {
+    primary: {
+      cause: 'Orestes, who had made his young son emperor, refused the land the Italian foederati asked for, and their officer Odoacer led them in revolt.',
+      what: 'Odoacer beat Orestes at Ticinum in August 476 and put him to death; days later he took Ravenna, deposed the boy Romulus, and sent the imperial regalia east to Zeno.',
+      consequence: 'No new western emperor was named. The boy kept his life and a pension in Campania, and Odoacer ruled Italy as its first king under Zeno.',
+    },
+    secondary: {
+      cause: 'The foederati in Italy, mainly Heruli, Scirii and Turcilings, demanded land to settle on, and Orestes, the emperor who had displaced Julius Nepos in 475, refused. His answer was war: Odoacer, an officer of uncertain tribe who had served in the Roman army, was chosen to lead the mutineers.',
+      what: 'On 28 August 476 Odoacer defeated Orestes at Ticinum, captured him and had him executed. On 4 September he captured Ravenna, killing Orestes’s deputy and brother Paulus in the fighting, and Romulus was captured and deposed. Odoacer then sent the western imperial regalia to the eastern emperor Zeno and swore allegiance to him.',
+      consequence: 'Odoacer became king of Italy, not emperor, and named no successor in the west. Romulus was spared for his youth and beauty, given a pension of 6,000 solidi and an estate at the Castellum Lucullanum in Campania. Because no emperor followed, later history treats the deposition as the end of the western empire.',
+    },
+    university: {
+      cause: 'The deposition is usually told as the end of everything, and the sources keep it smaller than that. Romulus had been proclaimed on 31 October 475 by his father Orestes after the displacement of Julius Nepos, and Britannica calls him a usurper and puppet not recognised by the eastern court. The revolt that ended his rule began as a land demand: the foederati of Heruli, Scirii and Turcilings wanted settlements in Italy, Orestes refused, and the refusal brought the legions against him. Odoacer emerged from that mutiny as its leader.',
+      what: 'The campaign of 476 is dated to the day. Odoacer was proclaimed king by his troops, defeated Orestes at Ticinum on 28 August, captured and executed him, and on 4 September took Ravenna, where Romulus was captured and deposed. The regalia went to Zeno, allegiance was sworn, and the young emperor was spared: Britannica says he was given a pension and sent to live with relatives in Campania, while the Wikipedia account names the estate, the Castellum Lucullanum, and a pension of 6,000 solidi. No battle at the walls decided the outcome; the war was a march, a capture, and an administrative closing.',
+      consequence: 'What ended in 476 was a western court, not the imperial office itself: Zeno remained emperor, Odoacer ruled as king, and Nepos kept a claim in Dalmatia until 480. Because Odoacer named no successor and sent the regalia east, the western throne stood empty, and later ages read the empty throne as the end. The episode is therefore a deposition with an afterlife: a boy with a pension in Campania, a king with Zeno’s consent, and an empire in the east that went on for another thousand years.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Romulus_Augustulus',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Romulus-Augustulus',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: 'The king gave his son the throne. The soldiers wanted land, and were refused.',
+    what: 'Odoacer beat the king’s army. The boy emperor was taken and set aside.',
+    consequence: 'No new western emperor came. The boy lived on with a pension.',
+  },
+};
+
+const alexandria298Place: EraLine = {
+  id: 'alexandria_298_place',
+  name: 'Alexandria',
+  from: '0298-03',
+  to: '0298-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 298 Diocletian’s army took Alexandria after a siege that followed the revolt of Domitius Domitianus.',
+  waypoints: [{ name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 }],
+  sources: alexandria_298.sources,
+};
+
+const rome408Place: EraLine = {
+  id: 'rome_408_place',
+  name: 'Rome',
+  from: '0408-09',
+  to: '0409',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Visigoths',
+  summary: 'Alaric blockaded Rome in September 408 and surrounded it again in 409, and each time the Senate bought him off with a subsidy.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: rome_408.sources,
+};
+
+const romulus476Place: EraLine = {
+  id: 'romulus_476_place',
+  name: 'Ravenna',
+  from: '0476-09',
+  to: '0476-09',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Odoacer',
+  summary: 'On 4 September 476 Odoacer took Ravenna, deposed the boy emperor Romulus Augustulus, and sent the western regalia east to Zeno.',
+  waypoints: [{ name: 'Ravenna', lat: 44.4161414, lng: 12.2017617 }],
+  sources: romulus_476.sources,
+};
+
+export const nicaeaCouncil325: EraEvent = {
+  id: 'nicaea_council_325',
+  date: '0325',
+  precision: 'year',
+  title: 'The first ecumenical council meets at Nicaea',
+  kind: 'diplomacy',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the First Council of Nicaea was the first ecumenical council of the church, that it met from May until the end of July 325, and that it was attended by at least 200 bishops, almost entirely from the eastern half of the Empire; the 1911 Britannica prints that the Council of Nicaea, A.D. 325, is an event of the highest importance in the history of Christianity, and that among the various estimates of the number of delegates the statement of Athanasius, who speaks of 318 members, has dominated the tradition. The year 325 is the year both records give; the attendee count differs and is not settled here.',
+  mapNote: 'Nicaea: the Bithynian town where the council met in 325, no great way from Nicomedia, the imperial summer residence, and within easy reach by sea of the Oriental bishops; the point marks the modern town of İznik, the same ground the council of 787 pins.',
+  levels: {
+    primary: {
+      cause: 'Constantine had beaten Licinius in 324 and ruled alone, and Arius had written to bishops across the east, so the church needed a decision.',
+      what: 'In 325 Constantine convened the bishops at Nicaea in Bithynia, the first council of the whole church, and it met from May until the end of July.',
+      consequence: 'The council formulated a creed, and through it a precedent was set for later general councils to adopt creeds and canons.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that in 324 Constantine defeated Licinius and became the sole ruler of the Roman Empire, and that Arius travelled to churches around the Roman east and wrote to bishops to gain support of his view; the Britannica prints that Constantine convened a council designed to represent the whole Church of the empire.',
+      what: 'The Britannica prints the convening at Nicaea in Bithynia, a town situated no great way from the imperial summer residence of Nicomedia; Wikipedia prints that the council met from May until the end of July 325, attended by at least 200 bishops, almost entirely from the eastern half of the Empire.',
+      consequence: 'For the numbers the records differ: Wikipedia counts at least 200 bishops, while the Britannica prints that among the various estimates of the number of delegates the statement of Athanasius, who speaks of 318 members, has dominated the tradition.',
+    },
+    university: {
+      cause: 'The Britannica opens with the weight of the day: the Council of Nicaea, A.D. 325, is an event of the highest importance in the history of Christianity, and its convocation and its course illustrate the relation of the emperor to the assembly; it prints that Donatism in the West had been followed by the Arian struggle in the East, and that the bishops of the three most important metropolises were present, Alexander of Alexandria, Eustathius of Antioch and Macarius of Jerusalem, with Eusebius of Nicomedia and his erudite namesake of Caesarea playing prominent parts.',
+      what: 'Wikipedia prints the road to the gathering: Constantine wrote a letter to the two urging them to end their dispute and reconcile, carried to Alexandria by Bishop Hosius of Corduba as his representative; at the council a statement of faith was drafted on the basis of earlier creeds and each line debated, the calculation of Easter settled by the Roman and Alexandrian method over the objection of several eastern bishops, and distinctive elements added, perhaps from the hand of Hosius, specifically to counter the Arian point of view, among them the Greek term homoousios, consubstantial.',
+      consequence: 'The Britannica prints the afterlife of the decisions: the creed was assailed by those very bodies which had composed the laissez-faire centre at Nicaea, and the voting was no criterion of the inward convictions of the council; the relation of the emperor to the assembly was a step toward that independent treatment of ecclesiastical affairs which, in the following centuries, created the peculiar type of the Byzantine state-church. Wikipedia prints that through the council a precedent was set for subsequent general councils to adopt creeds and canons.',
+    },
+  },
+  story: {
+    cause: 'Arius wrote to bishops across the east, gaining support for his view. The church was divided.',
+    what: 'Constantine called the bishops to Nicaea. In 325 the first great council of the church met there.',
+    consequence: 'The council wrote a creed. Later councils followed its example.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/First_Council_of_Nicaea', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nicaea,_Council_of',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const nicaeaCouncil325Place: EraLine = {
+  id: 'nicaea_council_325_place',
+  name: 'Nicaea',
+  from: '0325',
+  to: '0325',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 325 Constantine convened the first ecumenical council of the church at Nicaea in Bithynia, the town now called İznik.',
+  waypoints: [{ name: 'İznik', lat: 40.4303445, lng: 29.7223732 }],
+  sources: nicaeaCouncil325.sources,
+};
+
+export const edictThessalonica380: EraEvent = {
+  id: 'edict_thessalonica_380',
+  date: '0380-02',
+  precision: 'month',
+  title: 'Three emperors issue the Edict of Thessalonica',
+  kind: 'diplomacy',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the Edict of Thessalonica was jointly issued by Theodosius I, Gratian and Valentinian II on 27 February 380, was incorporated into Book XVI of the Theodosian Code, and was the milestone of the official Christianization of the Roman Empire; the 1911 Britannica prints that the emperor, kept from the field by illness at Thessalonica, received baptism from Bishop Ascholius and issued a decree, February 380, in favour of the faith of St Peter and Pope Damasus of Rome. Both records fix February 380; Wikipedia gives the day 27.',
+  mapNote: 'Thessalonica: the city where the three emperors issued the edict in February 380, Theodosius having returned there ill and been baptised by Bishop Ascholius; the point marks the modern city of Thessaloniki, the same ground later cards pin.',
+  levels: {
+    primary: {
+      cause: 'Valens had died and Theodosius ruled in the east; Arianism was widespread in the eastern half, the west had remained Nicene, and one faith was wanted for the whole empire.',
+      what: 'On 27 February 380 Theodosius I, Gratian and Valentinian II jointly issued the edict of Thessalonica, ordering belief in the Father, the Son and the Holy Spirit in equal majesty.',
+      consequence: 'The edict was written into Book XVI of the Theodosian Code and stands as the milestone of the official Christianization of the Roman Empire.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that by 379 Arianism was widespread in the eastern half of the Empire while the west had remained steadfastly Nicene, and that Theodosius, born in Hispania, was himself a Nicene Christian; the Britannica prints that in 379 Theodosius reorganised the army at Thessalonica and carried on a campaign of skirmishes along the Danube.',
+      what: 'Wikipedia prints the edict as jointly issued by Theodosius I, emperor of the East, Gratian, emperor of the West, and Valentinian II on 27 February 380; the Britannica prints that the emperor, kept from the field by illness at Thessalonica, received baptism from Bishop Ascholius and there issued a decree, February 380, in favour of the faith of St Peter and Pope Damasus of Rome.',
+      consequence: 'Wikipedia prints that the edict was incorporated into Book XVI of the Theodosian Code and was the milestone of the official Christianization of the Roman Empire; the Britannica prints that this was to be the true Catholic faith.',
+    },
+    university: {
+      cause: 'The Britannica prints the frame: Theodosius reorganised the army at Thessalonica in 379, induced numerous Gothic bands to give in their allegiance, and his lieutenant Modares, a Gothic refugee, defeated the invaders severely in Thrace; in 380 a serious illness kept him from the field. Wikipedia prints the theological ground: by 379 Arianism was widespread in the eastern half while the west had remained steadfastly Nicene, the council of Nicaea had produced the original text of the Nicene Creed rejecting the Arian confession, and the strife did not end with Nicaea.',
+      what: 'Wikipedia prints the edict’s own terms: following the apostolic teaching and the gospel doctrine, believe in the one deity of the Father, the Son and the Holy Spirit, in equal majesty and in a holy Trinity; those who hold otherwise are styled heretics and must look for divine chastisement and the punishment of the emperors’ authority. The Britannica prints the decree as issued in favour of the faith of St Peter and Pope Damasus of Rome after the baptism at Thessalonica, and prints that the orthodox, the Arians, the Eunomians and the Macedonians afterwards sent champions before the emperor, who decided in favour of the orthodox party.',
+      consequence: 'Wikipedia prints the afterlife: the edict was incorporated into Book XVI of the Theodosian Code, was the milestone of the official Christianization of the Roman Empire, and the Nicene formulation remained contentious even among anti-Arian churchmen; the Britannica prints the later legislation: edicts forbade the unorthodox to hold assemblies in the towns, enjoined the surrender of all churches to the catholic bishops, and overthrew the heathen temples.',
+    },
+  },
+  story: {
+    cause: 'Arius and the Arians split the church. The east leaned Arian, the west held the Nicene faith.',
+    what: 'In February 380 three emperors issued an edict at Thessalonica. It ordered one faith for the whole empire.',
+    consequence: 'The edict entered the law code. Christian worship became the mark of the empire.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Thessalonica', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosius_(emperors)',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const edictThessalonica380Place: EraLine = {
+  id: 'edict_thessalonica_380_place',
+  name: 'Thessalonica',
+  from: '0380-02',
+  to: '0380-02',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In February 380 Theodosius I, Gratian and Valentinian II issued the Edict of Thessalonica at Thessalonica, the city now called Thessaloniki.',
+  waypoints: [{ name: 'Thessaloniki', lat: 40.64, lng: 22.94 }],
+  sources: edictThessalonica380.sources,
+};
+
+export const gratianLyon383: EraEvent = {
+  id: 'gratian_lyon_383',
+  date: '0383-08-25',
+  precision: 'day',
+  title: 'Gratian is killed at Lyon as Magnus Maximus takes Gaul',
+  kind: 'battle',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Empire', 'Britain'],
+  figures: [],
+  note: 'Wikipedia prints that Gratian was pursued by Andragathius, Maximus’ magister equitum, and killed at Lugdunum (Lyon) on 25 August 383, and that by 383 his army had abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris); the 1911 Britannica prints that Maximus raised the standard of revolt in Britain and invaded Gaul, that Gratian, then in Paris, being deserted by his troops, fled to Lyons, where through the treachery of the governor he was delivered over to one of the rebel generals and assassinated on the 25th of August 383. Both records fix the day 25 August 383 and the city; the Britannica adds the governor’s treachery, Wikipedia names the pursuer.',
+  mapNote: 'Lyon: the city where Gratian was killed on 25 August 383, having fled there from Paris after his troops deserted him; the point marks the same ground the Lugdunum card of 197 pins.',
+  levels: {
+    primary: {
+      cause: 'Maximus had raised the standard of revolt in Britain and invaded Gaul with a large army, and Gratian’s troops, contemptuous of his Scythian dress and his Alani bodyguard, deserted him near Paris.',
+      what: 'On 25 August 383 Gratian was killed at Lyon, pursued by Andragathius, Maximus’s horse commander, after his flight from Paris; the Britannica prints that the governor’s treachery delivered him to the rebels.',
+      consequence: 'The way of Gaul lay open to the rebel, and the emperor who had ceded the eastern government to Theodosius lay dead at Lyon.',
+    },
+    secondary: {
+      cause: 'Wikipedia prints that by 383 Gratian had become unpopular with his army, which abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris); the Britannica prints that by taking Alani into his personal service and appearing in the dress of a Scythian warrior he aroused the contempt and resentment of his Roman troops, and that Maximus took advantage of this feeling.',
+      what: 'Wikipedia prints the pursuer and the day: Andragathius, Maximus’ magister equitum, killed Gratian at Lugdunum (Lyon) on 25 August 383; the Britannica prints the flight: Gratian, then in Paris, being deserted by his troops, fled to Lyons, where through the treachery of the governor he was delivered over to one of the rebel generals and assassinated on the 25th of August 383.',
+      consequence: 'The Britannica dates the reign 375–383 and prints that during it orthodox Christianity for the first time became dominant throughout the empire; Wikipedia prints that Gratian had elevated Theodosius to the eastern throne after Valens died at Adrianople.',
+    },
+    university: {
+      cause: 'The Britannica prints the life: Gratian, Roman emperor 375–383, son of Valentinian I, born at Sirmium, proclaimed Augustus in 367, governing the Gallic provinces while Valentinian II held Italy, Illyria and Africa at Milan; it prints his defeat of the Lentienses at Argentaria near Colmar in 378, the ceding of the eastern government to Theodosius in January 379, and the slow slide into indolence, the chase, and the hands of Merobaudes and Ambrose.',
+      what: 'The two records agree on the end and differ in the middle: the Britannica prints the revolt from Britain, the invasion of Gaul, the desertion at Paris, the flight to Lyons, the governor’s treachery, and the assassination on the 25th of August 383; Wikipedia prints the same city and the same day, names Andragathius as Maximus’ magister equitum who pursued him, and prints the confrontation near Lutetia that emptied his army.',
+      consequence: 'The Britannica closes the notice with the church: the reign of Gratian forms an important epoch in ecclesiastical history, since during that period orthodox Christianity for the first time became dominant throughout the empire, and in dealing with pagans and heretics he was greatly influenced by Ambrose; Wikipedia prints that the eastern government had passed to Theodosius in 379, whom Gratian had raised after Valens’ death at Adrianople.',
+    },
+  },
+  story: {
+    cause: 'Maximus rebelled in Britain and marched into Gaul. Gratian’s soldiers left him.',
+    what: 'Gratian fled from Paris to Lyon. On 25 August 383 he was killed there.',
+    consequence: 'The rebel held the way west. The emperor was dead.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gratian', publisher: 'Wikipedia' },
+    {
+      url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Gratian',
+      publisher: 'Encyclopaedia Britannica (1911)',
+    },
+  ],
+};
+
+const gratianLyon383Place: EraLine = {
+  id: 'gratian_lyon_383_place',
+  name: 'Paris to Lyon',
+  from: '0383-08-25',
+  to: '0383-08-25',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Roman Empire',
+  summary: 'On 25 August 383 Gratian fled from Paris to Lyon after his troops deserted him, and was killed at Lyon.',
+  waypoints: [
+    { name: 'Paris', lat: 48.8588897, lng: 2.3200410 },
+    { name: 'Lyon', lat: 45.7578137, lng: 4.8320114 },
+  ],
+  sources: gratianLyon383.sources,
+};
+
+export const aquileia238: EraEvent = {
+  id: 'aquileia_238',
+  date: '0238',
+  precision: 'year',
+  title: 'Aquileia holds out against Maximinus',
+  kind: 'siege',
+  fronts: ['italy'],
+  countries: ['Roman Empire', 'Aquileia'],
+  figures: [],
+  note: 'Wikipedia dates the siege to 238 and frames it as the event that resulted in the assassination of Maximinus Thrax: the Pannonian legions attacked the walls but were unsuccessful, envoys were sent to negotiate a surrender, and Crispinus persuaded the town to refuse. The 1911 account prints the same year and the same shape — the town took the side of the senate against the emperor Maximinus, the fortifications were hastily restored, and they proved of sufficient strength to resist for several months until Maximinus himself was assassinated. Herodian’s daily assaults are quoted by the Wikipedia article. Neither account prints a month.',
+  mapNote: 'Aquileia in the north-east of Italy, the town whose hastily repaired walls held Maximinus Thrax’s siege in 238; the point marks the settlement that still stands on the site.',
+  levels: {
+    primary: {
+      cause: 'In 238 the town of Aquileia took the side of the Roman senate against the emperor Maximinus Thrax.',
+      what: 'Maximinus besieged the town with his Pannonian legions, but the repaired walls held and the assaults failed.',
+      consequence: 'The siege dragged on until Maximinus was assassinated, and the town had outlasted the emperor who came against it.',
+    },
+    secondary: {
+      cause: 'Maximinus marched on Rome after the revolts of the Gordians, and reached Aquileia expecting an easy victory, for the town’s walls had long been in disrepair; under the senators Crispinus and Menophilus they were hastily repaired and the city rallied to defend itself.',
+      what: 'The Pannonian legions attacked the walls but were unsuccessful, and the emperor sent envoys to negotiate a surrender, which Crispinus persuaded the town to refuse. Herodian prints daily assaults with the whole army encircling the city, while the Aquileians fought back from the parapets and towers together with their women and children.',
+      consequence: 'The 1911 account counts the resistance in months: the restored fortifications proved of sufficient strength to hold until Maximinus himself was assassinated. The siege that should have opened the road to Rome instead consumed the emperor’s army and ended with his death.',
+    },
+    university: {
+      cause: 'In 238 the empire broke into open rivalry: the revolts of Gordian I and Gordian II, the ascension of Balbinus and Pupienus in Rome, and the march of Maximinus Thrax on the capital to crush the new government. Aquileia, a rich town of north-eastern Italy, had walls that had long fallen into disrepair; when the town took the side of the senate against its emperor, the fortifications were hastily restored under the leadership of the senators Rutilius Pudens Crispinus and Tullius Menophilus, and the city rallied to defend itself.',
+      what: 'Maximinus came against the town expecting an easy victory, but the Pannonian legions failed to carry the walls. The emperor sent envoys to negotiate a surrender, and Crispinus persuaded the Aquileians to refuse. Herodian, quoted by the Wikipedia article, prints assaults launched virtually every day with the whole army encircling the city as if in a net, and the Aquileians fighting back determinedly from the parapets and towers, their houses and temples closed, fighting in a body together with their women and children. The 1911 account measures the same defence differently, counting months of resistance against a restored wall.',
+      consequence: 'The siege ended not with the town but with the emperor: Maximinus was assassinated, and the 1911 account prints the restored walls as having held until that death. The Wikipedia article frames the whole episode as the siege that resulted in the assassination of Maximinus Thrax, and the Herodian quotations it prints preserve the defence in the town’s own terms: daily assaults, a net drawn around the city, and Aquileians fighting in a body from the walls.',
+    },
+  },
+  story: {
+    cause: 'A town chose the senate side. The emperor came with his armies.',
+    what: 'Old walls were rebuilt fast. The assaults failed day after day.',
+    consequence: 'The emperor was assassinated. The town had held out long enough.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Aquileia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aquileia', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+const aquileia238Place: EraLine = {
+  id: 'aquileia_238_place',
+  name: 'Aquileia',
+  from: '0238',
+  to: '0238',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 238 the repaired walls of Aquileia held Maximinus Thrax’s siege until the emperor was assassinated.',
+  waypoints: [{ name: 'Aquileia', lat: 45.7696144, lng: 13.3697982 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Siege_of_Aquileia', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aquileia', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const diocletianAbdication305: EraEvent = {
+  id: 'diocletian_abdication_305',
+  date: '0305-05-01',
+  precision: 'day',
+  title: 'Diocletian abdicates and retires to his palace in Dalmatia',
+  kind: 'succession',
+  fronts: ['balkans'],
+  countries: ['Roman Empire', 'Dalmatia'],
+  figures: [],
+  note: "Both records print the same day for the resignation. Wikipedia says that weakened by illness Diocletian left the imperial office on 1 May 305, the first Roman emperor to abdicate voluntarily, and lived out his retirement in his palace on the Dalmatian coast, which the article states became the core of the modern-day city of Split; the body adds that the palace stood by the small town of Spalatum near Salona and forms the historic core of Split, modern-day Croatia. Livius.org prints 1 May 305 as the day Diocletian resigned and records that he settled in Spalatum and kept out of politics. The records differ on the death year, 3 December 311 or 312 on Wikipedia against 3 December 313 on livius.org; the card dates the abdication.",
+  mapNote: "The point marks Split on the Dalmatian coast, the modern city whose historic core is Diocletian’s palace, where the emperor retired after leaving the imperial office on 1 May 305.",
+  levels: {
+    primary: {
+      cause: "Diocletian had ruled for twenty-one years, and illness was weakening him near the end of his reign.",
+      what: "On 1 May 305 he left the imperial office, the first emperor to abdicate voluntarily, and withdrew to his palace on the Dalmatian coast.",
+      consequence: "He spent his last years tending vegetable gardens, and his palace became the core of the modern city of Split.",
+    },
+    secondary: {
+      cause: "Diocletian had come to the throne in 284, shared the empire with Maximian, and in 293 created the tetrarchy by appointing Galerius and Constantius as caesares; by 305 illness was weakening him, and he chose the unusual step of giving up power while still alive.",
+      what: "On 1 May 305 Diocletian left the imperial office, and livius.org prints the same day as the date he resigned. He retired to his homeland, Dalmatia, and moved into the expansive palace he had built by the small town of Spalatum on the Adriatic shore, near the provincial capital Salona; the palace survives as the historic core of the modern city of Split.",
+      consequence: "The voluntary retirement was singled out by the historian A.H.M. Jones as Diocletian’s greatest achievement, and the emperor proved rare among his century by dying naturally after giving up the throne. His palace outlived him as the core of Split, while the tetrarchy he built passed to the second college of Galerius and Constantius I Chlorus.",
+    },
+    university: {
+      cause: "Diocletian ascended on 20 November 284 and ruled twenty-one years, first as colleague of Maximian and from 293 as senior Augustus of the tetrarchy, with Galerius and Constantius as caesares beneath him. He established new administrative centres at Nicomedia, Mediolanum, Sirmium and Treverorum near the frontiers and purged the empire of threats. Weakened by illness, he resolved to leave the office on a managed footing, handing power to a second college of rulers.",
+      what: "The two records agree on the day. Wikipedia says that weakened by illness Diocletian left the imperial office on 1 May 305, becoming the first Roman emperor to abdicate the position voluntarily, and that he lived out his retirement in his palace on the Dalmatian coast, tending to his vegetable gardens. The article adds that the palace was a heavily fortified compound located by the small town of Spalatum on the shores of the Adriatic Sea, near the provincial administrative centre of Salona, and that it forms the historic core of Split, modern-day Croatia, a World Heritage Site. Livius.org prints 1 May 305 as the day Diocletian resigned, records that he settled in Spalatum and kept out of politics, and dates the second tetrarchy to the same year, with Galerius and Constantius I Chlorus succeeding the two Augusti.",
+      consequence: "The managed succession held for a time: the second tetrarchy took over, and Diocletian died at his palace, though the records differ on the year, Wikipedia giving 3 December 311 or 312 and livius.org giving 3 December 313. He kept out of politics until 308, when he joined the conference at Carnuntum as consul for the tenth time. What survived him was the palace: the article calls it the core of the modern city of Split, and the historian A.H.M. Jones singled out the voluntary abdication as Diocletian’s greatest achievement, the first instance in the empire’s history of a ruler retiring voluntarily and dying naturally.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Diocletian', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/diocletian/', publisher: 'Livius.org' },
+  ],
+  story: {
+    cause: "Diocletian had ruled twenty-one years. Illness was weakening him.",
+    what: "On 1 May 305 he gave up the throne. He retired to his palace by the sea.",
+    consequence: "He tended his gardens in Dalmatia. His palace became the city of Split.",
+  },
+};
+
+const diocletianAbdication305Place: EraLine = {
+  id: 'diocletian_abdication_305_place',
+  name: 'Split',
+  from: '0305-05-01',
+  to: '0305-05-01',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Diocletian',
+  summary:
+    'On 1 May 305 Diocletian abdicated and retired to his palace at Spalatum, the core of the modern city of Split.',
+  waypoints: [{ name: 'Split', lat: 43.5116383, lng: 16.4399659 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Diocletian', publisher: 'Wikipedia' },
+    { url: 'https://www.livius.org/articles/person/diocletian/', publisher: 'Livius.org' },
+  ],
+};
+
+export const constantinople330: EraEvent = {
+  id: 'constantinople_330',
+  date: '0330-05-11',
+  precision: 'day',
+  title: 'Constantine dedicates Constantinople as the new capital',
+  kind: 'rising',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: "The two records agree on the inauguration day but differ on the founding year. The Wikipedia lead says the city was founded on the site of the existing city of Byzantium in 324 during the reign of Constantine the Great, initially as Nova Roma, and that in 330 it became the new eastern capital of the Roman Empire; the article infobox prints the built date as 11 May 330. The 1911 article gives the founding as A.D. 328 through the enlargement of the old town of Byzantium, and says the city was inaugurated as a new seat of government on the 11th of May, A.D. 330, named New Rome and styled Constantinople. The card dates the inauguration, which both print as 11 May 330; the founding year is left disputed.",
+  mapNote: "The point marks the historic peninsula of Istanbul, the modern city that stands on the site of Constantinople, where Constantine inaugurated his new capital on 11 May 330.",
+  levels: {
+    primary: {
+      cause: "Constantine the Great chose a site at the Bosporus, on the old town of Byzantium, for a capital of his own.",
+      what: "On 11 May 330 the new city was inaugurated as a seat of government, named New Rome and styled Constantinople.",
+      consequence: "It became the eastern capital of the empire and, after the west was lost, its sole capital for over eleven centuries.",
+    },
+    secondary: {
+      cause: "Constantine the Great decided to transfer the capital of the empire to a site of his own choosing, and the old town of Byzantium, astride the trade route between the Black Sea and the Mediterranean, offered a defensible position at the narrowest point of the Bosporus.",
+      what: "The city was founded on the site of Byzantium and, after enlargement, inaugurated as a new seat of government on 11 May 330. It was named New Rome to mark its dignity and styled Constantinople to perpetuate the fame of its founder; the 1911 article gives the founding as 328, while the Wikipedia lead counts from 324.",
+      consequence: "The new capital marked the empire’s Byzantine era: it remained the eastern capital and, after the western parts were lost in the 5th century, the sole capital, holding that place for more than eleven centuries until 1453.",
+    },
+    university: {
+      cause: "Byzantium had prospered for nearly three centuries under the Pax Romana as a trading city astride the Asiatic-European route, famous for a position difficult to besiege, and lay at the gateway between the Mediterranean and the Black Sea. Constantine the Great resolved to transfer the capital of the empire to a new city on that site; the Wikipedia lead counts the founding from 324, while the 1911 article prints 328 for the enlargement of the old town, and both agree that the inauguration fell in 330.",
+      what: "The records agree on the day of the inauguration. The 1911 article prints that the city was founded by Constantine the Great through the enlargement of the old town of Byzantium and was inaugurated as a new seat of government on the 11th of May, A.D. 330, named New Rome to indicate its political dignity and styled Constantinople to perpetuate the fame of its founder. The Wikipedia lead says the city was founded on the site of Byzantium in 324, initially as Nova Roma, and that in 330 it became the new eastern capital of the Roman Empire; the article infobox prints the built date as 11 May 330. Constantine designated it New Rome, and it was later called Second Rome, Eastern Rome, and Roma Constantinopolitana.",
+      consequence: "The dedication decided the shape of the next empire: Constantinople marks the empire’s Byzantine era, remaining the capital through the loss of the western provinces and the fall of the west, and serving as the sole capital after the 5th century. The 1911 article counts more than eleven centuries as the capital of the Roman empire in the East, from 330 to 1453, and ranks the city’s influence against Athens, Rome and Jerusalem. The point on the map marks the historic peninsula of the modern Istanbul, the same site, its Fatih and Beyoğlu districts covering the older city.",
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: "Byzantium was an old trading town at a busy strait. Constantine wanted something grander.",
+    what: "He built a new city and opened it on 11 May 330. Its names meant New Rome and Constantinople.",
+    consequence: "The city remained the empire’s eastern capital for a very long time.",
+  },
+};
+
+const constantinople330Place: EraLine = {
+  id: 'constantinople_330_place',
+  name: 'Istanbul',
+  from: '0330-05-11',
+  to: '0330-05-11',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'On 11 May 330 Constantine inaugurated Constantinople as the new eastern capital, named New Rome on the site of Byzantium.',
+  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const edictOfMilan313: EraEvent = {
+  id: 'edict_of_milan_313',
+  date: '0313',
+  precision: 'year',
+  title: 'Constantine and Licinius agree at Milan on religious freedom',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: "The two records print the same year but different months for the meeting. The Wikipedia lead dates the agreement to 13 February 313 and says that Constantine I, western Roman emperor, and Licinius met in Mediolanum, modern Milan, and agreed to change policies towards Christians; its body adds that the surviving text is a letter from Licinius posted at Nicomedia on 13 June 313, quoted at length in Lactantius and in Eusebius with marked divergences, and that scholars generally reject the story of a formal edict. The 1911 Britannica article on Melchiades prints that the toleration edicts of Galerius and of Constantine and Licinius were published during his pontificate, from 2 July 310 to 11 January 314. The 1911 article on Licinius dates the meeting at Mediolanum, Milan, to March 313. The card keeps the year; the month is disputed.",
+  mapNote: "The point marks Milan, the modern city that stands on the site of Mediolanum, where Constantine and Licinius met in 313 and agreed that Christians and all other peoples should be free to follow the religion of their choice.",
+  levels: {
+    primary: {
+      cause: 'Christians had been persecuted across the empire, and after Galerius died the eastern ruler Maximinus renewed the persecution in the provinces he controlled.',
+      what: 'In 313 Constantine and Licinius met at Mediolanum, modern Milan, and agreed that Christians and everybody else should have the free power to follow the religion of their choice.',
+      consequence: 'Christianity gained legal status and a reprieve from persecution, but did not become the state church, which happened only in 380 with the Edict of Thessalonica.',
+    },
+    secondary: {
+      cause: 'Diocletian had opened a long persecution of Christians in 303, and Galerius had answered it with a toleration edict issued from Serdica and posted at Nicomedia in 311. After Galerius died, the eastern Caesar Maximinus renewed the persecution in the territories he controlled, while Constantine held the west and Licinius the Balkans and the east.',
+      what: 'The two emperors met in 313 at Mediolanum, modern Milan. The agreement survives only as quotations in Lactantius and in Eusebius, which differ markedly from each other: a letter from Licinius to the governor of Bithynia recalling the meeting and granting Christians and all other peoples liberty to follow the religion each preferred, with the places of worship they had lost to be restored.',
+      consequence: 'The new policy gave the church legal standing and an end to the arrests, but it did not make Christianity the favoured religion of the empire; that came only in 380. Whether a formal edict ever existed is disputed among scholars, since the text that survives is a letter posted at Nicomedia in June 313.',
+    },
+    university: {
+      cause: 'The persecutions begun under Diocletian in 303 were answered in 311 by an edict of toleration from Galerius, issued from Serdica, posted at Nicomedia on 30 April 311, and declaring an end to the official hostility. When Galerius died soon afterwards, Maximinus Daza, the Caesar in the east, took up the persecutions again in the provinces under his command. Constantine held the western lands and Licinius the Balkans and the eastern provinces, and in 313 the two rulers met.',
+      what: 'No original document of the agreement survives. The text reaches us through two writers who differ markedly from each other: Lactantius gives a letter from Licinius to the governor of Bithynia, posted at Nicomedia on 13 June 313, and Eusebius rendered the documents into Greek for his church history. The letter recalls that the two emperors had met at Milan and considered everything pertaining to the public welfare and security, and it grants Christians and all other peoples the free power to follow the religion of their choice.',
+      consequence: 'The agreement did not make Christianity the state church; that came in 380 with the Edict of Thessalonica. Scholars generally reject the story as it has come down in church history, holding that the version in Lactantius is not an edict but a letter. The 1911 Britannica accounts place the toleration edicts of Galerius and of Constantine and Licinius within the pontificate of Melchiades, 310 to 314, and date the meeting at Mediolanum to March 313.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Milan', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Licinius', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Christians were punished for their faith. Two emperors now held the empire between them.',
+    what: 'They met at a city called Milan. They agreed everyone could worship as they wished.',
+    consequence: 'Christians were no longer punished for their faith. Their churches could open again.',
+  },
+};
+
+const edictOfMilan313Place: EraLine = {
+  id: 'edict_of_milan_313_place',
+  name: 'Milan',
+  from: '0313',
+  to: '0313',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'In 313 Constantine and Licinius met at Mediolanum, the city now called Milan, and agreed that Christians and all peoples should be free to follow the religion of their choice.',
+  waypoints: [{ name: 'Milan', lat: 45.4641943, lng: 9.1896346 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Edict_of_Milan', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Licinius', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const constantineDeath337: EraEvent = {
+  id: 'constantine_death_337',
+  date: '0337',
+  precision: 'year',
+  title: 'Constantine the Great dies and is buried at Constantinople',
+  kind: 'succession',
+  fronts: ['anatolia_and_levant'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'The two records print the same year for the death but only one prints the day. The 1911 Britannica article on Constantine (emperors) says that in 337 war broke out with Persia, that Constantine was taken ill while preparing to lead his army in person, and that after a vain trial of the baths at Helenopolis he died at Ancyrona, a suburb of Nicomedia, on the 22nd of May, having been baptised by Eusebius shortly before; it adds that he was buried in the church of the Apostles at Constantinople and that his sons assumed the title of Augustus together on the 9th of September that year. The Wikipedia article on Constantius II says that in early 337 Constantius hurried to Constantinople when his father was near death, that after Constantine died he buried him with lavish ceremony in the Church of the Holy Apostles, and that soon afterwards the army massacred Constantine’s relatives, killing two uncles and seven cousins. The day is printed by the 1911 record only, so the date is kept to the year.',
+  mapNote: 'The point marks the site of Constantinople, modern Istanbul, where Constantine the Great was buried in the church of the Apostles after his death in 337.',
+  levels: {
+    primary: {
+      cause: 'Constantine had ruled the empire for more than thirty years, and illness came upon him in his last year.',
+      what: 'In 337 Constantine the Great died. He was buried at Constantinople in the church of the Apostles.',
+      consequence: 'His three sons took over the empire between them, and the army soon killed many of his relatives.',
+    },
+    secondary: {
+      cause: 'Constantine had been acclaimed by the army at Eboracum in 306 after his father died, and he held the supreme government ever since, celebrating his thirtieth year as emperor in 335.',
+      what: 'The 1911 record says that war with Persia broke out in 337 and that Constantine prepared to lead his army in person, but illness overtook him before the campaign. He died after a vain trial of the baths at Helenopolis, and Wikipedia says that Constantius hurried to Constantinople when his father was near death and buried him with lavish ceremony in the Church of the Holy Apostles.',
+      consequence: 'The empire passed to his three sons, who assumed the title of Augustus in the same year and met the following year at Viminiacum to divide the provinces. Soon afterwards the army massacred Constantine’s relatives, killing two uncles and seven cousins, including Hannibalianus and Dalmatius, and leaving the three brothers in possession.',
+    },
+    university: {
+      cause: 'Constantine I, known as the Great, was born at Naissus and was acclaimed Augustus at Eboracum on the 25th of July 306, when the army saluted him on the death of his father Constantius. He retained the supreme government through the ending of the tetrarchy, and in 335 celebrated his tricennalia. In 337 Shapur II of Persia asserted his claim to the provinces conquered by Diocletian, and war broke out.',
+      what: 'Illness overtook him before the campaign could begin. The 1911 record places the death at Ancyrona, a suburb of Nicomedia, on the 22nd of May 337, after the baths at Helenopolis had been tried in vain, and says that Christian baptism came from the hands of Eusebius shortly before the end. The Wikipedia account relates that the son Constantius hurried to Constantinople in early 337 on news of his father’s failing health, and that the burial followed with lavish ceremony in the Church of the Holy Apostles, the 1911 record naming the church of the Apostles at Constantinople as the resting place.',
+      consequence: 'The succession was settled but not bloodlessly. The 1911 record prints that on the 9th of September that year the three sons assumed the title of Augustus together, and that a meeting at Viminiacum in 338 arranged the distribution of the empire: Britain, Spain and the Gauls to the eldest, Pontus, Asia, the East and Egypt to Constantius, and Africa, Pannonia and the Italies to Constans, with Macedonia, Dalmatia and Thrace added to his share. The Wikipedia account adds that the soldiers killed the kindred of the emperor, two uncles and seven cousins among them, and left the three brothers ruling.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantius_II', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Constantine ruled for a very long time. He grew old and fell ill.',
+    what: 'The emperor died in 337. His sons gave him burial in the city of Constantinople.',
+    consequence: 'The three brothers now ruled everything. Some of his family were killed.',
+  },
+};
+
+const constantineDeath337Place: EraLine = {
+  id: 'constantine_death_337_place',
+  name: 'Constantinople',
+  from: '0337',
+  to: '0337',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantius',
+  summary:
+    'After Constantine the Great died in 337, his son Constantius buried him at Constantinople in the church of the Apostles.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Constantius_II', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const councilOfArles314: EraEvent = {
+  id: 'council_of_arles_314',
+  date: '0314',
+  precision: 'year',
+  title: 'The first council called by Constantine meets at Arles',
+  kind: 'diplomacy',
+  fronts: ['france_and_low_countries'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'The two records print the same year but only one prints the day. The Wikipedia article prints that the first council of Arles opened on 1 August 314, a year after the Edict of Milan, with Marinus of Arles presiding as bishop while Chrestus of Syracusae held the imperial authority to organise the agenda; it adds that three British bishops attended, that the council was the first called by Constantine and the forerunner of the First Council of Nicaea, and that Donatism was condemned and Donatus Magnus excommunicated after the Donatists’ appeal against the Roman synod of 313 had gone against them. The 1911 Britannica article says Constantine intervened in the Donatist controversy as early as 313 and presided at the council of Arles in the following year, which fixes the year but not the day. The Wikipedia article also covers a later council of 353; the card is about the council of 314.',
+  mapNote: 'The point marks Arles in southern Gaul, the city where bishops gathered in 314 in the first council called by Constantine.',
+  levels: {
+    primary: {
+      cause: 'Two sides in the church had a dispute, and both took their case before the emperor Constantine.',
+      what: 'In 314 bishops gathered at Arles in the first council called by Constantine. The council condemned Donatism and excommunicated its leader Donatus Magnus.',
+      consequence: 'The council set rules for church discipline and became a forerunner of the great council at Nicaea.',
+    },
+    secondary: {
+      cause: 'The church had only recently won legal standing, and disputes over discipline and leadership remained. The Donatists had taken their case to Constantine against a synod of 313 held in Rome under Pope Miltiades, and the decision had gone against them.',
+      what: 'The first council called by Constantine met at Arles in 314, a year after Christianity became a legal religion. The 1911 record says that Constantine presided at the council in the year after his intervention of 313, and the Wikipedia record prints the opening day as 1 August.',
+      consequence: 'Donatism was condemned as a heresy and Donatus Magnus was excommunicated. Easter was to be kept on the same day throughout the world, and canons were issued against the non-residence of clergy.',
+    },
+    university: {
+      cause: 'Christianity had become a legal religion only the year before, after the agreement at Milan, and the church was still settling its discipline and its claims. The Donatists had carried their dispute against the synod of 313 held in Rome under Pope Miltiades to the emperor; Constantine, who had secured toleration soon after his victory over Maxentius and intervened in the Donatist controversy as early as 313, resolved to have the matter examined by a council of bishops.',
+      what: 'The council met at Arles in 314. The Wikipedia article prints the opening as 1 August 314, with Marinus of Arles presiding as bishop while Chrestus of Syracusae held the imperial authority to organise the agenda, and records three British bishops among the attendees — Eborius, Restitutus and Adelfius — documenting the presence of Christianity in Roman Britain. The 1911 Britannica account states that Constantine presided at the council of Arles in the year following his intervention of 313.',
+      consequence: 'The council condemned Donatism as a heresy and excommunicated Donatus Magnus, and ruled that certain clerics should be deposed while their official acts were held valid. Easter was to be held on the same day throughout the world rather than by each local church, and canons were issued against the non-residence of clergy and against participation in races and gladiatorial fights. Augustine of Hippo called it an ecumenical council, and it stands as the forerunner of the First Council of Nicaea.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'Some Christians had quarrelled. They asked the emperor to settle it.',
+    what: 'Bishops came together in a city called Arles. The great meeting settled the dispute.',
+    consequence: 'The leaders of the wrong side were cast out. The church made new rules.',
+  },
+};
+
+const councilOfArles314Place: EraLine = {
+  id: 'council_of_arles_314_place',
+  name: 'Arles',
+  from: '0314',
+  to: '0314',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Constantine',
+  summary:
+    'In 314 bishops gathered at Arles in the first council called by Constantine, which condemned Donatism and set rules for church discipline.',
+  waypoints: [{ name: 'Arles', lat: 43.6776223, lng: 4.6309653 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const lateranSynod313: EraEvent = {
+  id: 'lateran_synod_313',
+  date: '0313',
+  precision: 'year',
+  title: 'The Lateran synod at Rome rules on the Donatist case',
+  kind: 'diplomacy',
+  fronts: ['italy'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Both records print the year 313 and no day. The Wikipedia account of the council of Arles places a synod in Rome in 313 at the Lateran under Pope Miltiades, records that Donatism was condemned and Donatus Magnus excommunicated, and says the Donatists appealed to Constantine the Great against the decision of that synod, an appeal that turned out unfavorably for them and left them enemies of the Roman authorities. The 1911 Britannica article on Melchiades prints that the holding of the Lateran synod in Rome in 313 acquitted Caecilianus, bishop of Carthage, of the charges brought against him and condemned Donatus, and places the synod within the pontificate of Melchiades, from 2 July 310 to 11 January 314, the same pontificate in which the toleration edicts of Galerius and of Constantine and Licinius were published. The two accounts agree that the synod cleared Caecilianus and condemned the Donatist side.',
+  mapNote: 'The point marks Rome, the city where the synod of 313 met at the Lateran and judged the charges against Caecilianus.',
+  levels: {
+    primary: {
+      cause: 'A church dispute had been judged, and the losing side appealed to the emperor against the decision.',
+      what: 'In 313 a synod met at the Lateran in Rome. It acquitted Caecilianus of the charges against him and condemned Donatus.',
+      consequence: 'The decision went against the Donatists, who afterwards became enemies of the Roman authorities.',
+    },
+    secondary: {
+      cause: 'A dispute over church leadership had brought charges against Caecilianus, bishop of Carthage, and a synod was called at Rome to judge the case. The Donatists, the losing side, carried their appeal to Constantine the Great against the decision.',
+      what: 'The synod met in Rome in 313. The 1911 record prints that Caecilianus was acquitted of the charges brought against him and Donatus condemned; the Wikipedia account adds that the meeting took place at the Lateran under Pope Miltiades.',
+      consequence: 'The appeal turned out unfavorably to the Donatists, who afterwards became enemies of the Roman authorities. The same years saw the toleration edicts of Galerius and of Constantine and Licinius published, ending the official persecutions.',
+    },
+    university: {
+      cause: 'Charges had been brought against Caecilianus, bishop of Carthage, by the Donatists, and a synod was convened at Rome to judge the case. The Donatists did not accept the outcome and appealed to Constantine the Great, who had recently secured toleration for the church and had intervened in the Donatist controversy as early as 313, according to the 1911 Britannica account.',
+      what: 'The synod met in 313. The Wikipedia account of the council of Arles places it at the Lateran in Rome under Pope Miltiades and records that Donatism was condemned and Donatus Magnus excommunicated after the appeal against the synod’s decision had gone against the Donatists. The 1911 Britannica article on Melchiades prints that the holding of the Lateran synod in Rome in 313 acquitted Caecilianus, bishop of Carthage, of the charges brought against him and condemned Donatus, and places the synod within Melchiades’ pontificate, from 2 July 310 to 11 January 314.',
+      consequence: 'The decision confirmed Caecilianus and condemned the Donatist leaders, and the appeal that had brought the case to Rome turned out unfavorably for them; the Donatists afterwards became enemies of the Roman authorities. The matter was examined again the following year at Arles, in the first council called by Constantine, where Donatism was condemned and rules for church discipline were issued. The same pontificate of Melchiades, the 1911 article adds, saw the toleration edicts of Galerius and of Constantine and Licinius published.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'A church case was judged. One side did not agree.',
+    what: 'Bishops met in Rome in 313. The accused man was found not guilty.',
+    consequence: 'The losers appealed to the emperor. They became his enemies.',
+  },
+};
+
+const lateranSynod313Place: EraLine = {
+  id: 'lateran_synod_313_place',
+  name: 'Rome',
+  from: '0313',
+  to: '0313',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Pope Miltiades',
+  summary:
+    'In 313 a synod met at the Lateran in Rome, acquitted Caecilianus of the charges against him, and condemned Donatus.',
+  waypoints: [{ name: 'Rome', lat: 41.8933203, lng: 12.4829321 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Council_of_Arles', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Melchiades', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+};
+
+export const councilOfConstantinople381: EraEvent = {
+  id: 'council_of_constantinople_381',
+  date: '0381',
+  precision: 'year',
+  title: 'Theodosius convenes the second ecumenical council at Constantinople',
+  kind: 'diplomacy',
+  fronts: ['balkans'],
+  countries: ['Roman Empire'],
+  figures: [],
+  note: 'Wikipedia prints that the First Council of Constantinople was a council of Christian bishops convened in Constantinople in AD 381 by the Roman Emperor Theodosius I, that it met from May to July 381 in the Church of Hagia Irene, and that it confirmed the Nicene Creed, expanding the doctrine thereof to produce the Niceno-Constantinopolitan Creed, with 150 bishops attending and no representation of the Western Church. The 1911 Britannica prints that of the numerous ecclesiastical councils held at Constantinople the most important is the second ecumenical council of 381, in reality only a synod of bishops from Thrace, Asia and Syria, convened by Theodosius with a view to uniting the church upon the basis of the Orthodox faith, and that no Western bishop was present. The two records agree on the city, the year, and the convener; the Britannica prints no month, so the year stands. The city is the same as the modern Istanbul, whose coordinates this era already carries for the founding of the city.',
+  mapNote: 'Constantinople: the imperial city where Theodosius convened the second ecumenical council in 381, the bishops gathering from Thrace, Asia and Syria. The point marks the city itself, now called Istanbul.',
+  levels: {
+    primary: {
+      cause: 'After the Edict of Thessalonica made pro-Nicene faith the legal religion, Theodosius I called a council to unite the church.',
+      what: 'In 381 Theodosius convened the bishops at Constantinople, the second ecumenical council, drawn from the eastern provinces of Thrace, Asia and Syria.',
+      consequence: 'The council confirmed the Nicene Creed and expanded its doctrine into the creed that bears the city’s name.',
+    },
+    secondary: {
+      cause: 'The Edict of Thessalonica had established pro-Nicene Trinitarianism as the sole legal state religion, and Theodosius I sought a council that could unite the church upon the basis of the Orthodox faith.',
+      what: 'The council met from May to July 381 in the Church of Hagia Irene, a synod of bishops from Thrace, Asia and Syria with no Western bishop present, one hundred and fifty bishops in the count of the modern record. It confirmed the Nicene Creed, expanding the doctrine thereof, and dealt with sundry other matters.',
+      consequence: 'The creed that issued from the council bears the city’s name to this day, and the council took its place among the general councils, affirmed as ecumenical at Chalcedon in 451 for the Chalcedonian churches.',
+    },
+    university: {
+      cause: 'The edict that made the faith of Nicaea the only lawful religion of the state had issued in 380, and the emperor who had issued it turned next to the unsettled doctrine of the church itself. The assembly he summoned was no parliament of the whole church: the older account calls it in truth a synod only of bishops from Thrace, Asia, and Syria, with no voices from the West seated, and the newer tally places an hundred fifty fathers within its doors.',
+      what: 'The gathering held its sessions from May until July in the year 381 in the church of Hagia Irene at Constantinople, and its labour was the enlargement of the creed of Nicaea: the fathers confirmed that symbol and expanded its teaching concerning the Holy Spirit until the formula went forth which bears the name of the city, the Niceno-Constantinopolitan Creed, together with seven canons, of which three are disputed in the newer reckoning. Beside the creed the assembly ordered sundry matters of church government.',
+      consequence: 'The assembly took rank among the universal councils of Christendom; Chalcedon in 451 confirmed its ecumenical standing for the Chalcedonian obedience, and the creed born at Hagia Irene has been said and sung in Christian worship ever since, while the city that lent it its name kept the eastern capital until the fall of Constantinople itself.',
+    },
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/First_Council_of_Constantinople', publisher: 'Wikipedia' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople,_Councils_of', publisher: 'Encyclopaedia Britannica (1911)' },
+  ],
+  story: {
+    cause: 'The church needed one creed. The emperor called the bishops.',
+    what: 'About 150 bishops met at Constantinople in 381.',
+    consequence: 'The creed of Nicaea was expanded. The council was accepted.',
+  },
+};
+
+const councilOfConstantinople381Place: EraLine = {
+  id: 'council_of_constantinople_381_place',
+  name: 'Istanbul',
+  from: '0381',
+  to: '0381',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Roman Empire',
+  summary: 'In 381 Theodosius I convened the second ecumenical council at Constantinople, the city now called Istanbul, where bishops from Thrace, Asia and Syria gave the creed its modern name.',
+  waypoints: [{ name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 }],
+  sources: councilOfConstantinople381.sources,
+};
+
 export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   bedriacum69,
   betar135,
@@ -1304,6 +2090,20 @@ export const ROMAN_EMPIRE_EVENTS: EraEvent[] = [
   masada_73,
   rome_410,
   carnuntum308,
+  alexandria_298,
+  rome_408,
+  romulus_476,
+  nicaeaCouncil325,
+  edictThessalonica380,
+  councilOfConstantinople381,
+  gratianLyon383,
+  aquileia238,
+  diocletianAbdication305,
+  constantinople330,
+  edictOfMilan313,
+  constantineDeath337,
+  councilOfArles314,
+  lateranSynod313,
 ];
 
 export const ROMAN_EMPIRE_FIGURES: EraFigure[] = [
@@ -1338,6 +2138,20 @@ export const ROMAN_EMPIRE_LINES: EraLine[] = [
   masada73Place,
   rome410Place,
   carnuntum308Place,
+  alexandria298Place,
+  rome408Place,
+  romulus476Place,
+  nicaeaCouncil325Place,
+  edictThessalonica380Place,
+  councilOfConstantinople381Place,
+  gratianLyon383Place,
+  aquileia238Place,
+  diocletianAbdication305Place,
+  constantinople330Place,
+  edictOfMilan313Place,
+  constantineDeath337Place,
+  councilOfArles314Place,
+  lateranSynod313Place,
 ];
 
 export const ROMAN_EMPIRE_LINKS: EraLink[] = [
@@ -1355,5 +2169,19 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'florentia_406_place', eventId: 'florentia_406', at: 0 },
   { lineId: 'rome_455_place', eventId: 'rome_455', at: 0 },
   { lineId: 'naissus_269_place', eventId: 'naissus_269', at: 0 },
+  { lineId: 'alexandria_298_place', eventId: 'alexandria_298', at: 0 },
+  { lineId: 'rome_408_place', eventId: 'rome_408', at: 0 },
+  { lineId: 'romulus_476_place', eventId: 'romulus_476', at: 0 },
+  { lineId: 'nicaea_council_325_place', eventId: 'nicaea_council_325', at: 0 },
+  { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
+  { lineId: 'council_of_constantinople_381_place', eventId: 'council_of_constantinople_381', at: 0 },
+  { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
+  { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
+  { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
+  { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
+  { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
+  { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
+  { lineId: 'council_of_arles_314_place', eventId: 'council_of_arles_314', at: 0 },
+  { lineId: 'lateran_synod_313_place', eventId: 'lateran_synod_313', at: 0 },
   ...pollentia402Links,
 ];
