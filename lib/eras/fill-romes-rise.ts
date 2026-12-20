@@ -2360,16 +2360,19 @@ export const ilerda49: EraEvent = {
   ],
 };
 
-const chaeronea86Place: EraLine = {
-  id: 'chaeronea_86_place',
-  name: 'Chaeronea',
+const chaeronea86March: EraLine = {
+  id: 'chaeronea_86_march',
+  name: 'Athens to Chaeronea',
   from: '-86',
   to: '-86',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 86 BC Sulla routed Archelaus, the general of Mithridates, on the plain near Chaeronea in Boeotia; the point marks the ancient town site.',
-  waypoints: [{ name: 'Chaeronea', lat: 38.4935165, lng: 22.8412238 }],
+  summary: 'In 86 BC Sulla advanced from Athens into Boeotia and routed Archelaus near Chaeronea.',
+  waypoints: [
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+    { name: 'Chaeronea', lat: 38.4935165, lng: 22.8412238 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(86_BC)', publisher: 'Wikipedia' },
     { url: 'https://www.historyofwar.org/articles/battles_chaeronea_86_bc.html', publisher: 'History of War' },
@@ -2648,7 +2651,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, 
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, chaeronea86Place, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, chaeronea86March, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
 
 
 export const ROMES_RISE_LINKS: EraLink[] = [
@@ -2691,7 +2694,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
   { lineId: 'thapsus_46_place', eventId: 'thapsus_46', at: 0 },
   { lineId: 'gergovia_52_march', eventId: 'avaricum_52', at: 0 },
-  { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
+  { lineId: 'chaeronea_86_march', eventId: 'chaeronea_86', at: 0 },
+  { lineId: 'chaeronea_86_march', eventId: 'chaeronea_86', at: 1 },
   { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 1 },
