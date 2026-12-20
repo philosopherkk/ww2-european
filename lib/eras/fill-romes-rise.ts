@@ -2360,22 +2360,6 @@ export const ilerda49: EraEvent = {
   ],
 };
 
-const avaricum52Place: EraLine = {
-  id: 'avaricum_52_place',
-  name: 'Avaricum',
-  from: '-52',
-  to: '-52',
-  domain: 'land',
-  routeKind: 'site',
-  mover: 'Roman Republic',
-  summary: 'In 52 BC Caesar took Avaricum by assault after siege works of some weeks; the point marks modern Bourges, the city the sources equate with the Bituriges stronghold.',
-  waypoints: [{ name: 'Avaricum', lat: 47.0811658, lng: 2.399125 }],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Avaricum', publisher: 'Wikipedia' },
-    { url: 'https://www.livius.org/sources/content/caesar/caesar-on-the-siege-of-bourges/', publisher: 'Livius.org' },
-  ],
-};
-
 const chaeronea86Place: EraLine = {
   id: 'chaeronea_86_place',
   name: 'Chaeronea',
@@ -2664,7 +2648,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, 
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, avaricum52Place, chaeronea86Place, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, chaeronea86Place, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
 
 
 export const ROMES_RISE_LINKS: EraLink[] = [
@@ -2706,7 +2690,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'carthage_peace_201_place', eventId: 'carthage_peace_201', at: 0 },
   { lineId: 'carthago_nova_baecula208', eventId: 'baecula_208', at: 1 },
   { lineId: 'thapsus_46_place', eventId: 'thapsus_46', at: 0 },
-  { lineId: 'avaricum_52_place', eventId: 'avaricum_52', at: 0 },
+  { lineId: 'gergovia_52_march', eventId: 'avaricum_52', at: 0 },
   { lineId: 'chaeronea_86_place', eventId: 'chaeronea_86', at: 0 },
   { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
