@@ -1454,7 +1454,7 @@ export const battleOfQadisiyyah636: EraEvent = {
   countries: ['Rashidun Caliphate', 'Sasanian Empire'],
   figures: [],
   note: "Both accounts give the battle to the mid 630s and Wikipedia fixes it in November 636, with its article on the battle printing an advance that began on 16 November 636 and fighting over the following days, and its infobox dating the engagement to 636. Britannica prints 636 or 637, so the card keeps the year alone. Wikipedia gives the Sasanian host at about 60,000 with 45,000 infantry in divisions and records 5,000 veterans sent from Syria during the fighting; Britannica gives no figures. Wikipedia dates the fall of Ctesiphon to March 637 after a two-month siege.",
-  mapNote: "The field lies at al-Qadisiyyah in the Iraqi alluvium south-west of the old Arab capital al-Hirah, where no settlement gives the map a point; Britannica locates the battle near al-Hirah and Wikipedia carries coordinates for the site.",
+  mapNote: "The point marks Al-Hirah, the ancient capital; Wikipedia places al-Qadisiyyah near Kufah, so the exact battlefield is not claimed.",
   levels: {
     primary: {
       cause: "Arab armies had taken Iraq from the Sasanian kings, and the shah Yazdegerd III sent a great host with war elephants to take it back. The two armies met at al-Qadisiyyah.",

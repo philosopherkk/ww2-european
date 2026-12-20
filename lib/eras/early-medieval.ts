@@ -826,14 +826,33 @@ const roundNine: EraEpisode = {
   links: [{ lineId: 'pliska_811_place', eventId: 'pliska_811', at: 0 }],
 };
 
+const qadisiyyah636Place: EraLine = {
+  id: 'qadisiyyah_636_place',
+  name: 'Al-Hirah',
+  from: '0636',
+  to: '0636',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rashidun Caliphate',
+  summary: 'The battle of al-Qadisiyyah is anchored at Al-Hirah, the ancient capital, while the exact field remains uncertain.',
+  waypoints: [{ name: 'Al-Hirah', lat: 31.8899330, lng: 44.4867450 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-al-Qadisiyyah',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundTen: EraEpisode = {
   id: 'qadisiyyah-636',
   title: 'The Battle of al-Qadisiyyah',
   monthLabel: 'Year 636',
   events: [battleOfQadisiyyah636],
-  lines: [],
+  lines: [qadisiyyah636Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'qadisiyyah_636_place', eventId: 'battle_of_qadisiyyah_636', at: 0 }],
 };
 
 const vouille507Place: EraLine = {
