@@ -2417,14 +2417,33 @@ const roundSeventyFive: EraEpisode = {
   links: [{ lineId: 'thessaloniki_904_place', eventId: 'sack_of_thessaloniki_904', at: 0 }],
 };
 
+const saucourt881Place: EraLine = {
+  id: 'saucourt_881_place',
+  name: 'Nibas',
+  from: '0881-08',
+  to: '0881-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'West Francia',
+  summary: 'Louis III defeated the Vikings at Saucourt in August 881; the point marks Nibas, the commune named by the Annales de Normandie.',
+  waypoints: [{ name: 'Nibas', lat: 50.0992257, lng: 1.5881335 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.persee.fr/doc/annor_0003-4134_2003_num_53_4_1453',
+      publisher: 'Annales de Normandie',
+    },
+  ],
+};
+
 const roundSeventySix: EraEpisode = {
   id: 'saucourt-881',
   title: 'Louis III at Saucourt',
   monthLabel: 'August 881',
   events: [battleOfSaucourt881],
-  lines: [],
+  lines: [saucourt881Place],
   figures: [louisIii],
-  links: [],
+  links: [{ lineId: 'saucourt_881_place', eventId: 'battle_of_saucourt_881', at: 0 }],
 };
 
 const baghdad762Place: EraLine = {

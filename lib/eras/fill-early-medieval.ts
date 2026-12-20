@@ -5067,7 +5067,7 @@ export const battleOfSaucourt881: EraEvent = {
   countries: ['West Francia', 'Vikings'],
   figures: ['louis_iii'],
   note: 'Both place a Frankish victory over Vikings at Saucourt in the Vimeu in August 881 and name Louis III. One dates the day to 3 August, sets his brother Carloman beside him, and repeats a chronicle tally of 9,000 dead. The other gives only the month, calls the ground a lieu-dit in the commune of Nibas, and traces his line to Charles the Bald. The day, the brother, the tally, and Nibas stay out of the retelling.',
-  mapNote: 'Saucourt, in the Vimeu, where Louis III of West Francia defeated a Viking force in August 881.',
+  mapNote: 'The point marks Nibas, the commune named in the Annales de Normandie; Wikipedia gives Saucourt-en-Vimeu nearby, so the exact field is not claimed.',
   levels: {
     primary: {
       cause: 'In August 881 Louis III, king of West Francia, brought his army against Vikings who were raiding through the Vimeu.',
