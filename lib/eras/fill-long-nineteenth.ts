@@ -2704,7 +2704,7 @@ export const plevna1877: EraEvent = {
   countries: ['Russia', 'Romania', 'Ottoman Empire'],
   figures: [],
   note: 'One page dates this fighting from July 1877 into December of the same year and fixes a capitulation day, printing the surrender on 10 December 1877 and the failed breakout that preceded it on the night of 9 December; the other page dates only the war, printing 1877-78, and calls the siege lengthy without naming a day at all. Since no month is held in common, the card is dated to the year. The casualty totals rest on the first page alone, 20,600 lost in the September assault and 43,340 surrendered including non-combatants, figures the second page nowhere approaches. That first page also carries strength tables and gun counts for both sides, which the second nowhere gives, so no strength figure is used above, and its account of who commanded each assault is likewise left aside. Also left out are the volunteer troops mustered in Bulgaria, the fighting at the outlying works, the terms handed over at the capitulation, and the monument and museum material one article describes.',
-  mapNote: 'One point at Pleven, the modern spelling of Plevna, a fortified town in northern Bulgaria a few miles east of the Vit River, ringed by the besieging Russian and Romanian armies until its capitulation in December 1877.',
+  mapNote: 'Osman Pasha marched toward Nikopol, found that town already taken, and settled at Plevna, the town now called Pleven.',
   levels: {
     primary: {
       cause: 'A Russian advance from the Danube toward Constantinople stalled at Plevna, where an Ottoman army had dug in, and the first attacks in July 1877 failed.',
@@ -2726,6 +2726,7 @@ export const plevna1877: EraEvent = {
       { url: 'https://en.wikipedia.org/wiki/Siege_of_Plevna', publisher: 'Wikipedia' },
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/topic/Russo-Turkish-wars', publisher: 'Britannica' },
       { url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Pleven', publisher: 'Britannica' },
+      { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Plevna', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
   story: {
     cause: "Men from the north wanted a far city. A walled town stopped them.",
@@ -2736,13 +2737,17 @@ export const plevna1877: EraEvent = {
 
 export const plevna1877Place: EraLine = {
   id: 'plevna_1877_place',
-  name: 'Plevna',
-  from: '1877-07-20',
+  name: 'Nikopol to Plevna',
+  from: '1877-07',
   to: '1877-12-10',
   domain: 'land',
-  mover: 'Russia and Romania',
-  summary: 'From 20 July to 10 December 1877 the Russian and Romanian army closed on Plevna and took the surrender of the Ottoman garrison.',
-  waypoints: [{ name: 'Plevna', lat: 43.409022, lng: 24.6180123 }],
+  routeKind: 'march',
+  mover: 'Ottoman Empire',
+  summary: 'In July 1877 Osman Pasha marched to relieve Nikopol, found that town already taken, and settled his army at Plevna.',
+  waypoints: [
+    { name: 'Nikopol', lat: 43.7070803, lng: 24.8996563 },
+    { name: 'Plevna', lat: 43.409022, lng: 24.6180123 },
+  ],
   sources: plevna1877.sources,
 };
 
@@ -2845,6 +2850,7 @@ export const LONG_NINETEENTH_MAP_LINKS: EraLink[] = [
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 0 },
   { lineId: 'ulundi_1879_place', eventId: 'ulundi_1879', at: 1 },
   { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 0 },
+  { lineId: 'plevna_1877_place', eventId: 'plevna_1877', at: 1 },
   { lineId: 'sinope_1853_place', eventId: 'sinope_1853', at: 0 },
 ];
 
@@ -9023,7 +9029,7 @@ export const landshut1809: EraEvent = {
   countries: ['France', 'Austria'],
   figures: ['napoleon_bonaparte'],
   note: 'Wikipedia dates the battle 21 April 1809 at Landshut in Bavaria and names Johann von Hiller with the Austrians. The 1911 Landshut article says that in April 1809 Napoleon defeated the Austrians there and the town was stormed by his troops, and it calls Landshut a town in the kingdom of Bavaria on the Isar. The day and Hiller’s name are not in that article, so they are omitted. Strengths differ and are omitted. Napoleon already has a life.',
-  mapNote: 'Landshut, the Bavarian town on the Isar where Napoleon’s army defeated the Austrians and stormed the place in April 1809.',
+  mapNote: 'Napoleon’s army stormed Landshut in April 1809, and the fighting then moved on to Eckmühl, the village also called Eggmühl.',
   story: {
     cause: 'Napoleon brought his army to the Bavarian town of Landshut.',
     what: 'In April 1809 his soldiers overcame the Austrians and seized the town.',
@@ -9049,24 +9055,30 @@ export const landshut1809: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Landshut_(1809)', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Landshut', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Napoleonic_Campaigns', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Eckm%C3%BChl', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
 };
 
 export const landshut1809Place: EraLine = {
   id: 'landshut_1809_place',
-  name: 'Landshut',
+  name: 'Landshut to Eggmühl',
   from: '1809-04',
   to: '1809-04',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'In April 1809 Napoleon’s army defeated an Austrian force at Landshut, in Bavaria, and stormed the town.',
-  waypoints: [{ name: 'Landshut', lat: 48.5362170, lng: 12.1516551 }],
+  summary: 'In April 1809 Napoleon’s army stormed Landshut, and the fighting then moved on to Eckmühl, the Bavarian village also called Eggmühl.',
+  waypoints: [
+    { name: 'Landshut', lat: 48.5362170, lng: 12.1516551 },
+    { name: 'Eggmühl', lat: 48.8440160, lng: 12.1824334 },
+  ],
   sources: landshut1809.sources,
 };
 
 export const landshut1809Links: EraLink[] = [
   { lineId: 'landshut_1809_place', eventId: 'landshut_1809', at: 0 },
+  { lineId: 'landshut_1809_place', eventId: 'landshut_1809', at: 1 },
 ];
 export const aboukir1799: EraEvent = {
   id: 'aboukir_1799',
