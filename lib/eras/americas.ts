@@ -417,23 +417,6 @@ const placed = [
   ]
   ),
   place(
-    'alamo_1836_place',
-    'The Alamo',
-    alamo.id,
-    '1836-03-06',
-    'Mexico',
-    'On 6 March 1836 Santa Anna’s army took the Alamo at San Antonio.',
-    29.4260191,
-    -98.4858875,
-    [
-    {
-      url: 'https://www.tshaonline.org/handbook/entries/alamo-battle-of-the',
-      publisher: 'Texas State Historical Association',
-    },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alamo', publisher: 'Wikipedia' },
-  ]
-  ),
-  place(
     'gettysburg_1863_place',
     'Gettysburg',
     gettysburg.id,
@@ -536,7 +519,35 @@ const saratoga1777Links: EraLink[] = [
   { lineId: 'saratoga_1777_place', eventId: 'saratoga_1777', at: 1 },
 ];
 
+const alamo1836March: EraLine = {
+  id: 'alamo_1836_place',
+  name: 'Gonzales to the Alamo',
+  from: '1836-03-06',
+  to: '1836-03-06',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Texas',
+  summary: 'In March 1836 the Gonzales ranging company broke through the Mexican cordon into the Alamo, and on 6 March Santa Anna’s army took the mission.',
+  waypoints: [
+    { name: 'Gonzales', lat: 29.5068721, lng: -97.4496293 },
+    { name: 'The Alamo', lat: 29.4260191, lng: -98.4858875 },
+  ],
+  sources: [
+    {
+      url: 'https://www.tshaonline.org/handbook/entries/alamo-battle-of-the',
+      publisher: 'Texas State Historical Association',
+    },
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Alamo', publisher: 'Wikipedia' },
+  ],
+};
+
+const alamo1836Links: EraLink[] = [
+  { lineId: 'alamo_1836_place', eventId: 'alamo_1836', at: 0 },
+  { lineId: 'alamo_1836_place', eventId: 'alamo_1836', at: 1 },
+];
+
 const earlyMarchIds = new Set(['quebec_1759', 'saratoga_1777']);
+const nineteenthMarchIds = new Set(['alamo_1836']);
 
 export const EARLY_MODERN_LINES: EraLine[] = [
   ...placed
@@ -554,12 +565,18 @@ export const EARLY_MODERN_LINKS: EraLink[] = [
   ...saratoga1777Links,
   ...yorktown1781Links,
 ];
-export const LONG_NINETEENTH_LINES: EraLine[] = placed
-  .filter((item) => nineteenthIds.has(item.link.eventId))
-  .map((item) => item.line);
-export const LONG_NINETEENTH_LINKS: EraLink[] = placed
-  .filter((item) => nineteenthIds.has(item.link.eventId))
-  .map((item) => item.link);
+export const LONG_NINETEENTH_LINES: EraLine[] = [
+  ...placed
+    .filter((item) => nineteenthIds.has(item.link.eventId) && !nineteenthMarchIds.has(item.link.eventId))
+    .map((item) => item.line),
+  alamo1836March,
+];
+export const LONG_NINETEENTH_LINKS: EraLink[] = [
+  ...placed
+    .filter((item) => nineteenthIds.has(item.link.eventId) && !nineteenthMarchIds.has(item.link.eventId))
+    .map((item) => item.link),
+  ...alamo1836Links,
+];
 export const SINCE_1945_LINES: EraLine[] = placed
   .filter((item) => item.link.eventId === falklands.id)
   .map((item) => item.line);
