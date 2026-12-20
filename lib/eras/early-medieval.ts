@@ -988,14 +988,33 @@ const roundFifteen: EraEpisode = {
   links: [{ lineId: 'nahavand_642_place', eventId: 'battle_of_nahavand_642', at: 0 }],
 };
 
+const poson863Place: EraLine = {
+  id: 'poson_863_place',
+  name: 'Kizilirmak',
+  from: '0863-09-03',
+  to: '0863-09-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Byzantine Empire',
+  summary: 'Petronas destroyed the army of Melitene near the Halys (Kızıl) river in 863; the point marks the river, not a town.',
+  waypoints: [{ name: 'Kizilirmak', lat: 40.6908116, lng: 34.7207926 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundSixteen: EraEpisode = {
   id: 'poson-863',
   title: 'The Battle of Poson',
   monthLabel: '3 September 863',
   events: [battleOfPoson863],
-  lines: [],
+  lines: [poson863Place],
   figures: [petronas, umarAlAqta],
-  links: [],
+  links: [{ lineId: 'poson_863_place', eventId: 'battle_of_poson_863', at: 0 }],
 };
 
 const achelous917Place: EraLine = {

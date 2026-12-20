@@ -1749,7 +1749,7 @@ export const battleOfPoson863: EraEvent = {
   countries: ['Byzantine Empire', 'Emirate of Melitene'],
   figures: ['petronas', 'umar_al_aqta'],
   note: "The dated headings and the Britannica article give 3 September 863, Petronas, and the emir of Melitene, also called Malatya. Both say the Arab army was destroyed and Umar killed. The longer narrative also names the fight Lalakaon, says the site has not been identified, and looks near the Halys about 130 kilometres south-east of Amisos. A sentence there has the armies meet on 2 September. Britannica calls the ground Poson, west of the Halys, now the Kızıl, and says the emir had taken Amisus, now Samsun, on the outward march. Michael III, Karbeas, and the Paulicians remain uncertain.",
-  mapNote: 'The fight of 3 September 863 is placed near Poson, by the Halys in northern Asia Minor. The exact ground has not been identified, so no town is marked.',
+  mapNote: 'The point marks the Halys (Kızıl) river, the battlefield region named in 863; the exact ground is not identified, so no town is claimed.',
   levels: {
     primary: {
       cause: "Umar, emir of Melitene, led an Arab army to the Black Sea. On the way home in 863, the general Petronas stood against him near the Halys.",
