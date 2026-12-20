@@ -2379,16 +2379,19 @@ const chaeronea86March: EraLine = {
   ],
 };
 
-const ilerda49Place: EraLine = {
-  id: 'ilerda_49_place',
-  name: 'Ilerda',
+const ilerda49March: EraLine = {
+  id: 'ilerda_49_march',
+  name: 'Massilia to Ilerda',
   from: '-49-07',
   to: '-49-07',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Roman Republic',
-  summary: 'In 49 BC Caesar shut in the Pompeian armies near Ilerda, modern Lleida, on the Sicoris, and received their surrender.',
-  waypoints: [{ name: 'Lleida', lat: 41.6147605, lng: 0.6267842 }],
+  summary: 'In 49 BC Caesar advanced from Massilia through the Pyrenees to Ilerda, where the Pompeian armies surrendered.',
+  waypoints: [
+    { name: 'Massilia', lat: 43.2963986, lng: 5.3777888 },
+    { name: 'Lleida', lat: 41.6147605, lng: 0.6267842 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Ilerda', publisher: 'Wikipedia' },
     { url: 'https://www.historyofwar.org/articles/battles_ilerda.html', publisher: 'History of War' },
@@ -2651,7 +2654,7 @@ export const ROMES_RISE_EVENTS: EraEvent[] = [capua211, tarentum212, perusia41, 
 
 export const ROMES_RISE_FIGURES: EraFigure[] = [pharnaces, aristion, gaiusMarius, luciusCorneliusSulla, aulusHirtius, decimusBrutus, gaiusVibiusPansa, scipioAfricanus, quintusServiliusCaepio, gnaeusMalliusMaximus];
 
-export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, chaeronea86March, ilerda49Place, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
+export const ROMES_RISE_LINES: EraLine[] = [capua211Place, tarentum212Place, perusia41Place, dyrrhachium48March, zela47Place, athens86Place, aquaeSextiae102Place, vercellae101Place, colline82March, mutina43Place, saguntum219Place, ilipa206Place, numantia133Place, gergovia52March, syracuse212Place, trasimene217March, trebia218Place, metaurus207Place, zama202March, philippi42Place, alesia52March, demetriasThermopylae191, carthagoNovaBaecula208, magnesia190Place, arausio105Place, carthago146Place, caesar44Place, catiline63Place, carthagePeace201Place, thapsus46Place, chaeronea86March, ilerda49March, spartacusCapuaVesuviusMarch, crixusGarganus72Place, mutina72Place, nola72Place];
 
 
 export const ROMES_RISE_LINKS: EraLink[] = [
@@ -2696,7 +2699,8 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'gergovia_52_march', eventId: 'avaricum_52', at: 0 },
   { lineId: 'chaeronea_86_march', eventId: 'chaeronea_86', at: 0 },
   { lineId: 'chaeronea_86_march', eventId: 'chaeronea_86', at: 1 },
-  { lineId: 'ilerda_49_place', eventId: 'ilerda_49', at: 0 },
+  { lineId: 'ilerda_49_march', eventId: 'ilerda_49', at: 0 },
+  { lineId: 'ilerda_49_march', eventId: 'ilerda_49', at: 1 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 1 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'vesuvius_73', at: 1 },
