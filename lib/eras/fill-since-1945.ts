@@ -4712,8 +4712,8 @@ export const haiti1994: EraEvent = {
   fronts: ['americas'],
   countries: ['United States', 'Haiti'],
   figures: [],
-  note: 'Wikipedia dates Operation Uphold Democracy from 19 September 1994 and says it was a multinational intervention to remove the military regime led by Raoul Cédras after the 1991 coup, and to restore Jean-Bertrand Aristide. A caption places soldiers at Port-au-Prince airport on the first day. The Office of the Historian says the operation was scheduled for 19 September, that President Clinton insisted it proceed as scheduled, that the invasion forces launched, and that they made an entry on to Haitian soil after the Haitian leadership capitulated in time to avoid bloodshed. It names Port-au-Prince for a ship turned away in October 1993, not for the 1994 landing, so no point is drawn. Cédras is the junta leader in both pages. The meeting with General Shelton on 20 September is on the State Department page only, so no life is added. Bill Clinton is not given a life.',
-  mapNote: 'Haiti, which United States-led forces entered on 19 September 1994 to deal with the military regime.',
+  note: 'Wikipedia dates Operation Uphold Democracy from 19 September 1994 and says the first United States troops began landing at an airfield in Port-au-Prince that morning. The Washington Post, filed from Port-au-Prince on 19 September 1994, says thousands of United States troops landed unopposed in Haiti and occupied the capital, and that the first troops hit the ground at Mais Gate International Airport. The Office of the Historian dates the operation to 19 September and does not name the landing city. Cédras is the junta leader on the Wikipedia page. The meeting with General Shelton on 20 September is on the State Department page only, so no life is added. Bill Clinton is not given a life.',
+  mapNote: 'Port-au-Prince, where United States-led forces landed on 19 September 1994 and occupied the Haitian capital.',
   levels: {
     primary: {
       cause: 'Raoul Cédras led the military regime that had held Haiti since a coup in 1991.',
@@ -4733,6 +4733,7 @@ export const haiti1994: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Operation_Uphold_Democracy', publisher: 'Wikipedia' },
+    { url: 'https://www.washingtonpost.com/archive/politics/1994/09/20/us-troops-find-haiti-calm-military-cooperative/8132e941-84c8-463b-bcb6-bf46681f0000/', publisher: 'The Washington Post' },
     { url: 'https://history.state.gov/milestones/1993-2000/haiti', publisher: 'Office of the Historian' },
   ],
   story: {
@@ -6993,6 +6994,17 @@ const placed = [
     12.0535331,
     -61.7518050,
     grenada1983.sources,
+  ),
+  placePoint(
+    'haiti_1994_place',
+    'Port-au-Prince',
+    'haiti_1994',
+    '1994-09-19',
+    'United States',
+    'On 19 September 1994 United States-led forces landed at Port-au-Prince and occupied the Haitian capital.',
+    18.5473270,
+    -72.3395928,
+    haiti1994.sources,
   ),
 ];
 

@@ -1728,17 +1728,23 @@ export const vienna1683Links: EraLink[] = [
 
 export const ksarElKebir1578Place: EraLine = {
   "id": "ksar_el_kebir_1578_place",
-  "name": "Ksar el Kebir",
+  "name": "Ksar el Kebir to Larache",
   "from": "1578",
   "to": "1578",
   "domain": "land",
+  "routeKind": "march",
   "mover": "Portugal",
-  "summary": "In 1578 the battle of the Three Kings was fought at Ksar el Kebir.",
+  "summary": "In 1578 the battle of the Three Kings was fought near Ksar el Kebir, and the beaten Portuguese fell back toward Larache.",
   "waypoints": [
     {
       "name": "Ksar el Kebir",
       "lat": 34.9990773,
       "lng": -5.8998397
+    },
+    {
+      "name": "Larache",
+      "lat": 35.1950923,
+      "lng": -6.1540287
     }
   ],
   "sources": [
@@ -1747,8 +1753,8 @@ export const ksarElKebir1578Place: EraLine = {
       "publisher": "Wikipedia"
     },
     {
-      "url": "https://www.newworldencyclopedia.org/entry/Portuguese_Empire",
-      "publisher": "New World Encyclopedia"
+      "url": "https://web.archive.org/web/20260507210616id_/https://www.britannica.com/event/Battle-of-the-Three-Kings",
+      "publisher": "Encyclopaedia Britannica"
     }
   ]
 };
@@ -1758,6 +1764,11 @@ export const ksarElKebir1578Links: EraLink[] = [
     "lineId": "ksar_el_kebir_1578_place",
     "eventId": "three_kings_1578",
     "at": 0
+  },
+  {
+    "lineId": "ksar_el_kebir_1578_place",
+    "eventId": "three_kings_1578",
+    "at": 1
   }
 ];
 
@@ -2730,19 +2741,26 @@ export const downs1639: EraEvent = {
 
 export const dover1639Place: EraLine = {
   id: 'dover_1639_place',
-  name: 'Dover',
+  name: 'Dover to Deal',
   from: '1639-10-21',
   to: '1639-10-21',
   domain: 'sea',
-  routeKind: 'site',
+  routeKind: 'corridor',
   mover: 'Netherlands',
-  summary: 'On 21 October 1639 Maarten Tromp’s Dutch fleet attacked Spanish ships in the Downs, off Dover.',
-  waypoints: [{ name: 'Dover', lat: 51.1251275, lng: 1.3134228 }],
-  sources: downs1639.sources,
+  summary: 'On 21 October 1639 Maarten Tromp’s Dutch fleet attacked Spanish ships in the Downs, the anchorage between Dover and Deal.',
+  waypoints: [
+    { name: 'Dover', lat: 51.1251275, lng: 1.3134228 },
+    { name: 'Deal', lat: 51.2239544, lng: 1.4027344 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Downs', publisher: 'Wikipedia' },
+    { url: 'https://www.rmg.co.uk/collections/objects/rmgc-object-136802', publisher: 'Royal Museums Greenwich' },
+  ],
 };
 
 export const dover1639Links: EraLink[] = [
   { lineId: 'dover_1639_place', eventId: 'downs_1639', at: 0 },
+  { lineId: 'dover_1639_place', eventId: 'downs_1639', at: 1 },
 ];
 
 export const afonsoDeAlbuquerque: EraFigure = {
