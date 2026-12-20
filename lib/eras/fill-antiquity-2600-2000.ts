@@ -2211,6 +2211,74 @@ export const gutiansOverrunElam: EraEvent = {
   ],
 };
 
+const irkabDamuMari: EraEvent = {
+  id: 'irkab_damu_mari',
+  date: '-2340',
+  precision: 'year',
+  title: 'Irkab-Damu of Ebla counterattacks Mari',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Ebla', 'Mari'],
+  figures: [],
+  note: "Wikipedia dates the recovery of Ebla under King Irkab-Damu, and his successful counter-offensive against Mari, to about 2340 BC, after a hundred years’ war in which the Mariote king Iblul-Il led Eblaite cities lost in the middle Euphrates region. Britannica prints no year for the Eblaite marches on Mari, but it fixes the height of Ebla’s power at c. 2600–2240 bce, a span that contains the year used here, and it records that twice an Eblaite army marched against Mari and that for a time Ebla ruled the city through a military governor. The year is therefore the one absolute date either record prints for the episode, kept inside the second record’s own span.",
+  mapNote: 'Ebla stood at Tell Mardikh in northwestern Syria, and Irkab-Damu’s counter-offensive set out from that kingdom toward Mari, whose mound lies to the southeast. Neither record prints a battlefield or a stage between the two cities, so the card carries the single point of Ebla.',
+  levels: {
+    primary: {
+      cause: "Mari’s king had taken Eblaite cities in the middle Euphrates region, and the war had gone badly for Ebla.",
+      what: 'Irkab-Damu recovered Ebla, made the kingdom prosperous again, and launched a successful counter-offensive against Mari.',
+      consequence: 'Ebla turned the war around, and one record says the Eblaites marched on Mari twice and once ruled it through a governor.',
+    },
+    secondary: {
+      cause: "The two kingdoms had fought a long war for the middle Euphrates. Mari gained the upper hand under its king, who conquered many Eblaite cities, and Ebla’s first kingdom began to slip. Irkab-Damu’s reign belongs to the turn away from that decline.",
+      what: 'The record places the recovery at about 2340 BC. Under Irkab-Damu, Ebla became prosperous again and launched a successful counter-offensive against Mari, its great commercial rival on the Euphrates to the southeast. The same king concluded a peace and trading treaty with Abarsal.',
+      consequence: 'The counter-offensive turned the war’s momentum. One record says an Eblaite army marched against Mari twice, and that for a time Ebla ruled the city through a military governor. The middle Euphrates rivalry that had cost Ebla its cities now ran the other way.',
+    },
+    university: {
+      cause: 'The dossier for this war is carried by the Ebla archives, and the chronology is a modern reading of them. The kingdom’s history prints a hundred years’ war with Mari beginning toward the end of the first kingdom period, names the Mariote king Iblul-Il among the leaders of the Eblaite cities lost in the middle Euphrates, and then dates the recovery under Irkab-Damu to about 2340 BC. That sequence of loss, recovery, and counter-offensive is the frame of the episode, and its year is the only absolute date either record prints for it.',
+      what: 'The counter-offensive is remembered in two registers. The kingdom’s history gives one king, one recovery, and one prosperous counter-offensive at about 2340 BC, with a peace and trading treaty concluded with Abarsal beside it. Twice an Eblaite army marched against Mari, and for a time Ebla ruled the city through a military governor. Neither text names a battlefield, a season, or a second town between Ebla and Mari, and neither prints a year beside the marches.',
+      consequence: 'The outcome matters less than the shape of the evidence. A kingdom that had lost its cities in the middle Euphrates is shown winning them back within one reign, and the rival it fought is shown governed from Ebla for a time afterwards. The archives that preserve this reversal were themselves baked by the fire that ended the first kingdom, so the war’s record survives because the city that kept it was destroyed.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: "Mari’s king took Ebla’s towns. The war dragged on for years.",
+    what: 'Irkab-Damu fought back and won. He struck at Mari itself.',
+    consequence: 'Ebla rose again. For a time it ruled Mari.',
+  },
+};
+
+const irkabDamuMariPlace: EraLine = {
+  id: 'irkab_damu_mari_place',
+  name: 'Tell Mardikh',
+  from: '-2340',
+  to: '-2340',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ebla',
+  summary:
+    'Ebla lay at the mound of Tell Mardikh in northwestern Syria, and it was from this kingdom that Irkab-Damu’s counter-offensive struck at Mari.',
+  waypoints: [{ name: 'Tell Mardikh', lat: 35.798, lng: 36.798 }],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   sargonElam,
   rimushElam,
@@ -2229,6 +2297,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   naramSinDeified,
   sharKaliSharriAkkad,
   ebla2240,
+  irkabDamuMari,
   gudeaLagash,
   utuHengalGuti,
   urNammuDynasty,
@@ -2651,6 +2720,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   sharKaliSharriEkurNippurPlace,
   gutiansOverrunElamPlace,
   ebla2240Place,
+  irkabDamuMariPlace,
   enmetenaUrlummaPlace,
   urukaginaLagashPlace,
   lugalzagesiLagashPlace,
@@ -2686,6 +2756,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'shulgi_elam_place', eventId: 'shulgi_elam', at: 0 },
   { lineId: 'kutik_inshushinak_2100_place', eventId: 'kutik_inshushinak_2100', at: 0 },
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
+  { lineId: 'irkab_damu_mari_place', eventId: 'irkab_damu_mari', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
