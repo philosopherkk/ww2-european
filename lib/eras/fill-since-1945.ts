@@ -6067,7 +6067,7 @@ export const knin1995: EraEvent = {
   fronts: ['balkans'],
   countries: ['Croatia'],
   figures: [],
-  note: 'Wikipedia dates the capture of Knin to 5 August 1995, calls the offensive Operation Storm, and says it was declared complete on the evening of 7 August. The Washington Post, filed from Zagreb on 5 August 1995, says Croatian army troops captured Knin that day. The Clinton Library finding aid says the capital fell on 5 August and that the operation ran from 4 to 7 August. A flag on the citadel is in the Post and is not in Wikipedia’s capture sentence, so it is not used above. Ante Gotovina is named as a commander on the Wikipedia page. The Post does not give him the capture, so no life is added. Refugee counts are not the same.',
+  note: 'Wikipedia dates the capture of Knin to 5 August 1995, calls the offensive Operation Storm, and says it was declared complete on the evening of 7 August. The Washington Post, filed from Zagreb on 5 August 1995, says Croatian army troops captured Knin that day. The Clinton Library finding aid says the capital fell on 5 August and that the operation ran from 4 to 7 August. Wikipedia and the Clinton Library both place the capture of Bosansko Grahovo just before that fall of Knin. The Post does not name Bosansko Grahovo. A flag on the citadel is in the Post and is not in Wikipedia’s capture sentence, so it is not used above. Ante Gotovina is named as a commander on the Wikipedia page. The Post does not give him the capture, so no life is added. Refugee counts are not the same.',
   mapNote: 'Knin, the Croatian town that the army captured on 5 August 1995, taking it from a breakaway Serb state.',
   story: {
     cause: 'Rebel forces had kept a separate polity seated at Knin.',
@@ -8203,19 +8203,23 @@ const halabja1988PlaceLinks: EraLink[] = [
 
 const knin1995Place: EraLine = {
   id: 'knin_1995_place',
-  name: 'Knin',
+  name: 'Bosansko Grahovo to Knin',
   from: '1995-08-05',
   to: '1995-08-05',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Croatia',
-  summary: 'On 5 August 1995 Croatian troops captured Knin, the capital of a breakaway Serb state.',
-  waypoints: [{ name: 'Knin', lat: 44.0408500, lng: 16.1994330 }],
+  summary: 'Croatian forces took Bosansko Grahovo just before Operation Storm, and on 5 August 1995 they captured Knin.',
+  waypoints: [
+    { name: 'Bosansko Grahovo', lat: 44.1794878, lng: 16.3639977 },
+    { name: 'Knin', lat: 44.0408500, lng: 16.1994330 },
+  ],
   sources: knin1995.sources,
 };
 
 const knin1995PlaceLinks: EraLink[] = [
   { lineId: 'knin_1995_place', eventId: 'knin_1995', at: 0 },
+  { lineId: 'knin_1995_place', eventId: 'knin_1995', at: 1 },
 ];
 
 const mosul2017Place: EraLine = {
