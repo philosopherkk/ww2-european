@@ -3068,14 +3068,27 @@ const roundOneHundredFive: EraEpisode = {
   links: [{ lineId: 'changan_635_place', eventId: 'nestorian_changan_635', at: 0 }],
 };
 
+const edictRothari643Place: EraLine = {
+  id: 'edict_rothari_643_place',
+  name: 'Pavia',
+  from: '0643',
+  to: '0643',
+  domain: 'land',
+  mover: 'Lombards',
+  routeKind: 'site',
+  summary: 'In 643 Rothari’s Lombard law code was accepted at Pavia by an assembly of the army.',
+  waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
+  sources: edictRothari643.sources,
+};
+
 const roundOneHundredSix: EraEpisode = {
   id: 'rothari-643',
   title: 'Rothari codifies the Lombard laws',
   monthLabel: 'Year 643',
   events: [edictRothari643],
-  lines: [],
+  lines: [edictRothari643Place],
   figures: [rothari],
-  links: [],
+  links: [{ lineId: 'edict_rothari_643_place', eventId: 'edict_rothari_643', at: 0 }],
 };
 
 const paulinusNorthumbria627Place: EraLine = {

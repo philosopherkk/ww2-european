@@ -6637,8 +6637,8 @@ export const edictRothari643: EraEvent = {
   fronts: ['italy'],
   countries: ['Lombards'],
   figures: ['rothari'],
-  note: 'The edict page says the code was the first written compilation of Lombard law, codified and promulgated on 22 November 643 by King Rothari in Pavia. The chronology says that in 643 King Rothari codifies the laws of the Lombards. The day in November, the claim that the code was the first, and the city of Pavia stay out of the retelling, because the chronology names no town. The year, the king, and the written laws remain.',
-  mapNote: 'Lombard Italy, where King Rothari codified the laws in 643.',
+  note: 'Wikipedia dates the code to 22 November 643 and places its promulgation at Pavia. The University of Cologne’s Leges Langobardorum also says it was accepted in November 643 in Pavia by an assembly of the army. The chronology dates Rothari’s law code to 643. The year, king, written laws and Pavia are shared; the exact day is kept out of the retelling.',
+  mapNote: 'Pavia, where Rothari’s Lombard law code was accepted in 643.',
   story: {
     cause: 'The Lombards needed their laws put into a written code.',
     what: 'King Rothari codified those laws in the year 643.',
@@ -6664,6 +6664,7 @@ export const edictRothari643: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Edictum_Rothari', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.leges.uni-koeln.de/en/lex/leges-langobardorum/', publisher: 'University of Cologne' },
   ],
 };
 
