@@ -5741,8 +5741,8 @@ export const eagleClaw1980: EraEvent = {
   fronts: ['asia'],
   countries: ['United States', 'Iran'],
   figures: ['jimmy_carter'],
-  note: 'History.com dates the attempt to 24 April 1980, says 52 hostages were held in Tehran, and says eight servicemen died and none of the hostages were freed. It says three of eight helicopters failed and that a helicopter then hit a transport aircraft at a staging area in Iran. Wikipedia dates the attempt to 24 April 1980, says 52 embassy staff were held, and places the first staging ground at Desert One near Tabas, where eight helicopters were sent and five arrived fit to fly. Its summary line counts eight American servicemen killed. Tabas, Desert One, and the collision are not shared as one sentence, so no coordinate is copied. The next day’s press conference is on the History.com page only.',
-  mapNote: 'Iran, where a United States attempt to free hostages held in Tehran failed on 24 April 1980.',
+  note: 'History.com dates the attempt to 24 April 1980, says 52 hostages were held in Tehran, and says eight servicemen died and none of the hostages were freed. It says three of eight helicopters failed and that a helicopter then hit a transport aircraft at a staging area in Iran. Wikipedia dates the attempt to 24 April 1980, says 52 embassy staff were held, and places the first staging ground at Desert One near Tabas, where eight helicopters were sent and five arrived fit to fly. Its summary line counts eight American servicemen killed. Both pages name Tehran as the city where the hostages were held. Tabas, Desert One, and the collision are not shared as one sentence, so those names are not used for the point. The next day’s press conference is on the History.com page only.',
+  mapNote: 'Tehran, where the American hostages were held when a United States rescue attempt failed on 24 April 1980.',
   story: {
     cause: 'Fifty-two American hostages were still held in Tehran.',
     what: 'On 24 April 1980 a rescue mission there was abandoned.',
@@ -8346,6 +8346,23 @@ const tehran1979PlaceLinks: EraLink[] = [
   { lineId: 'tehran_1979_place', eventId: 'iran_1979', at: 0 },
 ];
 
+const tehran1980Place: EraLine = {
+  id: 'tehran_1980_place',
+  name: 'Tehran',
+  from: '1980-04-24',
+  to: '1980-04-24',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 24 April 1980 a United States attempt to rescue hostages held in Tehran failed, and no captive was freed.',
+  waypoints: [{ name: 'Tehran', lat: 35.6892523, lng: 51.3896004 }],
+  sources: eagleClaw1980.sources,
+};
+
+const tehran1980PlaceLinks: EraLink[] = [
+  { lineId: 'tehran_1980_place', eventId: 'eagle_claw_1980', at: 0 },
+];
+
 const entebbe1976Place: EraLine = {
   id: 'entebbe_1976_place',
   name: 'Entebbe',
@@ -8915,6 +8932,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   khankendi2023Place,
   october72023Place,
   sinoVietnamese1979March,
+  tehran1980Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9016,6 +9034,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...khankendi2023PlaceLinks,
   ...october72023PlaceLinks,
   ...sinoVietnamese1979MarchLinks,
+  ...tehran1980PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

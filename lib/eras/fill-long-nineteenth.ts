@@ -2288,13 +2288,17 @@ export const valmy1792Links: EraLink[] = [
 
 export const nile1798Place: EraLine = {
   id: 'nile_1798_place',
-  name: 'Aboukir Bay',
+  name: 'Alexandria to Aboukir Bay',
   from: '1798-08-01',
   to: '1798-08-01',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'French fleet',
   summary: 'On 1 August 1798 Nelson found the French fleet anchored in Aboukir Bay, northeast of Alexandria, and attacked it at once.',
-  waypoints: [{ name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 }],
+  waypoints: [
+    { name: 'Alexandria', lat: 31.1991806, lng: 29.8951716 },
+    { name: 'Aboukir Bay', lat: 31.3203016, lng: 30.0641979 },
+  ],
   sources: [
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_the_Nile',
@@ -2336,6 +2340,7 @@ export const nile1798Voyage: EraLine = {
 
 export const nile1798Links: EraLink[] = [
   { lineId: 'nile_1798_place', eventId: 'nile_1798', at: 0 },
+  { lineId: 'nile_1798_place', eventId: 'nile_1798', at: 1 },
   { lineId: 'nile_1798_voyage', eventId: 'nile_1798', at: 3 },
 ];
 
@@ -8881,8 +8886,8 @@ export const maida1806: EraEvent = {
   fronts: ['italy'],
   countries: ['Britain', 'France'],
   figures: ['john_stuart'],
-  note: 'Wikipedia dates the battle 4 July 1806 outside Maida in Calabria and names Jean Reynier. The 1911 Maida article calls Maida a town of Calabria in the province of Catanzaro, and says that in 1806 British troops under Sir John Stuart defeated the French under Regnier on the plain of Maida. The day, the word plain, the title Sir, and the spellings Reynier and Regnier are not shared, so the battle uses 1806, Maida, and John Stuart. Strengths differ and are omitted.',
-  mapNote: 'Maida in Calabria, where John Stuart’s British troops defeated a French force in 1806.',
+  note: 'Wikipedia dates the battle 4 July 1806 outside Maida in Calabria and names Jean Reynier. It says a British force under Major-General John Stuart sailed from Messina on 27 June. British Battles says that, on hearing of the departure of Stuart’s fleet from Messina, Reynier marched to Maida, and that the battle was fought on 4 July 1806. The 1911 Maida article calls Maida a town of Calabria in the province of Catanzaro, and says that in 1806 British troops under Sir John Stuart defeated the French under Regnier on the plain of Maida. The day, the word plain, the title Sir, and the spellings Reynier and Regnier are not shared, so the battle uses 1806, Maida, and John Stuart. Strengths differ and are omitted.',
+  mapNote: 'John Stuart’s British force left Messina and fought at Maida in Calabria in 1806.',
   story: {
     cause: 'John Stuart led British soldiers to Maida in Calabria.',
     what: 'In 1806 those soldiers defeated the French force there.',
@@ -8908,6 +8913,7 @@ export const maida1806: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Maida', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Maida', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.britishbattles.com/napoleonic-wars/battle-of-maida/', publisher: 'BritishBattles' },
   ],
 };
 
@@ -8931,19 +8937,23 @@ export const johnStuart: EraFigure = {
 
 export const maida1806Place: EraLine = {
   id: 'maida_1806_place',
-  name: 'Maida',
+  name: 'Messina to Maida',
   from: '1806',
   to: '1806',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Britain',
-  summary: 'In 1806 John Stuart’s British troops defeated a French force at Maida, in Calabria.',
-  waypoints: [{ name: 'Maida', lat: 38.8588409, lng: 16.3648239 }],
+  summary: 'In 1806 John Stuart’s British force left Messina and defeated a French army at Maida, in Calabria.',
+  waypoints: [
+    { name: 'Messina', lat: 38.1937571, lng: 15.5542082 },
+    { name: 'Maida', lat: 38.8588409, lng: 16.3648239 },
+  ],
   sources: maida1806.sources,
 };
 
 export const maida1806Links: EraLink[] = [
   { lineId: 'maida_1806_place', eventId: 'maida_1806', at: 0 },
+  { lineId: 'maida_1806_place', eventId: 'maida_1806', at: 1 },
 ];
 
 export const saalfeld1806: EraEvent = {
