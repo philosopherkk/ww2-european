@@ -3038,14 +3038,27 @@ const roundOneHundredTwo: EraEpisode = {
   links: [{ lineId: 'seville_619_place', eventId: 'second_council_seville_619', at: 0 }],
 };
 
+const councilOfCharroux989Place: EraLine = {
+  id: 'council_of_charroux_989_place',
+  name: 'Charroux',
+  from: '0989',
+  to: '0989',
+  domain: 'land',
+  mover: 'France',
+  routeKind: 'site',
+  summary: 'In 989 the Council of Charroux proclaimed the Peace of God at Charroux in Vienne.',
+  waypoints: [{ name: 'Charroux', lat: 46.1435684, lng: 0.4047570 }],
+  sources: councilOfCharroux989.sources,
+};
+
 const roundOneHundredThree: EraEpisode = {
   id: 'charroux-989',
   title: 'The Peace of God at Charroux',
   monthLabel: 'Year 989',
   events: [councilOfCharroux989],
-  lines: [],
+  lines: [councilOfCharroux989Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'council_of_charroux_989_place', eventId: 'council_of_charroux_989', at: 0 }],
 };
 
 const althing930Place: EraLine = {
