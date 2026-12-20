@@ -1499,7 +1499,7 @@ export const vouille507: EraEvent = {
   countries: ['Franks', 'Visigoths'],
   figures: ['clovis_i'],
   note: "The year is 507. Gregory of Tours, writing more than fifty years later, sets the meeting on the plain of Vouillé ten miles from Poitiers and says Clovis slew Alaric. Later retellings call that killing an allegation. Encyclopaedia Britannica records the older name Vouillé for Campus Vogladensis and notes that the field is now often placed at Voulon, also near Poitiers. Anastasius afterwards granted an honorary consulship.",
-  mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis; Toulouse lies to the south. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
+  mapNote: 'The corridor links Vouillé and Poitiers; Vouillé and Voulon remain alternative sites near Poitiers.',
   levels: {
     primary: {
       cause: "Clovis treated Arian worship as a pretext for war and led a Frankish host to seize Aquitaine, the wealthy province Alaric II ruled.",

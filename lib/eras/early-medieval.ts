@@ -857,17 +857,23 @@ const roundTen: EraEpisode = {
 
 const vouille507Place: EraLine = {
   id: 'vouille_507_place',
-  name: 'Vouille',
+  name: 'Vouillé–Poitiers',
   from: '0507',
   to: '0507',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Franks',
-  summary: 'The plain near Poitiers the sources call Campus Vogladensis, where in 507 the Frankish king Clovis I defeated and killed the Visigothic king Alaric II.',
-  waypoints: [{ name: 'Vouille', lat: 46.6390289, lng: 0.1658769 }],
+  summary: 'The corridor links Vouillé and Poitiers; Vouillé and Voulon remain alternative sites near Poitiers.',
+  waypoints: [
+    { name: 'Vouillé', lat: 46.6390289, lng: 0.1658769 },
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.3401960 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vouille', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Alaric-II', publisher: 'Britannica' },
-    { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
+    {
+      url: 'https://web.archive.org/web/2024/https://www.britannica.com/biography/Clovis-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
   ],
 };
 
@@ -878,7 +884,10 @@ const roundEleven: EraEpisode = {
   events: [vouille507],
   lines: [vouille507Place],
   figures: [],
-  links: [{ lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 }],
+  links: [
+    { lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 },
+    { lineId: 'vouille_507_place', eventId: 'vouille_507', at: 1 },
+  ],
 };
 
 const siegeOfAmorium838Place: EraLine = {
