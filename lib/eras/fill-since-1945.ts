@@ -6418,8 +6418,8 @@ export const baghuz2019: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Syria'],
   figures: [],
-  note: 'Wikipedia says the Syrian Democratic Forces declared final victory over the Islamic State in Baghuz Fawqani on 23 March, and the article dates that day in 2019. The BBC report of 23 March 2019 says those forces were raising victory flags in Baghuz, which it calls the last stronghold, and records a declaration of territorial defeat that Saturday. Mazloum Kobani confirms the victory on the BBC page. The Wikipedia sentence of the declaration does not name him, so no life is added. Donald Trump already has a life. A search for Baghuz returned two settlements, Baghuz tahtani and Al-Baghuz Fouqani. The BBC page does not say Fawqani, so no coordinate is copied.',
-  mapNote: 'Baghuz, in eastern Syria, where Kurdish-led forces declared the end of Islamic State territory on 23 March 2019.',
+  note: 'Wikipedia says the Syrian Democratic Forces declared final victory over the Islamic State in Baghuz Fawqani on 23 March, and the article dates that day in 2019. The BBC report of 23 March 2019 says those forces were raising victory flags in Baghuz, which it calls the last stronghold, and records a declaration of territorial defeat that Saturday. A Central Command reprint names the same last ground Baghuz Faqwani. Mazloum Kobani confirms the victory on the BBC page. The Wikipedia sentence of the declaration does not name him, so no life is added. Donald Trump already has a life. Fawqani, Faqwani, and Fouqani are spellings of the upper Baghuz town.',
+  mapNote: 'Al-Baghuz Fouqani, the upper Baghuz town in eastern Syria, where Kurdish-led forces declared the end of Islamic State territory on 23 March 2019.',
   story: {
     cause: 'Islamic State fighters still held a last patch of land in Syria.',
     what: 'On 23 March 2019 Kurdish-led forces declared victory at Baghuz.',
@@ -6444,9 +6444,28 @@ export const baghuz2019: EraEvent = {
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Baghuz_Fawqani', publisher: 'Wikipedia' },
-    { url: 'https://www.bbc.com/news/world-middle-east-47678157', publisher: 'BBC' }
+    { url: 'https://www.bbc.com/news/world-middle-east-47678157', publisher: 'BBC' },
+    { url: 'https://www.globalsecurity.org/military/library/news/2019/03/mil-190325-centcom02.htm', publisher: 'U.S. Central Command' },
   ],
 };
+
+const baghuz2019Place: EraLine = {
+  id: 'baghuz_2019_place',
+  name: 'Al-Baghuz Fouqani',
+  from: '2019-03-23',
+  to: '2019-03-23',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Syrian Democratic Forces',
+  summary: 'On 23 March 2019 the Syrian Democratic Forces declared victory over Islamic State at Al-Baghuz Fouqani, the last town the group held in Syria.',
+  waypoints: [{ name: 'Al-Baghuz Fouqani', lat: 34.4645824, lng: 40.9450740 }],
+  sources: baghuz2019.sources,
+};
+
+const baghuz2019PlaceLinks: EraLink[] = [
+  { lineId: 'baghuz_2019_place', eventId: 'baghuz_2019', at: 0 },
+];
+
 const placed = [
   placePoint(
     'sarajevo_1992_place',
@@ -8970,6 +8989,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   tehran1980Place,
   imjin1951Place,
   kashmir1965Place,
+  baghuz2019Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9074,6 +9094,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...tehran1980PlaceLinks,
   ...imjin1951PlaceLinks,
   ...kashmir1965PlaceLinks,
+  ...baghuz2019PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
