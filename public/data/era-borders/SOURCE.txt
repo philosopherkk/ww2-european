@@ -1,0 +1,4 @@
+Historical boundaries of world countries and cultural regions: André Ourednik and contributors, historical-basemaps (GPL-3.0), https://github.com/aourednik/historical-basemaps
+Licence: GNU General Public License v3.0
+https://github.com/aourednik/historical-basemaps/blob/master/LICENSE
+Polygons simplified for world-scale display. Boundaries remain approximate.

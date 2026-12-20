@@ -3,8 +3,10 @@
 import { Fragment, memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   CircleMarker,
+  GeoJSON,
   MapContainer,
   Marker,
+  Pane,
   Polyline,
   Popup,
   TileLayer,
@@ -12,8 +14,16 @@ import {
   useMap,
 } from 'react-leaflet';
 import L from 'leaflet';
-import { ChevronDown, ListTree } from 'lucide-react';
+import { ChevronDown, Layers, ListTree } from 'lucide-react';
 import { REGION_BY_ID } from '@/lib/regions';
+import {
+  ERA_BORDER_MANIFEST_URL,
+  ERA_BORDER_NOTE,
+  eraRealmFill,
+  nearestEraBorderSnapshot,
+  type EraBorderCollection,
+  type EraBorderManifest,
+} from '@/lib/eras/era-borders';
 import type { EraEventSummary } from '@/lib/eras/period-summary';
 import type { EraLine, EraLink, EraRouteKind } from '@/lib/eras/types';
 
@@ -227,6 +237,7 @@ function EraMap({
   extent,
   box = null,
   tourLineIds = [],
+  year = null,
   onPickEvent,
 }: {
   lines: EraLine[];
@@ -238,11 +249,17 @@ function EraMap({
   box?: [[number, number], [number, number]] | null;
   /** Lines of the guided tour up to the current stop. The last id is the one in view. */
   tourLineIds?: readonly string[];
+  /** Year on the era slider, used to pick the nearest historical-realm snapshot. */
+  year?: number | null;
   onPickEvent: (id: string) => void;
 }) {
   const [hoverLineId, setHoverLineId] = useState<string | null>(null);
   const [openLineId, setOpenLineId] = useState<string | null>(null);
   const [keyOpen, setKeyOpen] = useState(false);
+  const [realmsOn, setRealmsOn] = useState(false);
+  const [realmManifest, setRealmManifest] = useState<EraBorderManifest | null>(null);
+  const [realmData, setRealmData] = useState<EraBorderCollection | null>(null);
+  const [realmError, setRealmError] = useState<string | null>(null);
 
   const eventById = useMemo(() => new Map(events.map((e) => [e.id, e])), [events]);
   const linkAt = useMemo(() => linkAtIndex(links), [links]);
@@ -381,6 +398,54 @@ function EraMap({
   const handleMouseOver = useCallback((id: string) => setHoverLineId(id), []);
   const handleMouseOut = useCallback(() => setHoverLineId(null), []);
 
+  useEffect(() => {
+    let cancelled = false;
+    fetch(ERA_BORDER_MANIFEST_URL)
+      .then((r) => {
+        if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
+        return r.json();
+      })
+      .then((json: EraBorderManifest) => {
+        if (!cancelled) setRealmManifest(json);
+      })
+      .catch((e: unknown) => {
+        if (!cancelled) setRealmError(e instanceof Error ? e.message : String(e));
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const realmSnapshot = useMemo(() => {
+    if (year == null || !realmManifest) return null;
+    return nearestEraBorderSnapshot(year, realmManifest.snapshots);
+  }, [year, realmManifest]);
+
+  useEffect(() => {
+    if (!realmsOn || !realmSnapshot) return;
+    let cancelled = false;
+    fetch(realmSnapshot.file)
+      .then((r) => {
+        if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
+        return r.json();
+      })
+      .then((json: EraBorderCollection) => {
+        if (!cancelled) {
+          setRealmData(json);
+          setRealmError(null);
+        }
+      })
+      .catch((e: unknown) => {
+        if (!cancelled) setRealmError(e instanceof Error ? e.message : String(e));
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [realmsOn, realmSnapshot]);
+
+  const visibleRealms =
+    realmsOn && realmSnapshot && realmData && realmData.year === realmSnapshot.year ? realmData : null;
+
   const center: [number, number] = yearPoints[0] ?? EUROPE_DEFAULT;
   const zoom = yearPoints.length > 0 ? 6 : 4;
   const showKey =
@@ -399,6 +464,31 @@ function EraMap({
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         />
+        {visibleRealms && realmSnapshot && (
+          <Pane name="era-realms" style={{ zIndex: 350 }}>
+            <GeoJSON
+              key={realmSnapshot.file}
+              data={visibleRealms as unknown as GeoJSON.GeoJsonObject}
+              style={(feature) => {
+                const subject = String(feature?.properties?.subject ?? feature?.properties?.name ?? 'Realm');
+                const fill = eraRealmFill(subject);
+                return {
+                  color: fill,
+                  weight: 1,
+                  opacity: 0.7,
+                  fillColor: fill,
+                  fillOpacity: 0.18,
+                };
+              }}
+              onEachFeature={(feature, layer) => {
+                const name = String(feature.properties?.name ?? 'Realm');
+                const subject = String(feature.properties?.subject ?? name);
+                const label = subject !== name ? `${name} · ${subject}` : name;
+                layer.bindTooltip(label, { sticky: true });
+              }}
+            />
+          </Pane>
+        )}
         <Frame
           extent={extent}
           box={box}
@@ -566,6 +656,31 @@ function EraMap({
           );
         })}
       </MapContainer>
+
+      <div className="absolute right-2 top-2 z-[450] flex max-w-[min(70%,14rem)] flex-col items-end gap-1">
+        <button
+          type="button"
+          onClick={() => setRealmsOn((v) => !v)}
+          aria-pressed={realmsOn}
+          className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium shadow-sm backdrop-blur ${
+            realmsOn
+              ? 'border-stone-800 bg-stone-800 text-white'
+              : 'border-stone-300 bg-white/95 text-stone-800 hover:bg-stone-100'
+          }`}
+        >
+          <Layers size={14} aria-hidden />
+          <span>Realms</span>
+        </button>
+        {realmsOn && (
+          <p className="rounded-lg border border-stone-300 bg-white/95 px-2 py-1.5 text-[11px] leading-snug text-stone-700 shadow-sm backdrop-blur">
+            {realmSnapshot
+              ? `${realmSnapshot.label}. ${ERA_BORDER_NOTE}`
+              : realmError
+                ? 'Historical realms could not be loaded.'
+                : 'Loading historical realms…'}
+          </p>
+        )}
+      </div>
 
       {showKey && (
         <div className="absolute bottom-2 left-2 z-[450] max-w-[min(80%,16rem)]">

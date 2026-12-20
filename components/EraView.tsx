@@ -883,6 +883,7 @@ export default function EraView({
                 extent={extent}
                 box={cameraBox}
                 tourLineIds={tourLineIds}
+                year={year ?? null}
                 onPickEvent={openEvent}
               />
               <ContinentLabels
