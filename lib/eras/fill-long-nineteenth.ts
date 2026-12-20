@@ -6699,19 +6699,23 @@ export const friedland1807: EraEvent = {
 
 export const friedland1807Place: EraLine = {
   id: 'friedland_1807_place',
-  name: 'Pravdinsk',
-  from: '1807-06-14',
+  name: 'Eylau to Friedland',
+  from: '1807-02-08',
   to: '1807-06-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 14 June 1807 Napoleon’s French army defeated Bennigsen’s Russians at Friedland, the town now called Pravdinsk.',
-  waypoints: [{ name: 'Pravdinsk', lat: 54.4462998, lng: 21.0183439 }],
+  summary: 'After the unfinished fight at Preussisch Eylau, Napoleon’s French army defeated Bennigsen’s Russians at Friedland on 14 June 1807.',
+  waypoints: [
+    { name: 'Bagrationovsk', lat: 54.3868191, lng: 20.6405124 },
+    { name: 'Pravdinsk', lat: 54.4462998, lng: 21.0183439 },
+  ],
   sources: friedland1807.sources,
 };
 
 export const friedland1807Links: EraLink[] = [
   { lineId: 'friedland_1807_place', eventId: 'friedland_1807', at: 0 },
+  { lineId: 'friedland_1807_place', eventId: 'friedland_1807', at: 1 },
 ];
 
 export const bennigsen: EraFigure = {
@@ -7053,19 +7057,23 @@ export const eylau1807: EraEvent = {
 
 export const eylau1807Place: EraLine = {
   id: 'eylau_1807_place',
-  name: 'Bagrationovsk',
+  name: 'Eylau to Friedland',
   from: '1807-02-07',
-  to: '1807-02-08',
+  to: '1807-06-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 7 and 8 February 1807 Napoleon’s army met Bennigsen’s Russians at Preussisch Eylau, the town now called Bagrationovsk.',
-  waypoints: [{ name: 'Bagrationovsk', lat: 54.3868191, lng: 20.6405124 }],
+  summary: 'On 7 and 8 February 1807 Napoleon’s army met Bennigsen’s Russians at Preussisch Eylau, and the French later defeated that army at Friedland.',
+  waypoints: [
+    { name: 'Bagrationovsk', lat: 54.3868191, lng: 20.6405124 },
+    { name: 'Pravdinsk', lat: 54.4462998, lng: 21.0183439 },
+  ],
   sources: eylau1807.sources,
 };
 
 export const eylau1807Links: EraLink[] = [
   { lineId: 'eylau_1807_place', eventId: 'eylau_1807', at: 0 },
+  { lineId: 'eylau_1807_place', eventId: 'eylau_1807', at: 1 },
 ];
 
 export const murat: EraFigure = {

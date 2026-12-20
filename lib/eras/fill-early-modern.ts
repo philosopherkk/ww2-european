@@ -2900,14 +2900,18 @@ export const rhodes1522: EraEvent = {
 
 export const rhodes1522Place: EraLine = {
   id: 'rhodes_1522_place',
-  name: 'Rhodes',
-  from: '1522',
+  name: 'Belgrade to Rhodes',
+  from: '1521',
   to: '1522',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Ottoman Empire',
   summary:
-    'In 1522 an Ottoman army and fleet besieged Rhodes for six months, and the knights withdrew under honourable terms.',
-  waypoints: [{ name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 }],
+    'After taking Belgrade in 1521, an Ottoman army and fleet besieged Rhodes in 1522, and the knights withdrew under honourable terms.',
+  waypoints: [
+    { name: 'Belgrade', lat: 44.8153318, lng: 20.4456588 },
+    { name: 'Rhodes', lat: 36.4437233, lng: 28.2273690 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)', publisher: 'Wikipedia' },
     { url: 'https://www.newworldencyclopedia.org/entry/Suleiman_the_Magnificent', publisher: 'New World Encyclopedia' },
@@ -2915,7 +2919,10 @@ export const rhodes1522Place: EraLine = {
   ],
 };
 
-export const rhodes1522Links: EraLink[] = [{ lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 0 }];
+export const rhodes1522Links: EraLink[] = [
+  { lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 0 },
+  { lineId: 'rhodes_1522_place', eventId: 'rhodes_1522', at: 1 },
+];
 
 export const narva1700: EraEvent = {
   id: 'narva_1700',
