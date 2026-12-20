@@ -2279,7 +2279,69 @@ const irkabDamuMariPlace: EraLine = {
   ],
 };
 
+export const enshakushanaKish: EraEvent = {
+  id: 'enshakushana_kish',
+  date: '-2350',
+  precision: 'year',
+  title: 'Enshakushana destroys Kish and takes its king prisoner',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Uruk', 'Kish', 'Akshak'],
+  figures: [],
+  note: 'Wikipedia’s Sargon history dates Enshakushana to about 2350 BCE and credits him with conquering Kish and Akshak. The ARCANE chronology records his destruction of Kish and the capture of its king, and separately names the destruction of Akshak. The year 2350 BCE is the shelf date printed for Enshakushana, not a witnessed day of battle.',
+  mapNote: 'Kish stands for the city Enshakushana destroyed and whose king he took prisoner; Akshak was also destroyed, but no ordered road between the two cities survives, so the map keeps a single point at Kish.',
+  levels: {
+    primary: {
+      cause: 'Kish ruled northern Mesopotamia, and Uruk’s king Enshakushana sought to break its power.',
+      what: 'He conquered Kish and Akshak, took the king of Kish prisoner, and destroyed both cities.',
+      consequence: 'Uruk’s realm grew, and the fall of Kish weakened the old royal house of the north.',
+    },
+    secondary: {
+      cause: 'Kish had dominated northern Mesopotamia since the early dynastic period, while Uruk expanded under Enshakushana. The two cities were rivals for control of the rivers and the roads between them, and Enshakushana turned that rivalry into conquest.',
+      what: 'Enshakushana besieged Kish and took Enbieshtar, its king, prisoner. The same tradition also names Akshak as destroyed by Uruk’s ruler, so the campaign broke two powerful centres rather than one border town.',
+      consequence: 'Uruk emerged with a larger kingdom and Kish lost its old supremacy. The king of Kish became a prisoner, and the northern political order passed into the hands of Uruk’s rulers.',
+    },
+    university: {
+      cause: 'The conquest of Kish belongs to the formation of the first large territorial kingdoms in Mesopotamia. Kish had long been the northern power, but Uruk under Enshakushana claimed a wider realm. The chronology places him before Lugalzagesi and Sargon, when the old city league was giving way to personal hegemony. Its archives preserve the campaign through year-names rather than a battlefield narrative.',
+      what: 'Enshakushana destroyed Kish, captured Enbieshtar, and also destroyed Akshak. The year-names record the siege of Kish and the defeat of Akkad, while the later king lists place Enshakushana at about 2350 BCE. No single battlefield or road is given, so the episode is treated as a conquest of the northern cities rather than a precisely located battle.',
+      consequence: 'The result was a larger Uruk realm and the end of Kish’s old dominance. Enbieshtar’s capture made the victory personal, while Akshak’s destruction showed how far the campaign reached. Later rulers inherited the new order, and the old Kish dynasty did not regain its former supremacy. The change mattered because northern Mesopotamia now answered to a king of Uruk rather than to Kish itself.',
+    },
+  },
+  story: {
+    cause: 'Kish ruled the north. Uruk’s king wanted its crown.',
+    what: 'Enshakushana beat Kish. He took its king prisoner.',
+    consequence: 'Uruk grew stronger. Kish lost its old power.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+const enshakushanaKishPlace: EraLine = {
+  id: 'enshakushana_kish_place',
+  name: 'Kish',
+  from: '-2350',
+  to: '-2350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Uruk',
+  summary: 'Enshakushana destroyed Kish and took its king prisoner, while the same campaign also brought down Akshak.',
+  waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  enshakushanaKish,
   sargonElam,
   rimushElam,
   manishtushuNineveh,
@@ -2710,6 +2772,7 @@ const gutiansOverrunElamPlace: EraLine = {
 };
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  enshakushanaKishPlace,
   sargonElamPlace,
   rimushElamPlace,
   manishtushuNinevehPlace,
@@ -2749,6 +2812,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'enshakushana_kish_place', eventId: 'enshakushana_kish', at: 0 },
   { lineId: 'sargon_elam_place', eventId: 'sargon_elam', at: 0 },
   { lineId: 'rimush_elam_place', eventId: 'rimush_elam', at: 0 },
   { lineId: 'manishtushu_nineveh_place', eventId: 'manishtushu_nineveh', at: 0 },
