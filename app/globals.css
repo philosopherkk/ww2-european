@@ -70,8 +70,25 @@ body {
   animation: campaign-march 2.4s linear infinite;
 }
 
+@keyframes era-chevron-nudge {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    filter: drop-shadow(0 0 3px rgba(28, 25, 23, 0.45));
+  }
+}
+
+.era-map-chevron {
+  animation: era-chevron-nudge 1.8s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .leaflet-overlay-pane path[stroke-dasharray] {
+    animation: none;
+  }
+  .era-map-chevron {
     animation: none;
   }
 }

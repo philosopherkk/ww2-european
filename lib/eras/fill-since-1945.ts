@@ -3532,8 +3532,8 @@ export const imjin1951: EraEvent = {
   fronts: ['asia'],
   countries: ['United Kingdom', 'China'],
   figures: ['james_carne'],
-  note: 'Wikipedia dates the battle 22–25 April 1951, calls it the Battle of Solma-ri, and says Lieutenant-Colonel James P. Carne ordered the Gloucestershire companies towards the British lines on the morning of 25 April, after which the rest of the battalion surrendered and were taken prisoner, including Carne. The National Army Museum gives the same span of dates, says Chinese infantry waded the Imjin on the night of 22 April, and says that after the other battalions withdrew the Glosters, still encircled, received permission to break out and that most were captured. The morning order, Carne’s own capture, and the Korean place-name are not in both, so the life keeps the command of the battalion. Hill 235 is a hill, not a town. Seoul is the city the offensive was meant to reach. No line is drawn.',
-  mapNote: 'The Imjin River in Korea, which Chinese infantry crossed on the night of 22 April 1951 during an offensive aimed at Seoul.',
+  note: 'Wikipedia dates the battle 22–25 April 1951, calls it the Battle of Solma-ri, and says Lieutenant-Colonel James P. Carne ordered the Gloucestershire companies towards the British lines on the morning of 25 April, after which the rest of the battalion surrendered and were taken prisoner, including Carne. The National Army Museum gives the same span of dates, says Chinese infantry waded the Imjin on the night of 22 April, and says that after the other battalions withdrew the Glosters, still encircled, received permission to break out and that most were captured. The U.S. Army Center of Military History places the isolated Gloster battalion at Solma-ri. The morning order, Carne’s own capture, and the Korean place-name are not in the museum prose, so the life keeps the command of the battalion. Hill 235 is a hill, not a town. Seoul is the city the offensive was meant to reach.',
+  mapNote: 'Solma-ri, the Korean village of the Gloucestershire stand after Chinese infantry crossed the Imjin on the night of 22 April 1951.',
   levels: {
     primary: {
       cause: 'A Chinese spring offensive in Korea was meant to break the United Nations line and push the front back towards Seoul.',
@@ -3554,6 +3554,7 @@ export const imjin1951: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Imjin_River', publisher: 'Wikipedia' },
     { url: 'https://www.nam.ac.uk/explore/battle-imjin', publisher: 'National Army Museum' },
+    { url: 'https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/korea/ebb/ch23.htm', publisher: 'U.S. Army Center of Military History' },
   ],
   story: {
     cause: "China’s spring push aimed to crack the United Nations line. Commanders hoped to shove the front back toward Seoul.",
@@ -8811,6 +8812,23 @@ const october72023PlaceLinks: EraLink[] = [
   { lineId: 'october_7_2023_place', eventId: 'october_7_2023', at: 0 },
 ];
 
+const imjin1951Place: EraLine = {
+  id: 'imjin_1951_place',
+  name: 'Solma-ri',
+  from: '1951-04-22',
+  to: '1951-04-25',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'China',
+  summary: 'From 22 to 25 April 1951 Chinese infantry crossed the Imjin and surrounded the Gloucestershire battalion at Solma-ri.',
+  waypoints: [{ name: 'Solma-ri', lat: 37.9392313, lng: 126.9452540 }],
+  sources: imjin1951.sources,
+};
+
+const imjin1951PlaceLinks: EraLink[] = [
+  { lineId: 'imjin_1951_place', eventId: 'imjin_1951', at: 0 },
+];
+
 const sinoVietnamese1979March: EraLine = {
   id: 'dong_dang_lang_son_1979_march',
   name: 'Đồng Đăng to Lạng Sơn',
@@ -8933,6 +8951,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   october72023Place,
   sinoVietnamese1979March,
   tehran1980Place,
+  imjin1951Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9035,6 +9054,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...october72023PlaceLinks,
   ...sinoVietnamese1979MarchLinks,
   ...tehran1980PlaceLinks,
+  ...imjin1951PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

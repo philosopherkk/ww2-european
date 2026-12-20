@@ -873,7 +873,7 @@ export default function EraView({
         )}
         <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,1.15fr)_minmax(340px,0.9fr)] lg:items-start lg:gap-4">
           <section aria-label="Map" className="lg:sticky lg:top-24">
-            <div className="relative h-[280px] overflow-hidden rounded-xl border border-stone-300 bg-white sm:h-[360px] lg:h-[520px]">
+            <div className="relative h-[320px] overflow-hidden rounded-xl border border-stone-300 bg-white sm:h-[380px] lg:h-[520px]">
               <EraMap
                 lines={lines}
                 links={links}

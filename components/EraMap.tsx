@@ -41,7 +41,7 @@ const MOVER_PALETTE = [
 
 const AMERICA_BOUNDS = REGION_BY_ID.america.bounds;
 const EUROPE_DEFAULT: [number, number] = [50, 10];
-const HOVER_WEIGHT = 18;
+const HOVER_WEIGHT = 22;
 
 export type EraMapExtent = 'auto' | 'america' | 'asia' | 'africa' | 'oceania' | 'world';
 
@@ -150,8 +150,43 @@ function bearingDeg(a: [number, number], b: [number, number]): number {
 function arrowIcon(color: string, deg: number, opacity: number): L.DivIcon {
   const rounded = Math.round(deg / 3) * 3;
   const op = opacity < 0.5 ? '0.35' : '1';
-  const html = `<span style="position:absolute;transform:translate(-50%,-50%) rotate(${rounded}deg);opacity:${op};pointer-events:none;display:block;width:16px;height:16px"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1 L14 13 L8 10 L2 13 Z" fill="${color}" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>`;
+  const html = `<span class="era-map-chevron" style="position:absolute;transform:translate(-50%,-50%) rotate(${rounded}deg);opacity:${op};pointer-events:none;display:block;width:18px;height:18px"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1 L14 13 L8 10 L2 13 Z" fill="${color}" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/></svg></span>`;
   return cachedDivIcon(html);
+}
+
+/** Places evenly spaced chevrons along a march so direction stays readable after pan and zoom. */
+function marchChevrons(path: [number, number][]): { pos: [number, number]; deg: number }[] {
+  if (path.length < 2) return [];
+  const segs: { a: [number, number]; b: [number, number]; len: number }[] = [];
+  let total = 0;
+  for (let i = 0; i < path.length - 1; i += 1) {
+    const a = path[i];
+    const b = path[i + 1];
+    const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (len <= 0) continue;
+    segs.push({ a, b, len });
+    total += len;
+  }
+  if (total <= 0 || segs.length === 0) return [];
+  const count = path.length === 2 ? 2 : Math.min(4, Math.max(2, path.length - 1));
+  const out: { pos: [number, number]; deg: number }[] = [];
+  for (let n = 1; n <= count; n += 1) {
+    const target = (total * n) / (count + 1);
+    let walked = 0;
+    for (const seg of segs) {
+      if (walked + seg.len < target && seg !== segs[segs.length - 1]) {
+        walked += seg.len;
+        continue;
+      }
+      const t = Math.min(1, Math.max(0, (target - walked) / seg.len));
+      out.push({
+        pos: [seg.a[0] + (seg.b[0] - seg.a[0]) * t, seg.a[1] + (seg.b[1] - seg.a[1]) * t],
+        deg: bearingDeg(seg.a, seg.b),
+      });
+      break;
+    }
+  }
+  return out;
 }
 
 function stepPinIcon(label: string, color: string, active: boolean): L.DivIcon {
@@ -280,18 +315,7 @@ function EraMap({
         const linkedEvents = linkedEventIds
           .map((id) => eventById.get(id))
           .filter((ev): ev is EraEventSummary => Boolean(ev));
-        let arrowPos: [number, number] | null = null;
-        let arrowDeg = 0;
-        if (routeKind === 'march' && renderPath.length >= 2) {
-          const pLast = renderPath[renderPath.length - 1];
-          const pPrev = renderPath[renderPath.length - 2];
-          const frac = renderPath.length === 2 ? 0.58 : 0.72;
-          arrowPos = [
-            pPrev[0] + (pLast[0] - pPrev[0]) * frac,
-            pPrev[1] + (pLast[1] - pPrev[1]) * frac,
-          ];
-          arrowDeg = bearingDeg(pPrev, pLast);
-        }
+        const chevrons = routeKind === 'march' ? marchChevrons(renderPath) : [];
         const routeLabel =
           routeKind === 'corridor'
             ? 'Disputed field corridor'
@@ -307,8 +331,7 @@ function EraMap({
           renderPath,
           linkedEventIds,
           linkedEvents,
-          arrowPos,
-          arrowDeg,
+          chevrons,
           routeLabel,
           dateSpan,
         };
@@ -380,7 +403,8 @@ function EraMap({
     const hasLandMarch = inYear.some((i) => i.routeKind === 'march' && i.line.domain === 'land');
     const hasSeaRoute = inYear.some((i) => i.routeKind === 'march' && i.line.domain === 'sea');
     const hasCorridor = inYear.some((i) => i.routeKind === 'corridor');
-    return { movers, hasLandMarch, hasSeaRoute, hasCorridor };
+    const hasSite = inYear.some((i) => i.routeKind === 'site' || i.points.length === 1);
+    return { movers, hasLandMarch, hasSeaRoute, hasCorridor, hasSite };
   }, [drawn, yearIds]);
 
   const focusedLineId = hoverLineId ?? openLineId;
@@ -449,7 +473,11 @@ function EraMap({
   const center: [number, number] = yearPoints[0] ?? EUROPE_DEFAULT;
   const zoom = yearPoints.length > 0 ? 6 : 4;
   const showKey =
-    keyItems.movers.length > 1 || keyItems.hasLandMarch || keyItems.hasSeaRoute || keyItems.hasCorridor;
+    keyItems.movers.length > 0 ||
+    keyItems.hasLandMarch ||
+    keyItems.hasSeaRoute ||
+    keyItems.hasCorridor ||
+    keyItems.hasSite;
 
   return (
     <div className="relative h-full w-full">
@@ -497,7 +525,7 @@ function EraMap({
           allPoints={allPoints}
           tourPoints={tourPoints}
         />
-        {drawn.map(({ line, points, routeKind, rawPath, renderPath, linkedEventIds, linkedEvents, arrowPos, arrowDeg, routeLabel, dateSpan }) => {
+        {drawn.map(({ line, points, routeKind, rawPath, renderPath, linkedEventIds, linkedEvents, chevrons, routeLabel, dateSpan }) => {
           const color = moverColors.get(line.mover || 'Movement') ?? MOVER_PALETTE[0];
           const inYear = linkedEventIds.some((id) => yearIds.has(id));
           const onTour = revealedLineIds.has(line.id);
@@ -577,14 +605,15 @@ function EraMap({
                 </>
               )}
 
-              {arrowPos && (
+              {chevrons.map((chevron, chevronIdx) => (
                 <Marker
-                  position={arrowPos}
+                  key={`${line.id}-chevron-${chevronIdx}`}
+                  position={chevron.pos}
                   interactive={false}
                   zIndexOffset={active ? 600 : 200}
-                  icon={arrowIcon(color, arrowDeg, opacity)}
+                  icon={arrowIcon(color, chevron.deg, opacity)}
                 />
-              )}
+              ))}
 
               {points.map((point, idx) => {
                 const isPointActive =
@@ -625,7 +654,7 @@ function EraMap({
                   <CircleMarker
                     key={`${line.id}-${point.at}`}
                     center={[point.lat, point.lng]}
-                    radius={isPointActive ? 8 : isOrigin ? 5 : 6}
+                    radius={isPointActive ? 11 : isOrigin ? 7 : 8}
                     pathOptions={{
                       color,
                       weight: isOrigin ? 2.5 : 2,
@@ -662,7 +691,7 @@ function EraMap({
           type="button"
           onClick={() => setRealmsOn((v) => !v)}
           aria-pressed={realmsOn}
-          className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-2.5 text-xs font-medium shadow-sm backdrop-blur ${
+          className={`inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-xs font-medium shadow-sm backdrop-blur ${
             realmsOn
               ? 'border-stone-800 bg-stone-800 text-white'
               : 'border-stone-300 bg-white/95 text-stone-800 hover:bg-stone-100'
@@ -686,7 +715,7 @@ function EraMap({
         <div className="absolute bottom-2 left-2 z-[450] max-w-[min(80%,16rem)]">
           {keyOpen && (
             <div className="mb-1.5 rounded-lg border border-stone-300 bg-white/95 p-2.5 text-xs shadow-md backdrop-blur">
-              <p className="mb-1.5 font-semibold text-stone-800">Movements &amp; routes</p>
+              <p className="mb-1.5 font-semibold text-stone-800">Movements and routes</p>
               <ul className="space-y-1">
                 {keyItems.movers.map((mover) => (
                   <li key={mover} className="flex items-center gap-2 leading-tight text-stone-700">
@@ -723,6 +752,20 @@ function EraMap({
                     Disputed field corridor
                   </li>
                 )}
+                {keyItems.hasSite && (
+                  <li className="flex items-center gap-2 leading-tight text-stone-700">
+                    <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full border-2 border-stone-700 bg-white" />
+                    Battlefield or town
+                  </li>
+                )}
+                {(keyItems.hasLandMarch || keyItems.hasSeaRoute) && (
+                  <li className="flex items-center gap-2 leading-tight text-stone-700">
+                    <span className="inline-grid h-4 w-4 shrink-0 place-items-center rounded-full bg-stone-700 text-[9px] font-bold text-white">
+                      1
+                    </span>
+                    Numbered halt on a march
+                  </li>
+                )}
               </ul>
             </div>
           )}
@@ -730,7 +773,7 @@ function EraMap({
             type="button"
             onClick={() => setKeyOpen((v) => !v)}
             aria-expanded={keyOpen}
-            className="inline-flex h-8 items-center gap-1.5 rounded-full border border-stone-300 bg-white/95 px-2.5 text-xs font-medium text-stone-800 shadow-sm backdrop-blur hover:bg-stone-100"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-stone-300 bg-white/95 px-3 text-xs font-medium text-stone-800 shadow-sm backdrop-blur hover:bg-stone-100"
           >
             <ListTree size={14} aria-hidden />
             <span>Key</span>
