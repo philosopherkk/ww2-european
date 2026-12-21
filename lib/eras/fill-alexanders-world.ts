@@ -1244,8 +1244,8 @@ export const caudine321: EraEvent = {
   fronts: ['italy'],
   countries: ['Roman Republic', 'Samnites'],
   figures: [],
-  note: 'Wikipedia dates the trap to 321 BC in the Second Samnite War, says there was no fighting and no casualties, and sends the army from Calatia to the relief of Lucera through the Caudine Forks near Benevento. The 1911 article calls the place Furculae Caudinae, a pass in Samnium, and has the Romans march from Calatia to the relief of Luceria, then find both gorges blocked. It equates Caudium with Montesarchio and allows a host of as many as 40,000. Wikipedia does not print Montesarchio. The encyclopaedia does not print Lucera, the yoke, or Gaius Pontius. Those stay out of the shared telling. No modern town is named by both, so nothing is pinned.',
-  mapNote: 'The Caudine Forks, a pass in Samnium, where a Roman army marching from Calatia to relieve Luceria was trapped in 321 BC with both exits blocked.',
+  note: 'Wikipedia dates the trap to 321 BC in the Second Samnite War, says there was no fighting and no casualties, and sends the army from Calatia to the relief of Lucera through the Caudine Forks near Caudium. The 1911 article calls the place Furculae Caudinae, a pass in Samnium, and has the Romans march from Calatia to the relief of Luceria, then find both gorges blocked. It equates Caudium with Montesarchio and allows a host of as many as 40,000. Wikipedia does not print Montesarchio. The encyclopaedia does not print Lucera, the yoke, or Gaius Pontius. Those stay out of the shared telling. The pin sits on Montesarchio, the town the 1911 article equates with Caudium.',
+  mapNote: 'The Caudine Forks lie by Caudium, the Samnite town now called Montesarchio. In 321 BC a Roman army marching from Calatia to relieve Luceria was trapped there with both exits blocked.',
   levels: {
     primary: {
       cause: 'In 321 BC, during the Second Samnite War, a Roman army left Calatia to bring relief to Luceria.',
@@ -1272,6 +1272,19 @@ export const caudine321: EraEvent = {
     what: "Foes sealed both ends of the Caudine Forks. Roman troops were cornered inside a narrow valley.",
     consequence: "Trapped soldiers had zero chance of breaking free. Their rescue mission toward Luceria ground to a halt.",
   },
+};
+
+const caudine321Place: EraLine = {
+  id: 'caudine_321_place',
+  name: 'Caudine Forks',
+  from: '-321',
+  to: '-321',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Samnites',
+  summary: 'In 321 BC a Roman army marching from Calatia to Luceria was trapped in the Caudine Forks beside Caudium.',
+  waypoints: [{ name: 'Montesarchio', lat: 41.0639234, lng: 14.6397875 }],
+  sources: caudine321.sources,
 };
 
 export const ecbatana330: EraEvent = {
@@ -1660,6 +1673,7 @@ export const ALEXANDERS_WORLD_LINES: EraLine[] = [
   halicarnassus334Place,
   hephaestion324Place,
   utica240Place,
+  caudine321Place,
 ];
 
 export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
@@ -1696,4 +1710,5 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
   { lineId: 'hephaestion_324_place', eventId: 'hephaestion_324', at: 0 },
   { lineId: 'utica_240_place', eventId: 'utica_240', at: 0 },
+  { lineId: 'caudine_321_place', eventId: 'caudine_321', at: 0 },
 ];
