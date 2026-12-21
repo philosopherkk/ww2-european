@@ -10,7 +10,7 @@ export const hammurabiLarsa: EraEvent = {
   countries: ['Babylon', 'Larsa'],
   figures: ['hammurabi', 'rim_sin'],
   note: "Hammurabi moved against Rim-Sin of Larsa in 1763 BCE. The siege of that last stronghold lasted several months. A Mari letter describes hunger inside the walls and says Rim-Sin was brought out alive. A watercourse was apparently dammed. In 1760 the western branch of the Euphrates was rebuilt for the people displaced along it. His fame as a lawgiver was later judged to have been overstated once older codes came to light.",
-  mapNote: 'Larsa is the southern city Rim-Sin ruled until Hammurabi besieged it and took the kingdom for Babylon.',
+  mapNote: 'Hammurabi, king of Babylon, moved against Rim-Sin and besieged Larsa, the last stronghold of that southern kingdom.',
   levels: {
     primary: {
       cause: "In 1763 BCE Hammurabi, king of Babylon, chose to attack Rim-Sin, the ruler of Larsa who still held the south.",
@@ -55,7 +55,7 @@ export const hammurabiMari: EraEvent = {
   countries: ['Babylon', 'Mari'],
   figures: ['hammurabi', 'zimri_lim'],
   note: "Mari in Syria was destroyed by Hammurabi in 1761 BCE, and also described as captured then destroyed between 1761 and 1759. Another chronology spreads the destruction from about 1760 to about 1757 and says the people were spared. Zimri-Lim, his former ally, disappears in 1761 for unknown reasons. The break is linked to ambitions in the Jebel Sinjar.",
-  mapNote: 'Mari is the city in Syria that Hammurabi captured and destroyed after he broke with Zimri-Lim.',
+  mapNote: 'Hammurabi of Babylon turned on Zimri-Lim and took Mari, the Syrian city he afterwards destroyed.',
   levels: {
     primary: {
       cause: "In 1761 BCE Hammurabi of Babylon turned on Zimri-Lim, his former ally and the king of Mari in Syria.",
@@ -516,13 +516,17 @@ const kadeshTreaty1258Place: EraLine = {
 
 const hammurabiLarsaPlace: EraLine = {
   id: 'hammurabi_larsa_place',
-  name: 'Larsa',
+  name: 'Babylon to Larsa',
   from: '-1763',
   to: '-1763',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylon',
-  summary: 'In 1763 BCE Hammurabi of Babylon besieged Larsa, Rim-Sin’s last stronghold, and the city fell.',
-  waypoints: [{ name: 'Larsa', lat: 31.2826492, lng: 45.8546285 }],
+  summary: 'In 1763 BCE Hammurabi of Babylon moved against Rim-Sin, besieged Larsa, and took that last southern stronghold.',
+  waypoints: [
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+    { name: 'Larsa', lat: 31.2826492, lng: 45.8546285 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Hammurabi', publisher: 'Britannica' },
@@ -531,13 +535,17 @@ const hammurabiLarsaPlace: EraLine = {
 
 const hammurabiMariPlace: EraLine = {
   id: 'hammurabi_mari_place',
-  name: 'Mari',
+  name: 'Babylon to Mari',
   from: '-1761',
   to: '-1761',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylon',
-  summary: 'In 1761 BCE Hammurabi captured Mari in Syria and destroyed the city of his former ally Zimri-Lim.',
-  waypoints: [{ name: 'Mari', lat: 34.5501345, lng: 40.8884266 }],
+  summary: 'In 1761 BCE Hammurabi of Babylon turned on Zimri-Lim, captured Mari in Syria, and destroyed the city.',
+  waypoints: [
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+    { name: 'Mari', lat: 34.5501345, lng: 40.8884266 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Hammurabi', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2020/https://www.worldhistory.org/hammurabi/', publisher: 'World History Encyclopedia' },
@@ -1298,7 +1306,7 @@ export const akhenatenAmarna: EraEvent = {
   countries: ['Egypt'],
   figures: ['akhenaten'],
   note: "Wikipedia and World History Encyclopedia both give a reign of 1353–1336 BC. Wikipedia also lists 1351–1334 BC. World History Encyclopedia places the turn from Amun to Aten in the fifth year and the move from Thebes to Akhetaten, later Amarna or Tell el-Amarna. Wikipedia describes the same foundation and the later dismantling of the monuments. No shared calendar day is given for the hour the court departed, so 1353 BC marks the reign, not a foundation ceremony.",
-  mapNote: 'Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the capital in place of Thebes. The older seat is not marked, because the town now called New Thebes is not that city.',
+  mapNote: 'The march runs from Thebes, the older capital, to Amarna, also called Tell el-Amarna, the city he founded as Akhetaten. Thebes is the Luxor city on the east bank, not the later town called New Thebes.',
   levels: {
     primary: {
       cause: "During his fifth year Amenhotep IV forsook Amun, embraced the Aten, and ruled thereafter under the name Akhenaten.",
@@ -1339,7 +1347,7 @@ export const akhenaten: EraFigure = {
   role: 'King of Egypt',
   country: 'Egypt',
   allegiance: 'Egypt',
-  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left. The point used for that city is the Luxor town on the east bank, not New Thebes and not the west-bank necropolis.',
   story: 'Amenhotep IV moved the royal seat. Devotion turned from Amun toward the Aten.',
   bio: {
     primary: 'Akhenaten was king of Egypt from 1353 to 1336 BCE. He left Thebes, founded Akhetaten, later called Amarna, and ruled from that new capital under his changed name.',
@@ -3019,8 +3027,8 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 0 },
   { lineId: 'kanesh_karum_place', eventId: 'kanesh_karum', at: 1 },
   { lineId: 'anitta_hattusa_place', eventId: 'anitta_hattusa_1700', at: 0 },
-  { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 0 },
-  { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 0 },
+  { lineId: 'hammurabi_larsa_place', eventId: 'hammurabi_larsa', at: 1 },
+  { lineId: 'hammurabi_mari_place', eventId: 'hammurabi_mari', at: 1 },
   { lineId: 'hammurabi_code_1750_place', eventId: 'hammurabi_code_1750', at: 0 },
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
@@ -3037,6 +3045,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'suppiluliuma_karkemish_place', eventId: 'suppiluliuma_karkemish', at: 0 },
   { lineId: 'hattusili_hattusa_place', eventId: 'hattusili_hattusa_1650', at: 0 },
   { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 0 },
+  { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 1 },
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
   { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
   { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
