@@ -7869,19 +7869,23 @@ export const elchingen1805: EraEvent = {
 
 export const elchingen1805Place: EraLine = {
   id: 'elchingen_1805_place',
-  name: 'Ober-Elchingen',
+  name: 'Ober-Elchingen to Ulm',
   from: '1805-10-14',
   to: '1805-10-14',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 14 October 1805 French troops under Ney took Ober-Elchingen and its abbey, sealing the fate of Mack’s Austrian army.',
-  waypoints: [{ name: 'Ober-Elchingen', lat: 48.4498080, lng: 10.0801168 }],
+  summary: 'On 14 October 1805 Ney’s corps fought at Ober-Elchingen and drove Austrian troops west toward Ulm, where Mack’s army was sealed in.',
+  waypoints: [
+    { name: 'Ober-Elchingen', lat: 48.4498080, lng: 10.0801168 },
+    { name: 'Ulm', lat: 48.3984968, lng: 9.9912458 },
+  ],
   sources: elchingen1805.sources,
 };
 
 export const elchingen1805Links: EraLink[] = [
   { lineId: 'elchingen_1805_place', eventId: 'elchingen_1805', at: 0 },
+  { lineId: 'elchingen_1805_place', eventId: 'elchingen_1805', at: 1 },
 ];
 
 export const pultusk1806: EraEvent = {
