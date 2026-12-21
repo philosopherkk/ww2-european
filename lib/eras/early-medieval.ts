@@ -1087,13 +1087,17 @@ const roundEighteen: EraEpisode = {
 
 const karbala680Place: EraLine = {
   id: 'karbala_680_place',
-  name: 'Karbala',
+  name: 'Kufa to Karbala',
   from: '0680-10-10',
   to: '0680-10-10',
   domain: 'land',
-  mover: 'Umayyad Caliphate',
-  summary: 'On 10 October 680 a Umayyad force intercepted Husayn at Karbala in Iraq, and he was killed.',
-  waypoints: [{ name: 'Karbala', lat: 32.5984057, lng: 44.0157931 }],
+  mover: 'Husayn',
+  routeKind: 'march',
+  summary: 'In 680 Husayn marched toward Kufa, but Umayyad forces intercepted him at Karbala.',
+  waypoints: [
+    { name: 'Kufa', lat: 32.0344400, lng: 44.4031125 },
+    { name: 'Karbala', lat: 32.5984057, lng: 44.0157931 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
     {
@@ -1110,7 +1114,10 @@ const roundNineteen: EraEpisode = {
   events: [battleOfKarbala680],
   lines: [karbala680Place],
   figures: [husaynIbnAli],
-  links: [{ lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 0 }],
+  links: [
+    { lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 0 },
+    { lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 1 },
+  ],
 };
 
 const avignonNarbonne737Line: EraLine = {
