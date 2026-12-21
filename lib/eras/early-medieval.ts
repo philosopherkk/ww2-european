@@ -1459,14 +1459,17 @@ const roundThirtyTwo: EraEpisode = {
 
 const callinicum531Place: EraLine = {
   id: 'callinicum_531_place',
-  name: 'Callinicum',
-  from: '0531',
+  name: 'Dara to Callinicum',
+  from: '0530',
   to: '0531',
   domain: 'land',
-  mover: 'Sasanian Empire',
-  routeKind: 'site',
-  summary: 'In 531 Belisarius was defeated at Callinicum, the Euphrates town now called Raqqa.',
-  waypoints: [{ name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 }],
+  mover: 'Belisarius',
+  routeKind: 'march',
+  summary: 'Belisarius’s campaign ran from Dara, where he won in 530, to Callinicum, where he was defeated in 531.',
+  waypoints: [
+    { name: 'Dara', lat: 37.1779497, lng: 40.9528942 },
+    { name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 },
+  ],
   sources: battleOfCallinicum531.sources,
 };
 
@@ -1477,7 +1480,10 @@ const roundThirtyThree: EraEpisode = {
   events: [battleOfCallinicum531],
   lines: [callinicum531Place],
   figures: [belisarius],
-  links: [{ lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 0 }],
+  links: [
+    { lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 0 },
+    { lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 1 },
+  ],
 };
 
 const siegeOfConstantinople674Place: EraLine = {
