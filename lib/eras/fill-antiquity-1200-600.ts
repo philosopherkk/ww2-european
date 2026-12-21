@@ -2066,7 +2066,7 @@ export const omriSamaria: EraEvent = {
   countries: ['Israel'],
   figures: [],
   note: 'Neither source prints a year for the building, and the middle of the reign 885–874 BC on the Wikipedia record is used; the 1911 Britannica calls Omri the first great king of Israel after the separation of the two kingdoms and records the purchase of Samaria, which became the capital of his dynasty.',
-  mapNote: 'Samaria in the hill country of Israel is the city Omri built and made his capital; the site keeps the remains of the omrid capital, so a single point is marked.',
+  mapNote: 'Tirzah and Samaria mark Omri’s move of the royal capital; Samaria became the seat of his dynasty.',
   levels: {
     primary: {
       cause: 'After years of rivalry the northern kingdom needed a stable capital, and Omri held the throne alone.',
@@ -2799,15 +2799,18 @@ const gyges680Place: EraLine = {
  */
 const omriSamariaPlace: EraLine = {
   id: 'omri_samaria_place',
-  name: 'Samaria',
+  name: 'Tirzah to Samaria',
   from: '-880',
   to: '-880',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Israel',
   summary:
-    'Omri built Samaria and established it as his capital, the seat of the House of Omri in the northern kingdom of Israel.',
-  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+    'Omri moved the royal capital from Tirzah to Samaria, where he built a new seat for his dynasty.',
+  waypoints: [
+    { name: 'Tirzah', lat: 32.2873439, lng: 35.3376269 },
+    { name: 'Samaria', lat: 32.2758129, lng: 35.1952115 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
     {
@@ -3093,6 +3096,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'nabonidus_556_place', eventId: 'nabonidus_556', at: 0 },
   { lineId: 'gyges_680_place', eventId: 'gyges_680', at: 0 },
   { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 0 },
+  { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 1 },
   { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
   { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
   { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },
