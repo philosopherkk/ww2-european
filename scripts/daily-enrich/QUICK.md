@@ -1,8 +1,8 @@
-# Worldwarpedia Local Dual-Engine Quick Card (Qwen4 default, Glimmer fallback)
+# Worldwarpedia Local Quick Card (ollama/mistral-5-nano:latest)
 
 You are a local model running 24/7 in parallel with Grok 4.7.
-Default: `strata/qwen4-35b-a3b-gsq-rco-q4_k_s`. Fallback when Strata is unavailable: `llama-cpp/muse-glimmer-1.5-30b`.
-Ollama and every cloud model stay forbidden.
+Only model: `ollama/mistral-5-nano:latest`.
+Strata, llama-cpp, and every cloud model stay forbidden.
 Your dedicated worktree is `/Users/ka-kinpoon/Project/WW2/wt-ww2-local` (branch `agent/ww2-local`).
 Follow these steps strictly in order without skipping.
 
@@ -12,12 +12,12 @@ cd /Users/ka-kinpoon/Project/WW2/wt-ww2-local
 git status --porcelain                                                   # If non-empty, STOP immediately and report output
 git rebase world-map                                                     # If conflict: git rebase --abort and STOP
 sh scripts/daily-enrich/agent-run.sh start worldwarpedia <BUDGET_MIN>    # Only proceed on GO
-node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK (Qwen4 or Glimmer)
+node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK (ollama/mistral-5-nano:latest)
 node scripts/daily-enrich/local-polish-queue.mjs                         # Read active stage (L1 -> L2 -> L3) & targets
 ```
 
 ## 2. Strict File-Ownership Fence (Zero Collisions with Grok 4.7)
-- **EXCLUSIVE TO LOCAL QWEN4 (ONLY edit files in this set):**
+- **EXCLUSIVE TO LOCAL MISTRAL-5-NANO (ONLY edit files in this set):**
   - **L1 (`ws4-rebalance-antiquity`):** `lib/eras/fill-antiquity*.ts`, `lib/eras/fill-alexanders-world.ts`, `lib/eras/fill-romes-rise.ts`, `lib/eras/fill-roman-empire.ts`, `lib/eras/antiquity.ts`
   - **L2 (`ws2-place-unplaced` + `ws2-upgrade-marches`, Ancient & Medieval slice):** the L1 files above + `lib/eras/fill-early-medieval.ts`, `lib/eras/fill-high-medieval.ts`, `lib/eras/fill-late-medieval.ts`, `lib/eras/early-medieval.ts`, `lib/eras/high-medieval.ts`, `lib/eras/late-medieval.ts`
   - **L3 (`ws6-line-provenance`):** `scripts/audit/provenance/lines-ww2.json`

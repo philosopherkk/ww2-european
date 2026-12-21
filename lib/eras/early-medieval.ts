@@ -465,16 +465,30 @@ const jerusalem637Place: EraLine = {
   ],
 };
 
+const brunanburh937Place: EraLine = {
+  id: 'battle_of_brunanburh_937_place',
+  name: 'Bromborough',
+  from: '0937',
+  to: '0937',
+  domain: 'land',
+  mover: 'Wessex',
+  routeKind: 'site',
+  summary: 'In 937 Æthelstan defeated the coalition at Bromborough on the Wirral, the place-name identification used for the battle.',
+  waypoints: [{ name: 'Bromborough', lat: 53.3333672, lng: -2.9774612 }],
+  sources: battleOfBrunanburh.sources,
+};
+
 const roundTwo: EraEpisode = {
   id: 'yarmouk-brunanburh-bach-dang',
   title: 'Yarmouk, Brunanburh, and Bạch Đằng',
   monthLabel: '15 August 636 – 938',
   events: [battleOfYarmouk, siegeOfJerusalem637, battleOfBrunanburh, battleOfBachDang],
-  lines: [yarmouk636Place, jerusalem637Place, bachDang938Place],
+  lines: [yarmouk636Place, jerusalem637Place, brunanburh937Place, bachDang938Place],
   figures: [khalidIbnAlWalid, heraclius, athelstan, edmund, constantineIi, owainOfStrathclyde, olafOfDublin, ngoQuyen],
   links: [
     { lineId: 'yarmouk_636_place', eventId: 'battle_of_yarmouk_636', at: 0 },
     { lineId: 'jerusalem_637_place', eventId: 'siege_of_jerusalem_637', at: 0 },
+    { lineId: 'battle_of_brunanburh_937_place', eventId: 'battle_of_brunanburh_937', at: 0 },
     { lineId: 'bach_dang_938_place', eventId: 'battle_of_bach_dang_938', at: 0 },
   ],
 };
@@ -826,29 +840,54 @@ const roundNine: EraEpisode = {
   links: [{ lineId: 'pliska_811_place', eventId: 'pliska_811', at: 0 }],
 };
 
+const qadisiyyah636Place: EraLine = {
+  id: 'qadisiyyah_636_place',
+  name: 'Al-Hirah',
+  from: '0636',
+  to: '0636',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Rashidun Caliphate',
+  summary: 'The battle of al-Qadisiyyah is anchored at Al-Hirah, the ancient capital, while the exact field remains uncertain.',
+  waypoints: [{ name: 'Al-Hirah', lat: 31.8899330, lng: 44.4867450 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_al-Qadisiyyah', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2024/https://www.britannica.com/event/Battle-of-al-Qadisiyyah',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundTen: EraEpisode = {
   id: 'qadisiyyah-636',
   title: 'The Battle of al-Qadisiyyah',
   monthLabel: 'Year 636',
   events: [battleOfQadisiyyah636],
-  lines: [],
+  lines: [qadisiyyah636Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'qadisiyyah_636_place', eventId: 'battle_of_qadisiyyah_636', at: 0 }],
 };
 
 const vouille507Place: EraLine = {
   id: 'vouille_507_place',
-  name: 'Vouille',
+  name: 'Vouillé–Poitiers',
   from: '0507',
   to: '0507',
   domain: 'land',
+  routeKind: 'corridor',
   mover: 'Franks',
-  summary: 'The plain near Poitiers the sources call Campus Vogladensis, where in 507 the Frankish king Clovis I defeated and killed the Visigothic king Alaric II.',
-  waypoints: [{ name: 'Vouille', lat: 46.6390289, lng: 0.1658769 }],
+  summary: 'The corridor links Vouillé and Poitiers; Vouillé and Voulon remain alternative sites near Poitiers.',
+  waypoints: [
+    { name: 'Vouillé', lat: 46.6390289, lng: 0.1658769 },
+    { name: 'Poitiers', lat: 46.5802596, lng: 0.3401960 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Vouille', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/biography/Alaric-II', publisher: 'Britannica' },
-    { url: 'https://www.britannica.com/biography/Clovis-I', publisher: 'Britannica' },
+    {
+      url: 'https://web.archive.org/web/2024/https://www.britannica.com/biography/Clovis-I',
+      publisher: 'Encyclopaedia Britannica',
+    },
   ],
 };
 
@@ -859,7 +898,10 @@ const roundEleven: EraEpisode = {
   events: [vouille507],
   lines: [vouille507Place],
   figures: [],
-  links: [{ lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 }],
+  links: [
+    { lineId: 'vouille_507_place', eventId: 'vouille_507', at: 0 },
+    { lineId: 'vouille_507_place', eventId: 'vouille_507', at: 1 },
+  ],
 };
 
 const siegeOfAmorium838Place: EraLine = {
@@ -960,14 +1002,33 @@ const roundFifteen: EraEpisode = {
   links: [{ lineId: 'nahavand_642_place', eventId: 'battle_of_nahavand_642', at: 0 }],
 };
 
+const poson863Place: EraLine = {
+  id: 'poson_863_place',
+  name: 'Kizilirmak',
+  from: '0863-09-03',
+  to: '0863-09-03',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Byzantine Empire',
+  summary: 'Petronas destroyed the army of Melitene near the Halys (Kızıl) river in 863; the point marks the river, not a town.',
+  waypoints: [{ name: 'Kizilirmak', lat: 40.6908116, lng: 34.7207926 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Lalakaon', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Poson',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundSixteen: EraEpisode = {
   id: 'poson-863',
   title: 'The Battle of Poson',
   monthLabel: '3 September 863',
   events: [battleOfPoson863],
-  lines: [],
+  lines: [poson863Place],
   figures: [petronas, umarAlAqta],
-  links: [],
+  links: [{ lineId: 'poson_863_place', eventId: 'battle_of_poson_863', at: 0 }],
 };
 
 const achelous917Place: EraLine = {
@@ -1294,14 +1355,39 @@ const roundTwentyEight: EraEpisode = {
   ],
 };
 
+const taginae552Corridor: EraLine = {
+  id: 'taginae_552_corridor',
+  name: 'Fabriano–Gualdo Tadino',
+  from: '0552',
+  to: '0552',
+  domain: 'land',
+  routeKind: 'corridor',
+  mover: 'Byzantine Empire',
+  summary: 'Fabriano and Gualdo Tadino bracket the disputed Taginae battlefield of 552, with Narses defeating Totila.',
+  waypoints: [
+    { name: 'Fabriano', lat: 43.3358407, lng: 12.9046187 },
+    { name: 'Gualdo Tadino', lat: 43.2316518, lng: 12.7809617 },
+  ],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Taginae', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Totila',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
 const roundTwentyNine: EraEpisode = {
   id: 'taginae-552',
   title: 'Narses at Taginae',
   monthLabel: 'Year 552',
   events: [battleOfTaginae552],
-  lines: [],
+  lines: [taginae552Corridor],
   figures: [narses, totila],
-  links: [],
+  links: [
+    { lineId: 'taginae_552_corridor', eventId: 'battle_of_taginae_552', at: 0 },
+    { lineId: 'taginae_552_corridor', eventId: 'battle_of_taginae_552', at: 1 },
+  ],
 };
 
 const dara530Place: EraLine = {
@@ -1847,14 +1933,27 @@ const roundFiftyThree: EraEpisode = {
   links: [{ lineId: 'london_886_place', eventId: 'alfred_london_886', at: 0 }],
 };
 
+const ellendun825Place: EraLine = {
+  id: 'ellendun_825_place',
+  name: 'Wroughton',
+  from: '0825',
+  to: '0825',
+  domain: 'land',
+  mover: 'Wessex',
+  routeKind: 'site',
+  summary: 'In 825 Ecgberht defeated the Mercian king at the traditional site of Wroughton, south of Swindon.',
+  waypoints: [{ name: 'Wroughton', lat: 51.5252185, lng: -1.7910777 }],
+  sources: battleOfEllendun825.sources,
+};
+
 const roundFiftyFour: EraEpisode = {
   id: 'ellendun-825',
   title: 'Ecgberht at Ellendun',
   monthLabel: 'Year 825',
   events: [battleOfEllendun825],
-  lines: [],
+  lines: [ellendun825Place],
   figures: [ecgberht],
-  links: [],
+  links: [{ lineId: 'ellendun_825_place', eventId: 'battle_of_ellendun_825', at: 0 }],
 };
 
 const cluny910Place: EraLine = {
@@ -2266,14 +2365,27 @@ const roundSeventyOne: EraEpisode = {
   links: [{ lineId: 'oleg_constantinople_907_place', eventId: 'oleg_constantinople_907', at: 0 }],
 };
 
+const battleOfTheMasts655Place: EraLine = {
+  id: 'battle_of_the_masts_655_place',
+  name: 'Finike',
+  from: '0655',
+  to: '0655',
+  domain: 'sea',
+  mover: 'Rashidun Caliphate',
+  routeKind: 'site',
+  summary: 'In 655 the Arab fleet defeated the Byzantine fleet off Phoenix, near modern Finike.',
+  waypoints: [{ name: 'Finike', lat: 36.3046148, lng: 30.1445334 }],
+  sources: battleOfTheMasts655.sources,
+};
+
 const roundSeventyTwo: EraEpisode = {
   id: 'masts-655',
   title: 'The Battle of the Masts',
   monthLabel: 'Year 655',
   events: [battleOfTheMasts655],
-  lines: [],
+  lines: [battleOfTheMasts655Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'battle_of_the_masts_655_place', eventId: 'battle_of_the_masts_655', at: 0 }],
 };
 
 const verden782Place: EraLine = {
@@ -2345,14 +2457,33 @@ const roundSeventyFive: EraEpisode = {
   links: [{ lineId: 'thessaloniki_904_place', eventId: 'sack_of_thessaloniki_904', at: 0 }],
 };
 
+const saucourt881Place: EraLine = {
+  id: 'saucourt_881_place',
+  name: 'Nibas',
+  from: '0881-08',
+  to: '0881-08',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'West Francia',
+  summary: 'Louis III defeated the Vikings at Saucourt in August 881; the point marks Nibas, the commune named by the Annales de Normandie.',
+  waypoints: [{ name: 'Nibas', lat: 50.0992257, lng: 1.5881335 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Saucourt-en-Vimeu', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.persee.fr/doc/annor_0003-4134_2003_num_53_4_1453',
+      publisher: 'Annales de Normandie',
+    },
+  ],
+};
+
 const roundSeventySix: EraEpisode = {
   id: 'saucourt-881',
   title: 'Louis III at Saucourt',
   monthLabel: 'August 881',
   events: [battleOfSaucourt881],
-  lines: [],
+  lines: [saucourt881Place],
   figures: [louisIii],
-  links: [],
+  links: [{ lineId: 'saucourt_881_place', eventId: 'battle_of_saucourt_881', at: 0 }],
 };
 
 const baghdad762Place: EraLine = {
@@ -2471,14 +2602,46 @@ const roundEightyOne: EraEpisode = {
   links: [{ lineId: 'theodore_canterbury_669_place', eventId: 'theodore_canterbury_669', at: 0 }],
 };
 
+const pepinKing751Place: EraLine = {
+  id: 'pepin_king_751_place',
+  name: 'Soissons',
+  from: '0751',
+  to: '0751',
+  domain: 'land',
+  mover: 'Franks',
+  routeKind: 'site',
+  summary: 'In 751 Pepin the Short was anointed king of the Franks at Soissons.',
+  waypoints: [{ name: 'Soissons', lat: 49.3837621, lng: 3.3276130 }],
+  sources: pepinKing751.sources,
+};
+
 const roundEightyTwo: EraEpisode = {
   id: 'pepin-king-751',
   title: 'Pepin becomes king of the Franks',
   monthLabel: 'Year 751',
   events: [pepinKing751],
-  lines: [],
+  lines: [pepinKing751Place],
   figures: [pepinTheShort],
-  links: [],
+  links: [{ lineId: 'pepin_king_751_place', eventId: 'pepin_king_751', at: 0 }],
+};
+
+const sicilyConquest902Place: EraLine = {
+  id: 'sicily_conquest_902_place',
+  name: 'Sicily',
+  from: '0902',
+  to: '0902',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Muslims',
+  summary: 'Muslim forces completed the conquest of Sicily in 902; the point marks the island rather than a single town.',
+  waypoints: [{ name: 'Sicily', lat: 37.4742763, lng: 14.1385298 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Muslim_conquest_of_Sicily', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
 };
 
 const roundEightyThree: EraEpisode = {
@@ -2486,9 +2649,9 @@ const roundEightyThree: EraEpisode = {
   title: 'The conquest of Sicily',
   monthLabel: 'Year 902',
   events: [sicilyConquest902],
-  lines: [],
+  lines: [sicilyConquest902Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'sicily_conquest_902_place', eventId: 'sicily_conquest_902', at: 0 }],
 };
 
 const domeOfTheRock691Place: EraLine = {
@@ -2584,14 +2747,40 @@ const roundEightySeven: EraEpisode = {
   links: [{ lineId: 'quinisext_692_place', eventId: 'quinisext_692', at: 0 }],
 };
 
+const ottoItaly982Place: EraLine = {
+  id: 'otto_italy_982_place',
+  name: 'Capo Colonna',
+  from: '0982',
+  to: '0982',
+  domain: 'land',
+  mover: 'Fatimid-Sicilian',
+  routeKind: 'site',
+  summary: 'In July 982 Otto II’s army was defeated at Capo Colonna near Crotone.',
+  waypoints: [{ name: 'Capo Colonna', lat: 39.0295652, lng: 17.2052527 }],
+  sources: ottoItaly982.sources,
+};
+
 const roundEightyEight: EraEpisode = {
   id: 'otto-italy-982',
   title: 'Otto II is defeated in Italy',
   monthLabel: 'Year 982',
   events: [ottoItaly982],
-  lines: [],
+  lines: [ottoItaly982Place],
   figures: [ottoIi],
-  links: [],
+  links: [{ lineId: 'otto_italy_982_place', eventId: 'otto_italy_982', at: 0 }],
+};
+
+const erikGreenland982Place: EraLine = {
+  id: 'erik_greenland_982_place',
+  name: 'Qassiarsuk',
+  from: '0982',
+  to: '0982',
+  domain: 'land',
+  mover: 'Norse settlers',
+  routeKind: 'site',
+  summary: 'In 982 Erik the Red began his Greenland expedition, and Brattahlíð later stood at Qassiarsuk.',
+  waypoints: [{ name: 'Qassiarsuk', lat: 61.1549259, lng: -45.5168084 }],
+  sources: erikGreenland982.sources,
 };
 
 const roundEightyNine: EraEpisode = {
@@ -2599,9 +2788,9 @@ const roundEightyNine: EraEpisode = {
   title: 'Erik the Red settles Greenland',
   monthLabel: 'Year 982',
   events: [erikGreenland982],
-  lines: [],
+  lines: [erikGreenland982Place],
   figures: [erikTheRed],
-  links: [],
+  links: [{ lineId: 'erik_greenland_982_place', eventId: 'erik_greenland_982', at: 0 }],
 };
 
 const baekgang663Place: EraLine = {
@@ -2650,14 +2839,33 @@ const roundNinetyOne: EraEpisode = {
   links: [{ lineId: 'vladimir_cherson_988_place', eventId: 'vladimir_cherson_988', at: 0 }],
 };
 
+const donationPepin756Place: EraLine = {
+  id: 'donation_pepin_756_place',
+  name: 'Ravenna',
+  from: '0756',
+  to: '0756',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Franks',
+  summary: 'Pepin the Short gave the pope control of Ravenna in 756; the point marks that city.',
+  waypoints: [{ name: 'Ravenna', lat: 44.4161414, lng: 12.2017617 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Donation_of_Pepin', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
 const roundNinetyTwo: EraEpisode = {
   id: 'donation-pepin-756',
   title: 'Pepin endows the pope',
   monthLabel: 'Year 756',
   events: [donationOfPepin756],
-  lines: [],
+  lines: [donationPepin756Place],
   figures: [pepinTheShort],
-  links: [],
+  links: [{ lineId: 'donation_pepin_756_place', eventId: 'donation_of_pepin_756', at: 0 }],
 };
 
 const ganjinNara753Place: EraLine = {
@@ -2706,14 +2914,27 @@ const roundNinetyFour: EraEpisode = {
   links: [{ lineId: 'council_constantinople_869_place', eventId: 'council_constantinople_869', at: 0 }],
 };
 
+const asparukhTreaty681Place: EraLine = {
+  id: 'asparukh_treaty_681_place',
+  name: 'Pliska',
+  from: '0681',
+  to: '0681',
+  domain: 'land',
+  mover: 'Bulgars',
+  routeKind: 'site',
+  summary: 'In 681 Byzantium recognised Asparukh’s Bulgarian state; Pliska was its first capital.',
+  waypoints: [{ name: 'Pliska', lat: 43.3620649, lng: 27.1248256 }],
+  sources: asparukhTreaty681.sources,
+};
+
 const roundNinetyFive: EraEpisode = {
   id: 'asparukh-681',
   title: 'The empire recognises Asparukh',
   monthLabel: 'Year 681',
   events: [asparukhTreaty681],
-  lines: [],
+  lines: [asparukhTreaty681Place],
   figures: [asparukh],
-  links: [],
+  links: [{ lineId: 'asparukh_treaty_681_place', eventId: 'asparukh_treaty_681', at: 0 }],
 };
 
 const martinConstantinople653Place: EraLine = {
@@ -2739,14 +2960,27 @@ const roundNinetySix: EraEpisode = {
   links: [{ lineId: 'martin_constantinople_653_place', eventId: 'martin_constantinople_653', at: 0 }],
 };
 
+const leoIconoclasm815Place: EraLine = {
+  id: 'leo_iconoclasm_815_place',
+  name: 'Constantinople',
+  from: '0815',
+  to: '0815',
+  domain: 'land',
+  mover: 'Byzantine Empire',
+  routeKind: 'site',
+  summary: 'In 815 Leo V’s iconoclast synod met in the Hagia Sophia at Constantinople.',
+  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+  sources: leoIconoclasm815.sources,
+};
+
 const roundNinetySeven: EraEpisode = {
   id: 'leo-iconoclasm-815',
   title: 'Leo V revives Iconoclasm',
   monthLabel: 'Year 815',
   events: [leoIconoclasm815],
-  lines: [],
+  lines: [leoIconoclasm815Place],
   figures: [leoV],
-  links: [],
+  links: [{ lineId: 'leo_iconoclasm_815_place', eventId: 'leo_iconoclasm_815', at: 0 }],
 };
 
 const photiusPatriarch858Place: EraLine = {
@@ -2818,14 +3052,33 @@ const roundOneHundred: EraEpisode = {
   links: [{ lineId: 'bede_jarrow_703_place', eventId: 'bede_jarrow_703', at: 0 }],
 };
 
+const ambleve716Place: EraLine = {
+  id: 'ambleve_716_place',
+  name: 'Amblève',
+  from: '0716',
+  to: '0716',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Franks',
+  summary: 'Charles Martel defeated Chilperic II at the Amblève river in 716; the point marks the river rather than a village.',
+  waypoints: [{ name: 'Amblève', lat: 50.3833079, lng: 5.9041361 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Ambl%C3%A8ve', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china',
+      publisher: 'Encyclopedia.com',
+    },
+  ],
+};
+
 const roundOneHundredOne: EraEpisode = {
   id: 'ambleve-716',
   title: 'Charles Martel at Amblève',
   monthLabel: 'Year 716',
   events: [battleOfAmbleve716],
-  lines: [],
+  lines: [ambleve716Place],
   figures: [chilpericIi],
-  links: [],
+  links: [{ lineId: 'ambleve_716_place', eventId: 'battle_of_ambleve_716', at: 0 }],
 };
 
 const seville619Place: EraLine = {
@@ -2851,14 +3104,40 @@ const roundOneHundredTwo: EraEpisode = {
   links: [{ lineId: 'seville_619_place', eventId: 'second_council_seville_619', at: 0 }],
 };
 
+const councilOfCharroux989Place: EraLine = {
+  id: 'council_of_charroux_989_place',
+  name: 'Charroux',
+  from: '0989',
+  to: '0989',
+  domain: 'land',
+  mover: 'France',
+  routeKind: 'site',
+  summary: 'In 989 the Council of Charroux proclaimed the Peace of God at Charroux in Vienne.',
+  waypoints: [{ name: 'Charroux', lat: 46.1435684, lng: 0.4047570 }],
+  sources: councilOfCharroux989.sources,
+};
+
 const roundOneHundredThree: EraEpisode = {
   id: 'charroux-989',
   title: 'The Peace of God at Charroux',
   monthLabel: 'Year 989',
   events: [councilOfCharroux989],
-  lines: [],
+  lines: [councilOfCharroux989Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'council_of_charroux_989_place', eventId: 'council_of_charroux_989', at: 0 }],
+};
+
+const althing930Place: EraLine = {
+  id: 'althing_930_place',
+  name: 'Þingvellir',
+  from: '0930',
+  to: '0930',
+  domain: 'land',
+  mover: 'Iceland',
+  routeKind: 'site',
+  summary: 'In 930 the original Althing was founded at Þingvellir in Iceland.',
+  waypoints: [{ name: 'Þingvellir', lat: 64.2590998, lng: -21.1212537 }],
+  sources: althing930.sources,
 };
 
 const roundOneHundredFour: EraEpisode = {
@@ -2866,9 +3145,9 @@ const roundOneHundredFour: EraEpisode = {
   title: 'The Althing is established',
   monthLabel: 'Year 930',
   events: [althing930],
-  lines: [],
+  lines: [althing930Place],
   figures: [],
-  links: [],
+  links: [{ lineId: 'althing_930_place', eventId: 'althing_930', at: 0 }],
 };
 
 const changan635Place: EraLine = {
@@ -2894,14 +3173,40 @@ const roundOneHundredFive: EraEpisode = {
   links: [{ lineId: 'changan_635_place', eventId: 'nestorian_changan_635', at: 0 }],
 };
 
+const edictRothari643Place: EraLine = {
+  id: 'edict_rothari_643_place',
+  name: 'Pavia',
+  from: '0643',
+  to: '0643',
+  domain: 'land',
+  mover: 'Lombards',
+  routeKind: 'site',
+  summary: 'In 643 Rothari’s Lombard law code was accepted at Pavia by an assembly of the army.',
+  waypoints: [{ name: 'Pavia', lat: 45.1860043, lng: 9.1546375 }],
+  sources: edictRothari643.sources,
+};
+
 const roundOneHundredSix: EraEpisode = {
   id: 'rothari-643',
   title: 'Rothari codifies the Lombard laws',
   monthLabel: 'Year 643',
   events: [edictRothari643],
-  lines: [],
+  lines: [edictRothari643Place],
   figures: [rothari],
-  links: [],
+  links: [{ lineId: 'edict_rothari_643_place', eventId: 'edict_rothari_643', at: 0 }],
+};
+
+const paulinusNorthumbria627Place: EraLine = {
+  id: 'paulinus_northumbria_627_place',
+  name: 'York',
+  from: '0627',
+  to: '0627',
+  domain: 'land',
+  mover: 'Northumbria',
+  routeKind: 'site',
+  summary: 'In 627 Paulinus baptised King Edwin at York in Northumbria.',
+  waypoints: [{ name: 'York', lat: 53.9590555, lng: -1.0815361 }],
+  sources: paulinusNorthumbria627.sources,
 };
 
 const roundOneHundredSeven: EraEpisode = {
@@ -2909,9 +3214,9 @@ const roundOneHundredSeven: EraEpisode = {
   title: 'Paulinus converts Edwin',
   monthLabel: 'Year 627',
   events: [paulinusNorthumbria627],
-  lines: [],
+  lines: [paulinusNorthumbria627Place],
   figures: [paulinus, edwinOfNorthumbria],
-  links: [],
+  links: [{ lineId: 'paulinus_northumbria_627_place', eventId: 'paulinus_northumbria_627', at: 0 }],
 };
 
 export const EARLY_MEDIEVAL = {

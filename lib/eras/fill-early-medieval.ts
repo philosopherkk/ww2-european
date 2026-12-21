@@ -310,8 +310,10 @@ export const battleOfBrunanburh: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Brunanburh', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/battle-brunanburh', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.nottingham.ac.uk/news/new-book-by-nottingham-academics-paves-the-way-for-ending-the-debate-on-location-of-historic-british-battle', publisher: 'University of Nottingham' },
   ],
-  note: 'Both accounts date the battle to 937 and name Æthelstan, also spelled Athelstan, with his brother Edmund, against Constantine II of Scotland, Owain of Strathclyde, and Olaf of Dublin. One spells that Dublin king Guthfrithson and the other Guthfrithsson. One places the field at Bromborough on the Wirral. The other says the site remains uncertain. A claim that five kings were killed is marked as something said, in only one account.',
+  note: 'Wikipedia’s infobox identifies Bromborough on the Wirral as the battle location. The University of Nottingham’s study says the evidence points to Bromborough and explains the place-name evidence. The Oxford Companion says the site remains uncertain and names Brough or Aldborough as possibilities if the Dublin fleet used the Humber. Bromborough is therefore the identification used here, with that uncertainty retained.',
+  mapNote: 'Bromborough, Wirral, the place-name identification used for Æthelstan’s victory in 937.',
   story: {
     cause: "A southern ruler stood up to three northern and seaborne chiefs.",
     what: "His men and his sibling broke the joined chiefs there.",
@@ -1454,7 +1456,7 @@ export const battleOfQadisiyyah636: EraEvent = {
   countries: ['Rashidun Caliphate', 'Sasanian Empire'],
   figures: [],
   note: "Both accounts give the battle to the mid 630s and Wikipedia fixes it in November 636, with its article on the battle printing an advance that began on 16 November 636 and fighting over the following days, and its infobox dating the engagement to 636. Britannica prints 636 or 637, so the card keeps the year alone. Wikipedia gives the Sasanian host at about 60,000 with 45,000 infantry in divisions and records 5,000 veterans sent from Syria during the fighting; Britannica gives no figures. Wikipedia dates the fall of Ctesiphon to March 637 after a two-month siege.",
-  mapNote: "The field lies at al-Qadisiyyah in the Iraqi alluvium south-west of the old Arab capital al-Hirah, where no settlement gives the map a point; Britannica locates the battle near al-Hirah and Wikipedia carries coordinates for the site.",
+  mapNote: "The point marks Al-Hirah, the ancient capital; Wikipedia places al-Qadisiyyah near Kufah, so the exact battlefield is not claimed.",
   levels: {
     primary: {
       cause: "Arab armies had taken Iraq from the Sasanian kings, and the shah Yazdegerd III sent a great host with war elephants to take it back. The two armies met at al-Qadisiyyah.",
@@ -1499,7 +1501,7 @@ export const vouille507: EraEvent = {
   countries: ['Franks', 'Visigoths'],
   figures: ['clovis_i'],
   note: "The year is 507. Gregory of Tours, writing more than fifty years later, sets the meeting on the plain of Vouillé ten miles from Poitiers and says Clovis slew Alaric. Later retellings call that killing an allegation. Encyclopaedia Britannica records the older name Vouillé for Campus Vogladensis and notes that the field is now often placed at Voulon, also near Poitiers. Anastasius afterwards granted an honorary consulship.",
-  mapNote: 'Vouillé, in the modern department of Vienne near Poitiers, the plain the sources call Campus Vogladensis; Toulouse lies to the south. Some modern scholarship places the fighting instead at Voulon, also near Poitiers.',
+  mapNote: 'The corridor links Vouillé and Poitiers; Vouillé and Voulon remain alternative sites near Poitiers.',
   levels: {
     primary: {
       cause: "Clovis treated Arian worship as a pretext for war and led a Frankish host to seize Aquitaine, the wealthy province Alaric II ruled.",
@@ -1749,7 +1751,7 @@ export const battleOfPoson863: EraEvent = {
   countries: ['Byzantine Empire', 'Emirate of Melitene'],
   figures: ['petronas', 'umar_al_aqta'],
   note: "The dated headings and the Britannica article give 3 September 863, Petronas, and the emir of Melitene, also called Malatya. Both say the Arab army was destroyed and Umar killed. The longer narrative also names the fight Lalakaon, says the site has not been identified, and looks near the Halys about 130 kilometres south-east of Amisos. A sentence there has the armies meet on 2 September. Britannica calls the ground Poson, west of the Halys, now the Kızıl, and says the emir had taken Amisus, now Samsun, on the outward march. Michael III, Karbeas, and the Paulicians remain uncertain.",
-  mapNote: 'The fight of 3 September 863 is placed near Poson, by the Halys in northern Asia Minor. The exact ground has not been identified, so no town is marked.',
+  mapNote: 'The point marks the Halys (Kızıl) river, the battlefield region named in 863; the exact ground is not identified, so no town is claimed.',
   levels: {
     primary: {
       cause: "Umar, emir of Melitene, led an Arab army to the Black Sea. On the way home in 863, the general Petronas stood against him near the Halys.",
@@ -2445,7 +2447,7 @@ export const battleOfTaginae552: EraEvent = {
   countries: ['Byzantine Empire', 'Ostrogoths'],
   figures: ['narses', 'totila'],
   note: "Narses’s defeat of Totila in 552, and Totila’s mortal wound, are secure. July and the names Taginae and Busta Gallorum stand beside a summer date in the Apennines near Fabriano, so no single modern town is fixed. The campaign story gives Salona, the Po, Ravenna, the Via Flaminia, and as many as 6,000 slain. Totila’s capture of Rome in 546, Belisarius’s recall in 549, and a kingship from 541 belong to the longer Italian narrative.",
-  mapNote: 'The Battle of Taginae in 552, where Narses defeated the Gothic army and Totila was mortally wounded.',
+  mapNote: 'Fabriano and Gualdo Tadino bracket the disputed Taginae battlefield of 552; the corridor avoids choosing one modern field.',
   levels: {
     primary: {
       cause: "In 552 Justinian sent his general Narses into Italy to finish the war against Totila, king of the Ostrogoths.",
@@ -3942,8 +3944,8 @@ export const battleOfEllendun825: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Wessex', 'Mercia'],
   figures: ['ecgberht'],
-  note: 'The battle page dates September 825, names Beornwulf of Mercia, calls the ground the Battle of Wroughton, and places it near Swindon in Wiltshire while saying the exact site has not been determined. The chronology dates 825, spells the winner Egbert, names Beorhtric as king of Mercia, spells the fight Ellendune, and adds that Kent, Sussex, Surrey, and Essex then accepted him. September, Beornwulf, Beorhtric, Wroughton, Swindon, Wiltshire, and those four kingdoms stay out of the year.',
-  mapNote: 'Ellendun, also called Ellendune, where Ecgberht of Wessex defeated the king of Mercia in 825.',
+  note: 'Wikipedia dates the battle to September 825 and names Beornwulf of Mercia. It calls the ground the Battle of Wroughton, places it near Swindon in Wiltshire, and says the exact site has not been determined. The Oxford Companion entry dates it to 825 and places it just south of Swindon near the modern village of Wroughton. The year and the Wessex victory are shared; the alternative sites remain disputed.',
+  mapNote: 'Wroughton, south of Swindon, the traditional site of Ecgberht’s victory over Mercia in 825.',
   levels: {
     primary: {
       cause: 'In 825 Ecgberht, also called Egbert, king of Wessex, met the king of Mercia at Ellendun, also called Ellendune.',
@@ -3965,6 +3967,10 @@ export const battleOfEllendun825: EraEvent = {
     {
       url: 'https://en.wikipedia.org/wiki/Battle_of_Ellendun',
       publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ellendun-battle',
+      publisher: 'Encyclopedia.com',
     },
     {
       url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
@@ -4969,8 +4975,8 @@ export const battleOfTheMasts655: EraEvent = {
   fronts: ['mediterranean', 'anatolia_and_levant'],
   countries: ['Arabs', 'Byzantine Empire'],
   figures: [],
-  note: 'The battle page dates 654 or 655 and places the fight off the Lycian coast at Phoenice, which it calls modern Finike. The chronology places the destruction of a Byzantine fleet by an Arab fleet in 655 and calls it the Battle of Attaleia, or the Battle of the Masts, off the coast of Asia Minor. Phoenice and Attaleia are not the same town, so no point is marked. The year kept is 655. Commanders named on the battle page alone stay out of the year.',
-  mapNote: 'The Battle of the Masts in 655, when an Arab fleet destroyed a Byzantine fleet at sea.',
+  note: 'Wikipedia places the battle off the Lycian coast at Phoenice, modern Finike. Sirah Atlas also dates it to July 655 in the basin of Phoenix near modern Finike. The Encyclopedia.com chronology instead calls it the Battle of Attaleia off the coast of Asia Minor. Finike is therefore the identification used here, with the Attaleia alternative retained in the note.',
+  mapNote: 'Finike, the identification used for the 655 Battle of the Masts; Attaleia remains an alternative in the chronology.',
   levels: {
     primary: {
       cause: 'In 655 a Byzantine fleet put to sea against an Arab fleet in the waters of the eastern Mediterranean.',
@@ -4991,6 +4997,7 @@ export const battleOfTheMasts655: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Masts', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://sirah-atlas.com/en/battles/uthman-dhat-al-sawari', publisher: 'Sirah Atlas' },
   ],
   story: {
     cause: "Byzantine warships sailed into the eastern Mediterranean in 655. They confronted an Arab navy.",
@@ -5067,7 +5074,7 @@ export const battleOfSaucourt881: EraEvent = {
   countries: ['West Francia', 'Vikings'],
   figures: ['louis_iii'],
   note: 'Both place a Frankish victory over Vikings at Saucourt in the Vimeu in August 881 and name Louis III. One dates the day to 3 August, sets his brother Carloman beside him, and repeats a chronicle tally of 9,000 dead. The other gives only the month, calls the ground a lieu-dit in the commune of Nibas, and traces his line to Charles the Bald. The day, the brother, the tally, and Nibas stay out of the retelling.',
-  mapNote: 'Saucourt, in the Vimeu, where Louis III of West Francia defeated a Viking force in August 881.',
+  mapNote: 'The point marks Nibas, the commune named in the Annales de Normandie; Wikipedia gives Saucourt-en-Vimeu nearby, so the exact field is not claimed.',
   levels: {
     primary: {
       cause: 'In August 881 Louis III, king of West Francia, brought his army against Vikings who were raiding through the Vimeu.',
@@ -5373,8 +5380,8 @@ export const pepinKing751: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['Franks'],
   figures: ['pepin_the_short'],
-  note: 'The royal life anoints him a first time in 751 at Soissons and a second time in 754 at Saint-Denis, names Pope Stephen II for the later rite, and says Childeric was confined to a monastery. The chronology, under 751, says Pepin the Short deposed Childeric III and became king of the Franks, and it names no town. Soissons, Saint-Denis, and the monastery stay out of the year.',
-  mapNote: 'The Frankish kingdom, where Pepin the Short deposed Childeric III and became king in 751.',
+  note: 'Wikipedia says Pepin was anointed a first time in 751 in Soissons and a second time in 754 at Saint-Denis. The Annals of Lorsch translation says Pipin was named king of the Franks in 751 and anointed in the city of Soissons. The chronology dates the deposition of Childeric III and Pepin’s kingship to 751. The year, kingship and Soissons are shared; the later Saint-Denis rite remains separate.',
+  mapNote: 'Soissons, where Pepin was first anointed king in 751.',
   story: {
     cause: 'Childeric still wore the crown of the Franks.',
     what: 'In 751 Pepin deposed him and took the kingship.',
@@ -5400,6 +5407,7 @@ export const pepinKing751: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Pepin_the_Short', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://sourcebooks.fordham.edu/source/lorsch1.asp', publisher: 'Fordham University' },
   ],
 };
 
@@ -5432,7 +5440,7 @@ export const sicilyConquest902: EraEvent = {
   countries: ['Muslims', 'Byzantine Empire'],
   figures: [],
   note: 'The conquest page dates the war from June 827 to August 902 and says the last major Byzantine stronghold, Taormina, fell, which it calls the effective end of Byzantine Sicily. It also uses the Aghlabid name. The chronology says the Byzantine island of Sicily fell to the Muslims in 902 after raids that began in 827. Taormina, the months, and the Aghlabid name stay out of the year.',
-  mapNote: 'Sicily, the Byzantine island whose conquest by Muslim forces was completed in 902.',
+  mapNote: 'The point marks Sicily, the island whose conquest was completed in 902; Taormina is not used as a separate point.',
   story: {
     cause: 'Muslim forces had been attacking Byzantine Sicily since 827.',
     what: 'In 902 they completed the conquest of the island.',
@@ -5682,8 +5690,8 @@ export const ottoItaly982: EraEvent = {
   fronts: ['italy', 'german_lands'],
   countries: ['Germany', 'Italy'],
   figures: ['otto_ii'],
-  note: 'The battle page titles the fight the Battle of Stilo, also the Battle of Cape Colonna and the Battle of Crotone, and says it was fought on 13 or 14 July 982 near Crotone in Calabria. It calls Otto II Holy Roman Emperor and names the emir Abu’l-Qasim. The chronology files 982 and says German king Otto II’s troops are defeated by Muslim forces near Stilo in southern Italy. The July days, Calabria, Crotone, Cape Colonna, Stilo, the imperial title, and the emir stay out of the year, which keeps the defeat in Italy.',
-  mapNote: 'Italy, where a Muslim force defeated Otto II’s German army in 982.',
+  note: 'Wikipedia’s infobox locates the battle at Capo Colonna, near Crotone, and gives 13 or 14 July 982. Atlas of Battles also places it at Capo Colonna on 14 July 982. The Encyclopedia.com chronology instead says near Stilo in southern Italy. The cape row is used as the named battlefield, not the nearby city of Crotone.',
+  mapNote: 'Capo Colonna, the named battlefield near Crotone in 982; Stilo is the alternative name in the chronology.',
   story: {
     cause: 'Soldiers from Germany crossed south into the peninsula.',
     what: 'Muslim fighters then crushed Otto’s host during 982.',
@@ -5727,6 +5735,7 @@ export const ottoIi: EraFigure = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Stilo', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://atlasofbattles.com/battles/stilo-982', publisher: 'Atlas of Battles' },
   ],
 };
 
@@ -5739,8 +5748,8 @@ export const erikGreenland982: EraEvent = {
   fronts: ['scandinavia'],
   countries: ['Iceland', 'Greenland'],
   figures: ['erik_the_red'],
-  note: 'The life page says that around 982 Erik was exiled from Iceland for three years, explored Greenland, and founded the first successful European settlement on the island. It also places an estate at Brattahlíð near present-day Narsarsuaq, in what is known today as Qassiarsuk. The chronology dates 982 and says he was banished from Iceland for manslaughter and settled on the island he later calls Greenland. The three-year term, the claim to be first, the manslaughter, the estate, and the modern town stay out of the year.',
-  mapNote: 'Greenland, the island Erik the Red settled in 982 after he was exiled from Iceland.',
+  note: 'Wikipedia dates Erik’s exile and exploration to around 982 and says he returned with colonists in 985, when the Eastern Settlement was established. It places Brattahlíð near present-day Narsarsuaq in Qassiarsuk. NASA identifies Qassiarsuk as the site of Brattahlíð, founded by Erik the Red, with settlers arriving in 985. The chronology dates 982 and calls it settlement. The year kept is 982 for the exile and exploration; the later settlement date is noted.',
+  mapNote: 'Qassiarsuk, the present site of Brattahlíð, Erik the Red’s Greenland estate.',
   story: {
     cause: 'Erik the Red was driven out of Iceland.',
     what: 'In 982 he explored Greenland and settled there.',
@@ -5766,6 +5775,7 @@ export const erikGreenland982: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Erik_the_Red', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://science.nasa.gov/earth/earth-observatory/brattahlid-norse-greenland-5548/', publisher: 'NASA' },
   ],
 };
 
@@ -5897,7 +5907,7 @@ export const donationOfPepin756: EraEvent = {
   countries: ['Franks', 'Lombards', 'Papacy'],
   figures: ['pepin_the_short'],
   note: 'The donation page dates the transfer to 756, names Pope Stephen II and the Lombard king Aistulf, and says the written guarantee was placed on the altar of Old St Peter’s in Rome. It also recalls a promise of 754 that included Ravenna. The chronology dates 756, says Pepin the Short defeats the Lombards, and says the Papal States are declared an independent territory under the pope. In the same entry it says he gives the pope control of Ravenna. Rome is on the donation page only. Ravenna as the 756 gift is on the chronology only. The pope’s personal name, Aistulf, Rome, and Ravenna stay out of the year.',
-  mapNote: 'Lands taken from the Lombards, which Pepin the Short gave to the pope in 756.',
+  mapNote: 'The point marks Ravenna, the city named in the 756 donation; the separate document at Old St Peter’s in Rome is not used as the point.',
   story: {
     cause: 'Lombard power still pressed hard upon the pope.',
     what: 'In 756 Pepin broke that power and endowed the pope.',
@@ -6074,8 +6084,8 @@ export const asparukhTreaty681: EraEvent = {
   fronts: ['balkans', 'danube'],
   countries: ['Bulgaria', 'Byzantine Empire'],
   figures: ['asparukh'],
-  note: 'The empire page dates a peace treaty to 681, says the Byzantines acknowledged Bulgaria as an independent state, and cedes territories north of the Balkan Mountains. Its opening dates the foundation to 680–681 and spells the leader Asparuh. A western chronicle it cites prefers 680. The khan’s page spells Asparukh as a redirect. The chronology dates 681 and says the empire recognises by treaty that the land between the Balkans and the Danube is under Asparukh’s horde. The tribute, the 680 reading, and any town of the signing stay out of the year.',
-  mapNote: 'The land between the Balkans and the Danube, recognised as Asparukh’s by treaty in 681.',
+  note: 'Wikipedia’s First Bulgarian Empire page dates the peace treaty to 681 and says the Byzantines acknowledged Bulgaria as an independent state. Turkic Atlas says the state was recognised by treaty in 681 and that its first capital was set up at Pliska, near present-day Aboba. The chronology also dates the recognition to 681 and places Asparukh’s horde between the Balkans and the Danube. The year, treaty and Pliska as the first capital are shared; the precise signing place is not asserted.',
+  mapNote: 'Pliska, the first capital of the Bulgarian state recognised by treaty in 681.',
   story: {
     cause: 'Bulgar riders had pressed the empire’s Balkan edge.',
     what: 'In 681 Byzantium recognised Asparukh’s horde by treaty.',
@@ -6110,6 +6120,10 @@ export const asparukhTreaty681: EraEvent = {
     {
       url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world',
       publisher: 'Encyclopedia.com',
+    },
+    {
+      url: 'https://turkicatlas.org/places/pliska',
+      publisher: 'Turkic Atlas',
     },
   ],
 };
@@ -6190,8 +6204,8 @@ export const leoIconoclasm815: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Byzantine Empire'],
   figures: ['leo_v'],
-  note: 'The iconoclasm page says Emperor Leo V the Armenian instituted a second period of Iconoclasm in 815, and that a synod in the Hagia Sophia rendered the revival official. The chronology says that under Emperor Leo V (the Armenian) the Council of St. Sophia revives Iconoclasm in the Byzantine Church. The second period, the word official, and the two church names stay out of the retelling. The year, the emperor, and the council’s revival are what the year keeps. The church names are not the same string, and Constantinople is not in the chronology sentence, so no point is marked.',
-  mapNote: 'Leo V revived Iconoclasm in 815 through a council of the Byzantine Church.',
+  note: 'Wikipedia dates Leo V’s revival of Iconoclasm to 815 and places the synod in the Hagia Sophia. The Prosopography of the Byzantine Empire identifies that church as Hagia Sophia (Constantinople) and dates Theodotos’s council to shortly after Easter 815. The chronology also dates the Council of St. Sophia’s revival to 815. The year, emperor, council and Constantinople are shared.',
+  mapNote: 'Constantinople, where Leo V’s 815 synod met in the Hagia Sophia.',
   story: {
     cause: 'Pictures of the holy had crept back into worship.',
     what: 'The Armenian emperor forbade them again that year.',
@@ -6217,6 +6231,7 @@ export const leoIconoclasm815: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Byzantine_Iconoclasm', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://pbe.kcl.ac.uk/data/D78/F13.htm', publisher: 'Prosopography of the Byzantine Empire' },
   ],
 };
 
@@ -6401,7 +6416,7 @@ export const battleOfAmbleve716: EraEvent = {
   countries: ['Franks', 'Neustria'],
   figures: ['charles_martel', 'chilperic_ii'],
   note: 'The battle page says the fight took place in 716 near Amel, and that Charles Martel, mayor of the palace of Austrasia, defeated Neustrian and Frisian rivals led by King Chilperic II, his mayor Ragenfrid, and Redbad, king of the Frisians. The chronology, inside the entry headed 716, says the newly crowned king of the Neustrians, Chilperic II, was defeated by forces of Charles Martel at the Battle of Ambleve, and that he was recalled from exile in 719. Amel, Austrasia, the Frisians, Ragenfrid, Redbad, the new crowning, and 719 stay out of the retelling. A village row named Amel was not used, because the chronology does not give that name. A query for Amblève returned the river, not a town of that battle’s name.',
-  mapNote: 'Amblève, where Charles Martel defeated the Neustrian king Chilperic II in 716.',
+  mapNote: 'The point marks the Amblève river, the battlefield named in 716; no village is claimed.',
   story: {
     cause: 'A king from Neustria came against Charles Martel.',
     what: 'Martel beat Chilperic II at Amblève during 716.',
@@ -6515,8 +6530,8 @@ export const councilOfCharroux989: EraEvent = {
   fronts: ['france_and_low_countries'],
   countries: ['France'],
   figures: [],
-  note: 'The Peace of God page says the peace was first proclaimed in 989 at the Council of Charroux, and it places a Benedictine abbey of Charroux in La Marche, on the borders of Aquitaine. It also says the bishops who signed sat in the west of France, beyond the limited jurisdiction of King Hugh Capet. The chronology, under 989, says the Council of Charroux, a synod sanctioned by Hugh Capet, issues the Peace of God. The sanction, La Marche, and Aquitaine stay out of the retelling. A search for Charroux returned two villages, one in the Allier and one in the Vienne, and the chronology names no province that would choose between them.',
-  mapNote: 'Charroux, where a council proclaimed the Peace of God in 989.',
+  note: 'Wikipedia’s Peace of God page dates the first proclamation to 989 at the Council of Charroux and places a Benedictine abbey in La Marche, on the Aquitaine border. The Poitou heritage site identifies Charroux as a village in southern Vienne, about forty kilometres south of Poitiers, and dates the first council to 989. The chronology also dates the Council of Charroux and the Peace of God to 989. The year, council and Vienne are shared; the Allier homonym is not used.',
+  mapNote: 'Charroux, Vienne, where the first Peace of God council met in 989.',
   story: {
     cause: 'Attacks on churches called for a public restraint.',
     what: 'Charroux proclaimed the Peace of God in 989.',
@@ -6542,6 +6557,7 @@ export const councilOfCharroux989: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Peace_of_God', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://poitou.org/charroux/', publisher: 'Poitou' },
   ],
 };
 
@@ -6554,8 +6570,8 @@ export const althing930: EraEvent = {
   fronts: ['scandinavia'],
   countries: ['Iceland'],
   figures: [],
-  note: 'The parliament page says the original Althing was founded in 930 at Þingvellir, anglicised as Thingvellir, east of what later became Reykjavík. The chronology says a parliament, the Althing, was established in Iceland in 930, and that representatives meet yearly in a natural amphitheatre. Thingvellir, Reykjavík, the yearly meeting, and the amphitheatre stay out of the retelling, which keeps the founding, the name, the year, and Iceland.',
-  mapNote: 'Iceland, where the Althing was established as a parliament in 930.',
+  note: 'Wikipedia dates the original Althing to 930 at Þingvellir, anglicised as Thingvellir. The Icelandic Thingvellir site says Alþingi was founded around 930 and met there until 1798. The chronology also dates the Althing’s establishment to 930 in Iceland. The year and the founding are shared; the official site supplies the place name.',
+  mapNote: 'Thingvellir, where the original Althing was founded in 930.',
   story: {
     cause: 'Iceland’s settlers needed one assembly for the whole land.',
     what: 'The Althing was established there in the year 930.',
@@ -6581,6 +6597,7 @@ export const althing930: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Althing', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-imperial-china', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.thingvellir.is/', publisher: 'Thingvellir' },
   ],
 };
 
@@ -6632,8 +6649,8 @@ export const edictRothari643: EraEvent = {
   fronts: ['italy'],
   countries: ['Lombards'],
   figures: ['rothari'],
-  note: 'The edict page says the code was the first written compilation of Lombard law, codified and promulgated on 22 November 643 by King Rothari in Pavia. The chronology says that in 643 King Rothari codifies the laws of the Lombards. The day in November, the claim that the code was the first, and the city of Pavia stay out of the retelling, because the chronology names no town. The year, the king, and the written laws remain.',
-  mapNote: 'Lombard Italy, where King Rothari codified the laws in 643.',
+  note: 'Wikipedia dates the code to 22 November 643 and places its promulgation at Pavia. The University of Cologne’s Leges Langobardorum also says it was accepted in November 643 in Pavia by an assembly of the army. The chronology dates Rothari’s law code to 643. The year, king, written laws and Pavia are shared; the exact day is kept out of the retelling.',
+  mapNote: 'Pavia, where Rothari’s Lombard law code was accepted in 643.',
   story: {
     cause: 'The Lombards needed their laws put into a written code.',
     what: 'King Rothari codified those laws in the year 643.',
@@ -6659,6 +6676,7 @@ export const edictRothari643: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Edictum_Rothari', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://www.leges.uni-koeln.de/en/lex/leges-langobardorum/', publisher: 'University of Cologne' },
   ],
 };
 
@@ -6689,8 +6707,8 @@ export const paulinusNorthumbria627: EraEvent = {
   fronts: ['british_isles'],
   countries: ['Northumbria', 'Kent'],
   figures: ['paulinus', 'edwin_of_northumbria'],
-  note: 'The bishop’s life says Edwin and many followers were baptised at York in 627, and that Paulinus came to Northumbria with Æthelburg of Kent and converted Edwin. The chronology, under 627, says Bishop Paulinus of Kent goes on a mission to Northumbria, where he converts King Edwin and many of his subjects. York, Æthelburg, and the palace at Yeavering stay out of the retelling. The shared ground is Northumbria, not a town both name.',
-  mapNote: 'Northumbria, where Paulinus converted King Edwin in 627.',
+  note: 'Wikipedia says Edwin and many followers were baptised at York in 627. Bede’s Fordham translation dates Edwin’s baptism to 12 April 627 and places it in the church of St Peter at York, where Paulinus was bishop. The chronology also dates Paulinus’s mission to Northumbria in 627. The year, Paulinus, Edwin and the conversion are shared; York is the baptism site.',
+  mapNote: 'York, where Edwin was baptised by Paulinus in 627.',
   story: {
     cause: 'A Kentish churchman went north to win a ruler.',
     what: 'In 627 Edwin and many subjects accepted Christianity.',
@@ -6716,6 +6734,7 @@ export const paulinusNorthumbria627: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Paulinus_of_York', publisher: 'Wikipedia' },
     { url: 'https://www.encyclopedia.com/history/news-wires-white-papers-and-books/chapter-one-world-events-selected-occurrences-outside-muslim-world', publisher: 'Encyclopedia.com' },
+    { url: 'https://sourcebooks.fordham.edu/basis/bede-book2.asp', publisher: 'Fordham University' },
   ],
 };
 

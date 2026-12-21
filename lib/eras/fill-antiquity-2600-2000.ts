@@ -2211,7 +2211,324 @@ export const gutiansOverrunElam: EraEvent = {
   ],
 };
 
+const irkabDamuMari: EraEvent = {
+  id: 'irkab_damu_mari',
+  date: '-2340',
+  precision: 'year',
+  title: 'Irkab-Damu of Ebla counterattacks Mari',
+  kind: 'battle',
+  fronts: ['asia'],
+  countries: ['Ebla', 'Mari'],
+  figures: [],
+  note: "Wikipedia dates the recovery of Ebla under King Irkab-Damu, and his successful counter-offensive against Mari, to about 2340 BC, after a hundred years’ war in which the Mariote king Iblul-Il led Eblaite cities lost in the middle Euphrates region. Britannica prints no year for the Eblaite marches on Mari, but it fixes the height of Ebla’s power at c. 2600–2240 bce, a span that contains the year used here, and it records that twice an Eblaite army marched against Mari and that for a time Ebla ruled the city through a military governor. The year is therefore the one absolute date either record prints for the episode, kept inside the second record’s own span.",
+  mapNote: 'Ebla stood at Tell Mardikh in northwestern Syria, and Irkab-Damu’s counter-offensive set out from that kingdom toward Mari, whose mound lies to the southeast. Neither record prints a battlefield or a stage between the two cities, so the card carries the single point of Ebla.',
+  levels: {
+    primary: {
+      cause: "Mari’s king had taken Eblaite cities in the middle Euphrates region, and the war had gone badly for Ebla.",
+      what: 'Irkab-Damu recovered Ebla, made the kingdom prosperous again, and launched a successful counter-offensive against Mari.',
+      consequence: 'Ebla turned the war around, and one record says the Eblaites marched on Mari twice and once ruled it through a governor.',
+    },
+    secondary: {
+      cause: "The two kingdoms had fought a long war for the middle Euphrates. Mari gained the upper hand under its king, who conquered many Eblaite cities, and Ebla’s first kingdom began to slip. Irkab-Damu’s reign belongs to the turn away from that decline.",
+      what: 'The record places the recovery at about 2340 BC. Under Irkab-Damu, Ebla became prosperous again and launched a successful counter-offensive against Mari, its great commercial rival on the Euphrates to the southeast. The same king concluded a peace and trading treaty with Abarsal.',
+      consequence: 'The counter-offensive turned the war’s momentum. One record says an Eblaite army marched against Mari twice, and that for a time Ebla ruled the city through a military governor. The middle Euphrates rivalry that had cost Ebla its cities now ran the other way.',
+    },
+    university: {
+      cause: 'The dossier for this war is carried by the Ebla archives, and the chronology is a modern reading of them. The kingdom’s history prints a hundred years’ war with Mari beginning toward the end of the first kingdom period, names the Mariote king Iblul-Il among the leaders of the Eblaite cities lost in the middle Euphrates, and then dates the recovery under Irkab-Damu to about 2340 BC. That sequence of loss, recovery, and counter-offensive is the frame of the episode, and its year is the only absolute date either record prints for it.',
+      what: 'The counter-offensive is remembered in two registers. The kingdom’s history gives one king, one recovery, and one prosperous counter-offensive at about 2340 BC, with a peace and trading treaty concluded with Abarsal beside it. Twice an Eblaite army marched against Mari, and for a time Ebla ruled the city through a military governor. Neither text names a battlefield, a season, or a second town between Ebla and Mari, and neither prints a year beside the marches.',
+      consequence: 'The outcome matters less than the shape of the evidence. A kingdom that had lost its cities in the middle Euphrates is shown winning them back within one reign, and the rival it fought is shown governed from Ebla for a time afterwards. The archives that preserve this reversal were themselves baked by the fire that ended the first kingdom, so the war’s record survives because the city that kept it was destroyed.',
+    },
+  },
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+  story: {
+    cause: "Mari’s king took Ebla’s towns. The war dragged on for years.",
+    what: 'Irkab-Damu fought back and won. He struck at Mari itself.',
+    consequence: 'Ebla rose again. For a time it ruled Mari.',
+  },
+};
+
+const irkabDamuMariPlace: EraLine = {
+  id: 'irkab_damu_mari_place',
+  name: 'Tell Mardikh',
+  from: '-2340',
+  to: '-2340',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ebla',
+  summary:
+    'Ebla lay at the mound of Tell Mardikh in northwestern Syria, and it was from this kingdom that Irkab-Damu’s counter-offensive struck at Mari.',
+  waypoints: [{ name: 'Tell Mardikh', lat: 35.798, lng: 36.798 }],
+  sources: [
+    {
+      url: 'https://en.wikipedia.org/wiki/Ebla',
+      publisher: 'Wikipedia',
+    },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/place/Ebla',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const enshakushanaKish: EraEvent = {
+  id: 'enshakushana_kish',
+  date: '-2350',
+  precision: 'year',
+  title: 'Enshakushana destroys Kish and takes its king prisoner',
+  kind: 'invasion',
+  fronts: ['asia'],
+  countries: ['Uruk', 'Kish', 'Akshak'],
+  figures: [],
+  note: 'Wikipedia’s Sargon history dates Enshakushana to about 2350 BCE and credits him with conquering Kish and Akshak. The ARCANE chronology records his destruction of Kish and the capture of its king, and separately names the destruction of Akshak. The year 2350 BCE is the shelf date printed for Enshakushana, not a witnessed day of battle.',
+  mapNote: 'Kish stands for the city Enshakushana destroyed and whose king he took prisoner; Akshak was also destroyed, but no ordered road between the two cities survives, so the map keeps a single point at Kish.',
+  levels: {
+    primary: {
+      cause: 'Kish ruled northern Mesopotamia, and Uruk’s king Enshakushana sought to break its power.',
+      what: 'He conquered Kish and Akshak, took the king of Kish prisoner, and destroyed both cities.',
+      consequence: 'Uruk’s realm grew, and the fall of Kish weakened the old royal house of the north.',
+    },
+    secondary: {
+      cause: 'Kish had dominated northern Mesopotamia since the early dynastic period, while Uruk expanded under Enshakushana. The two cities were rivals for control of the rivers and the roads between them, and Enshakushana turned that rivalry into conquest.',
+      what: 'Enshakushana besieged Kish and took Enbieshtar, its king, prisoner. The same tradition also names Akshak as destroyed by Uruk’s ruler, so the campaign broke two powerful centres rather than one border town.',
+      consequence: 'Uruk emerged with a larger kingdom and Kish lost its old supremacy. The king of Kish became a prisoner, and the northern political order passed into the hands of Uruk’s rulers.',
+    },
+    university: {
+      cause: 'The conquest of Kish belongs to the formation of the first large territorial kingdoms in Mesopotamia. Kish had long been the northern power, but Uruk under Enshakushana claimed a wider realm. The chronology places him before Lugalzagesi and Sargon, when the old city league was giving way to personal hegemony. Its archives preserve the campaign through year-names rather than a battlefield narrative.',
+      what: 'Enshakushana destroyed Kish, captured Enbieshtar, and also destroyed Akshak. The year-names record the siege of Kish and the defeat of Akkad, while the later king lists place Enshakushana at about 2350 BCE. No single battlefield or road is given, so the episode is treated as a conquest of the northern cities rather than a precisely located battle.',
+      consequence: 'The result was a larger Uruk realm and the end of Kish’s old dominance. Enbieshtar’s capture made the victory personal, while Akshak’s destruction showed how far the campaign reached. Later rulers inherited the new order, and the old Kish dynasty did not regain its former supremacy. The change mattered because northern Mesopotamia now answered to a king of Uruk rather than to Kish itself.',
+    },
+  },
+  story: {
+    cause: 'Kish ruled the north. Uruk’s king wanted its crown.',
+    what: 'Enshakushana beat Kish. He took its king prisoner.',
+    consequence: 'Uruk grew stronger. Kish lost its old power.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+const enshakushanaKishPlace: EraLine = {
+  id: 'enshakushana_kish_place',
+  name: 'Kish',
+  from: '-2350',
+  to: '-2350',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Uruk',
+  summary: 'Enshakushana destroyed Kish and took its king prisoner, while the same campaign also brought down Akshak.',
+  waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Sargon_of_Akkad', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
+};
+
+export const mesannepadaKishClaim: EraEvent = {
+  id: 'mesannepada_kish_claim',
+  date: '-2600',
+  precision: 'year',
+  title: 'Mesannepada claims the kingship of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Ur', 'Kish'],
+  figures: [],
+  note: 'Wikipedia’s Gilgamesh article dates a seal impression naming Mesannepada, king of Kish, found in the Royal Cemetery at Ur, to circa 2600 BC. Wikipedia’s Kish history calls him one of the earliest rulers to adopt that title upon subjecting Kish, and Britannica’s Eannatum article says Mesannepada of Ur and Eannatum of Lagash frequently called themselves king of Kish when claiming sovereignty over northern Babylonia. The year is the artifact’s date, not a measured day of proclamation.',
+  mapNote: 'The point marks Ur, where Mesannepada’s seal was excavated; his claim was to the kingship of Kish in northern Babylonia.',
+  levels: {
+    primary: {
+      cause: 'Mesannepada ruled Ur, and Kish claimed the older northern kingship in Mesopotamia.',
+      what: 'He took the title king of Kish and laid claim to northern Babylonia.',
+      consequence: 'Ur’s royal house gained the older title, and Kish’s claim passed to a new ruler.',
+    },
+    secondary: {
+      cause: 'Ur had its own dynasty, but Kish had long been the northern centre of royal authority. A seal from the Royal Cemetery at Ur names Mesannepada as king of Kish and is dated to about 2600 BC.',
+      what: 'Mesannepada adopted the title upon subjecting Kish. Later accounts say he and Eannatum of Lagash frequently used it when claiming sovereignty over northern Babylonia. The claim was political as well as military.',
+      consequence: 'The title linked Ur’s ruler to the older northern kingdom. It did not erase Kish’s independence, but it gave Mesannepada’s house a wider claim. Later rulers inherited that political claim.',
+    },
+    university: {
+      cause: 'The title king of Kish was both a political claim and a statement of succession. Mesannepada of Ur belonged to an early dynasty whose seals reached the Royal Cemetery at Ur, while Kish had long represented northern authority. The artifact is dated about 2600 BC, but the claim itself belongs to the wider contest for Mesopotamian hegemony.',
+      what: 'Wikipedia’s Kish history says Mesannepada was one of the earliest rulers to adopt the title upon subjecting Kish. Britannica’s Eannatum article places Mesannepada and Eannatum of Lagash among those who frequently called themselves king of Kish when asserting sovereignty over northern Babylonia. The seal gives the artifact date, not a precise proclamation year or a single battlefield.',
+      consequence: 'The claim gave Ur’s dynasty a place in the northern royal tradition. It did not settle the independence of Kish, which returned after Mesannepada’s death, but it shaped later assertions of kingship. The seal therefore matters as evidence of a claim, not as proof of a single battle or a fixed day. Its political meaning outlasted the ruler who first used it.',
+    },
+  },
+  story: {
+    cause: 'Ur had a new king. Kish claimed the older crown.',
+    what: 'Mesannepada took the title of Kish. He sought northern rule.',
+    consequence: 'Ur gained a wider claim. Kish kept its own memory.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gilgamesh', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Kish_(Sumer)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const mesannepadaKishClaimPlace: EraLine = {
+  id: 'mesannepada_kish_claim_place',
+  name: 'Ur',
+  from: '-2600',
+  to: '-2600',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Ur',
+  summary: 'Mesannepada of Ur claimed the kingship of Kish, and a seal from the Royal Cemetery at Ur is dated to about 2600 BC.',
+  waypoints: [{ name: 'Ur', lat: 30.9617072, lng: 46.1051742 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Gilgamesh', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const eannatumKishClaim: EraEvent = {
+  id: 'eannatum_kish_claim',
+  date: '-2450',
+  precision: 'year',
+  title: 'Eannatum claims the kingship of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Lagash', 'Kish', 'Akshak', 'Mari'],
+  figures: ['eannatum'],
+  note: 'Wikipedia’s Eannatum article prints a reign of about 2450 BC and says he claimed the title king of Kish, demanded tribute as far as Mari, and defeated Kish, Akshak and Mari. Britannica’s Eannatum article likewise says Eannatum of Lagash frequently called himself king of Kish when claiming sovereignty over northern Babylonia. The year follows the Wikipedia regnal notice; the earlier Stele of the Vultures keeps its own dating.',
+  mapNote: 'Lagash was Eannatum’s seat; his claim was to the kingship of Kish and tribute as far as Mari, so the map keeps a single point at Lagash.',
+  levels: {
+    primary: {
+      cause: 'Eannatum ruled Lagash, and Kish had long held the older northern title.',
+      what: 'He claimed the kingship of Kish and demanded tribute as far as Mari.',
+      consequence: 'Lagash gained a wider claim, and the northern royal title passed to a new ruler.',
+    },
+    secondary: {
+      cause: 'Lagash had grown strong under Eannatum, while Kish still carried the old northern prestige. The two cities were linked by conquest, tribute and the claim to royal authority. The claim was not only military.',
+      what: 'Eannatum claimed the title king of Kish and demanded tribute as far as Mari. His inscriptions also name Kish, Akshak and Mari among the defeated cities. The campaign reached beyond Lagash.',
+      consequence: 'The title gave Lagash a wider northern claim. Kish later regained its independence, but Eannatum’s demand for tribute showed how far his authority could be pressed. That claim outlived the battle.',
+    },
+    university: {
+      cause: 'The kingship of Kish was a prize in the contest for northern Mesopotamia. Eannatum of Lagash belonged to a dynasty that had already fought Umma, and his inscriptions present victory over Kish, Akshak and Mari as part of a wider claim. The regnal notice places him about 2450 BC, while the Stele of the Vultures keeps a different dating.',
+      what: 'Wikipedia’s Eannatum article says he claimed the title king of Kish, demanded tribute as far as Mari, and defeated Kish, Akshak and Mari. Britannica’s Eannatum article also places him among the rulers who frequently called themselves king of Kish when asserting sovereignty over northern Babylonia. The title was therefore both a political claim and a statement of conquest.',
+      consequence: 'Lagash emerged with a wider northern claim, though Kish later regained its independence. The demand for tribute as far as Mari shows the reach Eannatum asserted, while the title linked his house to the older royal tradition. The claim did not end the rivalry; it gave later rulers a model for asserting northern authority. Its political meaning outlasted the battle.',
+    },
+  },
+  story: {
+    cause: 'A new ruler rose in Lagash. The northern crown waited.',
+    what: 'Eannatum sought Kish’s title and pressed his demands to Mari.',
+    consequence: 'His house gained a wider mandate. The old city remembered.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eannatum', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+const eannatumKishClaimPlace: EraLine = {
+  id: 'eannatum_kish_claim_place',
+  name: 'Lagash',
+  from: '-2450',
+  to: '-2450',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Lagash',
+  summary: 'Eannatum of Lagash claimed the kingship of Kish and demanded tribute as far as Mari, with a single point at his seat.',
+  waypoints: [{ name: 'Lagash', lat: 31.418842, lng: 46.4114032 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Eannatum', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.britannica.com/biography/Eannatum',
+      publisher: 'Encyclopaedia Britannica',
+    },
+  ],
+};
+
+export const puzurSuenAccession: EraEvent = {
+  id: 'puzur_suen_accession',
+  date: '-2360',
+  precision: 'year',
+  title: 'Puzur-Suen takes the throne of Kish',
+  kind: 'succession',
+  fronts: ['asia'],
+  countries: ['Kish'],
+  figures: [],
+  note: 'Wikipedia’s Puzur-Suen article dates his reign to c. 2360 BC and says he ruled in Kish for 25 years according to the Sumerian King List. The World History Encyclopedia Kish history calls him Kubaba’s son and gives the same reign, c. 2360 BCE. The episode is kept separate from kubaba_kish (-2400): Puzur-Suen’s own reign is dated c. 2360 BC, while Kubaba’s rule is placed about 2400 BC.',
+  mapNote: 'The point marks Kish, Puzur-Suen’s royal seat; the Sumerian King List gives his reign as c. 2360 BC, after Kubaba’s earlier rule.',
+  levels: {
+    primary: {
+      cause: 'Kish had passed through Kubaba’s long rule, and Puzur-Suen was her son.',
+      what: 'He took the throne of Kish and ruled for twenty-five years, according to the king list.',
+      consequence: 'Kish regained a royal line, and Ur-Zababa followed him as his successor.',
+    },
+    secondary: {
+      cause: 'The Sumerian King List placed Puzur-Suen after Kubaba and before Ur-Zababa. Kish had lost and regained its royal standing, and the new king belonged to the same northern dynasty once more.',
+      what: 'Puzur-Suen ruled Kish for twenty-five years, according to the king list. Wikipedia dates his reign to about 2360 BC, while the World History Encyclopedia gives the same year and names him as Kubaba’s son.',
+      consequence: 'His son Ur-Zababa followed, and Kish kept its claim to northern authority. The list presents a direct succession rather than a conquest by a foreign king. The change was dynastic, not military.',
+    },
+    university: {
+      cause: 'Puzur-Suen’s accession belongs to the uncertain early dynasties of Kish, where king lists mix history with legend. The list calls him Kubaba’s son and gives him twenty-five years, while other accounts question the length and historicity of these rulers. The card keeps the shared date of about 2360 BC and treats the succession as a political change rather than a documented battle.',
+      what: 'Wikipedia’s Puzur-Suen article says he ruled in Kish for twenty-five years and dates his reign to about 2360 BC. The World History Encyclopedia Kish history also gives Puzur-Suen’s reign as circa 2360 BCE and calls him Kubaba’s son. Both place him before Ur-Zababa, whose own reign is dated about 2340 BC. The sequence is clear even where the details are doubtful.',
+      consequence: 'Puzur-Suen’s line restored Kish’s place in the northern royal order. Ur-Zababa followed him, and later traditions remembered Sargon’s service as cupbearer. The accession therefore matters as a change of dynasty, not as proof of a single campaign. Its historical value lies in the sequence of rulers rather than in a battlefield narrative or a single campaign.',
+    },
+  },
+  story: {
+    cause: 'A new ruler rose in Kish. The old queen’s son claimed the crown.',
+    what: 'He held the throne for twenty-five years. His son came next.',
+    consequence: 'The northern line continued. Kish remembered its kings.',
+  },
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Puzur-Suen', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
+const puzurSuenAccessionPlace: EraLine = {
+  id: 'puzur_suen_accession_place',
+  name: 'Kish',
+  from: '-2360',
+  to: '-2360',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Kish',
+  summary: 'Puzur-Suen took the throne of Kish for twenty-five years, according to the Sumerian King List, with a reign dated to about 2360 BC.',
+  waypoints: [{ name: 'Kish', lat: 32.5400426, lng: 44.6046054 }],
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Puzur-Suen', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2026/https://www.worldhistory.org/Kish/',
+      publisher: 'World History Encyclopedia',
+    },
+  ],
+};
+
 export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
+  puzurSuenAccession,
+  mesannepadaKishClaim,
+  eannatumKishClaim,
+  enshakushanaKish,
   sargonElam,
   rimushElam,
   manishtushuNineveh,
@@ -2229,6 +2546,7 @@ export const ANTIQUITY_2600_2000_EVENTS: EraEvent[] = [
   naramSinDeified,
   sharKaliSharriAkkad,
   ebla2240,
+  irkabDamuMari,
   gudeaLagash,
   utuHengalGuti,
   urNammuDynasty,
@@ -2641,6 +2959,10 @@ const gutiansOverrunElamPlace: EraLine = {
 };
 
 export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
+  puzurSuenAccessionPlace,
+  mesannepadaKishClaimPlace,
+  eannatumKishClaimPlace,
+  enshakushanaKishPlace,
   sargonElamPlace,
   rimushElamPlace,
   manishtushuNinevehPlace,
@@ -2651,6 +2973,7 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
   sharKaliSharriEkurNippurPlace,
   gutiansOverrunElamPlace,
   ebla2240Place,
+  irkabDamuMariPlace,
   enmetenaUrlummaPlace,
   urukaginaLagashPlace,
   lugalzagesiLagashPlace,
@@ -2679,6 +3002,10 @@ export const ANTIQUITY_2600_2000_LINES: EraLine[] = [
 ];
 
 export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
+  { lineId: 'puzur_suen_accession_place', eventId: 'puzur_suen_accession', at: 0 },
+  { lineId: 'mesannepada_kish_claim_place', eventId: 'mesannepada_kish_claim', at: 0 },
+  { lineId: 'eannatum_kish_claim_place', eventId: 'eannatum_kish_claim', at: 0 },
+  { lineId: 'enshakushana_kish_place', eventId: 'enshakushana_kish', at: 0 },
   { lineId: 'sargon_elam_place', eventId: 'sargon_elam', at: 0 },
   { lineId: 'rimush_elam_place', eventId: 'rimush_elam', at: 0 },
   { lineId: 'manishtushu_nineveh_place', eventId: 'manishtushu_nineveh', at: 0 },
@@ -2686,6 +3013,7 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'shulgi_elam_place', eventId: 'shulgi_elam', at: 0 },
   { lineId: 'kutik_inshushinak_2100_place', eventId: 'kutik_inshushinak_2100', at: 0 },
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
+  { lineId: 'irkab_damu_mari_place', eventId: 'irkab_damu_mari', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 0 },
   { lineId: 'lugalzagesi_lagash_place', eventId: 'lugalzagesi_lagash', at: 1 },
   { lineId: 'gudea_lagash_place', eventId: 'gudea_lagash', at: 0 },
