@@ -518,7 +518,7 @@ export const jerusalem597: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii'],
   note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
-  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  mapNote: 'Jerusalem is the city of Judah taken in 597 BC. The captive king was carried to Babylon, so the line runs from Jerusalem to that capital.',
   levels: {
     primary: {
       cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
@@ -1069,14 +1069,18 @@ const ashurNineveh612: EraLine = {
 
 const jerusalem597Place: EraLine = {
   id: 'jerusalem_597_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-597',
   to: '-597',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
   summary:
-    'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+    'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the captive and the tribute back to Babylon.',
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
     {
@@ -1133,29 +1137,6 @@ const lachish701Place: EraLine = {
   mover: 'Assyria',
   summary: 'In 701 BCE Sennacherib’s Assyrians besieged and took Lachish in Judah.',
   waypoints: [{ name: 'Lachish', lat: 31.5655212, lng: 34.8491898 }],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
-    {
-      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
-      publisher: 'World History Encyclopedia',
-    },
-  ],
-};
-
-const lachishJerusalem701: EraLine = {
-  id: 'lachish_jerusalem_701',
-  name: 'Lachish to Jerusalem',
-  from: '-701',
-  to: '-701',
-  domain: 'land',
-  routeKind: 'march',
-  mover: 'Assyria',
-  summary:
-    'In 701 BCE Sennacherib reduced Lachish in Judah and from there turned on Jerusalem, sending his officers to demand its surrender.',
-  waypoints: [
-    { name: 'Lachish', lat: 31.5655212, lng: 34.8491898 },
-    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
-  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
     {
@@ -3024,7 +3005,6 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   qarqar853Place,
   jerusalem701Place,
   lachish701Place,
-  lachishJerusalem701,
   memphis671Place,
   taharqaMemphis690Place,
   taharqaMemphis669Place,
@@ -3060,8 +3040,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 1 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
@@ -3070,6 +3048,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 1 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
   { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
