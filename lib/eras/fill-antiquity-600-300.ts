@@ -1300,7 +1300,7 @@ export const athens404: EraEvent = {
   countries: ['Athens', 'Sparta'],
   figures: [],
   note: "Aegospotami in 405 BC and the capitulation that ended the war are followed by a peace placed in spring 404, with Samos surrendering in the summer. The Piraeus ceremony, the flute-players, the razing of the walls and the board of thirty are told in the life of Lysander. The chronicle year 404 records the Thirty Tyrants without that ceremony. No archon-month is given, and deaths under the Thirty are not numbered here.",
-  mapNote: 'After Aegospotami in 405 BC Lysander sailed to the Piraeus and cut Athens off from the sea. The city surrendered in 404 BC.',
+  mapNote: 'After Aegospotami in 405 BC Lysander sailed to the Piraeus, then into Athens, and the city surrendered in 404 BC.',
   levels: {
     primary: {
       cause: "Lysander had already destroyed the Athenian navy at Aegospotami, so no warships remained to guard the grain ships or the harbour.",
@@ -1337,16 +1337,17 @@ export const athens404: EraEvent = {
 
 const athens404Place: EraLine = {
   id: 'athens_404_place',
-  name: 'Aegospotami to the Piraeus',
+  name: 'Aegospotami to Athens',
   from: '-405',
   to: '-404',
   domain: 'sea',
   routeKind: 'march',
   mover: 'Sparta',
-  summary: 'In 405 BC Lysander destroyed the Athenian fleet at Aegospotami, then sailed to the Piraeus and starved Athens into surrender in 404 BC.',
+  summary: 'In 405 BC Lysander destroyed the Athenian fleet at Aegospotami, sailed to the Piraeus, and in 404 BC entered Athens as the city surrendered.',
   waypoints: [
     { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
     { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
   ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
@@ -2029,7 +2030,7 @@ export const sybota433: EraEvent = {
   countries: ['Corinth', 'Corcyra', 'Athens'],
   figures: [],
   note: 'Wikipedia and Livius both date the fight to 433 BC, at Sybota, between Corinth and Corcyra, with ten Athenian ships ordered not to fight unless the Corinthians tried to land. Both give Corcyra 110 ships plus those ten, and Corinth 150. Livius equates the bay with the modern marina of Mourtos. Wikipedia does not print Mourtos or Syvota. Ship losses of seventy and thirty are on the Livius page. Wikipedia says both sides claimed victory. Those extras stay here.',
-  mapNote: 'Sybota is the bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
+  mapNote: 'Sybota is the bay on the mainland shore opposite Corcyra, now Corfu, where the fleets met in 433 BC. The point sits on the village that still carries that name.',
   levels: {
     primary: {
       cause: 'In 433 BC Corcyra, now Corfu, asked Athens for help against its mother city Corinth. Athens sent ten ships and told them not to fight unless the Corinthians tried to land.',
@@ -2056,6 +2057,19 @@ export const sybota433: EraEvent = {
     what: "Rival navies clashed off Sybota. Athenian crews entered the battle once their friends began losing.",
     consequence: "Corinth held an early edge. Twenty extra Athenian vessels arrived, so Corinth abandoned its landing.",
   },
+};
+
+const sybota433Place: EraLine = {
+  id: 'sybota_433_place',
+  name: 'Sybota',
+  from: '-433',
+  to: '-433',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Corinth',
+  summary: 'In 433 BC the Corinthian and Corcyraean fleets fought at Sybota, the bay opposite Corcyra.',
+  waypoints: [{ name: 'Sybota', lat: 39.4077730, lng: 20.2452277 }],
+  sources: sybota433.sources,
 };
 
 export const melos416: EraEvent = {
@@ -3838,6 +3852,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   delianLeague478Place,
   periclesDeath429Place,
   naxosSiege499Place,
+  sybota433Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3887,6 +3902,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 2 },
   { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 1 },
@@ -3908,4 +3924,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
+  { lineId: 'sybota_433_place', eventId: 'sybota_433', at: 0 },
 ];
