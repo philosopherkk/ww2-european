@@ -6410,7 +6410,7 @@ export const worth1870: EraEvent = {
   countries: ['Prussia', 'France'],
   figures: ['macmahon'],
   note: 'One page calls the fight the Battle of Wörth, also Reichshoffen or Frœschwiller, and names Crown Prince Frederick William. The other calls it the Battle of Wörth, places MacMahon’s corps on the left bank of the Sauer, and calls the German commander the crown prince of Prussia. The personal name and the alternate battle titles are not on both pages. MacMahon already has a life. Strengths are omitted.',
-  mapNote: 'The village of Wörth, on the Sauer, where the crown prince’s German army defeated Marshal MacMahon on 6 August 1870.',
+  mapNote: 'Wörth on the Sauer, then Frœschwiller, where the crown prince’s German army defeated Marshal MacMahon on 6 August 1870.',
   levels: {
     primary: {
       cause: 'Marshal MacMahon held a French position by the village of Wörth, on the Sauer, and the crown prince’s German army came against it.',
@@ -6431,6 +6431,7 @@ export const worth1870: EraEvent = {
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_W%C3%B6rth', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Franco-German_War', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/W%C3%B6rth', publisher: 'Encyclopaedia Britannica (1911)' },
   ],
   story: {
     cause: "MacMahon planted a French line beside Worth on the Sauer. The crown prince’s German host was closing in.",
@@ -6441,19 +6442,23 @@ export const worth1870: EraEvent = {
 
 export const worth1870Place: EraLine = {
   id: 'worth_1870_place',
-  name: 'Wörth',
+  name: 'Wörth to Frœschwiller',
   from: '1870-08-06',
   to: '1870-08-06',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Prussia',
-  summary: 'On 6 August 1870 the crown prince’s German army defeated Marshal MacMahon’s French troops at the village of Wörth, on the Sauer.',
-  waypoints: [{ name: 'Wörth', lat: 48.9399476, lng: 7.7432539 }],
+  summary: 'On 6 August 1870 the crown prince’s German army fought from Wörth towards Frœschwiller and defeated Marshal MacMahon’s French troops.',
+  waypoints: [
+    { name: 'Wörth', lat: 48.9399476, lng: 7.7432539 },
+    { name: 'Frœschwiller', lat: 48.9452293, lng: 7.7221214 },
+  ],
   sources: worth1870.sources,
 };
 
 export const worth1870Links: EraLink[] = [
   { lineId: 'worth_1870_place', eventId: 'worth_1870', at: 0 },
+  { lineId: 'worth_1870_place', eventId: 'worth_1870', at: 1 },
 ];
 
 
