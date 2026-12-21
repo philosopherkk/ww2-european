@@ -9912,3 +9912,20 @@ export const berezina1812Place: EraLine = {
 export const berezina1812Links: EraLink[] = [
   { lineId: 'berezina_1812_place', eventId: 'berezina_1812', at: 0 },
 ];
+
+export const magdala1868Place: EraLine = {
+  id: 'magdala_1868_place',
+  name: 'Magdala',
+  from: '1868',
+  to: '1868',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'Britain',
+  summary: 'In 1868 Robert Napier’s British expedition fought at Magdala in Abyssinia and burned the stronghold.',
+  waypoints: [{ name: 'Magdala', lat: 11.3654750, lng: 39.1711367 }],
+  sources: magdala1868.sources,
+};
+
+export const magdala1868Links: EraLink[] = [
+  { lineId: 'magdala_1868_place', eventId: 'magdala_1868', at: 0 },
+];
