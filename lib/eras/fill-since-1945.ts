@@ -8440,6 +8440,23 @@ const hagaru1950PlaceLinks: EraLink[] = [
   { lineId: 'hagaru_1950_place', eventId: 'chosin_1950', at: 0 },
 ];
 
+const hamburgerHill1969Place: EraLine = {
+  id: 'hamburger_hill_1969_place',
+  name: 'A Bia Mountain',
+  from: '1969-05-20',
+  to: '1969-05-20',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 20 May 1969 United States and South Vietnamese troops took Hamburger Hill, the peak also called Ap Bia, in the A Shau Valley.',
+  waypoints: [{ name: 'A Bia Mountain', lat: 16.2524426, lng: 107.1743013 }],
+  sources: hamburgerHill1969.sources,
+};
+
+const hamburgerHill1969PlaceLinks: EraLink[] = [
+  { lineId: 'hamburger_hill_1969_place', eventId: 'hamburger_hill_1969', at: 0 },
+];
+
 const paris1962Place: EraLine = {
   id: 'paris_1962_place',
   name: 'Paris',
@@ -9010,6 +9027,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   kashmir1965Place,
   baghuz2019Place,
   paris1962Place,
+  hamburgerHill1969Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9116,6 +9134,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...kashmir1965PlaceLinks,
   ...baghuz2019PlaceLinks,
   ...paris1962PlaceLinks,
+  ...hamburgerHill1969PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {

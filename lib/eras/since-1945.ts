@@ -602,9 +602,9 @@ const vietnam1967_1975: EraEpisode = {
   title: 'Ia Drang, Hamburger Hill, Huế, Laos in 1971, the Six-Day War, Tet, the Paris accords, Yom Kippur, Phnom Penh, Saigon, Entebbe, Tehran, the embassy siege, and Khorramshahr',
   monthLabel: 'November 1965 – September 1980',
   events: [iaDrang1965, hamburgerHill1969, hue1968, lamSon1971, sixDayWar1967, tetOffensive1968, parisPeace1973, yomKippur1973, phnomPenh1975, saigon1975, entebbe1976, iran1979, iranHostage1979, iranIraq1980],
-  lines: since1945PlacesFor(['hue_1968', 'lam_son_1971', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).lines,
+  lines: since1945PlacesFor(['hamburger_hill_1969', 'hue_1968', 'lam_son_1971', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).lines,
   figures: [haroldMoore, melvinZais, hoangXuanLam],
-  links: since1945PlacesFor(['hue_1968', 'lam_son_1971', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).links,
+  links: since1945PlacesFor(['hamburger_hill_1969', 'hue_1968', 'lam_son_1971', 'six_day_war_1967', 'tet_offensive_1968', 'paris_peace_1973', 'yom_kippur_1973', 'phnom_penh_1975', 'saigon_1975', 'entebbe_1976', 'iran_1979', 'iran_hostage_1979', 'iran_iraq_1980']).links,
 };
 
 export const SINCE_1945 = {
