@@ -1867,7 +1867,7 @@ export const constantineDeath337: EraEvent = {
   countries: ['Roman Empire'],
   figures: [],
   note: 'The two records print the same year for the death but only one prints the day. The 1911 Britannica article on Constantine (emperors) says that in 337 war broke out with Persia, that Constantine was taken ill while preparing to lead his army in person, and that after a vain trial of the baths at Helenopolis he died at Ancyrona, a suburb of Nicomedia, on the 22nd of May, having been baptised by Eusebius shortly before; it adds that he was buried in the church of the Apostles at Constantinople and that his sons assumed the title of Augustus together on the 9th of September that year. The Wikipedia article on Constantius II says that in early 337 Constantius hurried to Constantinople when his father was near death, that after Constantine died he buried him with lavish ceremony in the Church of the Holy Apostles, and that soon afterwards the army massacred Constantine’s relatives, killing two uncles and seven cousins. The day is printed by the 1911 record only, so the date is kept to the year.',
-  mapNote: 'The point marks the site of Constantinople, modern Istanbul, where Constantine the Great was buried in the church of the Apostles after his death in 337.',
+  mapNote: 'The route links Nicomedia, modern İzmit, where Constantine died, with Constantinople, modern Istanbul, where his body was buried.',
   levels: {
     primary: {
       cause: 'Constantine had ruled the empire for more than thirty years, and illness came upon him in his last year.',
@@ -1898,18 +1898,22 @@ export const constantineDeath337: EraEvent = {
 
 const constantineDeath337Place: EraLine = {
   id: 'constantine_death_337_place',
-  name: 'Constantinople',
+  name: 'Nicomedia to Constantinople',
   from: '0337',
   to: '0337',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Constantius',
   summary:
-    'After Constantine the Great died in 337, his son Constantius buried him at Constantinople in the church of the Apostles.',
-  waypoints: [{ name: 'Constantinople', lat: 41.0063810, lng: 28.9758715 }],
+    'Constantine the Great died at Nicomedia in 337, and his body was transferred to Constantinople for burial.',
+  waypoints: [
+    { name: 'İzmit', lat: 40.7721138, lng: 29.9505623 },
+    { name: 'Istanbul', lat: 41.0063810, lng: 28.9758715 },
+  ],
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Constantius_II', publisher: 'Wikipedia' },
+    { url: 'https://en.wikipedia.org/wiki/Constantine_the_Great', publisher: 'Wikipedia' },
     { url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantine_(emperors)', publisher: 'Encyclopaedia Britannica (1911)' },
+    { url: 'https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nicomedia', publisher: 'Encyclopedia.com' },
   ],
 };
 
@@ -2189,6 +2193,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
   { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
   { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
+  { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 1 },
   { lineId: 'council_of_arles_314_place', eventId: 'council_of_arles_314', at: 0 },
   { lineId: 'lateran_synod_313_place', eventId: 'lateran_synod_313', at: 0 },
   ...pollentia402Links,
