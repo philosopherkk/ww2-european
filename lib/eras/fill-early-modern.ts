@@ -7164,19 +7164,23 @@ export const duncanCampbellAuchinbreck: EraFigure = {
 
 export const inverlochy1645Place: EraLine = {
   id: 'inverlochy_1645_place',
-  name: 'Inverlochy',
-  from: '1645-02-02',
+  name: 'Inveraray to Inverlochy',
+  from: '1645-01-14',
   to: '1645-02-02',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Royalists',
-  summary: 'On 2 February 1645 Montrose and MacColla defeated the covenanters at Inverlochy, under Ben Nevis.',
-  waypoints: [{ name: 'Inverlochy', lat: 56.8258874, lng: -5.0940491 }],
+  summary: 'In January 1645 Montrose left Inveraray and marched north, and on 2 February his army defeated the covenanters at Inverlochy.',
+  waypoints: [
+    { name: 'Inveraray', lat: 56.2303491, lng: -5.0730947 },
+    { name: 'Inverlochy', lat: 56.8258874, lng: -5.0940491 },
+  ],
   sources: inverlochy1645.sources,
 };
 
 export const inverlochy1645Links: EraLink[] = [
   { lineId: 'inverlochy_1645_place', eventId: 'inverlochy_1645', at: 0 },
+  { lineId: 'inverlochy_1645_place', eventId: 'inverlochy_1645', at: 1 },
 ];
 
 export const auldearn1645: EraEvent = {

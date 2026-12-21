@@ -8457,6 +8457,23 @@ const hamburgerHill1969PlaceLinks: EraLink[] = [
   { lineId: 'hamburger_hill_1969_place', eventId: 'hamburger_hill_1969', at: 0 },
 ];
 
+const iaDrang1965Place: EraLine = {
+  id: 'ia_drang_1965_place',
+  name: 'Landing Zone X-Ray',
+  from: '1965-11-14',
+  to: '1965-11-14',
+  domain: 'land',
+  routeKind: 'site',
+  mover: 'United States',
+  summary: 'On 14 November 1965 Harold Moore’s battalion landed at Landing Zone X-Ray, near the Chu Pong hills, and was attacked there.',
+  waypoints: [{ name: 'Landing Zone X-Ray', lat: 13.5679567, lng: 107.7141296 }],
+  sources: iaDrang1965.sources,
+};
+
+const iaDrang1965PlaceLinks: EraLink[] = [
+  { lineId: 'ia_drang_1965_place', eventId: 'ia_drang_1965', at: 0 },
+];
+
 const paris1962Place: EraLine = {
   id: 'paris_1962_place',
   name: 'Paris',
@@ -9028,6 +9045,7 @@ export const SINCE_1945_PLACE_LINES: EraLine[] = [
   baghuz2019Place,
   paris1962Place,
   hamburgerHill1969Place,
+  iaDrang1965Place,
 ];
 export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...placed.map((item) => item.link),
@@ -9135,6 +9153,7 @@ export const SINCE_1945_PLACE_LINKS: EraLink[] = [
   ...baghuz2019PlaceLinks,
   ...paris1962PlaceLinks,
   ...hamburgerHill1969PlaceLinks,
+  ...iaDrang1965PlaceLinks,
 ];
 
 export function since1945PlacesFor(eventIds: readonly string[]): { lines: EraLine[]; links: EraLink[] } {
