@@ -911,7 +911,7 @@ export const florentia_406: EraEvent = {
   countries: ['Western Roman Empire', 'Goths'],
   figures: ['flavius_stilicho'],
   note: 'Wikipedia dates the invasion to late 405 and the first half of 406 and gives the execution as 23 August 406, while the companion account puts the capture and execution in August of 406; the day is printed by only one of them, so the card stays at the year. Florentia is named for the fighting by both, and the modern city of Florence is given in parentheses by the World History Encyclopedia. The hills of Fiesole, 8 km off, are named by only one of them, so the redoubt where the king was caught is not marked separately. The strength figures, and the claim that the blockade cost a third of the Gothic force, appear in the Wikipedia article alone, and that article calls the invaders Goths where the other calls them Ostrogoths under a Gothic king.',
-  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406; the king was caught in the hills of Fiesole 8 km away.',
+  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406. The hills of Fiesole are named by only one account, so the mark stays on Florentia.',
   levels: {
     primary: {
       cause: 'A Gothic king named Radagaisus brought a huge force into northern Italy from the north. Rome had no army near at hand, so the invaders had the country to themselves for months.',
@@ -948,7 +948,7 @@ export const florentia406Place: EraLine = {
   to: '0406',
   domain: 'land',
   mover: 'Goths',
-  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town and drove the king into the hills of Fiesole.',
+  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town.',
   waypoints: [
     { name: 'Florentia', lat: 43.7697955, lng: 11.2556404 },
   ],
