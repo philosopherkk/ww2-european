@@ -430,6 +430,8 @@ import {
   calatafimi1860Links,
   giuseppeGaribaldi,
   magdala1868,
+  magdala1868Place,
+  magdala1868Links,
   robertNapier,
   arcis1814,
   arcis1814Place,
@@ -1228,9 +1230,9 @@ const round36: EraEpisode = {
   title: 'Aboukir, Calatafimi, and Magdala',
   monthLabel: 'July 1799 – 1868',
   events: [aboukir1799, calatafimi1860, magdala1868],
-  lines: [aboukir1799Place, calatafimi1860March],
+  lines: [aboukir1799Place, calatafimi1860March, magdala1868Place],
   figures: [giuseppeGaribaldi, robertNapier],
-  links: [...aboukir1799Links, ...calatafimi1860Links],
+  links: [...aboukir1799Links, ...calatafimi1860Links, ...magdala1868Links],
 };
 
 const round37: EraEpisode = {
