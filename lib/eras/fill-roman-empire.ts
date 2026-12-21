@@ -1691,7 +1691,7 @@ export const diocletianAbdication305: EraEvent = {
   countries: ['Roman Empire', 'Dalmatia'],
   figures: [],
   note: "Both records print the same day for the resignation. Wikipedia says that weakened by illness Diocletian left the imperial office on 1 May 305, the first Roman emperor to abdicate voluntarily, and lived out his retirement in his palace on the Dalmatian coast, which the article states became the core of the modern-day city of Split; the body adds that the palace stood by the small town of Spalatum near Salona and forms the historic core of Split, modern-day Croatia. Livius.org prints 1 May 305 as the day Diocletian resigned and records that he settled in Spalatum and kept out of politics. The records differ on the death year, 3 December 311 or 312 on Wikipedia against 3 December 313 on livius.org; the card dates the abdication.",
-  mapNote: "The point marks Split on the Dalmatian coast, the modern city whose historic core is Diocletian’s palace, where the emperor retired after leaving the imperial office on 1 May 305.",
+  mapNote: 'Nicomedia and Split mark Diocletian’s abdication and retirement to his palace on the Dalmatian coast.',
   levels: {
     primary: {
       cause: "Diocletian had ruled for twenty-one years, and illness was weakening him near the end of his reign.",
@@ -1722,18 +1722,25 @@ export const diocletianAbdication305: EraEvent = {
 
 const diocletianAbdication305Place: EraLine = {
   id: 'diocletian_abdication_305_place',
-  name: 'Split',
+  name: 'Nicomedia to Split',
   from: '0305-05-01',
   to: '0305-05-01',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Diocletian',
   summary:
-    'On 1 May 305 Diocletian abdicated and retired to his palace at Spalatum, the core of the modern city of Split.',
-  waypoints: [{ name: 'Split', lat: 43.5116383, lng: 16.4399659 }],
+    'Diocletian abdicated at Nicomedia on 1 May 305, then retired to his palace at Spalatum, now Split.',
+  waypoints: [
+    { name: 'Nicomedia', lat: 40.7721138, lng: 29.9505623 },
+    { name: 'Split', lat: 43.5116383, lng: 16.4399659 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Diocletian', publisher: 'Wikipedia' },
     { url: 'https://www.livius.org/articles/person/diocletian/', publisher: 'Livius.org' },
+    {
+      url: 'https://web.archive.org/web/20261115204549/https://www.britannica.com/biography/Constantine-I-Roman-emperor',
+      publisher: 'Encyclopaedia Britannica',
+    },
   ],
 };
 
@@ -2178,6 +2185,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
+  { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 1 },
   { lineId: 'constantinople_330_place', eventId: 'constantinople_330', at: 0 },
   { lineId: 'edict_of_milan_313_place', eventId: 'edict_of_milan_313', at: 0 },
   { lineId: 'constantine_death_337_place', eventId: 'constantine_death_337', at: 0 },
