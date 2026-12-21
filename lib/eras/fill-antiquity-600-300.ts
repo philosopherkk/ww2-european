@@ -3331,7 +3331,7 @@ export const naxosSiege499: EraEvent = {
   countries: ['Miletus', 'Persia', 'Naxos'],
   figures: ['darius_i'],
   note: 'Wikipedia titles the siege 499 BC and calls it the opening act of the Greco-Persian Wars; the 1911 Britannica article on Aristagoras dates the attempt to 500 BC and adds Megabates, the Persian commander who warned the inhabitants. The card keeps 499 BC, the year the rising that followed is dated here.',
-  mapNote: 'Naxos is the Cycladic island whose chief town the Milesian tyrant Aristagoras tried to take for Darius in 499 BCE.',
+  mapNote: 'Chios and Naxos mark the fleet’s route in 499 BC; the expedition failed to take the island after Aristagoras’s quarrel with Megabates.',
   levels: {
     primary: {
       cause: 'Aristagoras, the tyrant of Miletus, sought to conquer the island of Naxos for Darius. In 499 BC he led the expedition against it.',
@@ -3355,6 +3355,7 @@ export const naxosSiege499: EraEvent = {
       url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
       publisher: 'Encyclopaedia Britannica (1911)',
     },
+    { url: 'https://www.historyofwar.org/articles/siege_naxos_499.html', publisher: 'History of War' },
   ],
   story: {
     cause: 'A Milesian tyrant wanted to conquer an island.',
@@ -3365,14 +3366,17 @@ export const naxosSiege499: EraEvent = {
 
 const naxosSiege499Place: EraLine = {
   id: 'naxos_siege_499_place',
-  name: 'Naxos',
+  name: 'Chios to Naxos',
   from: '-499',
   to: '-499',
-  domain: 'land',
-  routeKind: 'site',
+  domain: 'sea',
+  routeKind: 'march',
   mover: 'Miletus',
-  summary: 'In 499 BC Aristagoras led a failed expedition against the island of Naxos, the opening act of the Greco-Persian Wars.',
-  waypoints: [{ name: 'Naxos', lat: 37.1020709, lng: 25.3762458 }],
+  summary: 'In 499 BC the fleet moved to Chios and then arrived at Naxos, where the siege failed.',
+  waypoints: [
+    { name: 'Chios', lat: 38.3722387, lng: 26.132979 },
+    { name: 'Naxos', lat: 37.1020709, lng: 25.3762458 },
+  ],
   sources: naxosSiege499.sources,
 };
 
@@ -3908,4 +3912,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
+  { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 1 },
 ];
