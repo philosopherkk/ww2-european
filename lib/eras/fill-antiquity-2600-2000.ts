@@ -2097,7 +2097,7 @@ export const lugalzagesiEmpire: EraEvent = {
   countries: ['Umma', 'Uruk'],
   figures: ['lugalzagesi'],
   note: 'Encyclopaedia Britannica gives the reign as c. 2375-2350 BC with a reign of 25 years; Wikipedia’s infobox gives c. 2358-2334 BC with death c. 2334 BC, and places the fall of Uruk in the seventh year of the reign. The two printed spans overlap only at 2358-2350, so the card shelves the unification at 2350 BC, the year the chapter already carries for the destruction of Lagash. The claim to reach the Mediterranean is the king’s own inscription; Wikipedia notes that some modern scholars treat the incursion as no more than a successful raiding party, while the inscription marks a first for a Sumerian prince.',
-  mapNote: 'The point marks Uruk, the city that fell in the seventh year of the reign and became Lugalzagesi’s new capital, seat of the only third dynasty of Uruk. The conquests beyond it, at Kish, Ur, Nippur and Larsa, have no ordered route between them, so the empire stays a single anchor at its capital.',
+  mapNote: 'Kish, Ur and Uruk mark Lugalzagesi’s conquest route; Uruk became his new capital after its fall in the seventh year of his reign.',
   levels: {
     primary: {
       cause: 'Lugalzagesi was the ruler of Umma. The southern cities had fought for a generation, and the land waited for a single master.',
@@ -2111,7 +2111,7 @@ export const lugalzagesiEmpire: EraEvent = {
     },
     university: {
       cause: 'The unification of Sumer is a king’s own claim read through two chronologies. Encyclopaedia Britannica gives the reign as c. 2375-2350 BC with Lagash taken about 2375, then Kish, Ur and Uruk, and a reign of 25 years ending with the loss of the empire to Sargon; Wikipedia’s infobox gives c. 2358-2334 BC with death at 2334 and the fall of Uruk in the seventh regnal year. The card shelves the unification at 2350 BC, the year both printed spans still carry.',
-      what: 'The inscription behind the claim names the gift of Enlil: all the lands between the upper and the lower seas, the Mediterranean and the Persian Gulf. Uruk became the new capital and the seat of the third dynasty of Uruk, the only dynasty of which Lugalzagesi alone is counted, according to the Sumerian King List. Kish fell with the overthrow of Ur-Zababa, and Ur, Nippur and Larsa followed. The map carries the capital, since no ordered route between the conquered cities survives.',
+      what: 'The inscription behind the claim names the gift of Enlil: all the lands between the upper and the lower seas, the Mediterranean and the Persian Gulf. Uruk became the new capital and the seat of the third dynasty of Uruk, the only dynasty of which Lugalzagesi alone is counted, according to the Sumerian King List. Kish fell with the overthrow of Ur-Zababa, and Ur, Nippur and Larsa followed. Kish, Ur and Uruk mark the conquest route; Nippur and Larsa are not included in that sequence.',
       consequence: 'The kingdom was the first reliably documented realm to encompass all of Sumer, and its end is set by the victory inscription of Sargon, which records the battle of Uruk, the tearing down of the walls, and the capture of Lugalzagesi himself. The encyclopedia of the Akkadian empire notes that Lugalzagesi had subjugated the cities of Sumer, and that Sargon then turned to the known world. The pattern of a united Sumer answered by Akkad begins here.',
     },
   },
@@ -2901,15 +2901,18 @@ const manishtushuNinevehPlace: EraLine = {
 
 const lugalzagesiEmpirePlace: EraLine = {
   id: 'lugalzagesi_empire_place',
-  name: 'Uruk',
+  name: 'Kish to Ur to Uruk',
   from: '-2350',
   to: '-2350',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Umma',
-  summary:
-    'Lugalzagesi made Uruk his new capital after its fall in the seventh year of his reign, and ruled from there a united Sumer whose inscription claimed the lands between the two seas.',
-  waypoints: [{ name: 'Uruk', lat: 31.3231771, lng: 45.6384763 }],
+  summary: 'Lugalzagesi conquered Kish, then Ur, and finally Uruk, where he established his new capital.',
+  waypoints: [
+    { name: 'Kish', lat: 32.5400426, lng: 44.6046054 },
+    { name: 'Ur', lat: 30.9617072, lng: 46.1051742 },
+    { name: 'Uruk', lat: 31.3231771, lng: 45.6384763 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Lugal-zage-si', publisher: 'Wikipedia' },
     {
@@ -3010,6 +3013,8 @@ export const ANTIQUITY_2600_2000_LINKS: EraLink[] = [
   { lineId: 'rimush_elam_place', eventId: 'rimush_elam', at: 0 },
   { lineId: 'manishtushu_nineveh_place', eventId: 'manishtushu_nineveh', at: 0 },
   { lineId: 'lugalzagesi_empire_place', eventId: 'lugalzagesi_empire', at: 0 },
+  { lineId: 'lugalzagesi_empire_place', eventId: 'lugalzagesi_empire', at: 1 },
+  { lineId: 'lugalzagesi_empire_place', eventId: 'lugalzagesi_empire', at: 2 },
   { lineId: 'shulgi_elam_place', eventId: 'shulgi_elam', at: 0 },
   { lineId: 'kutik_inshushinak_2100_place', eventId: 'kutik_inshushinak_2100', at: 0 },
   { lineId: 'ebla_2240_place', eventId: 'ebla_2240', at: 0 },
