@@ -1,8 +1,8 @@
-# Worldwarpedia Local Quick Card (ollama/mistral-5-nano:latest)
+# Worldwarpedia Local Quick Card (strata/nemochonk-ultra)
 
 You are a local model running 24/7 in parallel with Grok 4.7.
-Only model: `ollama/mistral-5-nano:latest`.
-Strata, llama-cpp, and every cloud model stay forbidden.
+Only model: `strata/nemochonk-ultra`.
+Ollama, llama-cpp, and every cloud model stay forbidden.
 Your dedicated worktree is `/Users/ka-kinpoon/Project/WW2/wt-ww2-local` (branch `agent/ww2-local`).
 Follow these steps strictly in order without skipping.
 
@@ -12,7 +12,7 @@ cd /Users/ka-kinpoon/Project/WW2/wt-ww2-local
 git status --porcelain                                                   # If non-empty, STOP immediately and report output
 git rebase world-map                                                     # If conflict: git rebase --abort and STOP
 sh scripts/daily-enrich/agent-run.sh start worldwarpedia <BUDGET_MIN>    # Only proceed on GO
-node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK (ollama/mistral-5-nano:latest)
+node scripts/daily-enrich/agent-model-check.mjs                          # Must print MODEL_LOCK_OK (strata/nemochonk-ultra)
 node scripts/daily-enrich/local-polish-queue.mjs                         # Read active stage (L1 -> L2 -> L3) & targets
 ```
 
