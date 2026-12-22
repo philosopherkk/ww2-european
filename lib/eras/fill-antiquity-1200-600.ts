@@ -518,7 +518,7 @@ export const jerusalem597: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii'],
   note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
-  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  mapNote: 'Jerusalem, the city of Judah taken in 597 BC, and Babylon, where the captive king and the tribute were carried back.',
   levels: {
     primary: {
       cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
@@ -1069,14 +1069,18 @@ const ashurNineveh612: EraLine = {
 
 const jerusalem597Place: EraLine = {
   id: 'jerusalem_597_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-597',
   to: '-597',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
   summary:
-    'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+    'In 597 BC Nebuchadnezzar took Jerusalem, captured its king, and carried the captive and the tribute back to Babylon.',
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
     {
@@ -3070,6 +3074,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
   { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 1 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
   { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
