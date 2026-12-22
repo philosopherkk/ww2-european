@@ -1137,7 +1137,7 @@ export const aegospotami405: EraEvent = {
   countries: ['Sparta', 'Athens'],
   figures: [],
   note: "The year 405 BC is given for the naval victory of Sparta over Athens, called the final battle of the Peloponnesian War. No calendar day is fixed. Eggenberger’s 170 Spartan ships and twenty escapes sit beside Diodorus 13.105.1 and Kagan’s 180 Athenian ships and 36,000 men, and beside Pomeroy’s 171 captured hulls and 3,000 executed sailors. The vice-admiralty under Aracus is described as a legal fiction after Arginusae.",
-  mapNote: 'Aegospotami, the beach in the Hellespont where the Athenian fleet lay at anchor when the Spartans fell on it; the article places it in present-day Çanakkale Province, Turkey.',
+  mapNote: 'Aegospotami, the beach in the Hellespont where Lysander destroyed the Athenian fleet in 405 BC, and Athens, the city he then proceeded against until it surrendered.',
   levels: {
     primary: {
       cause: "Athens still fed its people with grain ships that came through the Hellespont from the Black Sea, so the fleet on that water was the city’s last strength.",
@@ -3642,14 +3642,18 @@ const cunaxa401Place: EraLine = {
 
 const aegospotami405Place: EraLine = {
   id: 'aegospotami_405_place',
-  name: 'Aegospotami',
+  name: 'Aegospotami to Athens',
   from: '-405',
-  to: '-405',
+  to: '-404',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Sparta',
   summary:
-    'In 405 BC the Spartan fleet under Lysander surprised the Athenian navy at anchor off Aegospotami in the Hellespont and destroyed it.',
-  waypoints: [{ name: 'Aegospotami', lat: 40.25, lng: 26.55 }],
+    'In 405 BC Lysander destroyed the Athenian fleet at Aegospotami in the Hellespont, then proceeded against Athens, which surrendered in 404.',
+  waypoints: [
+    { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aegospotami', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami', publisher: 'Encyclopaedia Britannica' },
@@ -3880,6 +3884,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
+  { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 1 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'melos_416_place', eventId: 'melos_416', at: 0 },
   { lineId: 'cyzicus_410_place', eventId: 'cyzicus_410', at: 0 },
