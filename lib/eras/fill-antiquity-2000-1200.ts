@@ -1298,7 +1298,7 @@ export const akhenatenAmarna: EraEvent = {
   countries: ['Egypt'],
   figures: ['akhenaten'],
   note: "Wikipedia and World History Encyclopedia both give a reign of 1353–1336 BC. Wikipedia also lists 1351–1334 BC. World History Encyclopedia places the turn from Amun to Aten in the fifth year and the move from Thebes to Akhetaten, later Amarna or Tell el-Amarna. Wikipedia describes the same foundation and the later dismantling of the monuments. No shared calendar day is given for the hour the court departed, so 1353 BC marks the reign, not a foundation ceremony.",
-  mapNote: 'Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the capital in place of Thebes. The older seat is not marked, because the town now called New Thebes is not that city.',
+  mapNote: 'Thebes, the capital he left, is the city now called Luxor, and Amarna is the new seat he founded as Akhetaten. The separate town called New Thebes is not this Thebes.',
   levels: {
     primary: {
       cause: "During his fifth year Amenhotep IV forsook Amun, embraced the Aten, and ruled thereafter under the name Akhenaten.",
@@ -1339,7 +1339,7 @@ export const akhenaten: EraFigure = {
   role: 'King of Egypt',
   country: 'Egypt',
   allegiance: 'Egypt',
-  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left, but it is not given a second point: the settlement returned for that name is New Thebes, a different town, and the ancient necropolis is not a town row.',
+  note: 'Both accounts print a reign of 1353 to 1336 BCE. The longer one also prints 1351 to 1334 BCE as an alternate scheme, so that pair is not used. The longer account says he changed his name to Akhenaten in the fifth year. The shorter one says the reign as Amenhotep IV lasted five years and that in the fifth year he underwent a religious transformation toward the Aten, and it separately says he changed his name to Akhenaten when he moved his seat. Neither page prints one shared calendar year for the day the capital moved, so 1353 to 1336 BCE is the reign, not a foundation date. The shorter account alone calls the new cult the first monotheistic state religion and names a lesser wife Kiya as the mother of Tutankhamun. Thebes is named by both as the capital he left. The line uses the city now called Luxor, not the separate town of New Thebes and not the west-bank necropolis. Amarna, the city he founded, is the other stop.',
   story: 'Amenhotep IV moved the royal seat. Devotion turned from Amun toward the Aten.',
   bio: {
     primary: 'Akhenaten was king of Egypt from 1353 to 1336 BCE. He left Thebes, founded Akhetaten, later called Amarna, and ruled from that new capital under his changed name.',
@@ -3240,6 +3240,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'suppiluliuma_karkemish_place', eventId: 'suppiluliuma_karkemish', at: 0 },
   { lineId: 'hattusili_hattusa_place', eventId: 'hattusili_hattusa_1650', at: 0 },
   { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 0 },
+  { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 1 },
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
   { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
   { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
