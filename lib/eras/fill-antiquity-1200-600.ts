@@ -1736,7 +1736,7 @@ export const babylon626: EraEvent = {
   countries: ['Babylon', 'Assyria'],
   figures: ['nabopolassar'],
   note: 'Britannica dates the seizure of Babylon’s throne and the start of the Neo-Babylonian kingdom to 626 BCE. Livius, citing chronicle ABC 2, gives the day he was recognised as king as 23 November 626. A Wikipedia infobox prints the same coronation day.',
-  mapNote: 'Babylon is where Nabopolassar was recognised as king on 23 November 626 BCE, opening the Neo-Babylonian kingdom.',
+  mapNote: 'The route links Uruk, where Nabopolassar resisted the Assyrian siege, with Babylon, where he was crowned on 23 November 626 BCE.',
   levels: {
     primary: {
       cause: 'Assyrian governors still held Babylon, but the south was already restless after years of hard rule.',
@@ -1784,14 +1784,17 @@ export const babylon689Place: EraLine = {
 
 export const babylon626Place: EraLine = {
   id: 'babylon_626_place',
-  name: 'Babylon',
-  from: '-626-11-23',
+  name: 'Uruk to Babylon',
+  from: '-626-10',
   to: '-626-11-23',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'Babylon',
-  summary: 'On 23 November 626 BCE Nabopolassar was recognised as king in Babylon, and the Neo-Babylonian kingdom began.',
-  waypoints: [{ name: 'Babylon', lat: 32.5447132, lng: 44.4318143 }],
+  routeKind: 'march',
+  mover: 'Nabopolassar',
+  summary: 'Nabopolassar drove the Assyrians from Uruk and was crowned king of Babylon in November 626 BCE.',
+  waypoints: [
+    { name: 'Uruk', lat: 31.3231771, lng: 45.6384763 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: babylon626.sources,
 };
 
@@ -2066,7 +2069,7 @@ export const omriSamaria: EraEvent = {
   countries: ['Israel'],
   figures: [],
   note: 'Neither source prints a year for the building, and the middle of the reign 885–874 BC on the Wikipedia record is used; the 1911 Britannica calls Omri the first great king of Israel after the separation of the two kingdoms and records the purchase of Samaria, which became the capital of his dynasty.',
-  mapNote: 'Samaria in the hill country of Israel is the city Omri built and made his capital; the site keeps the remains of the omrid capital, so a single point is marked.',
+  mapNote: 'Tirzah and Samaria mark Omri’s move of the royal capital; Samaria became the seat of his dynasty.',
   levels: {
     primary: {
       cause: 'After years of rivalry the northern kingdom needed a stable capital, and Omri held the throne alone.',
@@ -2799,15 +2802,18 @@ const gyges680Place: EraLine = {
  */
 const omriSamariaPlace: EraLine = {
   id: 'omri_samaria_place',
-  name: 'Samaria',
+  name: 'Tirzah to Samaria',
   from: '-880',
   to: '-880',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Israel',
   summary:
-    'Omri built Samaria and established it as his capital, the seat of the House of Omri in the northern kingdom of Israel.',
-  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+    'Omri moved the royal capital from Tirzah to Samaria, where he built a new seat for his dynasty.',
+  waypoints: [
+    { name: 'Tirzah', lat: 32.2873439, lng: 35.3376269 },
+    { name: 'Samaria', lat: 32.2758129, lng: 35.1952115 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Omri', publisher: 'Wikipedia' },
     {
@@ -3085,6 +3091,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ecbatana_550_place', eventId: 'ecbatana_550', at: 0 },
   { lineId: 'babylon_689_place', eventId: 'babylon_689', at: 0 },
   { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 0 },
+  { lineId: 'babylon_626_place', eventId: 'babylon_626', at: 1 },
   { lineId: 'tiglath_pileser_reforms_place', eventId: 'tiglath_pileser_reforms', at: 0 },
   { lineId: 'josiah_reform_place', eventId: 'josiah_reform', at: 0 },
   { lineId: 'carthage_814_place', eventId: 'carthage_814', at: 0 },
@@ -3093,6 +3100,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'nabonidus_556_place', eventId: 'nabonidus_556', at: 0 },
   { lineId: 'gyges_680_place', eventId: 'gyges_680', at: 0 },
   { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 0 },
+  { lineId: 'omri_samaria_place', eventId: 'omri_samaria', at: 1 },
   { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
   { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
   { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },

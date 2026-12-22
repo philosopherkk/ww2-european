@@ -1087,13 +1087,17 @@ const roundEighteen: EraEpisode = {
 
 const karbala680Place: EraLine = {
   id: 'karbala_680_place',
-  name: 'Karbala',
+  name: 'Kufa to Karbala',
   from: '0680-10-10',
   to: '0680-10-10',
   domain: 'land',
-  mover: 'Umayyad Caliphate',
-  summary: 'On 10 October 680 a Umayyad force intercepted Husayn at Karbala in Iraq, and he was killed.',
-  waypoints: [{ name: 'Karbala', lat: 32.5984057, lng: 44.0157931 }],
+  mover: 'Husayn',
+  routeKind: 'march',
+  summary: 'In 680 Husayn marched toward Kufa, but Umayyad forces intercepted him at Karbala.',
+  waypoints: [
+    { name: 'Kufa', lat: 32.0344400, lng: 44.4031125 },
+    { name: 'Karbala', lat: 32.5984057, lng: 44.0157931 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Karbala', publisher: 'Wikipedia' },
     {
@@ -1110,7 +1114,10 @@ const roundNineteen: EraEpisode = {
   events: [battleOfKarbala680],
   lines: [karbala680Place],
   figures: [husaynIbnAli],
-  links: [{ lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 0 }],
+  links: [
+    { lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 0 },
+    { lineId: 'karbala_680_place', eventId: 'battle_of_karbala_680', at: 1 },
+  ],
 };
 
 const avignonNarbonne737Line: EraLine = {
@@ -1452,14 +1459,17 @@ const roundThirtyTwo: EraEpisode = {
 
 const callinicum531Place: EraLine = {
   id: 'callinicum_531_place',
-  name: 'Callinicum',
-  from: '0531',
+  name: 'Dara to Callinicum',
+  from: '0530',
   to: '0531',
   domain: 'land',
-  mover: 'Sasanian Empire',
-  routeKind: 'site',
-  summary: 'In 531 Belisarius was defeated at Callinicum, the Euphrates town now called Raqqa.',
-  waypoints: [{ name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 }],
+  mover: 'Belisarius',
+  routeKind: 'march',
+  summary: 'Belisarius’s campaign ran from Dara, where he won in 530, to Callinicum, where he was defeated in 531.',
+  waypoints: [
+    { name: 'Dara', lat: 37.1779497, lng: 40.9528942 },
+    { name: 'Raqqa', lat: 35.9496780, lng: 39.0089212 },
+  ],
   sources: battleOfCallinicum531.sources,
 };
 
@@ -1470,7 +1480,10 @@ const roundThirtyThree: EraEpisode = {
   events: [battleOfCallinicum531],
   lines: [callinicum531Place],
   figures: [belisarius],
-  links: [{ lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 0 }],
+  links: [
+    { lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 0 },
+    { lineId: 'callinicum_531_place', eventId: 'battle_of_callinicum_531', at: 1 },
+  ],
 };
 
 const siegeOfConstantinople674Place: EraLine = {

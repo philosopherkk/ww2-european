@@ -25,9 +25,9 @@ import { readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-const MISTRAL = 'ollama/mistral-5-nano:latest';
+const MISTRAL = 'strata/nemochonk-ultra';
 const ALLOWED_MODELS = new Set([MISTRAL]);
-const ALLOWED_PROVIDERS = new Set(['ollama']);
+const ALLOWED_PROVIDERS = new Set(['strata']);
 const lockPath = join(process.cwd(), '.opencode', 'opencode.json');
 
 // Same file, same four-line format, same liveness rules as scripts/daily-enrich/agent-run.sh —
@@ -96,11 +96,11 @@ function modelProblems(cfg) {
   const denyAll = policies.some(
     (p) => p?.action === 'provider.use' && p?.resource === '*' && p?.effect === 'deny'
   );
-  const allowOllama = policies.some(
-    (p) => p?.action === 'provider.use' && p?.resource === 'ollama' && p?.effect === 'allow'
+  const allowStrata = policies.some(
+    (p) => p?.action === 'provider.use' && p?.resource === 'strata' && p?.effect === 'allow'
   );
   if (!denyAll) problems.push('missing provider.use * deny');
-  if (!allowOllama) problems.push('missing provider.use ollama allow');
+  if (!allowStrata) problems.push('missing provider.use strata allow');
 
   for (const p of policies) {
     if (p?.action !== 'provider.use' || p?.effect !== 'allow') continue;
@@ -112,12 +112,12 @@ function modelProblems(cfg) {
     if (!ALLOWED_PROVIDERS.has(resource)) {
       problems.push(`rejected provider ${resource}`);
     }
-    if (/strata|llama-cpp|xai|openai|anthropic|google|ohmygpt|poe/i.test(resource)) {
+    if (/ollama|llama-cpp|xai|openai|anthropic|google|ohmygpt|poe/i.test(resource)) {
       problems.push(`rejected provider ${resource}`);
     }
   }
   const model = String(cfg.model || '');
-  if (/^strata\/|^llama-cpp\/|xai\/|openai\/|anthropic\/|google-vertex\/|ohmygpt/i.test(model)) {
+  if (/^ollama\/|^llama-cpp\/|xai\/|openai\/|anthropic\/|google-vertex\/|ohmygpt/i.test(model)) {
     problems.push(`rejected model ${model}`);
   }
   return problems;
@@ -138,7 +138,7 @@ function pinnedConfig(model) {
     },
     policies: [
       { action: 'provider.use', resource: '*', effect: 'deny' },
-      { action: 'provider.use', resource: 'ollama', effect: 'allow' },
+      { action: 'provider.use', resource: 'strata', effect: 'allow' },
     ],
   };
 }
@@ -192,11 +192,14 @@ function selftest() {
   );
 
   const qwen4 = pinnedConfig('strata/qwen4-35b-a3b-gsq-rco-q4_k_s');
-  qwen4.policies = [
-    { action: 'provider.use', resource: '*', effect: 'deny' },
-    { action: 'provider.use', resource: 'strata', effect: 'allow' },
-  ];
   ok('strata/qwen4 rejected', modelProblems(qwen4).length > 0);
+
+  const oldOllama = pinnedConfig('ollama/mistral-5-nano:latest');
+  oldOllama.policies = [
+    { action: 'provider.use', resource: '*', effect: 'deny' },
+    { action: 'provider.use', resource: 'ollama', effect: 'allow' },
+  ];
+  ok('ollama/mistral-5-nano rejected', modelProblems(oldOllama).length > 0);
 
   const glimmer = pinnedConfig('llama-cpp/muse-glimmer-1.5-30b');
   glimmer.policies = [
@@ -205,23 +208,23 @@ function selftest() {
   ];
   ok('llama-cpp/glimmer rejected', modelProblems(glimmer).length > 0);
 
-  const otherOllama = pinnedConfig(MISTRAL);
-  otherOllama.model = 'ollama/medgemma2:26b';
-  ok('other ollama model rejected', modelProblems(otherOllama).length > 0);
+  const otherStrata = pinnedConfig(MISTRAL);
+  otherStrata.model = 'strata/other-model';
+  ok('other strata model rejected', modelProblems(otherStrata).length > 0);
 
   const cloud = pinnedConfig(MISTRAL);
   cloud.policies.push({ action: 'provider.use', resource: 'xai', effect: 'allow' });
   ok('cloud provider rejected', modelProblems(cloud).length > 0);
 
-  const missingOllama = pinnedConfig(MISTRAL);
-  missingOllama.policies = missingOllama.policies.filter((p) => p.resource !== 'ollama');
-  ok('missing ollama allow rejected', modelProblems(missingOllama).length > 0);
+  const missingStrata = pinnedConfig(MISTRAL);
+  missingStrata.policies = missingStrata.policies.filter((p) => p.resource !== 'strata');
+  ok('missing strata allow rejected', modelProblems(missingStrata).length > 0);
 
   if (bad) {
     console.log(`selftest FAIL ${bad}`);
     process.exit(1);
   }
-  console.log('selftest OK (mutex gate + ollama/mistral-5-nano:latest lock; strata/llama-cpp/cloud fail)');
+  console.log('selftest OK (mutex gate + strata/nemochonk-ultra lock; ollama/llama-cpp/cloud fail)');
 }
 
 if (process.argv.includes('--selftest')) {

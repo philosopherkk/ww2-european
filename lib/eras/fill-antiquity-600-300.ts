@@ -2607,7 +2607,7 @@ export const ionianRevolt499: EraEvent = {
   countries: ['Miletus', 'Persia'],
   figures: ['darius_i'],
   note: 'The Wikipedia article dates the incitement to 499 BC after the failed Naxos expedition, and the 1911 Britannica article on Aristagoras prints the raising of the revolt at Miletus with the regency for Histiaeus; the year used here is the revolt itself, which both records place at the opening of the longer war.',
-  mapNote: 'Miletus in Ionia is the city where Aristagoras raised the standard of revolt in 499 BC; a single point is marked at the ancient site on the Aegean coast, the same ground the 494 BC sea battle already uses.',
+  mapNote: 'Miletus, Sparta and Athens mark Aristagoras’s 499 BC journey for allies; the revolt began at Miletus.',
   levels: {
     primary: {
       cause: 'Aristagoras ruled Miletus under Persia, and after a failed expedition against Naxos he feared the king’s displeasure.',
@@ -2636,6 +2636,7 @@ export const ionianRevolt499: EraEvent = {
       url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
       publisher: 'Encyclopaedia Britannica (1911)',
     },
+    { url: 'https://www.historyofwar.org/articles/people_aristagoras_of_miletus.html', publisher: 'History of War' },
   ],
 };
 
@@ -2736,19 +2737,25 @@ export const arginusae406: EraEvent = {
 
 const ionianRevolt499Place: EraLine = {
   id: 'ionian_revolt_499_place',
-  name: 'Miletus',
+  name: 'Miletus to Sparta to Athens',
   from: '-499',
   to: '-499',
-  domain: 'land',
+  domain: 'sea',
+  routeKind: 'march',
   mover: 'Miletus',
-  summary: 'In 499 BC Aristagoras raised the standard of revolt at Miletus, and the Ionian cities rose against Darius.',
-  waypoints: [{ name: 'Miletus', lat: 37.5318313, lng: 27.2798246 }],
+  summary: 'In 499 BC Aristagoras sailed from Miletus to Sparta, then turned to Athens to seek support for the revolt.',
+  waypoints: [
+    { name: 'Miletus', lat: 37.5318313, lng: 27.2798246 },
+    { name: 'Sparta', lat: 37.0744494, lng: 22.4301778 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Ionian_Revolt', publisher: 'Wikipedia' },
     {
       url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
       publisher: 'Encyclopaedia Britannica (1911)',
     },
+    { url: 'https://www.historyofwar.org/articles/people_aristagoras_of_miletus.html', publisher: 'History of War' },
   ],
 };
 
@@ -3331,7 +3338,7 @@ export const naxosSiege499: EraEvent = {
   countries: ['Miletus', 'Persia', 'Naxos'],
   figures: ['darius_i'],
   note: 'Wikipedia titles the siege 499 BC and calls it the opening act of the Greco-Persian Wars; the 1911 Britannica article on Aristagoras dates the attempt to 500 BC and adds Megabates, the Persian commander who warned the inhabitants. The card keeps 499 BC, the year the rising that followed is dated here.',
-  mapNote: 'Naxos is the Cycladic island whose chief town the Milesian tyrant Aristagoras tried to take for Darius in 499 BCE.',
+  mapNote: 'Chios and Naxos mark the fleet’s route in 499 BC; the expedition failed to take the island after Aristagoras’s quarrel with Megabates.',
   levels: {
     primary: {
       cause: 'Aristagoras, the tyrant of Miletus, sought to conquer the island of Naxos for Darius. In 499 BC he led the expedition against it.',
@@ -3355,6 +3362,7 @@ export const naxosSiege499: EraEvent = {
       url: 'https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Aristagoras',
       publisher: 'Encyclopaedia Britannica (1911)',
     },
+    { url: 'https://www.historyofwar.org/articles/siege_naxos_499.html', publisher: 'History of War' },
   ],
   story: {
     cause: 'A Milesian tyrant wanted to conquer an island.',
@@ -3365,14 +3373,17 @@ export const naxosSiege499: EraEvent = {
 
 const naxosSiege499Place: EraLine = {
   id: 'naxos_siege_499_place',
-  name: 'Naxos',
+  name: 'Chios to Naxos',
   from: '-499',
   to: '-499',
-  domain: 'land',
-  routeKind: 'site',
+  domain: 'sea',
+  routeKind: 'march',
   mover: 'Miletus',
-  summary: 'In 499 BC Aristagoras led a failed expedition against the island of Naxos, the opening act of the Greco-Persian Wars.',
-  waypoints: [{ name: 'Naxos', lat: 37.1020709, lng: 25.3762458 }],
+  summary: 'In 499 BC the fleet moved to Chios and then arrived at Naxos, where the siege failed.',
+  waypoints: [
+    { name: 'Chios', lat: 38.3722387, lng: 26.132979 },
+    { name: 'Naxos', lat: 37.1020709, lng: 25.3762458 },
+  ],
   sources: naxosSiege499.sources,
 };
 
@@ -3894,6 +3905,8 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'coronea_394_place', eventId: 'coronea_394', at: 0 },
   { lineId: 'tanagra_457_place', eventId: 'tanagra_457', at: 0 },
   { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 0 },
+  { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 1 },
+  { lineId: 'ionian_revolt_499_place', eventId: 'ionian_revolt_499', at: 2 },
   { lineId: 'thebes_379_place', eventId: 'thebes_379', at: 0 },
   { lineId: 'arginusae_406_place', eventId: 'arginusae_406', at: 0 },
   { lineId: 'cyrus_sardis_547_place', eventId: 'cyrus_sardis_547', at: 0 },
@@ -3908,4 +3921,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'delian_league_478_place', eventId: 'delian_league_478', at: 0 },
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
+  { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 1 },
 ];
