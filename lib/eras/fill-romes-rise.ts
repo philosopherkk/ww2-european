@@ -2662,6 +2662,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 1 },
   { lineId: 'zela_47_place', eventId: 'zela_47', at: 0 },
   { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
+  { lineId: 'athens_86_place', eventId: 'athens_86', at: 1 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
   { lineId: 'colline_82_march', eventId: 'colline_82', at: 0 },
