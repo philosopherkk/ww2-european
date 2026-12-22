@@ -281,7 +281,7 @@ export function eraSearchHref(record: EraSearchRecord, level: string): string {
         return exhaustive;
       }
     }
-    return `/?${params.toString()}`;
+    return `/ww2?${params.toString()}`;
   }
   switch (record.kind) {
     case 'incident':

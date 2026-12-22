@@ -131,20 +131,20 @@ function periodDetail(id: EraPeriodId): string {
 }
 
 /** One list for the eras control. The two war maps sit in the 1914–1945 gap. */
-export function eraMenuLinks(ww1Base: string): EraMenuLink[] {
+export function eraMenuLinks(_ww1Base = ''): EraMenuLink[] {
   const links: EraMenuLink[] = [];
   for (const id of MENU_ORDER) {
     if (id === 'world-wars-modern') {
       links.push({
         id: 'ww1',
         label: 'First World War',
-        href: ww1Base,
+        href: '/ww1',
         detail: 'The 1914–1918 map',
       });
       links.push({
         id: 'ww2',
         label: 'Second World War',
-        href: '/',
+        href: '/ww2',
         detail: 'The 1939–1945 map',
       });
     }

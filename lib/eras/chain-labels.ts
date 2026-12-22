@@ -60,7 +60,7 @@ export function chainStopHref(stop: ChainStop, level: string): string {
     const month = WW2_CHAIN_MONTHS[stop.eventId];
     if (month) params.set('month', month);
     params.set('tab', 'map');
-    return `/?${params.toString()}`;
+    return `/ww2?${params.toString()}`;
   }
   return `/era/${stop.scope}?${params.toString()}`;
 }

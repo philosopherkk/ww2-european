@@ -5,8 +5,6 @@ import Link from 'next/link';
 import { ChevronDown } from 'lucide-react';
 import { eraMenuLinks } from '@/lib/eras/catalogue';
 
-const WW1_BASE = process.env.NEXT_PUBLIC_WW1_URL ?? 'https://ww1-european.vercel.app';
-
 export default function ErasMenu({
   current,
   grouped = false,
@@ -18,7 +16,7 @@ export default function ErasMenu({
   className?: string;
 }) {
   const detailsRef = useRef<HTMLDetailsElement>(null);
-  const links = useMemo(() => eraMenuLinks(WW1_BASE), []);
+  const links = useMemo(() => eraMenuLinks(), []);
   const onEra = Boolean(current?.startsWith('/era/'));
   const summaryClass = grouped
     ? `flex h-full cursor-pointer list-none items-center gap-1 rounded-l-lg px-2 py-1.5 text-sm font-medium sm:px-2.5 [&::-webkit-details-marker]:hidden ${

@@ -518,7 +518,7 @@ export default function HomeClient({ summaries, initialDetails }: HomeClientProp
                   onOpenIncident={openEventFrom}
                   onOpenPerson={() => setTab('people')}
                 />
-                <ErasMenu current="/" className="flex shrink-0" />
+                <ErasMenu current="/ww2" className="flex shrink-0" />
               </div>
             </div>
           </div>
@@ -555,7 +555,7 @@ export default function HomeClient({ summaries, initialDetails }: HomeClientProp
               onOpenIncident={openEventFrom}
               onOpenPerson={() => setTab('people')}
             />
-            <ErasMenu current="/" className="flex shrink-0" />
+            <ErasMenu current="/ww2" className="flex shrink-0" />
           </div>
         </div>
       </header>

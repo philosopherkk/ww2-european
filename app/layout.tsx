@@ -19,15 +19,15 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Worldwarpedia · The Second World War, month by month",
+    default: "Worldwarpedia · Wars and eras, month by month",
     template: "%s · Worldwarpedia",
   },
   description:
-    "An interactive map and timeline of the Second World War, 1937 to 1945: month-by-month borders, army movements, causes and consequences of each event, the people involved, and the population and army figures behind them. From China and Burma to the Mediterranean and the North Sea. Written at three reading levels.",
+    "An interactive atlas of the First World War, the Second World War, and twelve era chapters, with maps, timelines, causes and consequences, people, and figures at three reading levels.",
   openGraph: {
-    title: "Worldwarpedia · The Second World War, month by month",
+    title: "Worldwarpedia · Wars and eras, month by month",
     description:
-      "Month-by-month borders, army movements, causes and consequences, people and figures — at three reading levels.",
+      "The First World War, the Second World War, and twelve era chapters — maps, timelines, people and figures at three reading levels.",
     type: "website",
     locale: "en_GB",
   },
