@@ -891,6 +891,7 @@ export const verona402March: EraLine = {
   from: '0402',
   to: '0402',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Visigoths',
   summary: 'Retreat of the Gothic army from Pollentia in Piedmont east to Verona on the Adige, April to June 402. Stilicho shadowed the march, blocked the passes out of Italy and closed on the Goths in the valleys below the city, where the fighting took the city’s name.',
   waypoints: [
@@ -911,7 +912,7 @@ export const florentia_406: EraEvent = {
   countries: ['Western Roman Empire', 'Goths'],
   figures: ['flavius_stilicho'],
   note: 'Wikipedia dates the invasion to late 405 and the first half of 406 and gives the execution as 23 August 406, while the companion account puts the capture and execution in August of 406; the day is printed by only one of them, so the card stays at the year. Florentia is named for the fighting by both, and the modern city of Florence is given in parentheses by the World History Encyclopedia. The hills of Fiesole, 8 km off, are named by only one of them, so the redoubt where the king was caught is not marked separately. The strength figures, and the claim that the blockade cost a third of the Gothic force, appear in the Wikipedia article alone, and that article calls the invaders Goths where the other calls them Ostrogoths under a Gothic king.',
-  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406; the king was caught in the hills of Fiesole 8 km away.',
+  mapNote: 'Florentia, later Florence, is the bridgehead town the Gothic invasion blockaded and Stilicho relieved in 406.',
   levels: {
     primary: {
       cause: 'A Gothic king named Radagaisus brought a huge force into northern Italy from the north. Rome had no army near at hand, so the invaders had the country to themselves for months.',
@@ -948,7 +949,7 @@ export const florentia406Place: EraLine = {
   to: '0406',
   domain: 'land',
   mover: 'Goths',
-  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town and drove the king into the hills of Fiesole.',
+  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town.',
   waypoints: [
     { name: 'Florentia', lat: 43.7697955, lng: 11.2556404 },
   ],
@@ -2176,6 +2177,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'palmyra_272_march', eventId: 'emesa_272', at: 1 },
   { lineId: 'palmyra_272_march', eventId: 'palmyra_272', at: 2 },
   { lineId: 'carnuntum_308_place', eventId: 'carnuntum_308', at: 0 },
+  { lineId: 'verona_402_march', eventId: 'verona_402', at: 0 },
   { lineId: 'verona_402_march', eventId: 'verona_402', at: 1 },
   { lineId: 'florentia_406_place', eventId: 'florentia_406', at: 0 },
   { lineId: 'rome_455_place', eventId: 'rome_455', at: 0 },
@@ -2187,6 +2189,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
   { lineId: 'council_of_constantinople_381_place', eventId: 'council_of_constantinople_381', at: 0 },
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
+  { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 1 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 1 },
