@@ -518,7 +518,7 @@ export const jerusalem597: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii'],
   note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
-  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  mapNote: 'Jerusalem is the city of Judah taken in 597 BC. Babylon is the city to which the captured king and the tribute were carried.',
   levels: {
     primary: {
       cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
@@ -560,7 +560,7 @@ export const jerusalem587: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii', 'zedekiah'],
   note: "Nebuchadnezzar II captured Jerusalem and deported a king of Judah. The siege narrative dates the fall to the summer of 587 BC after about thirty months, beginning in 589, names Zedekiah, and says the city was destroyed and Solomon’s Temple razed, the kingdom dissolved, and many people exiled. A figure of 4,200 taken into captivity stands in that narrative’s tally and is not treated as a shared total. The king’s biography instead dates a capture to 16 March 597 and the exile of Jehoiachin, and it does not describe a later burning of the temple. The year 586 is not printed in either text.",
-  mapNote: 'Jerusalem was Judah’s capital when Nebuchadnezzar took and destroyed it in 587 BCE.',
+  mapNote: 'Jerusalem is Judah’s capital, taken and destroyed in 587 BCE. Babylon is the city to which the deported king and people were carried.',
   levels: {
     primary: {
       cause: "Judah broke with Babylon after years as its vassal, and King Nebuchadnezzar marched to punish the royal city for that defiance.",
@@ -1069,14 +1069,18 @@ const ashurNineveh612: EraLine = {
 
 const jerusalem597Place: EraLine = {
   id: 'jerusalem_597_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-597',
   to: '-597',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
   summary:
     'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
     {
@@ -1108,13 +1112,17 @@ const josiahReformPlace: EraLine = {
 
 const jerusalem587Place: EraLine = {
   id: 'jerusalem_587_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-587',
   to: '-587',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
-  summary: 'In 587 BCE Nebuchadnezzar took Jerusalem and destroyed its temple.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  summary: 'In 587 BCE Nebuchadnezzar took Jerusalem, destroyed its temple, and carried the deported king and people to Babylon.',
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
     {
@@ -3075,7 +3083,9 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
+  { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 1 },
   { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 1 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
   { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },
