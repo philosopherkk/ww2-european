@@ -1337,7 +1337,7 @@ export const athens404: EraEvent = {
 
 const athens404Place: EraLine = {
   id: 'athens_404_place',
-  name: 'Aegospotami to the Piraeus',
+  name: 'Aegospotami to Athens',
   from: '-405',
   to: '-404',
   domain: 'sea',
@@ -1347,6 +1347,7 @@ const athens404Place: EraLine = {
   waypoints: [
     { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
     { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
   ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
@@ -3798,7 +3799,21 @@ const coronea394Place: EraLine = {
   sources: coronea394.sources,
 };
 
+const sybota433Place: EraLine = {
+  id: 'sybota_433_place',
+  name: 'Sybota',
+  from: '-433',
+  to: '-433',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Corcyra',
+  summary: 'In 433 BC the fleets of Corinth and Corcyra fought in the bay of Sybota, off the mainland opposite Corcyra.',
+  waypoints: [{ name: 'Sybota', lat: 39.4077730, lng: 20.2452277 }],
+  sources: sybota433.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
+  sybota433Place,
   sphacteria425March,
   veii396Place,
   himera480March,
@@ -3898,6 +3913,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 2 },
   { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 1 },
@@ -3922,4 +3938,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 1 },
+  { lineId: 'sybota_433_place', eventId: 'sybota_433', at: 0 },
 ];
