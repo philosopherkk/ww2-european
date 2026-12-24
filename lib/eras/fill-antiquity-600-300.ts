@@ -1137,7 +1137,7 @@ export const aegospotami405: EraEvent = {
   countries: ['Sparta', 'Athens'],
   figures: [],
   note: "The year 405 BC is given for the naval victory of Sparta over Athens, called the final battle of the Peloponnesian War. No calendar day is fixed. Eggenberger’s 170 Spartan ships and twenty escapes sit beside Diodorus 13.105.1 and Kagan’s 180 Athenian ships and 36,000 men, and beside Pomeroy’s 171 captured hulls and 3,000 executed sailors. The vice-admiralty under Aracus is described as a legal fiction after Arginusae.",
-  mapNote: 'Aegospotami, the beach in the Hellespont where the Athenian fleet lay at anchor when the Spartans fell on it; the article places it in present-day Çanakkale Province, Turkey.',
+  mapNote: 'Aegospotami is the Hellespont beach where Lysander destroyed the Athenian fleet, and Athens is the city he then moved against.',
   levels: {
     primary: {
       cause: "Athens still fed its people with grain ships that came through the Hellespont from the Black Sea, so the fleet on that water was the city’s last strength.",
@@ -2029,7 +2029,7 @@ export const sybota433: EraEvent = {
   countries: ['Corinth', 'Corcyra', 'Athens'],
   figures: [],
   note: 'Wikipedia and Livius both date the fight to 433 BC, at Sybota, between Corinth and Corcyra, with ten Athenian ships ordered not to fight unless the Corinthians tried to land. Both give Corcyra 110 ships plus those ten, and Corinth 150. Livius equates the bay with the modern marina of Mourtos. Wikipedia does not print Mourtos or Syvota. Ship losses of seventy and thirty are on the Livius page. Wikipedia says both sides claimed victory. Those extras stay here.',
-  mapNote: 'Sybota is the bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
+  mapNote: 'Sybota is the Thesprotian village beside the bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
   levels: {
     primary: {
       cause: 'In 433 BC Corcyra, now Corfu, asked Athens for help against its mother city Corinth. Athens sent ten ships and told them not to fight unless the Corinthians tried to land.',
@@ -3653,14 +3653,18 @@ const cunaxa401Place: EraLine = {
 
 const aegospotami405Place: EraLine = {
   id: 'aegospotami_405_place',
-  name: 'Aegospotami',
+  name: 'Aegospotami to Athens',
   from: '-405',
   to: '-405',
   domain: 'sea',
+  routeKind: 'march',
   mover: 'Sparta',
   summary:
-    'In 405 BC the Spartan fleet under Lysander surprised the Athenian navy at anchor off Aegospotami in the Hellespont and destroyed it.',
-  waypoints: [{ name: 'Aegospotami', lat: 40.25, lng: 26.55 }],
+    'In 405 BC Lysander destroyed the Athenian navy at Aegospotami, then moved against Athens itself.',
+  waypoints: [
+    { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Aegospotami', publisher: 'Wikipedia' },
     { url: 'https://web.archive.org/web/2026/https://www.britannica.com/event/Battle-of-Aegospotami', publisher: 'Encyclopaedia Britannica' },
@@ -3798,6 +3802,19 @@ const coronea394Place: EraLine = {
   sources: coronea394.sources,
 };
 
+const sybota433Place: EraLine = {
+  id: 'sybota_433_place',
+  name: 'Sybota',
+  from: '-433',
+  to: '-433',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Corinth',
+  summary: 'In 433 BC Corinth and Corcyra fought at Sybota, the bay off the Thesprotian coast opposite Corcyra.',
+  waypoints: [{ name: 'Sybota', lat: 39.4077730, lng: 20.2452277 }],
+  sources: sybota433.sources,
+};
+
 export const ANTIQUITY_600_300_LINES: EraLine[] = [
   sphacteria425March,
   veii396Place,
@@ -3849,6 +3866,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   delianLeague478Place,
   periclesDeath429Place,
   naxosSiege499Place,
+  sybota433Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3891,6 +3909,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 0 },
   { lineId: 'cunaxa_401_place', eventId: 'cunaxa_401', at: 1 },
   { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 0 },
+  { lineId: 'aegospotami_405_place', eventId: 'aegospotami_405', at: 1 },
   { lineId: 'syracuse_415_place', eventId: 'syracuse_415', at: 0 },
   { lineId: 'melos_416_place', eventId: 'melos_416', at: 0 },
   { lineId: 'cyzicus_410_place', eventId: 'cyzicus_410', at: 0 },
@@ -3922,4 +3941,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 1 },
+  { lineId: 'sybota_433_place', eventId: 'sybota_433', at: 0 },
 ];
