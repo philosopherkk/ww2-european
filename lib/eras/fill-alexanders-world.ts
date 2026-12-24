@@ -100,7 +100,7 @@ export const hydaspes326: EraEvent = {
   countries: ['Macedon', 'India'],
   figures: ['alexander_iii', 'porus'],
   note: "Both the campaign page and Livius place the victory in May 326, with Alexander and Ambhi of Taxila defeating Porus on the Jhelum. Livius rejects Haranpur and Jalalpur on palaeohydrological grounds and describes the elephant line, Coenus’s encirclement, and Craterus’s crossing. The campaign page gives the wide manpower brackets, the halt on the Beas, and the later Mauryan reading of the battle.",
-  mapNote: 'The Hydaspes is the river in Pakistan, now the Jhelum, where Alexander defeated Porus in 326 BCE.',
+  mapNote: 'Taxila is the city of Alexander’s ally Ambhi, and the Hydaspes, now the Jhelum, is the river where he defeated Porus in 326 BCE.',
   levels: {
     primary: {
       cause: "Porus held the far bank of a wide river and would not let the Macedonian king cross into his land.",
@@ -376,10 +376,11 @@ const issus333Place: EraLine = {
 
 const hydaspes326Place: EraLine = {
   id: 'hydaspes_326_place',
-  name: 'Hydaspes',
+  name: 'Taxila to the Hydaspes',
   from: '-326',
   to: '-326',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Macedon',
   summary:
     'In 326 BCE Alexander led his army and that of his ally Ambhi of Taxila down to the Hydaspes, and crossed it to defeat Porus near the modern Jhelum.',
@@ -927,6 +928,7 @@ const tarentumHeraclea280: EraLine = {
   from: '-280',
   to: '-280',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Epirus',
   summary: 'Tarentum called on Pyrrhus of Epirus against Rome, and his army crossed to Italy and marched out to meet the consul Laevinus near Heraclea in 280 BC, where the elephants decided the day.',
   waypoints: [{ name: 'Tarentum', lat: 40.4712427, lng: 17.2432278 }, { name: 'Heraclea', lat: 40.22000, lng: 16.66972 }],
@@ -1675,6 +1677,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 2 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
+  { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 0 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
@@ -1691,6 +1694,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 1 },
+  { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 0 },
   { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
   { lineId: 'ecbatana_330_place', eventId: 'ecbatana_330', at: 0 },
   { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
