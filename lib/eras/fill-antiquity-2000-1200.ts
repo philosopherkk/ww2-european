@@ -145,7 +145,7 @@ export const kadesh1274: EraEvent = {
   countries: ['Egypt', 'Hittites'],
   figures: ['ramesses_ii', 'muwatalli_ii'],
   note: "The year 1274 BC is shared. May, the Orontes, the Lebanon–Syria border, and the names Muwatalli II, Hattusili III, and Talmi-Sarruma belong to the battle dossier. Trevor Bryce reads an Egyptian tactical success and a Hittite strategic success, because Amurru and Qadesh were not retaken, and the outcome is also called inconclusive. The muster at Per-Ramesses, Horemheb’s policy from 1320 BC, and Seti’s failure to hold the city frame the campaign. Modern troop figures are not repeated as established strengths.",
-  mapNote: 'Kadesh is the Syrian city on the Orontes where Ramesses II and Muwatalli II fought in 1274 BCE.',
+  mapNote: 'The march leaves Per-Ramesses, the delta capital also called Pi-Ramesses, and ends at Kadesh on the Orontes, where Ramesses II and Muwatalli II fought in 1274 BCE.',
   levels: {
     primary: {
       cause: "In 1274 BC the pharaoh Ramesses II set out to push the Hittites off the Syrian city of Kadesh and to break their field army.",
@@ -1298,7 +1298,7 @@ export const akhenatenAmarna: EraEvent = {
   countries: ['Egypt'],
   figures: ['akhenaten'],
   note: "Wikipedia and World History Encyclopedia both give a reign of 1353–1336 BC. Wikipedia also lists 1351–1334 BC. World History Encyclopedia places the turn from Amun to Aten in the fifth year and the move from Thebes to Akhetaten, later Amarna or Tell el-Amarna. Wikipedia describes the same foundation and the later dismantling of the monuments. No shared calendar day is given for the hour the court departed, so 1353 BC marks the reign, not a foundation ceremony.",
-  mapNote: 'Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the capital in place of Thebes. The older seat is not marked, because the town now called New Thebes is not that city.',
+  mapNote: 'Thebes is the older capital he left. Amarna, also called Tell el-Amarna, is the city he founded as Akhetaten and made the new seat.',
   levels: {
     primary: {
       cause: "During his fifth year Amenhotep IV forsook Amun, embraced the Aten, and ruled thereafter under the name Akhenaten.",
@@ -1507,7 +1507,7 @@ export const rimSinIsin: EraEvent = {
   countries: ['Larsa', 'Isin'],
   figures: ['rim_sin'],
   note: "Rim-Sin’s capture of Isin is placed about 1792 BCE after an invasion of its territory about 1797, with later year-names reckoned from the sack. Another notice dates the union of southern Babylonia, including Nippur, to 1794, and the conquest of Isin to that same year. His reign is given as about 1823–1763 or 1822–1763. He followed Warad-Sin; Kudur-Mabuk is named as his father, and he is also called Warad-Sin’s son.",
-  mapNote: "Isin, the ancient mound in Al-Qadisiyah in Iraq, is the city Rim-Sin of Larsa conquered. Larsa itself is his capital, not a second stage the accounts put in order, so the mark sits on Isin alone.",
+  mapNote: "Larsa is the capital Rim-Sin ruled. Isin, the mound in Al-Qadisiyah, is the city he took when he joined the south under Larsa.",
   levels: {
     primary: {
       cause: "Rim-Sin, king of Larsa through a long reign that ended in 1763 BCE, made war on the neighbouring city of Isin.",
@@ -3228,6 +3228,7 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'thutmose_mitanni_place', eventId: 'thutmose_mitanni', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 0 },
   { lineId: 'mursili_babylon_march', eventId: 'mursili_babylon', at: 1 },
+  { lineId: 'per_ramesses_kadesh_1274', eventId: 'kadesh_1274', at: 0 },
   { lineId: 'per_ramesses_kadesh_1274', eventId: 'kadesh_1274', at: 1 },
   { lineId: 'kadesh_treaty_1258_place', eventId: 'kadesh_treaty_1258', at: 0 },
   { lineId: 'idrimi_alalakh_place', eventId: 'idrimi_alalakh', at: 0 },
@@ -3240,8 +3241,10 @@ export const ANTIQUITY_2000_1200_LINKS: EraLink[] = [
   { lineId: 'suppiluliuma_karkemish_place', eventId: 'suppiluliuma_karkemish', at: 0 },
   { lineId: 'hattusili_hattusa_place', eventId: 'hattusili_hattusa_1650', at: 0 },
   { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 0 },
+  { lineId: 'akhenaten_amarna_place', eventId: 'akhenaten_amarna', at: 1 },
   { lineId: 'tukulti_babylon_place', eventId: 'tukulti_babylon_1225', at: 0 },
   { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 0 },
+  { lineId: 'rim_sin_isin_place', eventId: 'rim_sin_isin', at: 1 },
   { lineId: 'seti_kadesh_place', eventId: 'seti_kadesh', at: 0 },
   { lineId: 'senusret_semna_place', eventId: 'senusret_semna', at: 0 },
   { lineId: 'ashur_uballit_babylon_place', eventId: 'ashur_uballit_babylon', at: 0 },
