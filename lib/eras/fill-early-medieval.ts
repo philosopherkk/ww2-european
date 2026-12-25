@@ -1238,7 +1238,7 @@ export const battleOfRoncevauxPass778: EraEvent = {
   countries: ['Frankish Empire', 'Basques'],
   figures: [],
   note: "The fight belongs to 778 at Roncesvalles, or Roncevaux, in the Pyrenees, where Basques attacked Charlemagne’s force as it returned from a failed foray into Spain. The battle tradition adds 15 August, Roland’s death, the razing of Pamplona’s walls, and a rearguard wiped out, with a modern estimate of three thousand in the pass. Munir A. Shaikh’s year-entry records the Basque attack and the later Song of Roland, without the day or the commander’s fall. Refusal to lead another Iberian campaign in person belongs to the longer tradition.",
-  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778, on the road back from Pamplona.',
+  mapNote: 'Roncesvalles is the Pyrenean pass where a Basque attack destroyed the Frankish rearguard in 778. Pamplona is named by only one account, so the mark sits on the pass.',
   levels: {
     primary: {
       cause: "In 778 Charlemagne led a Frankish host across the Pyrenees into Spain, failed in his errand, and turned back through the mountains.",
@@ -1652,7 +1652,7 @@ export const pavia774: EraEvent = {
   countries: ['Franks', 'Lombards'],
   figures: [],
   note: 'The dates sit two ways. One account gives the reign of Desiderius as 757 to 774 and another as 756 to 774 in the same place, and the card keeps both. The long account prints the fall of the city as 5 June 774 in its table and says in the narrative that Desiderius opened the gates on some Tuesday in June, so the month is taken as certain and the day is not. The statement that the river Ticino rose and flooded the Frankish camp, forcing the siege to be given up, belongs to a painted cycle commissioned at Pavia in 1514 and is recorded here as a later memory of the town, not as anything that happened. Verona is named as the refuge of Adelchis and the household of Carloman, and it is the only other settlement the longer account names in order.',
-  mapNote: 'Lombard capital on the Ticino, the older name being Ticinum, encircled from September 773 and surrendered in June 774 after a year of siege; the royal refuge of Verona lay east across the plain.',
+  mapNote: 'Pavia, the Lombard capital on the Ticino, was encircled from September 773 and surrendered in June 774. Verona is named by only one account, so the mark sits on Pavia.',
   levels: {
     primary: {
       cause: 'The Lombard king Desiderius pressed the papacy, and Pope Hadrian called on the Franks. Charlemagne entered Italy in 773 and shut the Lombard capital at Pavia.',
@@ -1940,7 +1940,7 @@ export const battleOfKarbala680: EraEvent = {
   countries: ['Umayyad Caliphate'],
   figures: ['husayn_ibn_ali'],
   note: "The political narrative records Husayn’s march toward Kufa, Yazid’s intercepting army, and the halt at Karbala about twenty miles from the city. It does not give a day or a head-count. The battle narrative dates the killing to 10 October 680 (10 Muharram 61 AH), names Ubayd Allah ibn Ziyad, Umar ibn Sa’d, Shimr, Abbas, Habib and Zuhayr, and gives 4,000–30,000 against 72–145, with dead above 100 and above 72. Shi’i sources prefer the figure 30,000. Wellhausen, Vaglieri, Madelung, Ayoub and Halm are cited for the range.",
-  mapNote: 'Karbala in Iraq, where a Umayyad force intercepted Husayn on 10 October 680 and where he was killed.',
+  mapNote: 'Husayn marched toward Kufa and was intercepted at Karbala, about twenty miles short of that city, where he was killed on 10 October 680.',
   levels: {
     primary: {
       cause: "Husayn ibn Ali set out with a small band toward Kufa to press his family’s claim to rule against the caliph Yazid.",
