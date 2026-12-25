@@ -232,7 +232,7 @@ export const thebes663: EraEvent = {
   countries: ['Assyria', 'Egypt'],
   figures: ['ashurbanipal', 'tantamani'],
   note: "The sack of Thebes is dated to 663 BCE under Ashurbanipal. The place article adds that Saite governors, vassals of Assyria, rebuilt the city, which never fully recovered, and it sets Homer’s hundred-gated Thebes against the village Strabo later saw. The sack article names Tantamani, his fortifying march through Thebes in 664 BCE, the killing of Necho I at Memphis in April 663, and Psamtik’s flight toward Assyria, and it says the plunderer failed to make his hold on Thebes last.",
-  mapNote: 'Thebes was the Egyptian royal city whose ruins lie within modern Luxor. Assyria sacked it in 663 BCE.',
+  mapNote: 'The march runs from Memphis, where the Assyrians beat Tantamani, south to Thebes, the royal city whose ruins lie in modern Luxor and which Assyria sacked in 663 BCE.',
   levels: {
     primary: {
       cause: "Ashurbanipal, king of Assyria, was at war in Egypt with the Kushite dynasty that still held the great cities of the south.",
@@ -518,7 +518,7 @@ export const jerusalem597: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii'],
   note: 'Wikipedia quotes the Babylonian Chronicle for the march and prints the captive as Jeconiah; Britannica prints Jehoiachin and dates the capture to 16 March 597, a month the chronicle’s Addaru does not print. Jehoiakim is said to have died during the siege, and the open challenge to Babylonian authority is dated by the dynasty history to 601 BC, a year the life does not print. The captive appears among the recipients of food at the palace as late as 592 or 591 BC, still titled king of the land of Judah.',
-  mapNote: 'The point sits at Jerusalem, the city of Judah the chronicle says was taken in Addaru; the later destruction of the city is carried by its own line.',
+  mapNote: 'The line runs from Jerusalem, the city of Judah taken in 597 BCE, on to Babylon, where the captive king and the tribute were carried.',
   levels: {
     primary: {
       cause: 'Judah’s king had begun openly to challenge Babylonian authority, counting on Egypt to lend support, and the new king of Babylon marched to answer.',
@@ -560,7 +560,7 @@ export const jerusalem587: EraEvent = {
   countries: ['Babylonia', 'Judah'],
   figures: ['nebuchadnezzar_ii', 'zedekiah'],
   note: "Nebuchadnezzar II captured Jerusalem and deported a king of Judah. The siege narrative dates the fall to the summer of 587 BC after about thirty months, beginning in 589, names Zedekiah, and says the city was destroyed and Solomon’s Temple razed, the kingdom dissolved, and many people exiled. A figure of 4,200 taken into captivity stands in that narrative’s tally and is not treated as a shared total. The king’s biography instead dates a capture to 16 March 597 and the exile of Jehoiachin, and it does not describe a later burning of the temple. The year 586 is not printed in either text.",
-  mapNote: 'Jerusalem was Judah’s capital when Nebuchadnezzar took and destroyed it in 587 BCE.',
+  mapNote: 'The line runs from Jerusalem, taken and destroyed in 587 BCE, on to Babylon, where the king and the deported people were carried.',
   levels: {
     primary: {
       cause: "Judah broke with Babylon after years as its vassal, and King Nebuchadnezzar marched to punish the royal city for that defiance.",
@@ -1069,14 +1069,18 @@ const ashurNineveh612: EraLine = {
 
 const jerusalem597Place: EraLine = {
   id: 'jerusalem_597_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-597',
   to: '-597',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
   summary:
     'Nebuchadnezzar took Jerusalem in 597 BC, captured its king, and carried the massive tribute back to Babylon.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Nebuchadnezzar_II', publisher: 'Wikipedia' },
     {
@@ -1108,13 +1112,17 @@ const josiahReformPlace: EraLine = {
 
 const jerusalem587Place: EraLine = {
   id: 'jerusalem_587_place',
-  name: 'Jerusalem',
+  name: 'Jerusalem to Babylon',
   from: '-587',
   to: '-587',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Babylonia',
-  summary: 'In 587 BCE Nebuchadnezzar took Jerusalem and destroyed its temple.',
-  waypoints: [{ name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 }],
+  summary: 'In 587 BCE Nebuchadnezzar took Jerusalem, destroyed its temple, and carried the captives to Babylon.',
+  waypoints: [
+    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
+    { name: 'Babylon', lat: 32.5447132, lng: 44.4318143 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)', publisher: 'Wikipedia' },
     {
@@ -1133,29 +1141,6 @@ const lachish701Place: EraLine = {
   mover: 'Assyria',
   summary: 'In 701 BCE Sennacherib’s Assyrians besieged and took Lachish in Judah.',
   waypoints: [{ name: 'Lachish', lat: 31.5655212, lng: 34.8491898 }],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
-    {
-      url: 'https://web.archive.org/web/20261011013348/https://www.worldhistory.org/sennacherib/',
-      publisher: 'World History Encyclopedia',
-    },
-  ],
-};
-
-const lachishJerusalem701: EraLine = {
-  id: 'lachish_jerusalem_701',
-  name: 'Lachish to Jerusalem',
-  from: '-701',
-  to: '-701',
-  domain: 'land',
-  routeKind: 'march',
-  mover: 'Assyria',
-  summary:
-    'In 701 BCE Sennacherib reduced Lachish in Judah and from there turned on Jerusalem, sending his officers to demand its surrender.',
-  waypoints: [
-    { name: 'Lachish', lat: 31.5655212, lng: 34.8491898 },
-    { name: 'Jerusalem', lat: 31.7788472, lng: 35.2257856 },
-  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Siege_of_Lachish', publisher: 'Wikipedia' },
     {
@@ -3030,7 +3015,6 @@ export const ANTIQUITY_1200_600_LINES: EraLine[] = [
   qarqar853Place,
   jerusalem701Place,
   lachish701Place,
-  lachishJerusalem701,
   memphis671Place,
   taharqaMemphis690Place,
   taharqaMemphis669Place,
@@ -3066,8 +3050,6 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'megiddo_609_place', eventId: 'megiddo_609', at: 0 },
   { lineId: 'jerusalem_701_place', eventId: 'jerusalem_701', at: 0 },
   { lineId: 'lachish_701_place', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'lachish_701', at: 0 },
-  { lineId: 'lachish_jerusalem_701', eventId: 'jerusalem_701', at: 1 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 0 },
   { lineId: 'thebes_663_place', eventId: 'thebes_663', at: 1 },
   { lineId: 'ashur_614_place', eventId: 'ashur_614', at: 0 },
@@ -3075,7 +3057,9 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'ashur_nineveh_612', eventId: 'ashur_614', at: 0 },
   { lineId: 'ashur_nineveh_612', eventId: 'nineveh_612', at: 1 },
   { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 0 },
+  { lineId: 'jerusalem_587_place', eventId: 'jerusalem_587', at: 1 },
   { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 0 },
+  { lineId: 'jerusalem_597_place', eventId: 'jerusalem_597', at: 1 },
   { lineId: 'memphis_671_place', eventId: 'memphis_671', at: 0 },
   { lineId: 'taharqa_memphis_690_place', eventId: 'taharqa_memphis_690', at: 0 },
   { lineId: 'taharqa_memphis_669_place', eventId: 'taharqa_memphis_669', at: 0 },

@@ -55,7 +55,7 @@ export const marathon490: EraEvent = {
   countries: ['Athens', 'Persia'],
   figures: ['darius_i', 'miltiades'],
   note: "The year is 490 BC. A day of 12 September is printed in a calendar reconstruction and is not repeated in the campaign narrative, so no day is fixed. Herodotus counts 192 Athenian dead and 6,400 Persian dead. Other estimates put Persian dead nearer 1,000 to 2,000. About 10,000 hoplites faced about 25,000 invaders under Datis and Artaphernes. The fleet turned back once the far shore by the city was held.",
-  mapNote: 'Marathon is the place in Greece where an Athenian army defeated the Persians on the plain in 490 BCE.',
+  mapNote: 'The Persian force took Eretria on Euboea, then landed at Marathon, where the Athenian army defeated it on the plain in 490 BCE.',
   levels: {
     primary: {
       cause: "In 490 BC King Darius of Persia sent a fleet across the Aegean to punish Greek cities and to put soldiers ashore in Attica.",
@@ -188,7 +188,7 @@ export const salamis480: EraEvent = {
   countries: ['Athens', 'Persia'],
   figures: ['themistocles', 'xerxes_i'],
   note: "The year is 480 BC. A date of 26 or 27 September is proposed and is not the only reckoning, so the day stays open. Herodotus’s Greek fleet is 371 or 378 ships. Ancient Persian totals run toward 900–1,207, and modern estimates often fall between 400 and 800. About 40 Greek ships and about 300 Persian ships are the usual loss figures. Themistocles and Eurybiades led the allies. Xerxes postponed his land offensives for a year.",
-  mapNote: 'The Greek fleet left Artemision for Salamis, the island near Athens, and there defeated the Persian navy in 480 BCE.',
+  mapNote: 'Salamis is the island near Athens where the Greek fleet defeated the Persian navy in 480 BCE. The mark sits on that island.',
   levels: {
     primary: {
       cause: "In 480 BC, after the northern pass was lost, Xerxes brought his warships against the Greek fleet waiting by the island of Salamis.",
@@ -1007,27 +1007,6 @@ const salamis480Place: EraLine = {
   ],
 };
 
-const artemisionSalamis480: EraLine = {
-  id: 'artemision_salamis_480',
-  name: 'Artemision to Salamis',
-  from: '-480',
-  to: '-480',
-  domain: 'sea',
-  routeKind: 'march',
-  mover: 'Athens',
-  summary:
-    'After the fighting off Artemision, the Greek fleet slipped away in 480 BCE and took station at Salamis opposite Athens, where it met the Persian navy.',
-  waypoints: [
-    { name: 'Artemision', lat: 39.0383309, lng: 23.3177589 },
-    { name: 'Salamis', lat: 37.9383706, lng: 23.5083736 },
-  ],
-  sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Salamis', publisher: 'Wikipedia' },
-    { url: 'https://www.britannica.com/event/Battle-of-Salamis', publisher: 'Britannica' },
-    { url: 'https://www.livius.org/articles/battle/salamis-480-bce/', publisher: 'Livius' },
-  ],
-};
-
 const plataea479Place: EraLine = {
   id: 'plataea_479_place',
   name: 'Tanagra to Plataea',
@@ -1300,7 +1279,7 @@ export const athens404: EraEvent = {
   countries: ['Athens', 'Sparta'],
   figures: [],
   note: "Aegospotami in 405 BC and the capitulation that ended the war are followed by a peace placed in spring 404, with Samos surrendering in the summer. The Piraeus ceremony, the flute-players, the razing of the walls and the board of thirty are told in the life of Lysander. The chronicle year 404 records the Thirty Tyrants without that ceremony. No archon-month is given, and deaths under the Thirty are not numbered here.",
-  mapNote: 'After Aegospotami in 405 BC Lysander sailed to the Piraeus and cut Athens off from the sea. The city surrendered in 404 BC.',
+  mapNote: 'After Aegospotami, Lysander sailed to the Piraeus, cut Athens off from the sea, and the city itself surrendered in 404 BC.',
   levels: {
     primary: {
       cause: "Lysander had already destroyed the Athenian navy at Aegospotami, so no warships remained to guard the grain ships or the harbour.",
@@ -1337,7 +1316,7 @@ export const athens404: EraEvent = {
 
 const athens404Place: EraLine = {
   id: 'athens_404_place',
-  name: 'Aegospotami to the Piraeus',
+  name: 'Aegospotami to Athens',
   from: '-405',
   to: '-404',
   domain: 'sea',
@@ -1347,6 +1326,7 @@ const athens404Place: EraLine = {
   waypoints: [
     { name: 'Aegospotami', lat: 40.25, lng: 26.55 },
     { name: 'Piraeus', lat: 37.9431594, lng: 23.6470593 },
+    { name: 'Athens', lat: 37.9755648, lng: 23.7348324 },
   ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Lysander', publisher: 'Wikipedia' },
@@ -2029,7 +2009,7 @@ export const sybota433: EraEvent = {
   countries: ['Corinth', 'Corcyra', 'Athens'],
   figures: [],
   note: 'Wikipedia and Livius both date the fight to 433 BC, at Sybota, between Corinth and Corcyra, with ten Athenian ships ordered not to fight unless the Corinthians tried to land. Both give Corcyra 110 ships plus those ten, and Corinth 150. Livius equates the bay with the modern marina of Mourtos. Wikipedia does not print Mourtos or Syvota. Ship losses of seventy and thirty are on the Livius page. Wikipedia says both sides claimed victory. Those extras stay here.',
-  mapNote: 'Sybota is the bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
+  mapNote: 'Sybota is the Thesprotian village and bay where the Corcyraean and Corinthian fleets met in 433 BC. Corcyra is the island now called Corfu.',
   levels: {
     primary: {
       cause: 'In 433 BC Corcyra, now Corfu, asked Athens for help against its mother city Corinth. Athens sent ten ships and told them not to fight unless the Corinthians tried to land.',
@@ -2056,6 +2036,19 @@ export const sybota433: EraEvent = {
     what: "Rival navies clashed off Sybota. Athenian crews entered the battle once their friends began losing.",
     consequence: "Corinth held an early edge. Twenty extra Athenian vessels arrived, so Corinth abandoned its landing.",
   },
+};
+
+const sybota433Place: EraLine = {
+  id: 'sybota_433_place',
+  name: 'Sybota',
+  from: '-433',
+  to: '-433',
+  domain: 'sea',
+  routeKind: 'site',
+  mover: 'Corinth',
+  summary: 'In 433 BC Corinth and Corcyra fought off Sybota, the Thesprotian bay opposite Corfu, with a small Athenian squadron beside the island fleet.',
+  waypoints: [{ name: 'Sybota', lat: 39.4077730, lng: 20.2452277 }],
+  sources: sybota433.sources,
 };
 
 export const melos416: EraEvent = {
@@ -3819,7 +3812,6 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   thermopylae480Place,
   artemision480Place,
   salamis480Place,
-  artemisionSalamis480,
   plataea479Place,
   eleusisPlataea479,
   gaugamela331Place,
@@ -3849,6 +3841,7 @@ export const ANTIQUITY_600_300_LINES: EraLine[] = [
   delianLeague478Place,
   periclesDeath429Place,
   naxosSiege499Place,
+  sybota433Place,
 ];
 
 export const ANTIQUITY_600_300_LINKS: EraLink[] = [
@@ -3880,8 +3873,6 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'thermopylae_480_place', eventId: 'thermopylae_480', at: 1 },
   { lineId: 'artemision_480_place', eventId: 'artemision_480', at: 0 },
   { lineId: 'salamis_480_place', eventId: 'salamis_480', at: 0 },
-  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 0 },
-  { lineId: 'artemision_salamis_480', eventId: 'salamis_480', at: 1 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 0 },
   { lineId: 'plataea_479_place', eventId: 'plataea_479', at: 1 },
   { lineId: 'eleusis_plataea_479', eventId: 'plataea_479', at: 0 },
@@ -3898,6 +3889,7 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'brasidas_acanthus_amphipolis_424', eventId: 'amphipolis_422', at: 1 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 0 },
   { lineId: 'athens_404_place', eventId: 'athens_404', at: 1 },
+  { lineId: 'athens_404_place', eventId: 'athens_404', at: 2 },
   { lineId: 'mytilene_427_place', eventId: 'mytilene_427', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 0 },
   { lineId: 'mantinea_418_march', eventId: 'mantinea_418', at: 1 },
@@ -3922,4 +3914,5 @@ export const ANTIQUITY_600_300_LINKS: EraLink[] = [
   { lineId: 'pericles_death_429_place', eventId: 'pericles_death_429', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 0 },
   { lineId: 'naxos_siege_499_place', eventId: 'naxos_siege_499', at: 1 },
+  { lineId: 'sybota_433_place', eventId: 'sybota_433', at: 0 },
 ];
