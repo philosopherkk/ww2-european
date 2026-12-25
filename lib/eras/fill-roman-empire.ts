@@ -855,7 +855,7 @@ export const verona_402: EraEvent = {
   countries: ['Western Roman Empire', 'Visigoths'],
   figures: ['flavius_stilicho', 'alaric_i'],
   note: 'Wikipedia dates the battle to June 402, while the companion account of Pollentia has Alaric rallying to fight again in the following year, so the year is treated as certain and the month is not. The road to the battlefield is told two ways: one account has the Goths ambushed in the passes from Gaul into Rhaetia after planning to cross the Rhine, the other has them halted during a northward retreat when Alaric tried to take the city itself. The capture of Alaric’s wife at Pollentia appears only in the World History Encyclopedia account, and that source dates the move of the capital from Milan to Ravenna to 404.',
-  mapNote: 'Gothic army trapped in the valleys near Verona in 402 after the retreat from Pollentia; the march runs from Pollentia in Piedmont east to Verona on the Adige.',
+  mapNote: 'Verona on the Adige is the city that names the valleys where Stilicho trapped the Goths in 402. Pollentia is not a shared stage of that fight, so the mark sits on Verona.',
   levels: {
     primary: {
       cause: 'Alaric and his Visigoths had overrun northern Italy. They shut the emperor Honorius up in a town. Stilicho hurried back from Gaul with fresh soldiers.',
@@ -911,7 +911,7 @@ export const florentia_406: EraEvent = {
   countries: ['Western Roman Empire', 'Goths'],
   figures: ['flavius_stilicho'],
   note: 'Wikipedia dates the invasion to late 405 and the first half of 406 and gives the execution as 23 August 406, while the companion account puts the capture and execution in August of 406; the day is printed by only one of them, so the card stays at the year. Florentia is named for the fighting by both, and the modern city of Florence is given in parentheses by the World History Encyclopedia. The hills of Fiesole, 8 km off, are named by only one of them, so the redoubt where the king was caught is not marked separately. The strength figures, and the claim that the blockade cost a third of the Gothic force, appear in the Wikipedia article alone, and that article calls the invaders Goths where the other calls them Ostrogoths under a Gothic king.',
-  mapNote: 'Bridgehead community of Florentia, later Florence, blockaded by the Gothic invasion and relieved by Stilicho in 406; the king was caught in the hills of Fiesole 8 km away.',
+  mapNote: 'Florentia, later Florence, is the town the Gothic invasion blockaded and Stilicho relieved in 406. Fiesole is named by only one account, so the mark sits on Florentia.',
   levels: {
     primary: {
       cause: 'A Gothic king named Radagaisus brought a huge force into northern Italy from the north. Rome had no army near at hand, so the invaders had the country to themselves for months.',
@@ -948,7 +948,7 @@ export const florentia406Place: EraLine = {
   to: '0406',
   domain: 'land',
   mover: 'Goths',
-  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town and drove the king into the hills of Fiesole.',
+  summary: 'Gothic invasion force under Radagaisus in northern Italy, 405 to 406, closing on the bridgehead community of Florentia and blockading it until the Roman army under Stilicho relieved the town.',
   waypoints: [
     { name: 'Florentia', lat: 43.7697955, lng: 11.2556404 },
   ],
@@ -1578,7 +1578,7 @@ export const gratianLyon383: EraEvent = {
   countries: ['Roman Empire', 'Britain'],
   figures: [],
   note: 'Wikipedia prints that Gratian was pursued by Andragathius, Maximus’ magister equitum, and killed at Lugdunum (Lyon) on 25 August 383, and that by 383 his army had abandoned him during a confrontation with the usurper Magnus Maximus near Lutetia (Paris); the 1911 Britannica prints that Maximus raised the standard of revolt in Britain and invaded Gaul, that Gratian, then in Paris, being deserted by his troops, fled to Lyons, where through the treachery of the governor he was delivered over to one of the rebel generals and assassinated on the 25th of August 383. Both records fix the day 25 August 383 and the city; the Britannica adds the governor’s treachery, Wikipedia names the pursuer.',
-  mapNote: 'Lyon: the city where Gratian was killed on 25 August 383, having fled there from Paris after his troops deserted him; the point marks the same ground the Lugdunum card of 197 pins.',
+  mapNote: 'Gratian fled from Paris to Lyon after his troops deserted him, and he was killed at Lyon on 25 August 383.',
   levels: {
     primary: {
       cause: 'Maximus had raised the standard of revolt in Britain and invaded Gaul with a large army, and Gratian’s troops, contemptuous of his Scythian dress and his Alani bodyguard, deserted him near Paris.',
@@ -2187,6 +2187,7 @@ export const ROMAN_EMPIRE_LINKS: EraLink[] = [
   { lineId: 'edict_thessalonica_380_place', eventId: 'edict_thessalonica_380', at: 0 },
   { lineId: 'council_of_constantinople_381_place', eventId: 'council_of_constantinople_381', at: 0 },
   { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 0 },
+  { lineId: 'gratian_lyon_383_place', eventId: 'gratian_lyon_383', at: 1 },
   { lineId: 'aquileia_238_place', eventId: 'aquileia_238', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 0 },
   { lineId: 'diocletian_abdication_305_place', eventId: 'diocletian_abdication_305', at: 1 },
