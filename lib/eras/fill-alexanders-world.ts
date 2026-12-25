@@ -100,7 +100,7 @@ export const hydaspes326: EraEvent = {
   countries: ['Macedon', 'India'],
   figures: ['alexander_iii', 'porus'],
   note: "Both the campaign page and Livius place the victory in May 326, with Alexander and Ambhi of Taxila defeating Porus on the Jhelum. Livius rejects Haranpur and Jalalpur on palaeohydrological grounds and describes the elephant line, Coenus’s encirclement, and Craterus’s crossing. The campaign page gives the wide manpower brackets, the halt on the Beas, and the later Mauryan reading of the battle.",
-  mapNote: 'The Hydaspes is the river in Pakistan, now the Jhelum, where Alexander defeated Porus in 326 BCE.',
+  mapNote: 'Alexander joined Ambhi of Taxila, then fought Porus on the Hydaspes, the river now called the Jhelum, in 326 BCE.',
   levels: {
     primary: {
       cause: "Porus held the far bank of a wide river and would not let the Macedonian king cross into his land.",
@@ -890,7 +890,7 @@ export const heraclea280: EraEvent = {
   countries: ['Epirus', 'Rome'],
   figures: [],
   note: 'Both families give 280 BC for the battle and both put Tarentum before Heraclea in the same campaign, but they part company on how it began: one dates the Tarentine appeal to 281 and the crossing after it, another lands the king in the spring of 280, and one encyclopaedia periodises the whole war as 281 to 275 while its own battle article says 280. The fight itself is preserved in competing single-day and two-day versions, with the elephants reported as a reserve in one account and nearer the front in another, and those versions are left standing side by side. The field is pinned at the coordinates printed for the battle; the Tarentine stage uses the city row for modern Taranto, which one account equates with Taras.',
-  mapNote: 'Heraclea, the Greek colony on the Lucanian coast where Pyrrhus first broke a Roman army, the road out from Tarentum, whose appeal brought him to Italy.',
+  mapNote: 'Tarentum called Pyrrhus to Italy. Heraclea is the Lucanian town where he first broke a Roman army in 280 BC.',
   levels: {
     primary: {
       cause: 'The Greek city of Tarentum was afraid of Rome and asked King Pyrrhus of Epirus to come and help. He crossed the sea to Italy with soldiers and war elephants.',
@@ -1675,6 +1675,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'granicus_334_march', eventId: 'granicus_334', at: 2 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 0 },
   { lineId: 'issus_333_place', eventId: 'issus_333', at: 1 },
+  { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 0 },
   { lineId: 'hydaspes_326_place', eventId: 'hydaspes_326', at: 1 },
   { lineId: 'alexander_death_323_place', eventId: 'alexander_death_323', at: 0 },
   { lineId: 'corupedium_281_place', eventId: 'corupedium_281', at: 0 },
@@ -1691,6 +1692,7 @@ export const ALEXANDERS_WORLD_LINKS: EraLink[] = [
   { lineId: 'rhodes_305_place', eventId: 'rhodes_305', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 0 },
   { lineId: 'susa_opis_324', eventId: 'susa_weddings_324', at: 1 },
+  { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 0 },
   { lineId: 'tarentum_heraclea_280', eventId: 'heraclea_280', at: 1 },
   { lineId: 'ecbatana_330_place', eventId: 'ecbatana_330', at: 0 },
   { lineId: 'halicarnassus_334_place', eventId: 'halicarnassus_334', at: 0 },
