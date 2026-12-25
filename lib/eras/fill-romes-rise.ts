@@ -1616,7 +1616,7 @@ export const athens86: EraEvent = {
   countries: ['Roman Republic', 'Athens'],
   figures: ['lucius_cornelius_sulla', 'aristion'],
   note: 'Wikipedia dates the capture to the Kalends of March, in the consulate of Marius and Cinna, and also prints 12 February 86 BC. Plutarch says Sulla took Athens on the Calends of March. The 1911 life says Athens, headquarters of the Mithradatic cause, was taken and sacked in 86. The February day is Wikipedia’s alone. Plutarch has Aristion compel the city to side with Mithridates, and has him hold out on the acropolis after the capture until thirst drove him to surrender. Wikipedia has him in command of Athens while Archelaus held the Piraeus, and it alone sends Sulla ashore at Dyrrachium before the march southeast.',
-  mapNote: 'Athens, the city Sulla took on the Kalends of March in 86 BC, while his army also invested the port at Piraeus.',
+  mapNote: 'Sulla invested the Piraeus, the port of Athens, and took Athens itself on the Kalends of March in 86 BC.',
   levels: {
     primary: {
       cause: 'In the war with Mithridates, Aristion the tyrant held Athens for Pontus, and Sulla brought a Roman army to take the city.',
@@ -2447,7 +2447,7 @@ export const vesuvius73: EraEvent = {
   countries: ['Roman Republic'],
   figures: [],
   note: 'Wikipedia prints a Praetorian defeat at Mount Vesuvius in 73 BC and says the rebels, after recruiting in the region surrounding Capua, retired to a more defensible position on the mountain. The 1911 Britannica names the Roman commander and the scale, a hastily collected force of 3000 men under C. Claudius Pulcher that endeavoured to starve out the rebels, and says the rebels clambered down the precipices and put the Romans to flight. The two records agree on the mountain, the year and the Roman failure; the Britannica alone names Pulcher and the 3000.',
-  mapNote: 'Mount Vesuvius: the mountain where Spartacus took refuge after breaking out from Capua in 73 BCE, and where the Roman blockade under Claudius Pulcher was put to flight. The point marks the mountain itself.',
+  mapNote: 'The rebels broke out at Capua, then took refuge on Mount Vesuvius, where the Roman blockade was put to flight in 73 BCE.',
   levels: {
     primary: {
       cause: 'After the breakout from Capua, Spartacus retired with his rebels to Mount Vesuvius, strong ground where they could hold off pursuit.',
@@ -2662,6 +2662,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'dyrrhachium_48_march', eventId: 'dyrrhachium_48', at: 1 },
   { lineId: 'zela_47_place', eventId: 'zela_47', at: 0 },
   { lineId: 'athens_86_place', eventId: 'athens_86', at: 0 },
+  { lineId: 'athens_86_place', eventId: 'athens_86', at: 1 },
   { lineId: 'aquae_sextiae_102_place', eventId: 'aquae_sextiae_102', at: 0 },
   { lineId: 'vercellae_101_place', eventId: 'vercellae_101', at: 0 },
   { lineId: 'colline_82_march', eventId: 'colline_82', at: 0 },
@@ -2703,6 +2704,7 @@ export const ROMES_RISE_LINKS: EraLink[] = [
   { lineId: 'ilerda_49_march', eventId: 'ilerda_49', at: 1 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'spartacus_revolt_73', at: 1 },
+  { lineId: 'spartacus_capua_vesuvius_march', eventId: 'vesuvius_73', at: 0 },
   { lineId: 'spartacus_capua_vesuvius_march', eventId: 'vesuvius_73', at: 1 },
   { lineId: 'crixus_garganus_72_place', eventId: 'crixus_garganus_72', at: 0 },
   { lineId: 'mutina_72_place', eventId: 'mutina_72', at: 0 },
