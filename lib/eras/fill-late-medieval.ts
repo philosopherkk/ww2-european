@@ -2661,7 +2661,7 @@ const verneuil1424: EraEvent = {
   countries: ['England', 'France', 'Scotland'],
   figures: ['duke_of_bedford', 'archibald_earl_douglas', 'john_stewart_buchan'],
   note: 'British Battles calls Henry V’s son Richard II. Wikipedia names him Henry VI. Troop numbers differ, so none is given. British Battles sends Bedford from Ivry through Évreux and Damville. Wikipedia has him march to Verneuil after the siege of Ivry and does not name Évreux or Damville.',
-  mapNote: 'Verneuil-sur-Avre is the Norman town where the Duke of Bedford’s English army defeated a Franco-Scottish army on 17 August 1424.',
+  mapNote: 'After the siege of Ivry, Bedford marched to Verneuil-sur-Avre, where his English army defeated a Franco-Scottish army on 17 August 1424.',
   levels: {
     primary: {
       cause: 'John, Duke of Bedford, led an English army in France against a Franco-Scottish army whose Scots were commanded by the Earl of Douglas and the Earl of Buchan.',
@@ -2933,14 +2933,15 @@ const dunois: EraFigure = {
 
 const verneuil1424Place: EraLine = {
   id: 'verneuil_1424_place',
-  name: 'Verneuil',
+  name: 'Ivry to Verneuil',
   from: '1424-08-17',
   to: '1424-08-17',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'England',
-  summary: 'On 17 August 1424 the Duke of Bedford’s English army defeated a Franco-Scottish army at Verneuil, and the earls of Douglas and Buchan were killed.',
+  summary: 'On 17 August 1424 Bedford left the siege of Ivry, marched to Verneuil, and defeated a Franco-Scottish army there. Douglas and Buchan were killed.',
   waypoints: [
+    { name: 'Ivry-la-Bataille', lat: 48.8852099, lng: 1.4579416 },
     { name: 'Verneuil-sur-Avre', lat: 48.7373168, lng: 0.9434229 },
   ],
   sources: [
@@ -2957,6 +2958,7 @@ const verneuil1424Place: EraLine = {
 
 const verneuil1424PlaceLinks: EraLink[] = [
   { lineId: 'verneuil_1424_place', eventId: 'verneuil_1424', at: 0 },
+  { lineId: 'verneuil_1424_place', eventId: 'verneuil_1424', at: 1 },
 ];
 
 const jargeauBeaugencyPatay1429: EraLine = {
@@ -3514,7 +3516,7 @@ const homildon1402: EraEvent = {
   countries: ['England', 'Scotland'],
   figures: ['henry_hotspur', 'archibald_earl_douglas', 'earl_of_northumberland_1402'],
   note: 'Wikipedia dates the fight 14 September 1402. British Battles dates it 7 May 1402, so the year alone is kept. Wikipedia calls the ground Humbleton Hill, and British Battles calls it Homildon Hill. Both set the fight at Wooler in Northumberland. Strengths differ, so none is stated.',
-  mapNote: 'In 1402 the Earl of Northumberland and Henry Hotspur defeated a Scottish army under the Earl of Douglas at Wooler, and Douglas was captured.',
+  mapNote: 'In 1402 Douglas’s Scottish army reached Newcastle, then met Northumberland and Hotspur at Wooler, where Douglas was captured.',
   levels: {
     primary: {
       cause: 'Archibald, Earl of Douglas, brought a Scottish army into Northumberland in 1402, and an English force moved to meet those raiders as they turned for home.',
@@ -3566,14 +3568,15 @@ const earlOfNorthumberland1402: EraFigure = {
 
 const homildon1402Place: EraLine = {
   id: 'homildon_1402_place',
-  name: 'Wooler',
+  name: 'Newcastle to Wooler',
   from: '1402',
   to: '1402',
   domain: 'land',
-  routeKind: 'site',
-  mover: 'England',
-  summary: 'In 1402 the Earl of Northumberland and Henry Hotspur defeated the Earl of Douglas at Wooler, and Douglas was captured.',
+  routeKind: 'march',
+  mover: 'Scotland',
+  summary: 'In 1402 Douglas’s Scottish army reached Newcastle, then met Northumberland and Hotspur at Wooler, where Douglas was captured.',
   waypoints: [
+    { name: 'Newcastle', lat: 54.9738474, lng: -1.6131572 },
     { name: 'Wooler', lat: 55.5458505, lng: -2.0147556 },
   ],
   sources: homildon1402.sources,
@@ -3581,6 +3584,7 @@ const homildon1402Place: EraLine = {
 
 const homildon1402Links: EraLink[] = [
   { lineId: 'homildon_1402_place', eventId: 'homildon_1402', at: 0 },
+  { lineId: 'homildon_1402_place', eventId: 'homildon_1402', at: 1 },
 ];
 
 export const LATE_MEDIEVAL_ROUND14_EVENTS: EraEvent[] = [homildon1402];

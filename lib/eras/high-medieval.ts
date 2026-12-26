@@ -743,27 +743,36 @@ const constantinople1204Links: EraEpisode['links'] = [
   { lineId: 'zara_constantinople_1204', eventId: 'constantinople_1204', at: 1 },
 ];
 
-const acre1191Point = battlePoint(
-  'acre_1191_place',
-  'Acre',
-  'acre_1191',
-  '1191',
-  'Crusaders',
-  'In 1191 the crusaders recaptured the coastal city of Acre.',
-  32.9281731,
-  35.0756378,
-  'land',
-  [
-    {
-      url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189-1191)",
-      publisher: "Wikipedia",
-    },
-    {
-      url: "https://www.newworldencyclopedia.org/entry/Crusades",
-      publisher: "New World Encyclopedia",
-    },
+const acre1191Point: { line: EraLine; links: EraEpisode['links'] } = {
+  line: {
+    id: 'acre_1191_place',
+    name: 'Tyre to Acre',
+    from: '1189',
+    to: '1191',
+    domain: 'land',
+    routeKind: 'march',
+    mover: 'Crusaders',
+    summary: 'In 1189 Guy of Lusignan led a force from Tyre to Acre, and in 1191 the crusaders recaptured that coastal city.',
+    waypoints: [
+      { name: 'Tyre', lat: 33.2721211, lng: 35.1964023 },
+      { name: 'Acre', lat: 32.9281731, lng: 35.0756378 },
+    ],
+    sources: [
+      {
+        url: "https://en.wikipedia.org/wiki/Siege_of_Acre_(1189-1191)",
+        publisher: "Wikipedia",
+      },
+      {
+        url: "https://www.newworldencyclopedia.org/entry/Crusades",
+        publisher: "New World Encyclopedia",
+      },
+    ],
+  },
+  links: [
+    { lineId: 'acre_1191_place', eventId: 'acre_1191', at: 0 },
+    { lineId: 'acre_1191_place', eventId: 'acre_1191', at: 1 },
   ],
-);
+};
 
 const ainJalutPoint = battlePoint(
   'ain_jalut_1260_place',
