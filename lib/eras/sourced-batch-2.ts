@@ -17,33 +17,38 @@ export const jerusalem70: EraEvent = {
     "titus"
   ],
   "levels": {
-    "primary": {
-      "cause": "Jerusalem was besieged in the year 70, during the first Jewish war against Roman rule.",
-      "what": "Titus commanded the Roman army that pressed the siege and burned part of the city.",
-      "consequence": "The siege of Jerusalem in 70 is recorded as a turning point of that war."
+    primary: {
+      cause: "In 66 the people of Judaea rose against Rome amid religious tension, hatred of the tax, and attacks on Roman citizens. By 70 the war stood at Jerusalem.",
+      what: "Titus brought the Roman army up to the city, broke through its walls, and burned a great part of Jerusalem.",
+      consequence: "The fall of the city broke the main stronghold of the revolt. Jews still mourn the ruined sanctuary, and Rome displayed the victory on the Arch of Titus.",
     },
-    "secondary": {
-      "cause": "The first Jewish-Roman war ran from 66 to 73. Within it, the year 70 brought a Roman siege of Jerusalem. Titus, son of the commander who had begun the suppression, led the army at the city. Both records set the siege in that war and in that year.",
-      "what": "Roman troops under Titus attacked the defences. One record says he walled the city in and that fire later destroyed the temple and much of the town. The other follows the assault from wall to wall and says he ordered a portion of the city sacked and burned. The shared course is his siege and the burning inside Jerusalem, not a single timetable.",
-      "consequence": "Jerusalem’s siege in 70 stands as a central disaster of the revolt. One record calls the fall pivotal and mourns the temple. The other calls the siege the high point of the strain between the two sides. What both leave standing is the Roman pressure on the city under Titus, and the fires that marked the assault."
+    secondary: {
+      cause: "Under Nero, the procurator Gessius Florus seized money from the Second Temple and called the seizure an imperial due. Protest spread through Judaea and became the Great Revolt. Vespasian, with his son Titus, reduced the outer strongholds so that Jerusalem was isolated. Nero’s suicide opened the Year of the Four Emperors. Vespasian left to secure the throne, and Titus stayed with the legions to finish the siege.",
+      what: "Titus marched on a city already crowded because the siege season collided with pilgrimage. Roman troops cracked one wall after another, took the Fortress of Antonia, and then fought from street to street. Defenders fell back on the inner circuit and on Herod’s palace. Fire, some of it started against siege engines, some of it in the assault, consumed districts of the city. In that fighting the Temple itself was burned, reputedly against the wish of the commander who would soon be emperor.",
+      consequence: "Josephus, writing after he had passed from rebel command into the Flavian circle, set Jewish losses at 1,100,000 dead and 97,000 enslaved, and left the Roman dead untold. The fast of Tisha be-Av still mourns the sanctuary. The Arch of Titus in Rome turns the same fall into a parade of captured Temple vessels. Mourning and triumph have carried the siege ever since.",
     },
-    "university": {
-      "cause": "Discontent in Judaea had already broken into the first Jewish-Roman war, dated in both narratives from 66 and carried to 73. Jerusalem was the fortress at the centre of that revolt. Titus commanded the Roman force that undertook the siege in the year 70, after his father had turned to the struggle for the imperial throne. One narrative stresses tax, a plundered sanctuary, and the procurator who provoked the rising. The other stresses the change of dynasty at Rome. The cause used here is the war itself and the decision to besiege Jerusalem in 70 under Titus.",
-      "what": "The operation was a siege, not a single charge. Titus’s army worked against successive defences. One narrative has him build a wall and a trench, crucify those who tried to escape, and then lose the ancient temple to a fire in the fighting, said to be against his wish. The other narrates ramps, a breach, a fight at the colonnade, and an order that part of the city be sacked and burned. The temple fire and the crucifixions are therefore not stated as shared fact. The course both support is a Roman siege directed by Titus in the year 70, during which part of Jerusalem was burned.",
-      "consequence": "The siege is treated as a decisive passage of the war. One narrative calls the fall of the city pivotal and ties the fast of mourning to the temple. The other calls the siege the high watermark of the conflict between Rome and the rebels. Later camps, a triumph, and Titus’s own reign are developed unevenly and are not required here. The result that remains is the reduction of Jerusalem by his army in 70, with fire inside the city, inside the first Jewish-Roman war."
-    }
+    university: {
+      cause: "The war of 66 to 73 was the first of three Jewish rebellions in the province. Its spark mixed friction between Greek and Jewish neighbours, the fiscal burden of the late Julio-Claudians, and Florus’s raid on Temple funds, which converted a religious grievance into cash taken for the treasury. Operationally Vespasian practised the slow reduction of a rebellious landscape: forts and towns around the capital first, the capital last. Imperial politics then cut across that plan. Nero’s death and a year of four emperors pulled the general to Rome, where the eastern legions made him emperor. The siege therefore became the opening military proof of the Flavian dynasty, conducted by the emperor’s son rather than by the emperor who had designed the ring of occupation.",
+      what: "Engineering, not a single storm, took the city. An outer wall, completed by the defenders during the war, a second wall tied to the Antonia, and an inner refuge at Herod’s palace gave the attack a sequence of perimeters. Mines and counter-mines, rams, and fires set under siege works show both sides fighting the machinery as well as the men. Perry places the final approach on 14 April 70, three days before Passover, which would swell the population inside the walls and worsen famine once the ring closed. Bunting’s street battle ends in the sanctuary: Zealots who had sheltered in the Temple and the Antonia were overrun, and the shrine burned, with the qualifier that Titus had not wanted the fire. That qualifier belongs to a victor’s reputation and should be kept as allegation, not as a known order.",
+      consequence: "The numeral Josephus published, 1.1 million dead and 97,000 enslaved, is too large to treat as a census of corpses, and no Roman loss is set beside it. A festival city, plus famine and killing between Jewish factions, can inflate a total without making the digit usable. The cultural sequel does not need his arithmetic. Tisha be-Av fasts for the destroyed Temple, and the Arch of Titus exhibits the Temple spoils as Flavian legitimacy. Two ritual calendars, one of mourning and one of triumph, preserved a siege that also ended the Temple as a working centre of Jewish worship and left the revolt’s last fighters to be hunted down in the years up to 73.",
+    },
   },
-  "note": "One account says the ancient temple was destroyed by fire, reputedly against Titus’s wishes, and that he crucified people caught trying to leave. The other describes assaults on successive walls and a burning of part of the city, and it does not print that temple fire in the same words. A month for the entry into the city is not shared, so the year 70 is the date.",
+  "note": "The year 70, Titus’s army, and a burning Jerusalem are the shared core of the siege. Bunting adds the Temple fire, reputedly against Titus’s wishes, and Josephus’s 1.1 million dead and 97,000 enslaved. Perry dates the march on the city to 14 April 70, just before Passover, and stresses the successive walls and the Antonia.",
   "sources": [
     {
-      "url": "https://web.archive.org/web/20180309201117/https://www.britannica.com/event/Siege-of-Jerusalem-70",
-      "publisher": "Britannica"
+      url: "https://web.archive.org/web/20180309201117/https://www.britannica.com/event/Siege-of-Jerusalem-70",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      "url": "https://web.archive.org/web/20220502163609/https://www.worldhistory.org/article/1993/the-siege-of-jerusalem-in-70-ce/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20220502163609/https://www.worldhistory.org/article/1993/the-siege-of-jerusalem-in-70-ce/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "Fighters shut in a holy city. A war against outside rule was underway.",
+    what: "The attackers’ chief kept pushing. Flames damaged part of the town.",
+    consequence: "This blockade marked a great change. The struggle shifted because of it.",
+  },
 };
 
 export const catalaunianPlains451: EraEvent = {
@@ -64,33 +69,38 @@ export const catalaunianPlains451: EraEvent = {
     "aetius"
   ],
   "levels": {
-    "primary": {
-      "cause": "In 451 Attila led the Huns into Gaul, and a Roman army under Aetius stood against him.",
-      "what": "The armies met on the Catalaunian Plains. Aetius had Visigoth allies with the Roman force.",
-      "consequence": "The allies held their ground, and the Hunnic advance into Gaul was checked."
+    primary: {
+      cause: "In 451 Attila led the Huns into Gaul, and the Roman general Aetius stood against him with Visigoth allies.",
+      what: "The hosts clashed on the Catalaunian Plains. The fighting was savage, and the Hunnic advance was stopped.",
+      consequence: "Attila drew his army back toward central Europe. Gaul was not overrun, and the allies still held their ground.",
     },
-    "secondary": {
-      "cause": "Attila opened a campaign in Gaul in 451. The Roman response was led by General Aetius, who brought Visigoth allies into the field against the Hunnic host. Both records place that invasion, and that pairing of commanders, before the battle.",
-      "what": "The clash is the Battle of the Catalaunian Plains. Huns under Attila faced a mixed Roman and Visigoth force under Aetius. One record adds the name Chalons and a royal death on the Visigoth side. The other argues over the town. The shared course is the battle itself in that year, not a map pin.",
-      "consequence": "The allied line held, and the Hunnic push into Gaul was stopped. Attila drew his army back from that campaign. One record calls the day his first battlefield loss and says much of the Roman army was also ruined. Those extra claims are not repeated, because the other record speaks only of a checked advance."
+    secondary: {
+      cause: "Aetius, once Attila’s associate, had stitched a mixed army: imperial troops plus Visigoths, and also Franks, Burgundians, and Alans living in Gaul. The Hunnic king came in the spring of 451. The meeting-ground is the Catalaunian Plains, the Campi Catalauni in Champagne, and the fight is also remembered under the name of Châlons.",
+      what: "Theodoric I, also called Theodorid, the Visigothic king, was killed in the press. Old story says most of the western imperial contingent was destroyed, yet the coalition did not break. Attila’s attack failed. He left the turf and retired toward the Danube countries. The day has often been called his first and only loss in a set battle.",
+      consequence: "The check spared Gaul a general sack and widespread spoliation. It probably did not, by itself, preserve the Latin and urban character of the country, which a passing horde was unlikely to erase. Casualty totals in the traditional accounts are treated as exaggerated. The strategic fact is narrower: the raid stopped, and the Hunnic king went home to central Europe.",
     },
-    "university": {
-      "cause": "The Hunnic king Attila carried the war into Gaul in the year 451. Opposite him stood the Roman general Aetius, who had once been linked to the Huns and who now fought beside Visigoth troops. Both narratives give that political reversal as the reason the armies met: an invasion of Gaul, a Roman commander who chose resistance, and barbarian allies on the Roman side. A figure of 200,000 fighters is printed in one narrative only, so no strength is stated. Earlier cooperation between the same two men is likewise left out of the cause, because it is not the campaign both narratives describe.",
-      "what": "The engagement is known as the Battle of the Catalaunian Plains. One narrative adds Chalons as another name and says the Visigoth king died. The other names Theodoric I as a commander beside Aetius and says opinion splits the site between Châlons and Troyes, both on those plains. Because the town and the royal death are not shared, the course is given without them. What both describe is a fight in 451 between Attila’s Huns and a Roman-Visigoth army under Aetius, on the plains that carry the battle’s name.",
-      "consequence": "The result both narratives support is that the Hunnic advance was checked. The allied force held the field in one telling, and the other says the advance into Europe, and the spoliation of Gaul, was stopped. Attila did not remain in possession of the campaign’s object. Claims that the Roman army was itself largely destroyed, or that the day was his only defeat, appear in a single narrative and are omitted. The historical weight kept here is the check on the invasion of Gaul in 451."
-    }
+    university: {
+      cause: "Location is the standing argument, and it is a real one rather than a quarrel about spelling. Opinion divides between Châlons and Troyes, both sitting on the Catalaunian Plains in eastern Champagne. That is a corridor of uncertainty between two towns, not a surveyed pin. The Latin name Campi Catalauni is firm; the village is not. A spring campaign in 451 is the season attached to the march into Gaul in the popular life of Attila, while the battle notice is content with the year AD 451 and does not add a month. Until the ground is agreed, the event belongs to the plain as a region.",
+      what: "A round figure of 200,000 Hunnic soldiers appears in popular retelling and should be read against the explicit warning that casualty numbers in traditional accounts are probably exaggerated. Ferocity is not in doubt. The Visigothic king died, whether he is styled Theodoric I or Theodorid, and the Roman portion of the allied line was said to have been largely destroyed, while the alliance still held. Aetius’s diplomacy, binding Franks, Burgundians, Alans, and Visigoths to an imperial core, is the military fact that can be discussed without a false order of battle. The tactical plan of the hours of fighting is not preserved.",
+      consequence: "Strategically, the Hunnic defeat blocked widespread destruction of Gaul. It remains unlikely that Attila’s horde could have remade the Latin cities even if he had stayed through another season. The retreat into central Europe ended the Gallic campaign; it did not end the king. Calling the day his only battlefield loss is a judgement about the rest of his career, not a count of bodies on Champagne turf. The plains are where a coalition, not a single legionary array, halted a raid that court legend later inflated into a war for the fate of the Latin west.",
+    },
   },
-  "note": "One account also calls the fight the Battle of Chalons, says the Visigoth king Theodorid died, and prints a host of 200,000. The other names Theodoric I among the commanders, disputes whether the ground was Châlons or Troyes, and does not print that host. The year 451, Attila, Aetius, and a checked Hunnic advance are the shared core.",
+  "note": "The year 451, Attila, Aetius, Visigothic allies, and a checked Hunnic advance are secure. The field is disputed between Châlons and Troyes on the Campi Catalauni in Champagne. Theodoric I and Theodorid name the same Visigothic king, killed in the fight. A host of 200,000 and the label of Attila’s only battlefield loss come from the popular life. Casualty figures in the older tradition are probably exaggerated. The popular life places the attack in the spring; the battle notice gives AD 451 without a month.",
   "sources": [
     {
-      "url": "https://www.history.com/articles/attila",
-      "publisher": "History.com"
+      url: "https://www.history.com/articles/attila",
+      publisher: "History.com",
     },
     {
-      "url": "https://web.archive.org/web/20150710091646/http://www.britannica.com/event/Battle-of-the-Catalaunian-Plains",
-      "publisher": "Britannica"
-    }
-  ]
+      url: "https://web.archive.org/web/20150710091646/http://www.britannica.com/event/Battle-of-the-Catalaunian-Plains",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "A feared horseman guided his riders into a wide land. A city chief barred his path.",
+    what: "The hosts clashed on open grassland. Friends from another people waited with the city men.",
+    consequence: "The friends kept their place. The riders’ push into that land was halted.",
+  },
 };
 
 export const plassey1757: EraEvent = {
@@ -137,7 +147,12 @@ export const plassey1757: EraEvent = {
       "url": "https://web.archive.org/web/20150906060256/http://www.britannica.com/event/Battle-of-Plassey",
       "publisher": "Britannica"
     }
-  ]
+  ],
+  story: {
+    cause: "A trading group in a rich region quarrelled with its local prince.",
+    what: "One summer day the group’s fighters beat the prince’s host.",
+    consequence: "After that win the trading group became master of the rich region.",
+  },
 };
 
 export const bouvines1214: EraEvent = {
@@ -157,33 +172,38 @@ export const bouvines1214: EraEvent = {
     "john_of_england"
   ],
   "levels": {
-    "primary": {
-      "cause": "King John’s wars in France had already cost him lands when the armies met at Bouvines.",
-      "what": "In 1214 the French won the Battle of Bouvines against the side associated with John.",
-      "consequence": "The defeat at Bouvines was followed by a baronial rising against John in England."
+    primary: {
+      cause: "King John and a wide group of allies tried to break Philip II of France by threatening his capital.",
+      what: "On 27 July 1214 Philip won a clear victory at Bouvines over the army tied to John’s cause.",
+      consequence: "The French crown grew stronger at home and abroad, and in England John’s barons rose against him.",
     },
-    "secondary": {
-      "cause": "John’s rule was already damaged by lost territory in France and by the taxes raised for further campaigns. Bouvines, in 1214, was another defeat at French hands. Both records place that failure inside his troubled reign, before the barons acted.",
-      "what": "The Battle of Bouvines was a French victory in 1214. One record gives the day as 27 July and lists an emperor, John, and French vassals on the beaten side. The other simply records the defeat to the French at Bouvines in that year. The shared event is the battle and the French success, not the roll of allied princes.",
-      "consequence": "After Bouvines, John’s barons rose. One record calls the battle the last straw and carries the story to a charter at Runnymede. The other ties the loss of Normandy and the rising to the same battle. The consequence stated from both is the baronial uprising that followed the defeat, not the clauses of any charter."
+    secondary: {
+      cause: "The allies meant to close on Paris from two directions. John was to land in western France, stir Aquitaine and Anjou, and march inland, while the emperor Otto IV and the counts of Flanders and Boulogne came down from the north. That western effort failed at La Roche-aux-Moines, near Angers, on 2 July 1214, so Philip could turn and take the offensive against the northern wing.",
+      what: "On 27 July the armies met in the marshy plain between Bouvines and Tournai. The contest was furious and ended as a clear French victory. Ferrand, count of Flanders, and Renaud of Boulogne were taken prisoner. Otto managed to escape the field.",
+      consequence: "The win raised the power and the prestige of the French monarchy well beyond the Ile-de-France. John’s chronology then runs into the first Barons’ War, from 1215 to 1217, and to his acceptance of Magna Carta on 15 June 1215. Bouvines did not by itself write that charter, but it left him without the French victory he had needed.",
     },
-    "university": {
-      "cause": "John came to Bouvines after years of failure in France. Lands north of the Loire had gone, taxation for fresh campaigns had angered his barons, and Philip II of France was already his enemy in one narrative’s earlier chapters. The battle narrative that gives commanders names an international coalition. The life of John records a defeat to the French in 1214 without repeating that list. The cause both sustain is therefore John’s French war and the meeting at Bouvines in that year, not a biography of every ally.",
-      "what": "The Battle of Bouvines in 1214 ended in a French victory over the cause associated with King John. One narrative dates it 27 July and says Philip II Augustus beat Otto IV, John, and French vassals in a decisive action. The other, writing John’s reign, calls it another defeat to the French at Bouvines and does not name the emperor. Because the day and the allied names are not in both, they stay out of the course. What remains is a French victory at Bouvines in 1214, suffered by John’s side.",
-      "consequence": "The defeat fed a rising of English barons. One narrative calls Bouvines the last straw and moves on to a march on London and a charter the next year. The other links the loss of Normandy, as a result of the battle, to that same baronial uprising. A charter’s clauses, a Scottish king’s support, and the date of a meadow meeting appear in single narratives and are not repeated. The shared result is political: after Bouvines, John’s barons rose against him."
-    }
+    university: {
+      cause: "Coalition warfare in 1214 was a problem of timing as much as of loyalty. A king of England in the Plantagenet lands, an emperor, and two great French vassals, Ferrand of Portugal as count of Flanders and Renaud of Dammartin as count of Boulogne, could threaten Philip Augustus only if the western rising and the northern advance struck together. Once the Angevin arm was stopped near Angers, the Capetian king was free to fight a single battle instead of a war on two fronts. Whether John himself stood on the Flemish marsh that day, or had already been stopped in Anjou, is the open question in the king’s itinerary.",
+      what: "The ground was a wet plain in Flanders, not a siege. Philip’s reward for accepting battle there was the capture of the two counts who had given the northern army its French support, while Otto’s flight saved the imperial person and abandoned the coalition. A furious fight with that political result is more revealing than a missing tally of dead: the allies who could hold a province were removed, and the emperor who could have claimed a prestige victory rode away beaten. No strength is stated for either host, so the decision has to be read from prisoners and from the collapse of the plan.",
+      consequence: "French monarchy gained authority inside the kingdom and credit outside it, which is the consequence drawn for Europe as well as for France. In England the sequel was a baronial war and, on 15 June 1215, the charter John sealed. Those English events are a political chain, not a clause of the Flemish fight, and they should not be collapsed into the marsh. The durable point is that a Capetian defensive campaign became, within one July, the humiliation of an international league aimed at Paris.",
+    },
   },
-  "note": "One account dates the battle 27 July 1214 and names Philip II Augustus, the emperor Otto IV, and King John among the losing coalition. The other dates a French defeat of John’s cause to 1214 at Bouvines and does not print that day or those allied names in the same sentence. The year, the place, and the French victory over John’s side are shared.",
+  "note": "Encyclopaedia Britannica dates Bouvines to 27 July 1214 and names Philip II Augustus against Otto IV, Ferrand of Flanders and Renaud of Boulogne, after John had already lost at La Roche-aux-Moines near Angers on 2 July. Mark Cartwright dates an army of King John defeated by Philip at Bouvines on 27 July, then the first Barons’ War and Magna Carta in 1215. The marsh, the prisoners, and Otto’s escape belong to the battle narrative.",
   "sources": [
     {
-      "url": "https://web.archive.org/web/20150831181529/http://www.britannica.com/event/Battle-of-Bouvines",
-      "publisher": "Britannica"
+      url: "https://web.archive.org/web/20150831181529/http://www.britannica.com/event/Battle-of-Bouvines",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      "url": "https://web.archive.org/web/20210507073610/https://www.worldhistory.org/King_John_of_England/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20210507073610/https://www.worldhistory.org/King_John_of_England/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "A troubled island ruler had lost ground across the water. Then came a huge clash.",
+    what: "Mainland fighters beat the island ruler’s friends that summer.",
+    consequence: "After the loss, angry lords at home rose up.",
+  },
 };
 
 export const constantinople1453: EraEvent = {
@@ -204,33 +224,38 @@ export const constantinople1453: EraEvent = {
     "constantine_xi"
   ],
   "levels": {
-    "primary": {
-      "cause": "Mehmed II of the Ottoman Empire besieged Constantinople, the capital of the Byzantine Empire.",
-      "what": "On 29 May 1453 an Ottoman army took the city. Constantine XI was its emperor.",
-      "consequence": "The fall ended the Byzantine Empire, and Ottoman rule began in Constantinople."
+    primary: {
+      cause: "Sultan Mehmed II brought his Ottoman soldiers to Constantinople, the capital still ruled by the Byzantine emperor Constantine XI.",
+      what: "On 29 May 1453 the attackers stormed the city. Mehmed entered Hagia Sophia, and the long defence of the walls was finished.",
+      consequence: "Byzantine rule ended that day. The victors made the captured city their own capital, and Christian Europe felt the blow.",
     },
-    "secondary": {
-      "cause": "By the middle of the fifteenth century the Byzantine state was a remnant, and Mehmed II completed an Ottoman design on its capital. He besieged Constantinople. Constantine XI was the emperor inside the walls. Both records set that siege before the final day.",
-      "what": "On 29 May 1453 the Ottoman army stormed Constantinople. Mehmed’s forces took the city that had stood as the Byzantine capital. One record adds his entry into a great church and the emperor’s death in the fight. The other describes guns and a long preparation. The shared course is the storming and the fall on that day.",
-      "consequence": "The Byzantine Empire came to an end with the loss of its capital. Ottoman power occupied Constantinople. One record soon speaks of a mosque. The other speaks of the close of ten centuries of wars. The consequence both state is the end of the empire in the fall of its city on 29 May 1453."
+    secondary: {
+      cause: "Murad II had already cancelled privileges granted to the Greek court and had invested the land walls. From 1421 the pressure scarcely lifted. His heir inherited both the aim and a capital that had been paying tribute and sometimes lending fighters to the sultan. The last emperor kept an ancient title inside a fortification whose fame was greater than the numbers behind it.",
+      what: "The assault of 29 May carried those defences. The sultan passed into the great church of the Holy Wisdom, soon adapted as the city’s principal mosque, and took the style of Conqueror. He fixed his seat in the captured capital and presented himself as heir to the Roman name that the Greek court had guarded.",
+      consequence: "A thousand years of government by the eastern emperors stopped on that morning. Latin Christendom registered a political shock. Pilgrims, merchants and envoys approaching the strait afterwards dealt with a sultan’s household rather than a Greek imperial one.",
     },
-    "university": {
-      "cause": "Constantinople had been the Byzantine capital for centuries, and by 1453 the empire around it was a shell. Mehmed II, having succeeded to the Ottoman leadership, besieged the city. Constantine XI was the emperor of the defence. One narrative stresses tribute, a broken economy, and a predecessor’s failed siege. The other stresses cannon, a castle on the strait, and a small garrison. Those preparations are not identical, so the cause is kept to the siege itself: an Ottoman army under Mehmed II outside the Byzantine capital, with Constantine XI as its emperor.",
-      "what": "The city fell on 29 May 1453. Both narratives date the storm to that day. Ottoman troops entered Constantinople, and Mehmed II was the leader of the assault. One narrative says he entered the Hagia Sophia and that Constantine XI died fighting. The other names Constantine as the emperor of the defence and prints host totals that the first narrative does not. The death and the numbers are therefore omitted. The course both support is the Ottoman capture of Constantinople on 29 May 1453.",
-      "consequence": "The fall ended the Byzantine Empire. One narrative says the empire collapsed that day and that a long Ottoman age followed. The other says that after ten centuries the empire came to an end when the city fell to the Ottoman Turks in May 1453. Churches, a new capital name, and later sultans belong to single narratives. The result stated here is the political one: Byzantine rule in Constantinople ceased on 29 May 1453, and the Ottoman Empire held the city."
-    }
+    university: {
+      cause: "The final investment completed a subordination visible since Murad’s accession, when earlier exemptions were revoked and the enceinte was again attacked. John’s successors had enjoyed only intermittent ease. Tribute and occasional military service bought time, not safety. Logistics favoured the besieger, who could draw on a rising sultanate, while the city depended on a thin guard and on Western help that stayed partial and late. Ceremony, a famous circuit of walls, and a site on the crossing whose symbolic weight outran the troops available to hold it: that was the inheritance. To call the operation a sudden raid is to miss a generation of tightening.",
+      what: "Dawn on the May morning saw the storm succeed. Ottoman troops entered, and the sultan walked into the cathedral in triumph before the building was turned into the leading mosque. The conqueror’s title and a claim of Roman succession followed the keys of the palace. Later European writers loaded the hour with a larger periodisation, treating 1453 as the end of the Middle Ages. That habit gathers centuries of commercial, scholarly and political change into a single assault. The stricter statement is institutional. A court which had outlived the western empire ceased to govern when palace and cathedral changed hands. A Western round-number for the dead circulates beside an open admission that the besiegers’ losses were never reliably counted, so neither tally deserves to be repeated as a settled ledger.",
+      consequence: "Ottoman administration replaced the old imperial household in the same streets. News of the capture travelled through the Latin world as an earthquake, and memorialists later used it to separate medieval from modern Europe. That memorial use should stay distinct from the transfer of power. No Greek emperor remained to dispute the city. Trade and tribute towards the crossing passed under new officers. The eastern empire’s old role as a military buffer between Europe and Asia ended with the court that had performed it. Arguments about gunpowder, manpower and divided outside aid continue, yet none of them restores a Byzantine government after the morning of the storm.",
+    },
   },
-  "note": "One account says Emperor Constantine XI died in the fighting, and that Mehmed entered the Hagia Sophia. The other names him as the emperor of a garrison of about 8,000 and gives the Ottoman host as between 75,000 and 100,000, without stating his death. Both date the fall to 29 May 1453 under Mehmed II.",
+  "note": "History.com dates the storm to 29 May 1453, in the reign of Constantine XI, and records that Mehmed entered Hagia Sophia, soon converted into the city’s leading mosque. Tony Bunting’s Britannica account gives the same day, calls the fall the end of the Byzantine Empire after ten centuries, and notes that the event is widely quoted as the close of the European Middle Ages. Bunting lists Byzantine losses at 5,000 and says Ottoman losses have no reliable figures. Mehmed, styled the Conqueror, made the city his capital and claimed the Roman succession.",
   "sources": [
     {
-      "url": "https://www.history.com/articles/byzantine-empire",
-      "publisher": "History.com"
+      url: "https://www.history.com/articles/byzantine-empire",
+      publisher: "History.com",
     },
     {
-      "url": "https://web.archive.org/web/20171212145541/https://www.britannica.com/event/Fall-of-Constantinople-1453",
-      "publisher": "Britannica"
-    }
-  ]
+      url: "https://web.archive.org/web/20171212145541/https://www.britannica.com/event/Fall-of-Constantinople-1453",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "A young eastern ruler surrounded the old imperial seat.",
+    what: "Late in spring his fighters entered the walls. The sitting ruler was inside.",
+    consequence: "The old realm vanished. Eastern control started in that seat.",
+  },
 };
 
 export const titus: EraFigure = {
@@ -239,6 +264,7 @@ export const titus: EraFigure = {
   "role": "commander",
   "country": "Rome",
   "allegiance": "Rome",
+  "story": "Imperial troops under him closed on Jerusalem in 70. Flames took part of it.",
   "bio": {
     "primary": "In the year 70 Titus commanded the Roman army that besieged Jerusalem and burned part of the city.",
     "secondary": "Titus led the Roman siege of Jerusalem in the year 70, during the first Jewish-Roman war. His troops pressed the defences, and part of the city was burned under his orders. One record calls him the future emperor and describes a temple fire.",
@@ -263,6 +289,7 @@ export const attila: EraFigure = {
   "role": "leader",
   "country": "Huns",
   "allegiance": "Huns",
+  "story": "The Hunnic host entered Gaul in 451. Their push stalled on those plains.",
   "bio": {
     "primary": "In 451 Attila led the Huns into Gaul and fought Aetius on the Catalaunian Plains, where the Hunnic advance was checked.",
     "secondary": "Attila was the Hunnic leader who invaded Gaul in 451. At the Catalaunian Plains he met a Roman and Visigoth army under Aetius. The advance was checked, and he drew the army back. A host total appears in only one record.",
@@ -287,6 +314,7 @@ export const aetius: EraFigure = {
   "role": "general",
   "country": "Rome",
   "allegiance": "Rome",
+  "story": "Beside allied Visigoths he faced the Hunnic leader in 451. The ground was the Catalaunian Plains.",
   "bio": {
     "primary": "Aetius was the Roman general who, with Visigoth allies, met Attila on the Catalaunian Plains in 451.",
     "secondary": "General Aetius led the Roman army against Attila when the Huns entered Gaul in 451. Visigoth forces fought on his side at the Catalaunian Plains. The Hunnic advance was checked there. One record adds that he had once been Attila’s ally.",
@@ -311,6 +339,7 @@ export const robertClive: EraFigure = {
   "role": "commander",
   "country": "Britain",
   "allegiance": "East India Company",
+  "story": "Hired soldiers under his lead beat Bengal’s ruler. The decision came in the summer of 1757.",
   "bio": {
     "primary": "On 23 June 1757 Robert Clive led the East India Company’s troops to victory over the nawab of Bengal at Plassey.",
     "secondary": "Robert Clive commanded the Company’s army in Bengal against the nawab’s own soldiers. At Plassey on 23 June 1757 he defeated Siraj in the open field. The victory left the Company dominant in that province. One record says the action was short.",
@@ -359,6 +388,7 @@ export const johnOfEngland: EraFigure = {
   "role": "king",
   "country": "England",
   "allegiance": "England",
+  "story": "French arms broke his side at Bouvines in 1214. His barons rose afterwards.",
   "bio": {
     "primary": "In 1214 King John’s side was defeated by the French at the Battle of Bouvines, and his barons later rose.",
     "secondary": "John was king of England when the Battle of Bouvines was fought in 1214. The French victory was a defeat for his cause. Afterwards his barons rose against him. One record dates the battle to 27 July and names his allies.",

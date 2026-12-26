@@ -1,5 +1,7 @@
 import manifest from '@/public/data/borders/manifest.json';
-import type { Bloc, CampaignLine, Front, Kind } from '@/lib/data';
+import type { CampaignLine } from '@/lib/data/campaigns';
+import type { Front, Kind } from '@/lib/data/events-1938-1940';
+import type { Bloc } from '@/lib/data/figures-axis';
 
 /**
  * The whole timeline runs from July 1937 to September 1945, month by month.

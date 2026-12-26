@@ -2,8 +2,9 @@
 
 import { useMemo, useState } from 'react';
 import { ArrowLeft, Search } from 'lucide-react';
-import type { Bloc } from '@/lib/data';
-import { EVENTS, FIGURES, FIGURE_BY_ID } from '@/lib/data';
+import type { Bloc } from '@/lib/data/figures-axis';
+import type { WW2EventSummary } from '@/lib/data/event-summary';
+import { FIGURES, FIGURE_BY_ID } from '@/lib/data/figures';
 import { PORTRAITS } from '@/lib/data/portraits';
 import { FigurePortrait } from './FigurePortrait';
 import LevelUpButton from './LevelUpButton';
@@ -11,6 +12,7 @@ import { bioForLevel, type ReadingLevel } from '@/lib/reading-level';
 import { BLOC_META, longDate } from '@/lib/site';
 
 interface Props {
+  events: readonly WW2EventSummary[];
   level: ReadingLevel;
   onLevelChange: (level: ReadingLevel) => void;
   focusId: string | null;
@@ -18,7 +20,7 @@ interface Props {
   onOpenEvent: (id: string) => void;
 }
 
-export default function PeoplePanel({ level, onLevelChange, focusId, onFocus, onOpenEvent }: Props) {
+export default function PeoplePanel({ events, level, onLevelChange, focusId, onFocus, onOpenEvent }: Props) {
   const [query, setQuery] = useState('');
   const [bloc, setBloc] = useState<Bloc | 'all'>('all');
   const figure = focusId ? FIGURE_BY_ID[focusId] : null;
@@ -38,8 +40,8 @@ export default function PeoplePanel({ level, onLevelChange, focusId, onFocus, on
 
   const eventsWithFigure = useMemo(() => {
     if (!focusId) return [];
-    return EVENTS.filter((e) => e.figures?.includes(focusId));
-  }, [focusId]);
+    return events.filter((e) => e.figures?.includes(focusId));
+  }, [events, focusId]);
 
   const blocCounts = useMemo(() => {
     const counts: Partial<Record<Bloc, number>> = {};

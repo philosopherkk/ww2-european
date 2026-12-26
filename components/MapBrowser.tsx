@@ -16,20 +16,10 @@ import {
 } from 'react-leaflet';
 import L from 'leaflet';
 import { ChevronDown, Info, ListTree, Maximize2, Minimize2 } from 'lucide-react';
-import type { CampaignLine, Side, TerritoryStatus } from '@/lib/data';
-import {
-  CAMPAIGN_LINES,
-  EVENT_BY_ID,
-  EVENTS,
-  STATUS_META,
-  STATUS_ORDER,
-  SNAPSHOT_NOTES,
-  WORLD_KEY_NOTES,
-  statusFor,
-  worldNameFor,
-  worldNoteFor,
-  worldStatusFor,
-} from '@/lib/data';
+import { CAMPAIGN_LINES, type CampaignLine, type Side } from '@/lib/data/campaigns';
+import type { WW2EventSummary } from '@/lib/data/event-summary';
+import { SNAPSHOT_NOTES, STATUS_META, STATUS_ORDER, statusFor, type TerritoryStatus } from '@/lib/data/status';
+import { WORLD_KEY_NOTES, worldNameFor, worldNoteFor, worldStatusFor } from '@/lib/data/world-status';
 import { LINKS_BY_EVENT, LINKS_BY_LINE } from '@/lib/data/campaign-events';
 import { oceaniaCamera, preferredRegion, warCoverage } from '@/lib/continents';
 import RegionToggle from '@/components/RegionToggle';
@@ -170,8 +160,8 @@ const SIDE_ORDER: Side[] = ['german', 'japanese', 'soviet', 'western'];
 
 const ASIA_FRONTS = new Set(['china', 'china_burma_india', 'pacific']);
 
-function defaultRegionFor(monthKey: string): Region {
-  const evs = EVENTS.filter((e) => monthKeyOf(e.date) === monthKey);
+function defaultRegionFor(monthKey: string, events: readonly WW2EventSummary[]): Region {
+  const evs = events.filter((e) => monthKeyOf(e.date) === monthKey);
   const lines = CAMPAIGN_LINES.filter((l) => campaignVisible(l, monthKey));
   if (evs.length === 0 && lines.length === 0) return 'europe';
   const allAsiaEvents = evs.every((e) => e.fronts.every((f) => ASIA_FRONTS.has(f)));
@@ -182,6 +172,7 @@ function defaultRegionFor(monthKey: string): Region {
 }
 
 interface Props {
+  events: readonly WW2EventSummary[];
   monthKey: string;
   manualRegion?: Region | null;
   onRegionChange?: (r: Region | null) => void;
@@ -206,6 +197,7 @@ interface Props {
 }
 
 export default function MapBrowser({
+  events,
   monthKey,
   manualRegion: controlledRegion,
   onRegionChange,
@@ -227,11 +219,16 @@ export default function MapBrowser({
   );
   const showEuropeanSnapshot = isEarlier;
   const monthLabel = MONTHS[MONTH_INDEX[monthKey]]?.label ?? monthKey;
-  const autoRegion = useMemo(() => defaultRegionFor(monthKey), [monthKey]);
+  const autoRegion = useMemo(() => defaultRegionFor(monthKey, events), [monthKey, events]);
   const lineById = useMemo(() => new Map(CAMPAIGN_LINES.map((line) => [line.id, line])), []);
+  const eventById = useMemo(() => {
+    const map: Record<string, WW2EventSummary> = {};
+    for (const event of events) map[event.id] = event;
+    return map;
+  }, [events]);
   const monthEvents = useMemo(
-    () => EVENTS.filter((event) => monthKeyOf(event.date) === monthKey),
-    [monthKey],
+    () => events.filter((event) => monthKeyOf(event.date) === monthKey),
+    [events, monthKey],
   );
   const coverage = useMemo(
     () => warCoverage(monthEvents, lineById, LINKS_BY_EVENT),
@@ -545,8 +542,8 @@ export default function MapBrowser({
             const dimmed = activeIds.size > 0 && !active;
             const links = LINKS_BY_LINE[line.id] ?? [];
             const numbered = links
-              .filter((l) => EVENT_BY_ID[l.event])
-              .sort((a, b) => EVENT_BY_ID[a.event].date.localeCompare(EVENT_BY_ID[b.event].date));
+              .filter((l) => eventById[l.event])
+              .sort((a, b) => eventById[a.event].date.localeCompare(eventById[b.event].date));
             const numberOf = new Map(numbered.map((l, i) => [l.event, i + 1]));
             const pins = new Map<number, string[]>();
             for (const l of numbered) pins.set(l.at, [...(pins.get(l.at) ?? []), l.event]);
@@ -583,10 +580,10 @@ export default function MapBrowser({
                         {numbered.map((l) => (
                           <span key={l.event} className="block">
                             <span className="font-semibold">{numberOf.get(l.event)}.</span>{' '}
-                            {EVENT_BY_ID[l.event].title}
+                            {eventById[l.event].title}
                             <span className="text-stone-600">
                               {' '}
-                              · {longDate(EVENT_BY_ID[l.event].date, EVENT_BY_ID[l.event].precision)}
+                              · {longDate(eventById[l.event].date, eventById[l.event].precision)}
                             </span>
                           </span>
                         ))}
@@ -624,10 +621,10 @@ export default function MapBrowser({
                                   onClick={() => onOpenEvent?.(l.event)}
                                   className="inline-block min-h-6 py-1 text-left text-xs text-sky-800 underline decoration-sky-800/40 underline-offset-2 hover:decoration-sky-800"
                                 >
-                                  {EVENT_BY_ID[l.event].title}
+                                  {eventById[l.event].title}
                                   <span className="text-stone-600">
                                     {' '}
-                                    · {longDate(EVENT_BY_ID[l.event].date, EVENT_BY_ID[l.event].precision)}
+                                    · {longDate(eventById[l.event].date, eventById[l.event].precision)}
                                   </span>
                                 </button>
                               </li>
@@ -687,10 +684,10 @@ export default function MapBrowser({
                         <Tooltip direction="top" offset={[0, -12]} opacity={1}>
                           {ids.map((id) => (
                             <span key={id} className="block w-48 whitespace-normal text-[11px] leading-snug">
-                              <span className="font-semibold">{EVENT_BY_ID[id].title}</span>
+                              <span className="font-semibold">{eventById[id].title}</span>
                               <span className="text-stone-600">
                                 {' '}
-                                · {longDate(EVENT_BY_ID[id].date, EVENT_BY_ID[id].precision)}
+                                · {longDate(eventById[id].date, eventById[id].precision)}
                               </span>
                             </span>
                           ))}
@@ -707,7 +704,7 @@ export default function MapBrowser({
                                 onClick={() => onOpenEvent?.(id)}
                                 className="inline-block min-h-6 py-1 text-left text-sm font-medium text-sky-800 underline decoration-sky-800/40 underline-offset-2 hover:decoration-sky-800"
                               >
-                                {EVENT_BY_ID[id].title}
+                                {eventById[id].title}
                               </button>
                             ))}
                             <p className="pt-1 text-xs text-stone-600">
@@ -898,8 +895,10 @@ function ViewController({ region, oceaniaPoints }: { region: Region; oceaniaPoin
   const map = useMap();
   const first = useRef(true);
   const pointsRef = useRef(oceaniaPoints);
-  pointsRef.current = oceaniaPoints;
   const oceaniaKey = region === 'oceania' ? oceaniaPoints.map((point) => point.join(',')).join('|') : '';
+  useEffect(() => {
+    pointsRef.current = oceaniaPoints;
+  }, [oceaniaPoints]);
   useEffect(() => {
     const base = REGION_BY_ID[region];
     const fitted = region === 'oceania' ? oceaniaCamera(pointsRef.current) : null;

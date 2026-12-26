@@ -1,6 +1,6 @@
 import type { CampaignEventLink } from '@/lib/data/campaign-events';
-import type { Front, WW2Event } from '@/lib/data/events-1938-1940';
-import type { EraEvent, EraFront, EraLine, EraLink } from '@/lib/eras/types';
+import type { Front } from '@/lib/data/events-1938-1940';
+import type { EraFront, EraLine, EraLink } from '@/lib/eras/types';
 import { REGION_BY_ID, type Region } from '@/lib/regions';
 
 export type LatLng = [number, number];
@@ -26,6 +26,54 @@ const EUROPE_FRONTS = new Set<EraFront>([
 
 const ASIA_FRONTS = new Set<EraFront>(['asia', 'anatolia_and_levant']);
 const AFRICA_FRONTS = new Set<EraFront>(['africa', 'maghreb']);
+
+/** Continent chips on global search. Oceania is added from stored coordinates, not from a front name. */
+export type SearchContinent = 'europe' | 'asia' | 'africa' | 'americas' | 'oceania';
+
+const WW2_EUROPE_FRONTS = new Set<Front>([
+  'western',
+  'eastern',
+  'balkans',
+  'mediterranean',
+  'home',
+  'arctic',
+  'atlantic',
+]);
+const WW2_ASIA_FRONTS = new Set<Front>(['middle_east', 'china', 'china_burma_india', 'pacific']);
+const WW2_AFRICA_FRONTS = new Set<Front>(['east_africa']);
+
+function pushContinent(out: SearchContinent[], seen: Set<SearchContinent>, id: SearchContinent) {
+  if (seen.has(id)) return;
+  seen.add(id);
+  out.push(id);
+}
+
+/** Continents named by an era card’s fronts. Politics adds none. */
+export function continentsForEraFronts(fronts: readonly EraFront[]): SearchContinent[] {
+  const out: SearchContinent[] = [];
+  const seen = new Set<SearchContinent>();
+  for (const front of fronts) {
+    if (EUROPE_FRONTS.has(front)) pushContinent(out, seen, 'europe');
+    else if (ASIA_FRONTS.has(front)) pushContinent(out, seen, 'asia');
+    else if (AFRICA_FRONTS.has(front)) pushContinent(out, seen, 'africa');
+    else if (front === 'americas') pushContinent(out, seen, 'americas');
+  }
+  return out;
+}
+
+/** Continents named by a Second World War card’s fronts. The Pacific front also counts as Oceania. */
+export function continentsForWw2Fronts(fronts: readonly Front[]): SearchContinent[] {
+  const out: SearchContinent[] = [];
+  const seen = new Set<SearchContinent>();
+  for (const front of fronts) {
+    if (WW2_EUROPE_FRONTS.has(front)) pushContinent(out, seen, 'europe');
+    if (WW2_ASIA_FRONTS.has(front)) pushContinent(out, seen, 'asia');
+    if (front === 'pacific') pushContinent(out, seen, 'oceania');
+    if (WW2_AFRICA_FRONTS.has(front)) pushContinent(out, seen, 'africa');
+    if (front === 'americas') pushContinent(out, seen, 'americas');
+  }
+  return out;
+}
 
 /**
  * Australasia, Melanesia and Micronesia, read off stored coordinates.
@@ -96,7 +144,11 @@ function waypointAt(lines: readonly EraLine[], lineId: string, at: number): LatL
   return [waypoint.lat, waypoint.lng];
 }
 
-export function eraCoverage(events: readonly EraEvent[], lines: readonly EraLine[], links: readonly EraLink[]): EraCoverage {
+export function eraCoverage(
+  events: readonly { id: string; fronts: readonly EraFront[] }[],
+  lines: readonly EraLine[],
+  links: readonly EraLink[],
+): EraCoverage {
   const byEvent = new Map(events.map((event) => [event.id, event]));
   const asiaPoints: LatLng[] = [];
   const africaPoints: LatLng[] = [];
@@ -225,7 +277,7 @@ export interface WarCoverage {
 }
 
 export function warCoverage(
-  events: readonly WW2Event[],
+  events: readonly { id: string; title: string; fronts: readonly Front[] }[],
   lineById: ReadonlyMap<string, LinePath>,
   linksByEvent: Record<string, CampaignEventLink[]>,
 ): WarCoverage {

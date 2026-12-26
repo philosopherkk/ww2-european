@@ -1,0 +1,196 @@
+{
+  "order": [
+    {
+      "index": 0,
+      "id": "first-cities",
+      "title": "First cities",
+      "eraBucket": "antiquity",
+      "yearFrom": -2600,
+      "yearTo": -2000,
+      "ownFiles": [
+        "lib/eras/fill-antiquity-2600-2000.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-antiquity-2600-2000.ts. Prefer Type A line polish on existing cards."
+    },
+    {
+      "index": 1,
+      "id": "bronze-kingdoms",
+      "title": "Bronze kingdoms",
+      "eraBucket": "antiquity",
+      "yearFrom": -2000,
+      "yearTo": -1200,
+      "ownFiles": [
+        "lib/eras/fill-antiquity-2000-1200.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-antiquity-2000-1200.ts."
+    },
+    {
+      "index": 2,
+      "id": "iron-empires",
+      "title": "Iron empires",
+      "eraBucket": "antiquity",
+      "yearFrom": -1200,
+      "yearTo": -539,
+      "ownFiles": [
+        "lib/eras/fill-antiquity-1200-600.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-antiquity-1200-600.ts. Window ends \u2212539 (Persia)."
+    },
+    {
+      "index": 3,
+      "id": "persia-greece",
+      "title": "Persia and Greece",
+      "eraBucket": "antiquity",
+      "yearFrom": -539,
+      "yearTo": -334,
+      "ownFiles": [
+        "lib/eras/fill-antiquity-600-300.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-antiquity-600-300.ts. Stay inside \u2212539 to \u2212334."
+    },
+    {
+      "index": 4,
+      "id": "alexanders-world",
+      "title": "Alexander's world",
+      "eraBucket": "antiquity",
+      "yearFrom": -334,
+      "yearTo": -201,
+      "ownFiles": [
+        "lib/eras/fill-alexanders-world.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts",
+        "lib/eras/fill-antiquity-300-1.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Prefer fill-alexanders-world.ts. Do not steal romes-rise cards."
+    },
+    {
+      "index": 5,
+      "id": "romes-rise",
+      "title": "Rome's rise",
+      "eraBucket": "antiquity",
+      "yearFrom": -218,
+      "yearTo": -31,
+      "ownFiles": [
+        "lib/eras/fill-romes-rise.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts",
+        "lib/eras/fill-antiquity-300-1.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-romes-rise.ts."
+    },
+    {
+      "index": 6,
+      "id": "roman-empire",
+      "title": "The Roman Empire",
+      "eraBucket": "antiquity",
+      "yearFrom": -31,
+      "yearTo": 476,
+      "ownFiles": [
+        "lib/eras/fill-roman-empire.ts"
+      ],
+      "mayTouch": [
+        "lib/eras/antiquity.ts",
+        "lib/eras/fill-antiquity.ts"
+      ],
+      "linesLog": "cursor-pack/out/world/antiquity/lines-log.md",
+      "notes": "Exclusive fill file: fill-roman-empire.ts. Prefer Type A polish."
+    },
+    {
+      "index": 7,
+      "id": "kingdoms-after-rome",
+      "title": "Kingdoms after Rome",
+      "eraBucket": "early-medieval",
+      "yearFrom": 501,
+      "yearTo": 1000,
+      "ownFiles": [
+        "lib/eras/fill-early-medieval.ts",
+        "lib/eras/early-medieval.ts"
+      ],
+      "mayTouch": [],
+      "linesLog": "cursor-pack/out/world/early-medieval/lines-log.md",
+      "notes": "Own early-medieval fill + period file only."
+    },
+    {
+      "index": 8,
+      "id": "crusades-kingdoms",
+      "title": "Crusades and kingdoms",
+      "eraBucket": "high-medieval",
+      "yearFrom": 1001,
+      "yearTo": 1453,
+      "ownFiles": [
+        "lib/eras/fill-high-medieval.ts",
+        "lib/eras/fill-late-medieval.ts",
+        "lib/eras/high-medieval.ts",
+        "lib/eras/late-medieval.ts"
+      ],
+      "mayTouch": [],
+      "linesLog": "cursor-pack/out/world/high-medieval/lines-log.md",
+      "notes": "May edit high + late medieval fills. Also append late-medieval lines-log when needed."
+    },
+    {
+      "index": 9,
+      "id": "oceans-empires",
+      "title": "Oceans and empires",
+      "eraBucket": "early-modern",
+      "yearFrom": 1453,
+      "yearTo": 1789,
+      "ownFiles": [
+        "lib/eras/fill-early-modern.ts",
+        "lib/eras/early-modern.ts"
+      ],
+      "mayTouch": [],
+      "linesLog": "cursor-pack/out/world/early-modern/lines-log.md",
+      "notes": "Own early-modern fill + period file only."
+    },
+    {
+      "index": 10,
+      "id": "revolutions-industry",
+      "title": "Revolutions and Industry",
+      "eraBucket": "long-nineteenth",
+      "yearFrom": 1789,
+      "yearTo": 1914,
+      "ownFiles": [
+        "lib/eras/fill-long-nineteenth.ts",
+        "lib/eras/long-nineteenth.ts"
+      ],
+      "mayTouch": [],
+      "linesLog": "cursor-pack/out/world/long-nineteenth/lines-log.md",
+      "notes": "Stop before 1914. Never touch WW1/WW2 war-map trees."
+    },
+    {
+      "index": 11,
+      "id": "world-wars-modern",
+      "title": "World wars and the modern world",
+      "eraBucket": "since-1945",
+      "yearFrom": 1945,
+      "yearTo": 2026,
+      "ownFiles": [
+        "lib/eras/fill-since-1945.ts",
+        "lib/eras/since-1945.ts"
+      ],
+      "mayTouch": [],
+      "linesLog": "cursor-pack/out/world/since-1945/lines-log.md",
+      "notes": "POST-1945 ONLY. Skip 1914\u20131945 (those live on the two war maps)."
+    }
+  ]
+}

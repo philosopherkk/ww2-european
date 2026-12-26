@@ -17,34 +17,39 @@ export const milvianBridge312: EraEvent = {
     "constantine_i",
     "maxentius"
   ],
-  "note": "One account dates the battle to 28 October 312, places the bridge over the Tiber, and says Maxentius drowned. The other says he was killed at the Battle of the Milvian Bridge in 312, and that he had been a Roman emperor since 306. The year, Constantine’s victory, and the death of Maxentius are the shared core.",
+  "note": "The battle narrative dates the fight to 28 October 312 at Ponte Milvio over the Tiber, gives Constantine the victory, and says Maxentius drowned. It cites Cowen for strengths of about 20,000–25,000 and 25,000. Britannica says Maxentius, emperor from 306, was killed by Constantine at the Milvian Bridge in 312, that Constantinian propaganda made him a tyrant, and that he had stopped the persecution of Christians.",
   "levels": {
-    "primary": {
-      "cause": "Maxentius, a Roman emperor, faced Constantine in the year 312 at the Battle of the Milvian Bridge.",
-      "what": "Constantine won the fight at the bridge, and Maxentius, the Roman emperor, was killed.",
-      "consequence": "The victory was Constantine’s, and Maxentius did not live past the Battle of the Milvian Bridge."
+    primary: {
+      cause: "In 312 two Roman emperors, Constantine and Maxentius, fought for control of Italy at the Milvian Bridge on the road into Rome.",
+      what: "Constantine’s soldiers broke the force that held the crossing. Maxentius was killed in the defeat, and the day belonged to the invader.",
+      consequence: "Italy passed to the winner. The dead man’s great basilica beside the forum was later given the victor’s name.",
     },
-    "secondary": {
-      "cause": "By 312 Maxentius had held the Roman imperial title for years, and Constantine brought an army against him. Both records name the Battle of the Milvian Bridge as the contest that settled their quarrel. One record starts long before the armies met, with a proclamation by the guard at Rome in 306 and a quarrel between father and son. The other sets two emperors face to face for the fight itself. The cause kept here is that armed meeting in 312, not the earlier household story told in only one record.",
-      "what": "Constantine won, and Maxentius was killed at the Battle of the Milvian Bridge. One record dates the action to 28 October 312, places the bridge on the Tiber, and says the loser drowned, his corpse later lifted from the water. The other record states the killing and the year, and it does not print a day or a river. A sacred monogram on shields, and a head shown in the streets, appear in a single record. The course both records support is the named battle, the year, Constantine’s victory, and the death of Maxentius.",
-      "consequence": "Maxentius was dead, and the battle belonged to Constantine. One record then traces a road towards ruling alone, and it links the day to a turn towards the Christian faith. The other record stops when the emperor is killed in 312 and never reaches that later road or that faith. What remains, once those additions are left out, is a finished fight in which Constantine prevailed and Maxentius lost his life."
+    secondary: {
+      cause: "Maxentius had kept Italy and Africa, while Spain stayed under Constantine. In 308 the African vicar Lucius Domitius Alexander rebelled, until a praetorian prefect won the province back. By 312 the remaining struggle was the march on the capital itself.",
+      what: "Reporters do not agree how the loser entered the Tiber. Some say he drowned while trying to swim clear. Others say the horse threw him. The corpse was lifted out, the head struck off, carried through the streets next morning, and sent on to Africa.",
+      consequence: "Writing shaped by the winner painted a cruel tyrant. The dead ruler had in fact halted the pursuit of Christians. He left a huge basilica, afterwards renamed, and a temple of his son Romulus among the forum monuments.",
     },
-    "university": {
-      "cause": "The engagement known as the Battle of the Milvian Bridge falls in the year 312. Maxentius already held imperial power, and Constantine was the opponent who brought soldiers to that crossing. A chronicle of the winner calls the pair rival holders of Roman power and folds the clash into a longer civil struggle. A life of the loser reaches the bridge only after telling how he was passed over, hailed by the guard, and later estranged from his father. Those earlier steps are not told in both places, so they do not form the cause. The cause is simply that the two leaders fought at that bridge during 312.",
-      "what": "Victory went to Constantine. Maxentius perished before the fighting closed. A longer chronicle pins the calendar to the twenty-eighth day of October, names the span across the Tiber, and has the defeated ruler drown, with the corpse recovered on the following morning. The shorter life says only that he was killed in 312, at the battle which carries the bridge’s name. Because the day, the drowning, and any display of remains are absent from one of the two narratives, they are not stated as common fact. What both narratives describe is Constantine’s success and Maxentius’s death at the Milvian Bridge in that year.",
-      "consequence": "The political result was the removal of Maxentius and the triumph of Constantine. A chronicle of the winner continues past the battlefield, towards undivided rule and a religious change marked by a sign on the troops’ equipment. The life of Maxentius does not follow that continuation. It ends the public career in 312. Claims about a painted Chi Rho, a parade through the city, and mastery of the whole empire therefore stay outside the shared result. The result both narratives allow is narrower: Constantine had won, and the emperor he defeated was dead."
-    }
+    university: {
+      cause: "The crossing belongs to the civil wars of the Tetrarchy, after the invader had already beaten detachments loyal to the city at Turin, Brescia, and Verona. It was the last barrier, not the opening collision. Household troops of the capital, the Praetorian cohorts, stood in the defending line. Modern ranges of about twenty to twenty-five thousand a side are attached to Cowen and are not a pair of ancient returns.",
+      what: "Lactantius describes the death in the water, and the tradition Eusebius later used dwells on signs granted before the fight. Beheading the recovered corpse was political theatre aimed at Africa, where loyalty had flickered. Whether he died swimming for safety or falling from the saddle, the river denied him a soldier’s end on his own bank. Heavy loss is recorded for his side. The winner’s dead are left unknown.",
+      consequence: "Sole mastery of the whole empire was still ahead, yet the Italian half of the Tetrarchic scheme now had a single master. Because witnesses wrote under that master, the tyrant portrait needs discounting. A halt to anti-Christian measures, a basilica later appropriated, and a shrine for the boy Romulus show a ruler who built and conciliated as well as one who lost a bridge.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://web.archive.org/web/20261028024958/https://www.britannica.com/biography/Maxentius",
-      "publisher": "Britannica"
-    }
-  ]
+      url: "https://web.archive.org/web/20261028024958/https://www.britannica.com/biography/Maxentius",
+      publisher: "Encyclopaedia Britannica",
+    },
+  ],
+  story: {
+    cause: "Two rivals for Rome stood against each other. They met beside a river crossing.",
+    what: "One side’s fighters triumphed. The man facing them died in the struggle.",
+    consequence: "The survivor took the prize. His rival did not leave that crossing alive.",
+  },
 };
 
 export const redCliffs208: EraEvent = {
@@ -64,34 +69,39 @@ export const redCliffs208: EraEvent = {
     "liu_bei",
     "sun_quan"
   ],
-  "note": "One account calls the fight a naval battle on the Yangtze in the winter of 208–209, and names Liu Qi beside the allies. The other dates it to 208 and describes Cao Cao driven back north, without that season or that third name. The year 208, the name Chibi, and the southern victory are the shared core.",
+  "note": "The year 208, the name Chibi, and a southern victory that sent Cao Cao back north without the Yangtze’s south bank are shared. His claim of almost 800,000 is rejected by a Zhou Yu estimate of 220,000–240,000 and by a later figure near 250,000; the allies are put near 50,000. The march is late summer; the battle heading says the winter of 208–209. The favoured cliff near Chibi in Hubei is not the only site proposed.",
   "levels": {
-    "primary": {
-      "cause": "In 208 the northern warlord Cao Cao went to war with the southern alliance of Liu Bei and Sun Quan.",
-      "what": "They fought the Battle of Red Cliffs, also called Chibi, and the southern allies defeated Cao Cao.",
-      "consequence": "Cao Cao did not conquer the south, and the alliance led by Liu Bei and Sun Quan outlasted his attack."
+    primary: {
+      cause: "In 208 the northern warlord Cao Cao marched south to master the Yangtze. Liu Bei and Sun Quan allied to stop him.",
+      what: "At the Red Cliffs, also called Chibi, allied fire ships burned Cao Cao’s fleet and his army was driven back.",
+      consequence: "Cao Cao took no lasting hold south of the river. Liu Bei gained Jingzhou, and the south stayed out of his grasp.",
     },
-    "secondary": {
-      "cause": "Late in the Han years, Cao Cao already dominated the north and moved to bring the south under the same control. Liu Bei and Sun Quan commanded the alliance that stood in his way. Both records place that confrontation in 208 and call it the Battle of Red Cliffs, a name also given as Chibi. One record adds a third ally, Liu Qi, and a winter that runs into 209. The other does not. The cause used here is Cao Cao’s southern campaign and the alliance raised against him in 208.",
-      "what": "The Battle of Red Cliffs was Cao Cao’s defeat by the southern alliance. Liu Bei and Sun Quan commanded that alliance, and Cao Cao was the northern warlord who lost. One record calls the action a naval fight on the Yangtze and speaks of a larger northern host. The other calls it the pivotal engagement and says the coalition drove him back. Troop totals and the river are not shared. Both support an allied victory at Red Cliffs, or Chibi, in 208.",
-      "consequence": "Cao Cao failed to take the south, and Liu Bei and Sun Quan remained. One record says the victory left them in control along the Yangtze and later underwrote the states of Shu Han and Eastern Wu. The other says he was forced north, his hope of unifying China ended, and the same leaders afterwards stabilised their regions in the Three Kingdoms. A lifespan for Cao Cao, and death years for the allies, appear in a single record. The result kept here is the failed conquest and the survival of the southern alliance."
+    secondary: {
+      cause: "Cao Cao had defeated his old comrade Yuan Shao at Guandu in 200 and then spent the years to 207 enlarging a northern army until the North China plain was his. In the late summer of 208 he went south, expecting to join those lands to his own and unify the Han realm. Sun Quan’s commander Zhou Yu and Liu Bei met him on the Yangtze, with Liu Qi also named on the allied side. The first contact came against Liu Bei’s columns moving by land while other troops watched the river.",
+      what: "Huang Gai, a divisional commander, wrote to Cao Cao offering to defect with his ships. The vessels, capital ships of the mengchong doujian type, had been filled with kindling, dry reeds and fatty oil. Midstream, the wind carrying them on, the sailors fired the hulls and left in small boats. The blaze struck Cao Cao’s moored fleet before it could be warped clear. The northern host, unbeaten on land for years, had no answer on the water and retreated.",
+      consequence: "The pursuit of a single Chinese realm stopped at the Yangtze. Cao Cao was driven back north, and the allies survived as separate powers. Liu Bei’s gain of Jingzhou gave him a base he had lacked. Sun Quan’s south-eastern position held. The late Han remained a balance of warlords rather than a restored court under one northern master.",
     },
-    "university": {
-      "cause": "Cao Cao was the northern warlord who, in 208, opened a campaign against the south. Opposite him stood an alliance whose named leaders, in both narratives, were Liu Bei and Sun Quan. The fight that followed is the Battle of Red Cliffs, also styled Chibi. A Chinese battle narrative adds Liu Qi to the allied list, sets the season as winter, and lets the dating run from 208 into 209. A second narrative stays with the year 208 and with the two allied commanders already named. Because the extra commander and the winter span are not common to both, they are left out of the cause. The cause is Cao Cao’s attempt on the south and the alliance that met him.",
-      "what": "At Red Cliffs the southern allies beat Cao Cao. Both narratives give the engagement that second name, Chibi, and both treat the outcome as an allied success rather than a northern one. One narrative stresses ships, the Yangtze, and a northern host described as larger. The other stresses a coalition victory that pushed the loser back towards the north, and it does not make the river the definition of the fight. Those scenic and numerical extras therefore stay out of the shared course. What remains is a battle in 208 in which Liu Bei and Sun Quan’s alliance defeated the northern warlord.",
-      "consequence": "The south was not conquered. Cao Cao’s bid to bring it under his rule had failed, and the alliance that beat him was still there. One narrative carries the story forward to frontiers that later belonged to Shu Han and Eastern Wu. The other carries it to a retreat, a broken dream of a single realm, and a later age of three kingdoms in which the same men held their own lands. Parenthetical years of birth and death, and a count of the northern host, are printed on one side only. The historical weight kept here is the check on Cao Cao and the continued standing of Liu Bei and Sun Quan after 208."
-    }
+    university: {
+      cause: "By 208 the Han court no longer governed its provinces. Cao Cao’s boast of almost 800,000 warriors on the road is the figure he wanted believed. A contemporary estimate associated with Zhou Yu cuts that to 220,000–240,000, and later judgement prefers something near 250,000, still a host, but not the eight hundred thousand of the proclamation. The allied side is put near 50,000. Even the sceptical northern total therefore outnumbered the defenders several times, which is why the campaign looked, before the river, like the last march of a unification. Late summer is when he set off. Winter 208–209 is when the naval decision is placed. March and battle are different seasons inside one year of campaigning, and collapsing them into a single date hides the time he spent trying to turn levies into a fleet.",
+      what: "The instrument was arson under a false flag, not a fair exchange of volleys. Huang Gai’s feigned surrender let oil-soaked reeds and kindling close the range that missiles and chains were meant to keep open. Wind completed the mechanic: once the fireships were alight and drifting, Cao Cao could not cut cables fast enough. Zhou Yu is the strategist attached to Sun Quan’s fleet in the telling of the engagement; Cheng Pu, Liu Qi and Zhuge Liang stand in the longer list beside Liu Bei. A land skirmish had already shown that columns marching beside the river could be struck, and that the decision would still belong to whoever commanded the channel. Logistics of timber, oil and a usable wind mattered more than the paper strength Cao Cao had advertised at the start of the summer.",
+      consequence: "Territorially, the failure is precise. No foothold stuck south of the Yangtze, Liu Bei acquired Jingzhou, and the northern project of a quick union broke. The bend of river where the fireships struck is a second, slower argument. Chibi in Hubei, earlier Puqi, called the Military Red Cliffs and lying opposite Wulin, has been a candidate since the early Tang. Characters cut in the cliff, readable as Red Cliffs, are at least a thousand years old and do not by themselves prove the third-century fight occurred under those carvings. Other sites remain in play. The political geography of the Three Kingdoms does not wait on that topographic verdict: after this repulse, north and south were military peers for the last years of the Han.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://web.archive.org/web/20260811073315/https://www.worldhistory.org/Battle_of_Red_Cliffs/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20260811073315/https://www.worldhistory.org/Battle_of_Red_Cliffs/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "A northern lord set out to grab the south. Two southern lords joined to resist.",
+    what: "They fought beside cliffs above a river. The joined lords beat him.",
+    consequence: "He never seized the southern lands. Their bond outlasted his attack.",
+  },
 };
 
 export const edessa260: EraEvent = {
@@ -111,34 +121,39 @@ export const edessa260: EraEvent = {
     "shapur_i",
     "valerian"
   ],
-  "note": "One account says Shapur kept Valerian a prisoner for the rest of his life, and it calls Edessa modern Urfa. The other places the battle on the far side of Carrhae and Edessa and mentions a force later specified as 70,000. A death in 272 appears in one account, and a reign of 239 to 270 in the other.",
+  "note": "Encyclopaedia Britannica says that in 260 Shapur defeated Valerian at Edessa, modern Urfa, captured him, and kept him prisoner for the rest of his life. It dates Shapur’s death to 272 and the reign to 241–272. Shahbazi’s life of Shapur I quotes the Kaʿba-ye Zardosht inscription: the third campaign of 260 besieged Carrhae and Edessa, a force later specified as 70,000 came with Valerian, and the king took him prisoner. Shahbazi dates the reign 239–270.",
   "levels": {
-    "primary": {
-      "cause": "In 260 Shapur, a Sasanian king, met Valerian in battle at Edessa during a war with Rome.",
-      "what": "Shapur defeated Valerian in the fighting at Edessa and took him prisoner.",
-      "consequence": "Shapur’s victory at Edessa stood, and Valerian’s capture was the mark of the Roman defeat."
+    primary: {
+      cause: "Shapur, king of the Sasanians, carried the war into Roman Syria, and in 260 he met the emperor Valerian at Edessa.",
+      what: "The Persian ruler defeated Valerian outside the city and took the Roman emperor prisoner, seizing him with his own hands.",
+      consequence: "A living emperor in Persian custody became the mark of the defeat. Carvings in Fars showed the surrender, and the eastern provinces lay open to raid.",
     },
-    "secondary": {
-      "cause": "Shapur, king of the Sasanian dynasty, was already at war with Rome when the year 260 opened a further campaign. Valerian came against him at Edessa. Both records set that battle in 260 and name those two men. One record has Shapur besieging Carrhae and Edessa when Valerian arrived, and it speaks in the king’s own report. The other says Valerian had earlier repulsed a Persian invasion and then lost at Edessa. The cause used here is the 260 meeting at Edessa, not the sieges or the earlier repulse told in only one record.",
-      "what": "Shapur defeated Valerian at Edessa and captured him. One record, drawing on the king’s own words, places a great battle on the far side of Carrhae and Edessa and says Valerian was taken with the officers of his army. The other says Shapur not only defeated Valerian at Edessa but held him prisoner afterwards. A figure later given as 70,000, and the modern name Urfa, are not in both records. The course both support is a Sasanian victory at Edessa in 260 and the capture of Valerian.",
-      "consequence": "Valerian was a prisoner, and the battle was a defeat for Rome. One record adds that Shapur kept him for the rest of his life, and that the capture became a favourite subject of Sasanian rock carvings. The other carries the captives away into the king’s lands and does not describe the prisoner’s death. Booty, a new city, and a dam built by captives appear in a single record. The result kept here is the victory of Shapur and the captivity of Valerian."
+    secondary: {
+      cause: "Earlier seasons had already brought Nisibis and Carrhae into Persian hands. A reverse at Resaina in 243 still ended in a favourable peace the next year. In 256 Roman turmoil let Shapur sack Antioch before Valerian drove him back.",
+      what: "During the third campaign Carrhae and Edessa were under blockade when the Caesar arrived with Goths and Germans in his column. West of the two cities a great frontal fight ended with the emperor, his praetorian prefect, senators, and officers led away into Persis.",
+      consequence: "Syria, Cilicia, and Cappadocia were burned and stripped. Craftsmen among the captives were settled in Persian towns, where their skills fed workshops and fields. The victory’s monument was the captive ruler, not a permanent Roman province under a Persian governor.",
     },
-    "university": {
-      "cause": "The Battle of Edessa belongs to the year 260, in the wars between the Sasanian king Shapur and Rome. Valerian is the Roman leader both narratives place opposite that king. One narrative reaches 260 through a chain of raids, a sack, and an earlier check on the Persian advance, then has the same emperor lose at Edessa. The other narrative opens the year as a large war and has Valerian march up while Carrhae and Edessa were under attack. Those preludes differ, so neither the earlier check nor the double siege is treated as the shared cause. The cause is the decision, in 260, to fight at Edessa, with Shapur on one side and Valerian on the other.",
-      "what": "Shapur won. Valerian passed into captivity on the field at Edessa. A royal report quoted in one narrative locates the struggle west of Carrhae as well as Edessa, lists officers among the prisoners, and later attaches a strength of 70,000 to the Roman force. A life of the king says the defeat and the capture happened at Edessa, names the site in its modern form, and does not print that strength. The west-of-Carrhae detail, the modern toponym, and the numeral are therefore omitted. What both narratives describe is a battle at Edessa in 260 in which the Sasanian king defeated Valerian and took him prisoner.",
-      "consequence": "Rome had lost the commander who came to Edessa, and Shapur had the victory. One narrative extends the captivity to the end of Valerian’s life and points to rock carvings that celebrate the surrender. It also denies that the king meant to occupy the eastern provinces for good. The other narrative moves the prisoners into the king’s country and does not say how the captive died. A death date of 272 for the king, and a reign dated 239 to 270, each appear in only one narrative. The result that remains is the Sasanian success at Edessa and Valerian’s captivity, without a term of years on that imprisonment."
-    }
+    university: {
+      cause: "Shahbazi argues that Roman abridgements once folded three wars into a single march ending at the capture. The trilingual inscription on the Kaaba-ye Zardosht, available for contrast since 1940, lets the king speak. In that text Gordian brings Goths and Germans against Asoristan, perishes at Misiche, and Philip is proclaimed. The Edessa war is the third campaign, after renewed skirmishes.",
+      what: "The royal voice says Valerian Caesar came up while Carrhae and Edessa were invested. A later clause in the same inscription specifies a Roman force of 70,000 drawn from Gothic and German provinces. Battle stood on the far side of the cities. Shapur claims the seizure of the Caesar and the high command, and their deportation to Pars. Rock reliefs and Latin writers agree that the emperor was taken. They do not leave the royal boast as the only witness.",
+      consequence: "Deportation of artisans was policy. Shahbazi, following Pigulevskaya, holds that captive skill revived urban industry and agriculture while the campaigns denied resources to Rome. Petrus Patricius is cited for the gain in prestige: Persia stood as the empire’s rival and as a guardian of order. Death in 272 and a reign counted from 239 or from 241 remain open, and they do not change the fact of the captivity.",
+    },
   },
   "sources": [
     {
-      "url": "https://web.archive.org/web/20261028053308/https://www.britannica.com/biography/Shapur-I",
-      "publisher": "Britannica"
+      url: "https://web.archive.org/web/20261028053308/https://www.britannica.com/biography/Shapur-I",
+      publisher: "Encyclopaedia Britannica",
     },
     {
-      "url": "https://www.iranicaonline.org/articles/shapur-i/",
-      "publisher": "Encyclopaedia Iranica"
-    }
-  ]
+      url: "https://www.iranicaonline.org/articles/shapur-i/",
+      publisher: "Encyclopaedia Iranica",
+    },
+  ],
+  story: {
+    cause: "Persia’s king faced Rome’s ruler by a town called Edessa.",
+    what: "He won the clash and seized the Roman ruler.",
+    consequence: "The captive ruler was the sign of a lost fight.",
+  },
 };
 
 export const constantineI: EraFigure = {
@@ -148,6 +163,7 @@ export const constantineI: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls him a Roman emperor and dates the battle to 28 October 312, saying Maxentius drowned in the Tiber. The other says Constantine killed Maxentius at the Battle of the Milvian Bridge in 312, and it does not give Constantine the imperial title.",
+  "story": "Victory at the Milvian Bridge came in 312. His rival emperor perished.",
   "bio": {
     "primary": "In 312 Constantine won the Battle of the Milvian Bridge, and Maxentius, the Roman emperor he fought, was killed.",
     "secondary": "Constantine won the Battle of the Milvian Bridge in the year 312, and the Roman emperor Maxentius was killed in that contest. A chronicle of the campaign dates the clash to 28 October, sets the bridge over the Tiber, and says the defeated ruler drowned. A life of Maxentius states the killing and the year without that day or that river, and it does not call Constantine emperor in the same sentence. Shared ground is the victory, the death of his opponent, the bridge, and the year.",
@@ -196,6 +212,7 @@ export const caoCao: EraFigure = {
   "country": "China",
   "allegiance": "Northern China",
   "note": "One account calls his defeat a naval battle on the Yangtze in the winter of 208–209. The other dates the Battle of Red Cliffs to 208 and gives his life as 155 to 220.",
+  "story": "Two allied commanders overcame him in 208. One name for the fight is Chibi.",
   "bio": {
     "primary": "In 208 the northern warlord Cao Cao was defeated at the Battle of Red Cliffs, also called Chibi, by Liu Bei and Sun Quan.",
     "secondary": "Cao Cao was the northern warlord defeated at the Battle of Red Cliffs, also called Chibi, in 208. Liu Bei and Sun Quan led the southern alliance that beat him. One record calls the fight naval, places it on the Yangtze, and stretches the season from the winter of 208 into 209. The other says the southern coalition drove him back north and ended his hope of unifying China, and it prints a life from 155 to 220. The life they share is his command of the northern side and his defeat in 208.",
@@ -220,6 +237,7 @@ export const liuBei: EraFigure = {
   "country": "China",
   "allegiance": "Southern alliance",
   "note": "One account names Liu Qi beside him and calls the battle naval, on the Yangtze, in the winter of 208–209. The other marks Liu Bei’s death in 223 and does not use those words for the fight.",
+  "story": "Beside his ally he headed that southern alliance in 208. The opposing army failed on the cliffs.",
   "bio": {
     "primary": "Liu Bei, with Sun Quan, led the southern alliance that defeated Cao Cao at the Battle of Red Cliffs in 208.",
     "secondary": "Liu Bei was a commander of the southern alliance at the Battle of Red Cliffs, also called Chibi, in 208. With Sun Quan he defeated the northern warlord Cao Cao. One record adds Liu Qi, calls the action naval, and sets it on the Yangtze in the winter of 208 to 209. The other names Liu Bei’s death in 223 and says the allies afterwards held their regions, without that third commander or that river. The life they share is his place in the alliance and the victory over Cao Cao in 208.",
@@ -244,6 +262,7 @@ export const sunQuan: EraFigure = {
   "country": "China",
   "allegiance": "Southern alliance",
   "note": "One account places the battle on the Yangtze in the winter of 208–209. The other marks Sun Quan’s death in 252 and calls him king of Eastern Wu only in the later settlement.",
+  "story": "With an ally he led the southern side in 208. Cao Cao lost at Chibi.",
   "bio": {
     "primary": "Sun Quan, with Liu Bei, commanded the southern allies who defeated Cao Cao at Red Cliffs, also called Chibi, in 208.",
     "secondary": "Sun Quan commanded the southern alliance with Liu Bei when they defeated Cao Cao at the Battle of Red Cliffs, or Chibi, in 208. One record sets that fight on the Yangtze, calls it naval, and dates a winter running from 208 into 209. The other marks Sun Quan’s death in 252 and says he was afterwards king of Eastern Wu, a later title it does not require for the battle itself. The life they share is his allied command and the victory over the northern warlord in 208.",
@@ -268,6 +287,7 @@ export const shapurI: EraFigure = {
   "country": "Persia",
   "allegiance": "Sasanian dynasty",
   "note": "One account says he kept Valerian a prisoner for life and calls Edessa modern Urfa, and it dates Shapur’s death to 272. The other gives a reign of 239 to 270, places the battle west of Carrhae and Edessa, and mentions a force later specified as 70,000.",
+  "story": "This Sasanian monarch beat Valerian at Edessa in 260. The Roman leader became a captive.",
   "bio": {
     "primary": "In 260 the Sasanian king Shapur defeated Valerian at Edessa and took the Roman leader prisoner.",
     "secondary": "Shapur, a Sasanian king, defeated Valerian at Edessa in 260 and captured him during the war with Rome. One record says the king kept that prisoner for the rest of his life, names modern Urfa, and dates Shapur’s own death to 272. The other gives the reign as 239 to 270, sets a great battle on the far side of Carrhae and Edessa, and speaks of a force later put at 70,000. The life they share is the Sasanian kingship, the victory at Edessa, and the capture of Valerian in 260.",
@@ -292,6 +312,7 @@ export const valerian: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account says Shapur kept him a prisoner for the rest of his life. The other says he was taken with his officers and led away, and it does not describe his death.",
+  "story": "Shapur’s Sasanian force broke him at Edessa in 260. He left the field a captive.",
   "bio": {
     "primary": "In 260 Valerian was defeated by the Sasanian king Shapur at Edessa and was taken prisoner.",
     "secondary": "Valerian fought the Sasanian king Shapur at Edessa in 260, lost, and was captured. One record says he had earlier repulsed Shapur and that, after Edessa, the king kept him prisoner until death. The other, in the king’s report, has Valerian come against the besiegers and then be taken with his officers. It does not tell how the captive died. The life they share is the defeat at Edessa and the captivity that followed in 260.",
@@ -327,34 +348,39 @@ export const feiRiver383: EraEvent = {
     "xie_an",
     "xie_xuan"
   ],
-  "note": "One account also calls the river Feishui, places the fight in the autumn, and prints 30 November beside that season. The other keeps Xie An in the capital and gives Fu Jian a reign of 351 to 354 next to an empire dated 351 to 394. The year 383, the Fei River, and the Jin victory under Xie An and Xie Xuan are the shared core.",
+  "note": "The autumn of 383, the Fei River or Feishui, and a decisive Eastern Jin victory under Xie An and Xie Xuan are secure. The Book of Jin’s 870,000 and the losses above 700,000 are not. Theobald gives a purported million, Xie An remaining in Jiankang, and a recovery of six provinces before Xie An’s death in 385. South China stayed independent until the Sui reunification of 589. A reign of 351–354 printed beside an empire of 351–394 makes Fu Jian’s regnal years in that notice unsafe.",
   "levels": {
-    "primary": {
-      "cause": "In 383 Fu Jian of Former Qin invaded Jin territory, where Xie An and Xie Xuan were among the leaders who opposed him.",
-      "what": "At the Battle of Fei River the Eastern Jin won a decisive victory over Former Qin.",
-      "consequence": "Fu Jian’s southern invasion failed, and the Eastern Jin still held the field after 383."
+    primary: {
+      cause: "Fu Jian of Former Qin invaded Eastern Jin territory in 383, and the southern capital feared the coming host.",
+      what: "At the Fei River the outnumbered Jin force won a clear victory, and the northern invasion broke.",
+      consequence: "The southern dynasty kept its independence. Former Qin’s attack of 383 failed to conquer the south.",
     },
-    "secondary": {
-      "cause": "Fu Jian, ruler of Former Qin, opened a southern campaign against Jin during 383. Both records place Xie An and Xie Xuan on the Jin side of that campaign. One record makes Xie An commander-in-chief, keeps him inside the capital, and gives the fighting to Xie Xuan together with other men. The other record lists those two names among the Jin commanders and is silent about any capital seat. The cause kept here is Fu Jian’s attack and the pair named against it.",
-      "what": "At the Battle of Fei River the Jin side won a decisive victory. One record calls the clash Feishui, sets it in China in the autumn, and describes Former Qin as beaten by an Eastern Jin army it calls outnumbered. The other record names the Fei River, credits Xie Xuan and companions with the success, and says the result turned the tide for the Eastern Jin. A million-strong host, a day in November, and the autumn season are each printed once. The course both records support is a Jin victory on the Fei River in 383.",
-      "consequence": "Former Qin did not complete the invasion, and the Eastern Jin remained. One record then speaks of ground south of the Yellow River passing back to Jin, and of a river that no longer flows. The other record moves on to a northern march in the next year and does not describe lost country or a vanished stream. A reign printed as 351 to 354 for Fu Jian sits in a single record, beside an empire dated 351 to 394. The result kept here is the failed invasion and the Jin victory of 383."
+    secondary: {
+      cause: "Fu Jian, ruler of the Di-led Former Qin, opened a full invasion of Jin in 383 while his troops had already taken Xiangyang and were pressing the Huai region. Xie An, named commander-in-chief, stayed in Jiankang, today’s Nanjing, to direct the plan, and he sent Xie Xuan with the field generals to meet the enemy.",
+      what: "The decision came in the autumn at the Fei River, also called the Feishui. Jin’s much smaller army, remembered as elite Beifu troops, smashed the Qin host. Fu Rong, a Qin prince, was among the dead, and an advance that had looked unstoppable turned into a rout.",
+      consequence: "South China remained outside northern control until the Sui dynasty united the country in 589. In the next season Xie An asked for a counter-march, and Xie Xuan recovered Xuzhou, Yanzhou, Qingzhou, Sizhou, Yuzhou, and Liangzhou, before court slander halted the campaign. Xie An died in 385.",
     },
-    "university": {
-      "cause": "The campaign that produced the Battle of Fei River belongs to 383. Fu Jian is the Former Qin leader who carried the war south, and Xie An with Xie Xuan are the Jin figures both narratives set opposite him. A study of Xie An styles him commander-in-chief, holds him in the capital while strategy was directed, and assigns the fighting itself to his nephew Xie Xuan and unnamed colleagues. A battle narrative simply enrols Xie An and Xie Xuan among the Jin commanders. Because the capital seat and the kinship are absent from one narrative, they do not form the cause. The cause is Fu Jian’s southern war and the two Jin leaders named against it.",
-      "what": "Eastern Jin forces beat Former Qin at the Fei River. Both narratives call that success decisive and both keep the year 383. One narrative adds the alias Feishui, a Chinese setting, an autumn date, and an outnumbered Jin host, and it also prints 30 November in a table. The other narrative withholds the alias, the season, and the calendar day, and it speaks of a tide turned in Jin’s favour under Xie Xuan. Troop totals, including a purported million, stay outside the shared course. What both narratives describe is a Jin victory at the Fei River during 383, with Xie An and Xie Xuan on the winning side.",
-      "consequence": "The invasion had failed. Former Qin did not impose itself on Jin, and the leaders who had met Fu Jian were still in place. One narrative continues into recovered territory south of the Yellow River and remarks that the Fei River itself has since disappeared. The other narrative turns to a fresh northern effort in the following year and never reaches a vanished channel or a redrawn frontier. Parenthetical reign years for Fu Jian, running 351 to 354 on a page that dates the Former Qin empire 351 to 394, are likewise single-narrative. The historical weight that remains is the check on Fu Jian and the Eastern Jin success of 383."
-    }
+    university: {
+      cause: "Court historiography and the biographical tradition agree on the year, the river, and a Jin success directed by the Xie clan, while they diverge wildly on scale. The Book of Jin prints 870,000 Qin soldiers and losses above 700,000, numbers that read as a rhetoric of universal empire rather than a countable order of battle. Ulrich Theobald’s notice of Xie An is sterner: a purported million, panic in Jiankang, and a commander-in-chief who remained in the capital while Xie Xuan and others fought. Fu Jian’s printed reign of 351 to 354 cannot be reconciled with a dynasty dated 351 to 394, so the regnal bracket should not be used to date the campaign.",
+      what: "Tactically, the autumn fight of 383 is the classic case of a smaller, coherent force breaking a composite host far from its own base. Eighty thousand elite Beifu troops are the only Jin figure that court history sets against the inflated Qin total, and even that elite number may be a round claim. Fu Rong’s death fits a collapse in which Murong and Yao princes, listed among the Qin commanders, had little reason to die for a Di ruler once the line wavered. No source fixes the day of the month. The river name itself travels in two forms, Fei and Feishui, for the same water.",
+      consequence: "The political sequel outweighs the legendary head-count. Eastern Jin kept an independent south until 589, when the Sui, a Han regime, again held north and south together. Theobald records that the Xie clan tried to convert the river success into a northern recovery of six provinces, and that hostility from Sima Daozi, prince of Guiji, cut the effort short. Xie An, born in 320, was pushed out to Guangling and died in 385 after returning ill to Jiankang. The battle decided a frontier for two centuries. It did not, by itself, invent every later division of China.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Fei_River",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Fei_River",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://web.archive.org/web/20251206090314/http://www.chinaknowledge.de/History/Division/personsxiean.html",
-      "publisher": "ChinaKnowledge"
-    }
-  ]
+      url: "https://web.archive.org/web/20251206090314/http://www.chinaknowledge.de/History/Division/personsxiean.html",
+      publisher: "ChinaKnowledge",
+    },
+  ],
+  story: {
+    cause: "A northern lord pushed into a lower realm. Two named defenders stood against him.",
+    what: "By a waterway the defending side gained a huge success.",
+    consequence: "The northern push collapsed. The defending side kept the ground afterward.",
+  },
 };
 
 export const fuJian: EraFigure = {
@@ -446,34 +472,39 @@ export const strasbourg357: EraEvent = {
     "julian",
     "chnodomar"
   ],
-  "note": "One account also calls the place Argentoratum, says Chnodomar surrendered, and sends him on to Milan. The other says he was captured, and it gives Alemanni the further names Alamanni and Alamans. Troop numbers and a later death in a prison camp are in a single account.",
+  "note": "The battle narrative, using Ammianus, calls the 357 fight Argentoratum as well as Strasbourg, names Chnodomar and Julian, and gives 13,000 Romans against 35,000 Alamanni, with 243 and 8,000 dead. It says Chnodomar surrendered and died of disease in a prison camp after being sent to Milan. Joshua J. Mark records the same year and Julian’s capture of Chnodomar, notes the name in Cassius Dio, and stresses that the confederacy survived to fight under Valentinian in 367 and beside Attila in 451.",
   "levels": {
-    "primary": {
-      "cause": "In 357 the Roman commander Julian met the Alamanni, whose leader was Chnodomar, at Strasbourg.",
-      "what": "Julian defeated the Alamanni led by Chnodomar at the Battle of Strasbourg in 357.",
-      "consequence": "The Roman army won at Strasbourg, and the Alamanni under Chnodomar were beaten."
+    primary: {
+      cause: "In 357 Alamannic bands, summoned under King Chnodomar, massed near Strasbourg to fight the Roman army serving in Gaul.",
+      what: "Julian met them and won the day. Chnodomar, who had led from the front, was taken prisoner.",
+      consequence: "The confederacy was battered, not erased. Julian could rebuild river forts and make terms with the Franks who lived in Gaul.",
     },
-    "secondary": {
-      "cause": "Julian brought a Roman army against the Alamanni in 357, and Chnodomar is the leader both records name at the head of that people. One record calls Chnodomar a joint paramount king and sets the ground near Strasbourg, a place it also calls Argentoratum. The other record says he mobilised the Alemanni and led them from the front, and it uses Alemanni, Alamanni, and Alamans for the same confederacy. The cause kept here is Julian’s meeting with Chnodomar’s Alamanni at Strasbourg in 357.",
-      "what": "The Battle of Strasbourg was Julian’s victory over the Alamanni. One record describes a hard fight, a decisive Roman success, and a drive beyond the river, and it withholds any count from the sentence of the result. The other record says Julian overwhelmed the Alemanni and captured Chnodomar. Surrender on the Rhine, a ride to Milan, and later death in a prison camp appear in a single record, as does the word captured. The course both records support is Julian’s victory at Strasbourg in 357, with Chnodomar leading the Alamanni.",
-      "consequence": "The Alamanni were defeated and the Roman army had the victory. One record then sends Chnodomar, after a surrender, to the court at Milan, and it speaks of heavy losses on the far bank. The other record says the victory let Julian march into Germania, rebuild forts, and take tribute, while the confederacy itself survived. Those later marches and the manner of Chnodomar’s fall are not in both records. The result kept here is the Roman victory at Strasbourg in 357."
+    secondary: {
+      cause: "Chnodomar had already driven Roman generals off earlier fields, among them Barbatio and Decentius, so the old dread of a set-piece had faded. Cantons near Raetia were dragged in after Gundomad was slain and Vadomar was forced at sword-point to break a treaty.",
+      what: "Ammianus, who calls the place Argentoratum, describes a hard struggle that Roman lines won even if they were the fewer. The king was cornered in a riverside wood, gave himself up, and was packed off to Constantius at Milan.",
+      consequence: "Disease later killed the captive in a prison camp at Rome. The calm let Julian garrison forts beyond the Rhine and leave Frankish neighbours under treaty, while Alamannic cantons remained able to fight another day.",
     },
-    "university": {
-      "cause": "The engagement known as the Battle of Strasbourg falls in 357. Julian commanded the Roman force. Chnodomar is the Alamanni leader both narratives place opposite him, near the town one narrative also styles Argentoratum. A Roman battle narrative calls Chnodomar a joint paramount king. A study of the Alemanni says he mobilised them and led from the front, and it equates the names Alemanni, Alamanni, and Alamans. Kingship as a title, and the triple spelling, are each fuller than the overlap. The cause is Julian’s campaign against the Alamanni whom Chnodomar led, at Strasbourg, in 357.",
-      "what": "Julian’s Romans beat the Alamanni at Strasbourg. Both narratives treat the outcome as his success rather than an Alamanni one, and both keep the year 357. One narrative stresses a hard struggle, a decisive result, and pursuit past a river, and it later has Chnodomar surrender in a wood by the Rhine. The other narrative stresses an overwhelming defeat and a capture of the same leader. Because surrender and capture are not the same verb, neither is stated as common fact. What both narratives describe is Julian’s victory at Strasbourg in 357 over the Alamanni led by Chnodomar.",
-      "consequence": "Rome had won, and the Alamanni attack on that ground had failed. A battle narrative continues to a prisoner sent toward Milan and to a death, later, in a camp at Rome. A study of the defeated people continues to forts restored in Germania, tribute, and a confederacy that was subdued rather than destroyed. Troop strengths, a figure for the slain, and that prison death are printed on one side only. The result that remains is narrower: Julian had defeated Chnodomar’s Alamanni at Strasbourg in 357."
-    }
+    university: {
+      cause: "The collective name is already in Cassius Dio. If these people are Tacitus’s Suebi, their written story starts in the year 98, but that equation is not accepted by everyone. From 213 they pressed the frontier until this engagement and until Valentinian’s later success at Solicinium in 367. Peter Heather’s argument is that a major beating no longer dissolved a large league, as a first-century disaster might have ended a smaller tribe.",
+      what: "Removal of the paramount king mattered more than any single meadow. He had mobilised the bands and led them. Once he was a captive, Julian could cross into Germania, repair garrisons, and demand tribute. Famous figures in Ammianus, a Roman host of thirteen thousand against a mass of thirty-five thousand, with a few hundred Roman dead and several thousand of the enemy, describe a killing day. They are not a second census.",
+      consequence: "Treaty with the Franks after the Rhine victory left those communities alone, and they grew until Clovis ended the last Alamannic independence in 496. Roman success in 357 was a pause inside a confederacy, not its funeral. Warriors from the same league still stood with Attila on the Catalaunian Plains in 451, against Aetius, which is the long proof of Heather’s claim.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Strasbourg",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Strasbourg",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://web.archive.org/web/20260712075700/https://www.worldhistory.org/alemanni/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20260712075700/https://www.worldhistory.org/alemanni/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "A captain faced a band of German tribesmen. Their chief headed the host.",
+    what: "The captain’s column smashed that host. The bold chief was overcome.",
+    consequence: "Rome’s column left in triumph. The tribal host was scattered.",
+  },
 };
 
 export const julian: EraFigure = {
@@ -483,6 +514,7 @@ export const julian: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls the battlefield Argentoratum and describes Chnodomar’s later surrender. The other says Julian captured Chnodomar and uses Alemanni, Alamanni, and Alamans for the same people.",
+  story: "Germanic fighters under their chief lost in 357. The ground was Strasbourg.",
   "bio": {
     "primary": "In 357 the Roman commander Julian defeated the Alamanni under Chnodomar at the Battle of Strasbourg.",
     "secondary": "Julian commanded the Roman army that defeated Chnodomar’s Alamanni at the Battle of Strasbourg in 357. One record also calls the place Argentoratum and says the struggle was hard-fought before the Roman success. The other record says he overwhelmed the Alemanni and captured their leader, and it equates Alemanni with Alamanni and Alamans. Surrender beside the Rhine, and a journey to Milan, are in a single record. The life they share is his Roman command and the victory at Strasbourg in 357.",
@@ -541,38 +573,39 @@ export const frigidus394: EraEvent = {
     "eugenius",
     "arbogast"
   ],
-  "note": "One account dates the fighting to 5 and 6 September, places it on the eastern edge of Roman Italy, and says Eugenius was captured and executed. Another dates the defeat to 5 September and records Arbogast’s suicide without Eugenius’s death. A third says Eugenius was beheaded and gives the year 394 alone.",
+  "note": "The fighting is dated 5–6 September 394 on the eastern border of Roman Italy, probably the Vipava in western Slovenia. Eugenius was executed and Arbogast killed. Norwich’s figures, 20,000 Goths with 20,000–30,000 Romans against 35,000–50,000, and Baynes’s 10,000 Gothic dead, are cited estimates. Williams and Friell call the losses heavy. A reign-list dates Theodosius’s death to 17 January 395 and his proclamation to 19 January 379, and it does not narrate this battle.",
   "levels": {
-    "primary": {
-      "cause": "In 394 the Roman emperor Theodosius fought Eugenius at the Battle of the Frigidus, with Arbogast also on the defeated side.",
-      "what": "Theodosius won at the Frigidus, Eugenius was put to death, and Arbogast killed himself.",
-      "consequence": "Eugenius’s challenge ended at the Frigidus in 394, and Theodosius’s army had the victory."
+    primary: {
+      cause: "In 394 the emperor Theodosius marched to crush Eugenius, a rival ruler in the west, with Arbogast beside him.",
+      what: "Their armies met at the Frigidus. Theodosius won, the usurpation ended, and one throne again covered the empire.",
+      consequence: "Eugenius’s bid for the west died with that victory. Theodosius held both halves of the Roman world when the fighting stopped.",
     },
-    "secondary": {
-      "cause": "Theodosius, a Roman emperor, went to war in 394 with Eugenius, whom the records call a rebel augustus or a usurper in the west. Arbogast is named with Eugenius in two of the records. One record sets the armies on the eastern edge of Roman Italy. The others name the Frigidus and do not print a country. The cause kept here is that armed meeting in 394, Theodosius against Eugenius, with Arbogast beside the loser.",
-      "what": "Theodosius won the Battle of the Frigidus. One record dates the fighting to 5 and 6 September, says Eugenius was captured and executed, and says Arbogast killed himself afterwards. A second record dates a defeat of Eugenius to 5 September and records Arbogast’s suicide, without a word on Eugenius’s death. A third record says the battle ended with Theodosius’s victory and Eugenius beheaded, and it gives the year 394 without a day. Theodosius’s victory in 394 is in every record. Eugenius’s death, and Arbogast’s suicide, are each in two.",
-      "consequence": "Eugenius was dead and Arbogast had taken his own life, so the challenge to Theodosius had failed. One record adds that unity returned to the Roman Empire, and it names a river called the Vipava in western Slovenia. Another record says that, for the last time, one man ruled the Roman empire, a claim the others do not make. Beheading, a two-day calendar, and that modern valley are each single records. The result kept here is Theodosius’s victory at the Frigidus in 394, with Eugenius killed and Arbogast dead by his own hand."
+    secondary: {
+      cause: "Fighting fell on 5 and 6 September 394 along the eastern edge of Roman Italy, probably the river now called the Vipava in western Slovenia. Theodosius brought eastern regiments and a large Gothic contingent. Eugenius, augustus only since 392, and the general Arbogast held the Italian side of that Alpine pass.",
+      what: "Two days in the mountain corridor ended in a Theodosian victory. Eugenius was executed. Arbogast is numbered among the dead. Eastern leaders on the field included Timasius, Stilicho, Gainas, and Alaric, while Bacurius was killed. The western line had included the Herculiani seniores.",
+      consequence: "The revolt of 392 to 394 was finished, and a single emperor again ruled from the Balkans to the ocean. Gothic riders paid dearly for the crown they served: one old tally puts their dead at 10,000, inside a battle called costly for each army. Unity at the top did not make the western regiments strong.",
     },
-    "university": {
-      "cause": "The Battle of the Frigidus belongs to the year 394. Theodosius is the Roman emperor whom every narrative places on the winning side. Eugenius is the opponent, styled a rebel augustus in one narrative and a western usurper who held the imperial title in another. Arbogast is paired with Eugenius where a battle narrative and a short chronicle of Theodosius both reach past the emperor to his associate. A third narrative never names Arbogast. Italy, and a probable identification with the Vipava, appear in a single narrative, so they are not the cause. The cause is the decision, in 394, to fight at the Frigidus, Theodosius against Eugenius.",
-      "what": "Theodosius prevailed. Eugenius was put to death, and Arbogast killed himself. A long narrative pins the calendar to 5 and 6 September, has Eugenius captured and then executed, and has Arbogast die by his own hand after the fighting. A chronicle of the winner prints only 5 September, records the suicide, and is silent on Eugenius’s end. A life of another officer says Eugenius was beheaded and supplies the year without a day. Because the beheading, the capture, and the extra day are not common to every narrative, the shared course does not choose among them. What the narratives allow together is Theodosius’s success at the Frigidus in 394, the killing of Eugenius, and Arbogast’s suicide.",
-      "consequence": "The usurpation was over. Theodosius had the victory, Eugenius did not survive it, and Arbogast’s life ended by suicide. One narrative carries the story on to a restored imperial unity and to a valley it only probably identifies. A second narrative offers a last sole reign and stops. A third narrative follows a different officer away from the field and does not bury Arbogast at all. Claims about Slovenia, a two-day battle, and undivided rule therefore stay outside the shared result. The result that remains is Theodosius’s victory in 394, Eugenius put to death, and Arbogast dead by his own act."
-    }
+    university: {
+      cause: "John Julius Norwich’s early Byzantine volume is the usual citation for a Gothic contingent of about 20,000 beside 20,000 to 30,000 eastern Romans, facing a western host guessed at 35,000 to 50,000, roughly the same magnitude as the column Theodosius had brought. Those ranges are book-figures, not a pair of surviving strength returns, and they should not be recited as if a quartermaster’s list had turned up. The political stake was clearer than the arithmetic. Eugenius had worn the purple as a rival augustus since 392, and Arbogast was the soldier who made that purple dangerous. This was a civil war in a frontier gorge, not an invasion from outside the empire.",
+      what: "Norman H. Baynes, in the 1911 account still cited for the butcher’s bill, gives 10,000 Gothic dead. Williams and Friell call the losses heavy on each side and refuse a false precision. The two-day span, 5 and 6 September, and the probable equation of the Frigidus with the Vipava, are as sharp as the geography becomes. A civil-war battlefield in a mountain valley is easy to shift by a few kilometres of gorge, which is why the site stays probable rather than fixed. Execution for Eugenius and death for Arbogast closed the rebel high command; the rank and file are not given a separate cemetery.",
+      consequence: "Theodosius had restored a single imperial authority, yet the restoration was personal and brief. A chronological sketch of his reign dates his death to 17 January 395, his proclamation to 19 January 379, and the reign itself to 378–395, without a campaign diary of this Alpine fight. The battle therefore lives in the narrative of the civil war, while the reign-list only frames it. His sons inherited a state that looked united on a map and was about to be split again between east and west. Gothic blood spent in the gorge bought the emperor a victory he did not live long to enjoy.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Frigidus",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Frigidus",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.livius.org/articles/person/theodosius-i",
-      "publisher": "Livius"
+      url: "https://www.livius.org/articles/person/theodosius-i",
+      publisher: "Livius.org",
     },
-    {
-      "url": "https://web.archive.org/web/20260509225954/https://www.worldhistory.org/Stilicho/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+  ],
+  story: {
+    cause: "A ruling chief clashed with a rival and that rival’s general.",
+    what: "The ruling chief took the day. The rival was slain. His general took his own life.",
+    consequence: "The rival’s dare was over. The ruling chief’s fighters had succeeded.",
+  },
 };
 
 export const theodosiusI: EraFigure = {
@@ -582,6 +615,7 @@ export const theodosiusI: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls him Theodosius the Great and dates the battle to 5 and 6 September 394. Another dates his defeat of Eugenius to 5 September. A third gives the year 394 and says Eugenius was beheaded.",
+  story: "In 394 Rome’s emperor beat Eugenius at the Frigidus. The loser was then put to death.",
   "bio": {
     "primary": "In 394 the Roman emperor Theodosius defeated Eugenius at the Battle of the Frigidus, and Eugenius was put to death.",
     "secondary": "Theodosius, a Roman emperor, won the Battle of the Frigidus against Eugenius in 394. One record calls him Theodosius the Great, dates the fighting to 5 and 6 September, and says the loser was captured and executed. A chronicle of his deeds dates the defeat to 5 September and does not describe Eugenius’s death. Another record says Eugenius was beheaded and prints the year without a day. The life they share is his imperial command, the victory at the Frigidus, and the killing of Eugenius in 394.",
@@ -672,34 +706,40 @@ export const carthage238: EraEvent = {
     "capelianus",
     "gordian_i"
   ],
-  "note": "One account dates the fight to about April 238 and spells the governor Capelianus. The other dates 12 May 238, spells him Capellianus, and calls the action a skirmish as well as a battle. Gordian I’s death by his own hand follows in both.",
+  "note": "The battle summary dates the action near Carthage to about April 238, names Capelianus, and says Gordian II was defeated and killed, after which Gordian I committed suicide. It cites J. Rea (1972) because the exact chronology is unknown, and it gives the Numidian side one legion and other veterans against a larger untrained militia. Donald L. Wasson, using Herodian, spells the governor Capellianus, calls the fight a skirmish against a small militia, and says the elder Gordian hanged himself on 12 May 238 after twenty-two days.",
+  "mapNote": "Thysdrus is the town now called El Djem, and Carthage is the second point: both accounts give the march in this order, out of Thysdrus to Carthage, where the rebellion was welcomed.",
   "levels": {
-    "primary": {
-      "cause": "In 238 Capelianus, governor of Numidia, marched on Carthage, where Gordian II led the defence.",
-      "what": "Near the city the governor’s troops defeated that militia, and Gordian II was killed.",
-      "consequence": "Gordian I, the dead man’s father, then took his own life after the news from Carthage.",
+    primary: {
+      cause: "In 238 landowners at Carthage hailed the elder Gordian emperor, and the Senate at Rome accepted him and his son against Maximinus.",
+      what: "Capelianus, Numidia’s governor and a friend of Maximinus, brought veteran soldiers to the city. Young Gordian was cut down near the walls at the head of a raw local levy.",
+      consequence: "Word of that death drove the father to end his own life. The African rising collapsed, and Maximinus still wore the purple.",
     },
-    "secondary": {
-      "cause": "Gordian II held imperial power in Africa when the governor of Numidia brought soldiers to Carthage. That governor is Capelianus in one spelling and Capellianus in the other, but both give him Numidia and the march. The defenders he met were a militia under the younger emperor. The year of the march is 238, and the city both name is Carthage.",
-      "what": "The militia was beaten and Gordian II died in the fighting. One narrative stresses untrained townsmen and a meeting near the city. The other calls the contact a skirmish, quotes an older voice that says battle, and stresses how small the defending band was. Training, size, and the choice of label are extra. The action both describe is the governor’s success and the death of Gordian II at Carthage.",
-      "consequence": "The defence collapsed with the son’s death. Both narratives then have Gordian I die by his own hand when he learned the news. One says he committed suicide. The other says he hanged himself. The method is not shared as a single word, yet a self-inflicted death is. A later choice of emperors in Rome is told once. The result kept here is the killing of Gordian II and his father’s death by his own act in 238.",
+    secondary: {
+      cause: "Herodian puts the spark at Thysdrus, where fury over a tax collector pushed notables onto an elderly senator who was resting at home. They forced a purple cloak on him. A private lawsuit had already made the Numidian commander his enemy, so an order of dismissal only hardened the grudge.",
+      what: "Trained ranks proved too much for the civic militia outside the African capital. The son died in the clash. Survivors of rank were then put to death, and temples together with public and private chests were stripped.",
+      consequence: "Grief made the elder take his own life, and a reign measured in weeks was over. With both African emperors gone, Rome had to hunt for other candidates while the Danube ruler remained.",
     },
-    "university": {
-      "cause": "The Carthage fight sits inside a Roman civil quarrel in 238. Gordian II commanded the men who came out from the city. Opposite him was the Numidian governor, written Capelianus in a battle narrative and Capellianus in a study of the Gordians. The battle narrative adds a private lawsuit and a grudge, and it offers about April. The study calls the governor an ally of Maximinus and prints 12 May. Lawsuit, alliance, month, and the doubled consonant are not the cause they share. The shared cause is the governor’s attack on Carthage and Gordian II’s decision to meet it.",
-      "what": "Gordian II was defeated and killed. His force is a militia in both narratives. One stresses men without training and a victory for the side loyal to Maximinus. The other calls the same contact a skirmish as well as a battle and stresses a small militia overwhelmed by the governor’s soldiers. Whether the day fell in April or on 12 May is printed in only one narrative each, so the day stays out. What both describe is a fight at Carthage in 238 in which the Numidian governor’s troops killed Gordian II.",
-      "consequence": "Once the son had fallen, the father’s reign ended by his own doing. A battle narrative uses the word suicide and leaves the month as about April. A study of the house says he hanged himself on 12 May, after twenty-two days of rule. The senate’s later choice of a boy emperor is on one side only. Method, calendar day, and the length of the reign are therefore set aside. The result that remains is Gordian II’s death at Carthage in 238 and Gordian I’s death by his own hand.",
+    university: {
+      cause: "John Rea’s papyrus study is the reason the sequence of 238 cannot be locked. April and 12 May both circulate for the same disaster, and the governor’s name shifts between Capelianus and Capellianus. Herodian, as Donald Wasson quotes him, adds a personal feud: Gordian and the Numidian had already been in court, and the new regime tried to expel him from his province.",
+      what: "Herodian’s picture is a small civic militia overrun in a short clash. Beside it stands a higher military estimate, a legion plus other veteran units against a bigger untrained levy. Those pictures are not reconciled, because the order of the year is insecure. Trained soldiers won, and Gordian II was slain either way. Capellianus then executed prominent men who lived through the day.",
+      consequence: "The father’s end is suicide throughout, and Herodian specifies the rope on 12 May after twenty-two days of power. Looting of sanctuaries and civic funds punished the city that had cheered the pair. The Senate’s next nominees lacked public favour, and the house of Gordian continued only through a boy raised as Caesar, so a provincial rout reopened the contest for the throne.",
     },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Carthage_(238)",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Carthage_(238)",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://web.archive.org/web/20261012104943/https://www.worldhistory.org/Gordian_Emperors/",
-      "publisher": "World History Encyclopedia"
-    }
-  ]
+      url: "https://web.archive.org/web/20261012104943/https://www.worldhistory.org/Gordian_Emperors/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "A Numidian governor marched on a famous African city. A son led its raw defenders.",
+    what: "The governor’s troops crushed that raw crowd near the city. The son was struck down.",
+    consequence: "The father heard what happened. He then ended his own life.",
+  },
 };
 
 export const gordianIi: EraFigure = {
@@ -791,34 +831,39 @@ export const hormozdgan224: EraEvent = {
     "ardashir_i",
     "artabanus"
   ],
-  "note": "One account numbers Artabanus IV. The other numbers him Artabanus V, and says a newer reckoning uses IV. Both say the battlefield has not been identified, though one offers Ram-Hormoz as a possibility. Both give Ardashir 10,000 mounted troops, one of them saying about, and both give the Sasanian dynasty 427 years.",
+  "note": "Shahbazi dates Hormozdgan to 30 Mehr, 28 April 224, and says Artabanus was killed and a 427-year Sasanian rule began. He numbers the king Ardavān V, with IV as the newer count, and says the battlefield is unidentified. Widengren’s Golpayegan reading is rejected. The battle summary uses Artabanus IV, allows Ram-Hormoz as a possible site, gives Ardashir 10,000 cavalry against a larger army, and records the execution of the secretary Dad-windad.",
   "levels": {
-    "primary": {
-      "cause": "On 28 April 224 Ardashir I and Artabanus fought at Hormozdgan, Ardashir on the Sasanian side and Artabanus on the Parthian side.",
-      "what": "Artabanus was killed that day, and Sasanian rule began in place of Parthian power.",
-      "consequence": "The Parthian leader did not leave Hormozdgan alive, and Ardashir I’s dynasty had begun."
+    primary: {
+      cause: "Ardashir, a lord from Pars, refused the Parthian king Artabanus and brought his riders to Hormozdgan to decide who would rule Iran.",
+      what: "On 28 April 224 the smaller mounted party, about ten thousand, broke a bigger host. Artabanus fell on that ground and did not ride away.",
+      consequence: "Arsacid power in Iran stopped with his fall. Ardashir took the style King of Kings and opened a Sasanian age later counted as 427 years.",
     },
-    "secondary": {
-      "cause": "During 224 the Parthian realm and the Sasanian house met in arms at Hormozdgan. Ardashir I led the Sasanian side. Artabanus led the Parthian side. A battle narrative numbers that Parthian IV. A study of the engagement numbers him V and remarks that a revised count prefers IV, styling him an overlord. The regnal number is therefore not common ground. The meeting both pages describe is Hormozdgan on 28 April 224, with those two leaders facing one another.",
-      "what": "The fighting killed Artabanus on 28 April 224. A battle narrative says he was defeated and killed, and that Arsacid power ended as Sasanian power began. A study says he was killed and that the engagement brought the Sasanians to power. The word defeat is printed in the battle narrative and not in the study’s opening. The course they share is the killing of Artabanus at Hormozdgan and the start of Sasanian rule under Ardashir I.",
-      "consequence": "Parthian supremacy failed when Artabanus died. Ardashir I is the Sasanian figure both pages leave holding the political fruit of the day. One page calls the outcome a Sasanian victory and the fall of the Parthian Empire. The other says the engagement brought the Sasanians to power. Extra honours told on single pages are not required here. The result is Artabanus dead and Sasanian rule begun in 224."
+    secondary: {
+      cause: "The overlord already held most of the old realm and even Roman acknowledgement, while his southern vassal had been campaigning before the armies met on 30 Mehr, the same spring day.",
+      what: "Rebel horsemen overthrew the royal commander. His chief secretary, Dad-windad, was executed once the fighting ended, and at Firuzabad a carving shows the winner unhorsing his enemy as prince Shapur spears a noble.",
+      consequence: "A regnal fire was kindled for the new shahanshah, who then started to gather the lands called Iranshahr. The plain of the victory has never been fixed, so the triumph is sure and the spot is not.",
     },
-    "university": {
-      "cause": "The calendar day of this engagement is 28 April 224. Two leaders faced one another on ground that neither write-up can point to on a modern map. Ardashir I headed the Sasanian party. Artabanus headed the Parthian party. Their numeral is written IV in the battle write-up and V in the reference article, which adds that a newer reckoning restores IV. That numeral is set aside. So is every guess at the spot: the battle write-up says the location has not been found and mentions Ram-Hormoz only as a possibility, while the reference article says the site has not been identified. The cause which remains is that these two leaders fought at Hormozdgan on that April day in 224.",
-      "what": "Death came to Artabanus on the field. The battle write-up couples that killing with a defeat and with the close of Arsacid power, then assigns the incoming dynasty a run of 427 years. The reference article couples the killing with the start of a 427-year Sasanian rule and does not linger on the word defeat. Both give Ardashir a mounted body of 10,000, one of them adding the hedge about, and both give Artabanus the larger force. Chain armour on some of Ardashir’s horsemen, and lamellar armour on Artabanus’s troops, are stated in each. What remains is the killing of Artabanus and the start of Sasanian rule.",
-      "consequence": "Once Artabanus had fallen, Parthian mastery gave way. Ardashir I is named as the man whose house took up sovereignty. Each write-up places the beginning of Sasanian rule at this success, and each has him take a title rendered king of kings. A rock relief of that success is described in both. One of them also tells of a royal fire kindled to mark the win, which the other does not, so the fire stays outside the shared result. The result is the end of Artabanus and the start of Sasanian rule under Ardashir I in 224."
-    }
+    university: {
+      cause: "Alireza Shapur Shahbazi, using Tabari, Nöldeke, and Dinavari, treats this clash as the transfer of sovereignty from the Arsacids. He dismisses the Chronicle of Arbela’s date as a miscalculation and doubts that work’s authenticity. Geo Widengren’s Arabic place-name, restored as Golpayegan and used to argue a northward ride, is set aside because the pretender’s prior operations lay farther south, and a Balami gloss preserves a Hormoz form.",
+      what: "Bivar’s study of frontier cavalry, which Widengren also uses, supplies the equipment contrast: supple linked mail on part of the rebel wing, heavy scale still worn by a numerous but ill-prepared royal wing. The Firuzabad relief is an emblem of dynasty, founder against overlord and heir against a grandee, not a diagram of squadrons on a measured field.",
+      consequence: "Lighting the royal fire and adopting the title king of kings announced a house, not a mere successful revolt. Because topography cannot pin the cavalry action, proposals such as Ram-Hormoz stay guesses. A level stretch beside the Zagros foothills would suit mounted combat, which is why the missing name matters less than the political result.",
+    },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Hormozdgan",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Hormozdgan",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.iranicaonline.org/articles/hormozdgan/",
-      "publisher": "Encyclopaedia Iranica"
-    }
-  ]
+      url: "https://www.iranicaonline.org/articles/hormozdgan/",
+      publisher: "Encyclopaedia Iranica",
+    },
+  ],
+  story: {
+    cause: "A rising lord met the older empire’s king. The clash came on an April day.",
+    what: "The older king died before sunset. A new royal house stood in his place.",
+    consequence: "He did not ride away from that field alive. The winner’s new house had just started.",
+  },
 };
 
 export const ardashirI: EraFigure = {
@@ -912,7 +957,12 @@ export const mursa351: EraEvent = {
       "url": "https://web.archive.org/web/20261029204004/https://www.britannica.com/biography/Magnentius",
       "publisher": "Britannica"
     }
-  ]
+  ],
+  story: {
+    cause: "One master ruled the sunrise lands. He faced the master of the sunset lands.",
+    what: "Their hosts clashed beside a river town. The sunrise side triumphed.",
+    consequence: "The sunset claimant failed that day. Credit for the field went to his foe.",
+  },
 };
 
 export const constantiusIi: EraFigure = {
@@ -1074,39 +1124,40 @@ export const lugdunum197: EraEvent = {
     "septimius_severus",
     "clodius_albinus",
   ],
-  "note": "One account also writes Claudius Albinus in its opening, calls him a usurper, and says a first clash came at Tinurtium, modern Tournus. The other spells him Clodius, calls him emperor, and says the January clash was in the Saône valley. Both give 19 February 197, Lugdunum or Lyon, a victory for Septimius Severus, and a death by Albinus’s own hand.",
+  "note": "19 February 197, Lugdunum or Lyon, a victory for Septimius Severus, and Albinus’s suicide after a sack are shared. Lendering adds a January defeat in the Saône valley and distrusts the Historia Augusta on Hadrumetum and the birth date. The rival is called both Clodius and Claudius. Strengths in the tens or hundreds of thousands are too loose to be a muster.",
   "mapNote": "Severus defeated Albinus at Lugdunum, modern Lyon, on 19 February 197, and Albinus died there by his own hand.",
   "levels": {
-    "primary": {
-      "cause": "On 19 February 197 the Roman emperor Septimius Severus faced Clodius Albinus at Lugdunum, the city now called Lyon.",
-      "what": "Severus defeated him, and Albinus took his own life in that city.",
-      "consequence": "The rival who had held Lyon was dead, and Severus’s army had won the battle.",
+    primary: {
+      cause: "On 19 February 197 the emperor Septimius Severus fought his rival Clodius Albinus at Lugdunum, today’s Lyon.",
+      what: "Severus’s soldiers defeated Albinus. The city was sacked, and Albinus killed himself beside the Rhône.",
+      consequence: "The western challenger was dead. The Senate damned his memory, and Severus no longer shared the empire with him.",
     },
-    "secondary": {
-      "cause": "Septimius Severus and Clodius Albinus were rival Roman claimants when their armies met in Gaul. One narrative has Albinus fall back on Lugdunum after an earlier clash at Tinurtium. The other has him lose a January fight in the Saône valley and retire to his headquarters at Lyon. Those earlier place-names are not the same, so they are not the cause. The cause both give is the decisive meeting at that city on 19 February 197.",
-      "what": "The fighting went to Severus. Albinus then died by his own act. A battle narrative says he fled into Lugdunum and took his own life, and it afterwards has the body thrown into the Rhône. A life of Albinus says he was trapped in a house on the bank of the Rhône and committed suicide, and that the city was sacked. The sack and the treatment of the corpse are each told once. The course both support is Severus’s victory and Albinus’s suicide at Lyon on that February day.",
-      "consequence": "Albinus’s challenge ended on the field and in his own death. One narrative says the victory made Severus sole emperor, and it adds a beheading of the corpse and executions in the senate. The life of Albinus instead records a condemnation of his memory after the sack. Sole rule, the beheading, and that condemnation are not in both. The result they share is Severus victorious at Lugdunum on 19 February 197, and Albinus dead by his own hand.",
+    secondary: {
+      cause: "From 193 the empire had too many men calling themselves emperor. Albinus, backed by the legions of Britain and Spain, had been accommodated and then became an open enemy. Severus, whose strength was the Danube army, reached Rome first and had Didius Julianus put to death. In January 197 the rivals clashed in the Saône valley. Albinus lost, fell back on his headquarters at Lyon, and offered battle again on 19 February.",
+      what: "Outside Lugdunum the armies were enormous and the casualties, though never itemised, were severe for both. Severus’s troops, drawn from Pannonia, Illyricum, Moesia and Dacia, broke the British and Spanish units. Lyon was then sacked. Albinus, trapped in a house on the bank of the Rhône, committed suicide rather than be taken to Rome as a prisoner for a show.",
+      consequence: "The Senate voted a damnatio memoriae, stripping the dead man from public honour. He had soldierly credit and friends in the Senate, and he lacked the ruthlessness Severus used without hesitation. That quality, not a finer birth, decided which house would keep the throne. The Gallic capital paid for the decision in a sack.",
     },
-    "university": {
-      "cause": "The name of Severus’s rival is not written in one way. A battle narrative’s opening calls him Claudius Albinus and a usurper, while the same narrative’s title line and a separate life call him Clodius Albinus, and that life calls him emperor from 193. The office is therefore disputed even though both agree he commanded the army Severus fought. One narrative places a preliminary clash at Tinurtium, which it glosses as Tournus. The life places a January 197 clash in the Saône valley and then a retreat to Lyon. Because those first places differ, neither town is treated as the shared approach. The shared approach is the city of Lugdunum, called Lyon in both accounts, on 19 February 197.",
-      "what": "Severus won a hard fight and Albinus did not leave the city alive. The battle narrative says the struggle lasted more than a day and that ancient numbers for the armies are vague, then has Albinus take his own life inside Lugdunum. The life says he was defeated again on 19 February, trapped in a house beside the Rhône, and that he committed suicide. Length of the fighting and the house are one-sided details. Suicide beside that river, in the city both name, is the common action. What both affirm is a victory for Septimius Severus and the self-inflicted death of Clodius Albinus.",
-      "consequence": "What the victory purchased is told more largely on one side than the other. The battle narrative says Severus was at last the only emperor, sent the rival’s head to Rome, and punished senators who had backed the loser. The life stops at the sack, the suicide, and a formal condemnation of Albinus’s memory, and it judges him a capable man who lacked Severus’s ruthlessness. Head, senate, and that character sketch are not required for the shared result. The shared result is the end of Albinus’s armed claim at Lyon on 19 February 197.",
+    university: {
+      cause: "Almost nothing in the early life is solid. The Historia Augusta, a text Lendering marks as very suspicious, gives a birth at Hadrumetum on 25 November 147 and a noble family likely to impress senators. A coin reading saeculum frugiferum may nod at that African colony’s title, and the hint is weak. Education in Greek and Latin is asserted and then undercut by a taste for war. What can be used is the institutional split after 193: Danube legions with Severus, Britain and Spain with Albinus, a short partnership, then war once Julianus was gone and Rome was already in Severus’s hands. The African origin story is colour. The legionary geography is the cause of the campaign.",
+      what: "Two battles, not a single foggy engagement, structure the year. January 197 brought a defeat in the Saône valley; 19 February brought the second defeat at the headquarters in Lyon. Nomenclature wobbles in step with politics. The biographical form uses Decimus Clodius Albinus and can call him emperor from 193 to 197; another sentence calls him Claudius Albinus and a usurper. Published strengths, 65,000 to 150,000 against 55,000 to 150,000, are brackets so wide they admit ignorance. “Unknown but severe” is the honest casualty line on each side. The suicide in a house above the Rhône, and the sack of the city around that house, are the concrete close, more usable than any pretend order of battle.",
+      consequence: "Damnatio memoriae was the Senate’s way of agreeing, after the fact, that it had entertained the wrong man. It deleted names; it did not delete the reason senators had liked him, which was birth and a manner closer to their own than Severus’s. Cassius Dio’s history and Herodian’s both carry the reign and deserve more trust than the Historia Augusta’s anecdotes of youth. The structural result was a dynasty founded on the willingness to sack Lugdunum and to frighten Rome’s elite. Albinus had nearly the résumé of an acceptable emperor. The missing piece was the cruelty that turned a civil war into a settled house.",
     },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Lugdunum",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Lugdunum",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.livius.org/articles/person/clodius-albinus/",
-      "publisher": "Livius"
+      url: "https://www.livius.org/articles/person/clodius-albinus/",
+      publisher: "Livius.org",
     },
-    {
-      "url": "https://www.livius.org/articles/person/septimius-severus/",
-      "publisher": "Livius"
-    },
-  ]
+  ],
+  story: {
+    cause: "Two claimants wanted the same throne. They clashed beside a town later called Lyon.",
+    what: "One claimant’s fighters triumphed. The loser took his own life in that town.",
+    consequence: "The rival who held that place was gone. The winner’s fighters owned the field.",
+  },
 };
 
 export const chrysopolis324: EraEvent = {
@@ -1126,35 +1177,40 @@ export const chrysopolis324: EraEvent = {
     "constantine_i",
     "licinius",
   ],
-  "note": "One account spells the earlier city Adrianople and calls Chrysopolis modern Üsküdar. The other spells it Adrianopel and does not give the modern name. Both order that earlier defeat before Chrysopolis on 18 September 324. Exile at Thessaloniki and an execution in 325 appear in one account. The other says Licinius was spared at first and executed later.",
+  "note": "The battle narrative dates Chrysopolis, modern Üsküdar, to 18 September 324, after Adrianople, and says Licinius was spared, then executed for treason, with losses of 25,000–30,000 on his side. Livius spells the earlier city Adrianopel, records the same September day at Chrysopolis, then exile at Thessaloniki and execution in 325, after Crispus had beaten the admiral Amandus.",
   "mapNote": "Licinius was defeated near Adrianople and then at Chrysopolis on 18 September 324.",
   "levels": {
-    "primary": {
-      "cause": "On 18 September 324 Constantine fought Licinius at Chrysopolis, after an earlier defeat of Licinius near Adrianople.",
-      "what": "Constantine’s soldiers defeated Licinius in the battle at Chrysopolis on 18 September 324.",
-      "consequence": "Licinius gave up the war after the defeat, and he was later put to death.",
+    primary: {
+      cause: "On 18 September 324 Constantine faced Licinius at Chrysopolis, on the Asian shore opposite Byzantium, after already beating him near Adrianople.",
+      what: "The fight on that shore went to Constantine. Licinius’s army broke, and he soon laid down the war.",
+      consequence: "He was allowed to live at first, then put to death. Constantine remained the only emperor.",
     },
-    "secondary": {
-      "cause": "Constantine and Licinius were rival Roman emperors in 324. Before the land battle at Chrysopolis, Constantine’s son Crispus beat Licinius’s fleet. One narrative calls that naval fight the Battle of the Hellespont. The other says Crispus defeated an admiral named Amandus. The sea fight is shared either way. So is the order that follows: Licinius was already beaten near Adrianople, and then the armies met at Chrysopolis.",
-      "what": "On 18 September 324 Constantine defeated Licinius at Chrysopolis. A battle narrative has Constantine cross to the Asian shore and attack, and it calls the place modern Üsküdar, opposite Byzantium. A life of Constantine says only that Licinius was defeated near Adrianopel and at Chrysopolis on that date, and that he fled toward Asia. The crossing, the modern name, and the spelling Adrianopel are not all in both. The action both record is the defeat at Chrysopolis on 18 September 324.",
-      "consequence": "Licinius did not keep his throne. One narrative says he surrendered, was spared at first, and was executed later after a charge of treason, and that his son was killed the next year. A life of Constantine says he resigned, was exiled to Thessaloniki, and was executed in 325. The city of exile, the year of the execution, and the son’s fate are one-sided. The result they share is that Licinius lost at Chrysopolis, ceased to rule, and was afterwards killed.",
+    secondary: {
+      cause: "Crispus, the victor’s eldest son, had command of the fleet and defeated the enemy admiral Amandus, so the straits could be forced. A land reverse near Adrianople, written Adrianopel in the regnal table, had already pushed the eastern ruler across into Asia.",
+      what: "Opposite the old Greek city, the last field force of the east was shattered. The loser fled, resigned his claim, and promptly accepted removal rather than die on the spot.",
+      consequence: "Exile followed, and Constantius II was raised as caesar while a new eastern seat was planned on Byzantium. Mercy did not last. A treason charge brought execution, and the oath to spare a brother-in-law was broken.",
     },
-    "university": {
-      "cause": "The war of 324 is the frame both narratives give. Constantine is the emperor who carried the attack. Licinius is the emperor who received it. A battle narrative inserts Martinian as a co-emperor whose troops may not have reached Licinius in time, and it describes a crossing of the Bosphorus after Crispus had destroyed the Licinian fleet at the Hellespont. A life of Constantine compresses the same season into a naval victory by Crispus over Amandus and then two land defeats, near Adrianopel and at Chrysopolis. Martinian, the strait, and the admiral’s name are not common. The common cause is Constantine’s campaign against Licinius, with Adrianople standing before Chrysopolis, and Crispus’s naval success before the final land battle.",
-      "what": "The dated battle is 18 September 324 at Chrysopolis. The battle narrative adds pagan standards on Licinius’s side and the labarum on Constantine’s, then a direct attack and heavy losses, with a retreat of the survivors toward Nicomedia. None of those colours, numbers, or the retreat town appear in the life. The life’s contribution is the pairing of the Chrysopolis defeat with the earlier one near Adrianopel, inside the same year. Standards, casualty talk, and Nicomedia stay outside the shared course. What remains is Constantine’s victory over Licinius at Chrysopolis on that September day, following the defeat near Adrianople.",
-      "consequence": "Ending the war and ending Licinius’s life are both in the sources, but not on the same calendar line. The battle narrative says the defeat closed the civil war, that Licinius surrendered and was initially spared, and that execution came later, after treason was alleged. The life says he fled toward Asia, resigned, was exiled to Thessaloniki, and was executed in 325, and it adds the foundation of Constantinople in the same season. The new capital and the exile city are not in both. The consequence they share is the loss of Licinius’s power after Chrysopolis and his subsequent death.",
+    university: {
+      cause: "This closed the Tetrarchic wars. Diocletian’s experiment of paired Augusti had begun when he elevated Maximian in April 286, and no one had been sole emperor since then. Finishing the east required a naval success on the straits as well as two land defeats, because a fleet still holding the water could undo a victory on the European bank.",
+      what: "No shared headcount exists for the Asian field. Flight after the Bosphorus action ended the eastern army as a political instrument. Resignation, not a last stand inside Nicomedia, closed the campaign. Socrates Scholasticus explains the later killing as a broken promise once plotting was suspected. The short regnal table records flight, resignation, and exile at Thessaloniki, then execution the next year.",
+      consequence: "Sole rule let the winner refound Byzantium as Constantinople, a second capital for the portion he had just gained. The caesarship of his son Constantius and the gathering at Nicaea belong to the following season, when civil war was over and one court could legislate for the whole state. Chrysopolis, modern Üsküdar, is the Asian marker of that change.",
     },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Chrysopolis",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Battle_of_Chrysopolis",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.livius.org/articles/person/constantine-the-great/",
-      "publisher": "Livius"
+      url: "https://www.livius.org/articles/person/constantine-the-great/",
+      publisher: "Livius.org",
     },
-  ]
+  ],
+  story: {
+    cause: "One ruler had already been beaten once. Soon the pair clashed at another place.",
+    what: "The first ruler’s men smashed the other line.",
+    consequence: "The loser quit the struggle. Others afterwards had him killed.",
+  },
 };
 
 export const julianPersia363: EraEvent = {
@@ -1174,34 +1230,39 @@ export const julianPersia363: EraEvent = {
     "julian",
     "shapur_ii",
   ],
-  "note": "One account says Julian did not besiege Ctesiphon, places his death in a skirmish at Samarra, and dates the expedition from March to July 363. The other says he besieged the city but did not take it, and that in June 363 he was wounded in battle and died in his tent. Both say the capital was not taken and that he died of wounds.",
+  "note": "The campaign narrative dates Julian’s march to March–July 363, says he died of wounds in a skirmish at Samarra after abandoning the siege of Ctesiphon and burning his fleet, and says the peace of 363 gave the Sasanians Nisibis, Singara, and fifteen fortresses. Touraj Daryaee says Julian besieged Ctesiphon but did not take it, because of disorder and pillaging (Libanius), and that in June 363 he was wounded, probably by a kontophoros, and died in his tent (Ammianus 25.3.6). Eutropius says an enemy killed him. Jovian’s treaty ceded eastern Mesopotamia, Armenia, fifteen fortresses, and Nisibis.",
   "levels": {
-    "primary": {
-      "cause": "In 363 the Roman emperor Julian led his army to Ctesiphon, capital of the Sasanian king Shapur II.",
-      "what": "The city was not taken, and Julian died of wounds while the campaign was still being fought.",
-      "consequence": "Jovian, the next emperor, made peace, and Nisibis passed to the Sasanians.",
+    primary: {
+      cause: "In 363 the emperor Julian led a Roman army down the Euphrates toward Ctesiphon, capital of the Sasanian king Shapur II.",
+      what: "The capital was not taken. Julian was wounded while the campaign continued, and he died of those wounds.",
+      consequence: "The soldiers chose Jovian, who bought their escape with a peace that handed Nisibis and other eastern fortresses to Persia.",
     },
-    "secondary": {
-      "cause": "Julian’s last campaign was aimed at Shapur II. Both narratives bring the Roman army up to Ctesiphon and agree that the capital stayed in Sasanian hands. They also agree that Shapur’s side stripped the country as the Romans moved, a scorched-earth policy that left the invaders short of supplies. One narrative says Julian burned his own supply fleet. The other says he destroyed his ships so the army could not retreat. The shared cause of the late crisis is that approach to Ctesiphon under Shapur II in 363, with food already failing.",
-      "what": "Julian did not take Ctesiphon, and he did not survive the campaign. A battle narrative says he refused a siege, then died of wounds in a skirmish on the retreat, at Samarra. A study of Shapur II says the Romans besieged Ctesiphon without taking it, and that in June 363 Persian forces defeated the Romans, Julian being wounded and dying in his tent. Siege or no siege, the place of the wound, and the month are not agreed. The course both describe is an untaken capital and a Roman emperor dead of wounds in 363.",
-      "consequence": "Jovian was chosen emperor after Julian and accepted a peace the Roman side calls shameful or unfavourable. Both narratives include Nisibis among the places given up. One adds Singara and speaks of several frontier fortresses. The other adds eastern Mesopotamia, Armenia, and fifteen fortresses, and it names the Persian who carried the terms. Those extras are not required. The result they share is Julian dead, Ctesiphon untaken, and a peace under Jovian that handed Nisibis to Shapur II’s realm.",
+    secondary: {
+      cause: "A detached column was sent to join King Arshak of Armenia and descend by the Tigris, while the main body and a large fleet hurried along the Euphrates, storming walled towns on the way. The plan was a pincer on the capital.",
+      what: "Ctesiphon remained in Persian hands. On the return, Shapur’s horsemen kept up a running harassment. Julian took a mortal hurt in that fighting, and the troops proclaimed Jovian in his place.",
+      consequence: "Jovian immediately accepted terms Romans themselves called shameful. Eastern Mesopotamia, Armenia, fifteen fortresses, and Nisibis passed to Shapur, and the Christian people of Nisibis were to move onto Roman ground.",
     },
-    "university": {
-      "cause": "The year 363 holds Julian’s Persian campaign and Shapur II’s defence. A battle narrative has Julian leave Antioch on 5 March, send a northern detachment toward Armenia, and bring the main army down the Euphrates to the walls of Ctesiphon, where a Sasanian force was already arrayed. A study of the Sasanian king has him answer with scorched earth after Julian destroyed the Roman ships, and it speaks of an initial success at Antioch in March only as the reason for a boastful Roman inscription. Departure town, Armenian ally, and that inscription are not the shared cause. The shared cause is Julian’s attack toward Ctesiphon in 363 against Shapur II, conducted while the countryside was being stripped of food.",
-      "what": "Whether Ctesiphon was besieged is an open disagreement. The battle narrative says Julian won a fight outside the walls, judged the capital impregnable, and did not attempt a siege. The study says he laid siege and that disorder among the Romans kept the city from being taken. Both, however, leave the capital untaken. The death is likewise told twice and not in the same words. One has a skirmish wound at Samarra during the retreat. The other has a June battle, a spear wound, and death in a tent, and it records an eyewitness who says an enemy hand struck him. Samarra, June, and the weapon stay with the narrative that prints them. What both affirm is that Julian died of wounds in 363 without having taken Ctesiphon.",
-      "consequence": "The peace that followed is a Roman surrender of territory, not a Sasanian evacuation. Jovian, newly chosen, accepted terms both narratives treat as humiliating. Nisibis is named in each. A battle narrative also transfers Singara and says the terms saved a worn-out army from destruction. A study of Shapur adds Armenia and fifteen fortresses, and it calls the decree shameful in the Roman authors’ own Latin. Counts of fortresses and the Armenian cession are not in both. The consequence they share is Julian’s death, an untaken Ctesiphon, and Jovian’s peace ceding Nisibis to the Sasanians.",
+    university: {
+      cause: "Touraj Daryaee stresses opening successes sharp enough for a Jordan inscription, cut in March, to hail the invader with the premature title BARBARORVM EXTINCTORI, extinguisher of barbarians. Libanius blames disorder and looting in the Roman ranks for the failure before the capital. The connected campaign account adds a burned supply fleet and a hope of meeting the Armenian wing under Arshak after the river march from Circesium.",
+      what: "The mortal wound is the sharp disagreement. Ammianus and Libanius, in Daryaee’s reading, place it in June, probably from a kontophoros, a cavalry spearman, with death inside the tent. Eutropius, present on the march, says an enemy hand struck the fatal blow. A full campaign narrative sets the skirmish at Samarra during the withdrawal and spreads the operation from March to July. Bowersock links the boastful inscription to the early days at Antioch, not to the end.",
+      consequence: "Ammianus calls the settlement an ignoble decree. It ceded the fortresses and Nisibis, renounced the Armenian alliance, and let Shapur press the naxarars. Jovian’s column was saved from annihilation, and a Persian standard could rise over cities Rome had held. Valens, who came after, was occupied with Germanic wars in the Balkans and did not reverse the loss. The relief at Taq-e Bostan, showing the king over the fallen emperor, is the Persian memory of the year.",
     },
   },
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Julian%27s_Persian_expedition",
-      "publisher": "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Julian%27s_Persian_expedition",
+      publisher: "Wikipedia",
     },
     {
-      "url": "https://www.iranicaonline.org/articles/shapur-ii/",
-      "publisher": "Encyclopaedia Iranica"
+      url: "https://www.iranicaonline.org/articles/shapur-ii/",
+      publisher: "Encyclopaedia Iranica",
     },
-  ]
+  ],
+  story: {
+    cause: "Rome’s ruler led his column to the Persian capital.",
+    what: "That city was never taken. A wound killed him while the march continued.",
+    consequence: "The next ruler bought peace. A border town passed to the Persians.",
+  },
 };
 
 export const septimiusSeverus: EraFigure = {
@@ -1211,6 +1272,7 @@ export const septimiusSeverus: EraFigure = {
   "country": "Roman Empire",
   "allegiance": "Roman Empire",
   "note": "One account calls the victory the moment Severus became sole emperor. The other does not use that phrase. Both say he defeated Clodius Albinus at Lugdunum, or Lyon, on 19 February 197, and that Albinus then died by his own hand.",
+  story: "On 19 February 197 the ruler from the east won at Lugdunum. His rival then ended himself.",
   "bio": {
     "primary": "On 19 February 197 Septimius Severus defeated Clodius Albinus at Lugdunum, and Albinus took his own life.",
     "secondary": "Septimius Severus was the Roman emperor who beat Clodius Albinus at Lugdunum, modern Lyon, on 19 February 197. A battle narrative has the rival fall back on that city and die by his own hand after the defeat. A life of Albinus has the final fight at Lyon on the same day, followed by suicide. The life they share is his victory at that city and the rival’s death by his own act.",
@@ -1368,7 +1430,16 @@ const milvianBridge312Point: EraLine = {
   mover: 'Roman Empire',
   summary: 'In 312 Constantine won at the Milvian Bridge, and Maxentius was killed.',
   waypoints: [{ name: 'Milvian Bridge', lat: 41.935515, lng: 12.4669694 }],
-  sources: milvianBridge312.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Milvian_Bridge",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20261028024958/https://www.britannica.com/biography/Maxentius",
+      "publisher": "Britannica"
+    }
+  ],
 };
 
 const soissons486Point: EraLine = {
@@ -1415,14 +1486,27 @@ const ctesiphonPoint: EraLine = {
 
 const carthage238Point: EraLine = {
   id: 'carthage_238_place',
-  name: 'Carthage',
+  name: 'Gordian I from Thysdrus to Carthage',
   from: '0238',
   to: '0238',
   domain: 'land',
+  routeKind: 'march',
   mover: 'Roman Empire',
-  summary: 'In 238 the governor’s troops defeated Gordian’s militia near Carthage, and Gordian II was killed.',
-  waypoints: [{ name: 'Carthage', lat: 36.8548083, lng: 10.3309924 }],
-  sources: carthage238.sources,
+  summary: 'In 238 Gordian I left his home at Thysdrus and marched to Carthage, where the rebellion was welcomed; the governor’s troops then defeated his militia near Carthage, and Gordian II was killed.',
+  waypoints: [
+    { name: 'Thysdrus', lat: 35.2966435, lng: 10.71284 },
+    { name: 'Carthage', lat: 36.8548083, lng: 10.3309924 },
+  ],
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Carthage_(238)",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20261012104943/https://www.worldhistory.org/Gordian_Emperors/",
+      "publisher": "World History Encyclopedia"
+    }
+  ],
 };
 
 const strasbourg357Point: EraLine = {
@@ -1434,7 +1518,16 @@ const strasbourg357Point: EraLine = {
   mover: 'Roman Empire',
   summary: 'In 357 Julian defeated the Alamanni led by Chnodomar at Strasbourg.',
   waypoints: [{ name: 'Strasbourg', lat: 48.584614, lng: 7.7507127 }],
-  sources: strasbourg357.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Strasbourg",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20260712075700/https://www.worldhistory.org/alemanni/",
+      "publisher": "World History Encyclopedia"
+    }
+  ],
 };
 
 const lugdunum197Point: EraLine = {
@@ -1446,7 +1539,20 @@ const lugdunum197Point: EraLine = {
   mover: 'Roman Empire',
   summary: 'On 19 February 197 Septimius Severus defeated Clodius Albinus at Lugdunum, the city now called Lyon.',
   waypoints: [{ name: 'Lyon', lat: 45.7578137, lng: 4.8320114 }],
-  sources: lugdunum197.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lugdunum",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/clodius-albinus/",
+      "publisher": "Livius"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/septimius-severus/",
+      "publisher": "Livius"
+    },
+  ],
 };
 
 export const ANTIQUITY_BATTLE_LINES: EraLine[] = [teutoburgForestPoint, adrianople378Point];
@@ -1456,11 +1562,33 @@ export const ANTIQUITY_BATTLE_LINKS: EraLink[] = [
   { lineId: 'adrianople_378_point', eventId: 'adrianople_378', at: 0 },
 ];
 
-export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [mursaPoint, soissons486Point];
+const hormozdgan224Point: EraLine = {
+  id: 'hormozdgan_224_point',
+  name: 'Hormozdgan',
+  from: '0224-04-28',
+  to: '0224-04-28',
+  domain: 'land',
+  mover: 'Sasanian dynasty',
+  summary: 'On 28 April 224 Ardashir I broke the Parthian army of Artabanus at Hormozdgan, a site two accounts place at or near Ram-Hormoz, east of Ahvaz.',
+  waypoints: [{ name: 'Ram-Hormoz', lat: 31.2780254, lng: 49.6020152 }],
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hormozdgan",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/hormozdgan/",
+      "publisher": "Encyclopaedia Iranica"
+    }
+  ],
+};
+
+export const ANTIQUITY_ROUND3_PLACE_LINES: EraLine[] = [mursaPoint, soissons486Point, hormozdgan224Point];
 
 export const ANTIQUITY_ROUND3_PLACE_LINKS: EraLink[] = [
   { lineId: 'mursa_351_point', eventId: 'mursa_351', at: 0 },
   { lineId: 'soissons_486_place', eventId: 'soissons_486', at: 0 },
+  { lineId: 'hormozdgan_224_point', eventId: 'hormozdgan_224', at: 0 },
 ];
 
 const chibi208Point: EraLine = {
@@ -1472,7 +1600,16 @@ const chibi208Point: EraLine = {
   mover: 'China',
   summary: 'In 208 the southern allies defeated Cao Cao at Red Cliffs, also called Chibi.',
   waypoints: [{ name: 'Chibi', lat: 29.72817, lng: 113.8951222 }],
-  sources: redCliffs208.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Red_Cliffs",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20260811073315/https://www.worldhistory.org/Battle_of_Red_Cliffs/",
+      "publisher": "World History Encyclopedia"
+    }
+  ],
 };
 
 const edessa260Place: EraLine = {
@@ -1484,7 +1621,16 @@ const edessa260Place: EraLine = {
   mover: 'Persia',
   summary: 'In 260 Shapur defeated Valerian at Edessa, the city now called Urfa, and took him prisoner.',
   waypoints: [{ name: 'Şanlıurfa', lat: 37.1596239, lng: 38.7919290 }],
-  sources: edessa260.sources,
+  sources: [
+    {
+      "url": "https://web.archive.org/web/20261028053308/https://www.britannica.com/biography/Shapur-I",
+      "publisher": "Britannica"
+    },
+    {
+      "url": "https://www.iranicaonline.org/articles/shapur-i/",
+      "publisher": "Encyclopaedia Iranica"
+    }
+  ],
 };
 
 export const ANTIQUITY_FILL_PLACE_LINES: EraLine[] = [milvianBridge312Point, chibi208Point, edessa260Place];
@@ -1507,7 +1653,16 @@ const catalaunianPlains451Place: EraLine = {
     { name: 'Troyes', lat: 48.2971626, lng: 4.0746257 },
     { name: 'Châlons-en-Champagne', lat: 48.9566218, lng: 4.3628851 },
   ],
-  sources: catalaunianPlains451.sources,
+  sources: [
+    {
+      "url": "https://www.history.com/articles/attila",
+      "publisher": "History.com"
+    },
+    {
+      "url": "https://web.archive.org/web/20150710091646/http://www.britannica.com/event/Battle-of-the-Catalaunian-Plains",
+      "publisher": "Britannica"
+    }
+  ],
 };
 
 export const ANTIQUITY_WIDER_PLACE_LINES: EraLine[] = [jerusalem70Point, catalaunianPlains451Place];
@@ -1527,13 +1682,23 @@ const feiRiver383Place: EraLine = {
   mover: 'Eastern Jin',
   summary: 'In 383 the Eastern Jin defeated Former Qin at the Fei River by the town of Shouchun.',
   waypoints: [{ name: 'Shouchun', lat: 32.5783952, lng: 116.7782332 }],
-  sources: feiRiver383.sources,
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fei_River",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://web.archive.org/web/20251206090314/http://www.chinaknowledge.de/History/Division/personsxiean.html",
+      "publisher": "ChinaKnowledge"
+    }
+  ],
 };
 
 export const ANTIQUITY_ROUND2_PLACE_LINES: EraLine[] = [carthage238Point, strasbourg357Point, feiRiver383Place];
 
 export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
   { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 0 },
+  { lineId: 'carthage_238_place', eventId: 'carthage_238', at: 1 },
   { lineId: 'strasbourg_357_place', eventId: 'strasbourg_357', at: 0 },
   { lineId: 'fei_river_383_place', eventId: 'fei_river_383', at: 0 },
 ];
@@ -1541,13 +1706,26 @@ export const ANTIQUITY_ROUND2_PLACE_LINKS: EraLink[] = [
 const chrysopolis324Place: EraLine = {
   id: 'chrysopolis_324_place',
   name: 'Chrysopolis',
-  from: '0324-09-18',
+  from: '0324',
   to: '0324-09-18',
   domain: 'land',
   mover: 'Roman Empire',
-  summary: 'On 18 September 324 Constantine defeated Licinius at Chrysopolis, the town now called Üsküdar.',
-  waypoints: [{ name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 }],
-  sources: chrysopolis324.sources,
+  summary:
+    "Constantine’s campaign of 324 beat Licinius twice: first near Adrianople, and then on 18 September at Chrysopolis, the town now called Üsküdar.",
+  waypoints: [
+    { name: 'Adrianople', lat: 41.6759327, lng: 26.5587225 },
+    { name: 'Üsküdar', lat: 41.0265498, lng: 29.0151321 },
+  ],
+  sources: [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chrysopolis",
+      "publisher": "Wikipedia"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/constantine-the-great/",
+      "publisher": "Livius"
+    },
+  ],
 };
 
 export const ANTIQUITY_ROUND4_LINES: EraLine[] = [ctesiphonPoint, lugdunum197Point, chrysopolis324Place];
@@ -1555,7 +1733,7 @@ export const ANTIQUITY_ROUND4_LINES: EraLine[] = [ctesiphonPoint, lugdunum197Poi
 export const ANTIQUITY_ROUND4_LINKS: EraLink[] = [
   { lineId: 'ctesiphon_363_point', eventId: 'julian_persia_363', at: 0 },
   { lineId: 'lugdunum_197_place', eventId: 'lugdunum_197', at: 0 },
-  { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 0 },
+  { lineId: 'chrysopolis_324_place', eventId: 'chrysopolis_324', at: 1 },
 ];
 
 export const urNansheUmma: EraEvent = {
@@ -1567,32 +1745,40 @@ export const urNansheUmma: EraEvent = {
   fronts: ['asia'],
   countries: ['Lagash', 'Umma'],
   figures: ['ur_nanshe'],
-  note: 'One account says he reigned circa 2500–2450 BCE and calls the border conflict the earliest well-documented war between states. It also places that conflict in the Early Dynastic III period, 2600–2350 BCE. The other dates the age that begins with him to about 2475 or about 2470, each with a margin of 30 years, and writes his name Urnanshe. One calls Pabilgagaltuku the ruler of Umma, and the other the governor. No single reign-year is printed by both, so none is given in the account of the war. The year used here is 2600 BCE, the opening of that Early Dynastic period.',
+  note: "Sallaberger and Schrakamp place Presargonic Lagash and Umma near 2470 or 2475, each with a margin of about thirty years, beside a survey date of about 2500–2450 for Ur-Nanshe. The year 2600 used here only opens Early Dynastic III (2600–2350). His inscriptions record victories over Umma and Ur and the capture of Pabilgagaltuku. Selz notes that a sign read as the Ummaite name Ush might instead be read as a word for a man, a hostile pun rather than a secure personal name in a later phase of the same feud.",
   mapNote: 'Girsu was the city of the Lagash rulers whose inscriptions record Ur-Nanshe’s victory over Umma.',
   levels: {
     primary: {
-      cause: 'Ur-Nanshe ruled Lagash and went to war with the neighbouring city of Umma. His own inscription records the fight.',
-      what: 'That inscription says he defeated Umma and captured Pabilgagaltuku, the man who led the city. He also fought Ur.',
-      consequence: 'Lagash kept a written victory, and Umma’s leader was taken. Later rulers of the two cities were still in arms.',
+      cause: "Ur-Nanshe held Lagash and sent fighters against nearby Umma over their shared border land. His lines also record a clash with Ur.",
+      what: "That writing says Lagash won the fight, and that Umma’s leader, Pabilgagaltuku, was seized and taken away.",
+      consequence: "Lagash kept a record of the win, yet the quarrel did not stop, and later rulers of the two cities were still at war.",
     },
     secondary: {
-      cause: 'An inscription of Ur-Nanshe, ruler of Lagash, tells of a war he waged against Umma and against Ur. One telling calls the long quarrel between those cities the earliest war of states that is well documented, and it places his reign inside that quarrel. The other telling uses the same inscription to show that Lagash and Umma had become enemies. The cause kept here is the war the inscription itself records.',
-      what: 'Ur-Nanshe defeated Umma, and Pabilgagaltuku was captured. One telling calls Pabilgagaltuku the ruler of Umma. The other calls him the governor. The name, the city, and the capture are shared. A fight with Ur is named in the same inscription. Troop numbers are not given. The course both tellings support is a Lagash victory over Umma and the seizure of the man who led it.',
-      consequence: 'The inscription leaves a Lagash success and a captured leader of Umma. One telling then follows later kings through generations of fighting on the same border. The other reads the text as evidence that the two cities stood on opposite sides. A single calendar year for the reign is not printed alike, so none is adopted. What remains is the recorded victory and a quarrel that outlasted Ur-Nanshe.',
+      cause: "Early Dynastic Sumer was a patchwork of temple-states, and the fertile strip between Girsu’s territory and Umma was worth repeated campaigns. Urnanshe, whose royal texts are the first substantial ones from that house, states that he marched on Umma and on Ur. Those lines are the witness for the opening blow of a struggle that outlasted his own reign.",
+      what: "The Girsu boast lists victories in battle and the capture of Pabilgagaltuku, named as the enemy ruler. No tally of the dead is offered, and no answering tablet from the defeated town survives. What the wording establishes is a named captive and two hostile cities, Ur as well as Umma, not a mapped route or a counted host.",
+      consequence: "The trophy did not close the frontier. Later princes of the same house, among them Eannatum and Enmetena, still met Umma in arms, until Lugalzagesi reversed the result and broke the older power. Urnanshe’s success is the first documented stroke of a long interstate feud, not its conclusion.",
     },
     university: {
-      cause: 'Ur-Nanshe is the Lagash ruler whose inscription states that he made war on Umma and on Ur. A history of the border quarrel calls him the first Lagash ruler with a substantial set of royal inscriptions, and it sets his reign inside a conflict that account calls the earliest well-documented war between states. A chronology of third-millennium rulers quotes the same inscription and treats it as proof that Umma and Lagash were adversaries, at the opening of a line of governors that can be followed. Those two framings are wider than the sentence on the stone. The cause is the war that sentence records.',
-      what: 'The stone says Ur-Nanshe defeated Umma and seized Pabilgagaltuku. A narrative history styles Pabilgagaltuku the ruler of Umma. The chronology styles him the governor. Neither title is copied as the only one. Both pages name the man, the city, and the capture, and both add a campaign against Ur. No strength, no casualty list, and no day are printed together. The action they describe in common is the defeat of Umma and the taking of its leader, written down by the victor.',
-      consequence: 'Victory and the capture are what the inscription was cut to preserve. The history of the quarrel carries the story forward through later Lagash and Umma rulers who fought again over the border land. The chronology uses the text to mark a political break with an older league of cities, and it dates the age by a margin of decades rather than by one year. Because those dates do not match the reign printed in the history, no year is stated. The result that stands is a written Lagash victory over Umma, with its leader taken, and a dispute that continued.',
+      cause: "Walther Sallaberger and Ingo Schrakamp, editing the ARCANE volume on third-millennium Mesopotamia, refuse Urnanshe a single accession year. Their tables set the Presargonic stewards of Girsu and the neighbour polity near 2470, plus or minus about thirty years, or on a parallel column near 2475. A round figure of 2600 merely opens an archaeological bracket running to 2350, a shelf on which surveys hang the whole quarrel. Treating that round figure as the season of the campaign would invent a precision the tablets withhold.",
+      what: "The Munich chronology quotes a Girsu inscription in which the ruler goes against Ur and against Umma. A wider retelling adds the seizure of a man called Pabilgagaltuku and styles him the enemy’s ruler, where the technical literature can say governor. Either label is an ensi, a city steward rather than a later imperial monarch, so the dispute is about rank-words as well as about the prisoner. No muster and no butcher’s bill accompany the boast. Stones of this age advertise piety and triumph, and they rarely admit a reverse.",
+      consequence: "Nothing in the regnal tables suggests the march-lands then stayed quiet. The ARCANE span allotted to this Lagash line beside its rival covers on the order of a hundred and seventy-five years, long enough for several houses to inherit the same grievance. Later princes still commissioned monuments about the boundary channels, and the rival city eventually produced the conqueror who sacked Girsu’s partner. Read against that duration, the early trophy is an opening claim over irrigated fields, not a peace.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
     {
-      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
-      publisher: 'Brepols',
+      url: "https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf",
+      publisher: "Brepols",
     },
   ],
+  story: {
+    cause: "Ur-Nanshe’s men walked out of Lagash. They headed for Umma.",
+    what: "Clay tells how his fighters seized Umma’s chief. A second clash hit Ur.",
+    consequence: "Umma’s chief stayed a prisoner. The towns kept quarrelling afterwards.",
+  },
 };
 
 export const urNanshe: EraFigure = {
@@ -1607,7 +1793,13 @@ export const urNanshe: EraFigure = {
     secondary: 'Ur-Nanshe ruled Lagash and left an inscription about a war with Umma and with Ur. He defeated Umma and captured Pabilgagaltuku. One account calls that captive the ruler of Umma, and it places the reign inside the earliest well-documented war between states. The other calls him the governor and reads the text as proof the two cities were enemies. The life they share is the ruler who won that written victory.',
     university: 'Ur-Nanshe is the Lagash ruler whose own inscription states a war against Umma and Ur, the defeat of Umma, and the capture of Pabilgagaltuku. A history of the border conflict calls him the first of his line with a large set of royal inscriptions and sets the reign inside what it calls the earliest well-documented war between states. A chronological study quotes the inscription, styles the captive the governor of Umma, and treats the text as evidence that Lagash and Umma had turned against each other at the start of a traceable line of rulers. The spelling without a hyphen appears in that study. No reign-year is printed by both, so none is given. The life is his rule at Lagash and the victory the inscription records.',
   },
-  sources: urNansheUmma.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
 };
 
 export const eannatumUmma: EraEvent = {
@@ -1619,24 +1811,54 @@ export const eannatumUmma: EraEvent = {
   fronts: ['asia'],
   countries: ['Lagash', 'Umma'],
   figures: ['eannatum'],
-  note: 'One account dates the Early Dynastic IIIb period of the stele to 2600–2350 BCE, and also says the stone was created about 2475 BCE and commissioned around 2460 BCE. A life of the king says about 2450 BCE. Another account dates Early Dynastic III to 2600–2350 BCE, captions a battle scene about 2600 BCE, and calls a war of Sumer and Elam about 2700 BCE the first war on record. A catalogue dates the stele’s period about 2500–2340 BCE. The year used here is 2600 BCE, the opening of the period two accounts share. The mound is Tello in one account and Telloh in another. Both say that mound is ancient Girsu.',
+  note: "The Louvre fragments are dated about 2475 BCE and said to have been commissioned by Eannatum around 2460, while Joshua J. Mark’s survey of Mesopotamian warfare captions the stele about 2600 BCE inside Early Dynastic III (2600–2350). The year used here is that shared opening. The inscription concerns Gu-Edin. Mark names the defeated king as Ush of Umma. Ernest de Sarzec recovered the pieces at Tello, ancient Girsu, about 1883.",
   mapNote: 'Girsu is the city where the stele was found. One account calls the mound Tello, and another calls it Telloh.',
   levels: {
     primary: {
-      cause: 'Eannatum, king of Lagash, fought Ush, king of the neighbouring city of Umma.',
-      what: 'Eannatum defeated Ush. The victory was carved on the Stele of the Vultures, a monument of that war.',
-      consequence: 'Lagash set the victory in stone at Girsu. The stele is the earliest known monument of a war.',
+      cause: "Eannatum, ruler of Lagash, fought the neighbouring city of Umma over a stretch of good farmland lying between the two states.",
+      what: "He won the battle, and the triumph was cut into a tall limestone monument later called the Stele of the Vultures.",
+      consequence: "The stone, set up at Girsu, is the oldest known monument made to celebrate a victory in war, and it names the god Ningirsu.",
     },
     secondary: {
-      cause: 'Eannatum was king of Lagash, and Ush was king of Umma, the city next to his. A limestone stele, called the Stele of the Vultures, was commissioned to celebrate Eannatum’s victory in their war. One account sets the monument in the Early Dynastic IIIb period. Another sets it in Early Dynastic III and describes Ush entering Lagash land after a boundary stone was moved. The cause is that war between the two kings.',
-      what: 'Eannatum won, and the stele shows him leading soldiers over the fallen men of Umma. Vultures give the stone its name. One account calls it the earliest known war monument and says the fragments were found at Tello, ancient Girsu. The other calls it the first monument to a military victory and says it survives in pieces in the Louvre. The shared course is Eannatum’s defeat of Ush, carved on that stele.',
-      consequence: 'The victory of Lagash was published on stone and set up for display. One account reads the relief as history on one face and a god with a net of captives on the other. The other stresses that the war was waged in the name of the cities’ gods. A claim that this was the first war of all is not shared, so it is not made. The result they share is a carved Lagash victory over Umma.',
+      cause: "Gu-Edin, the agricultural tract both houses coveted, was already an old grievance when the ensi Eannatum took the field. He presented the campaign as Ningirsu’s justice, the city god acting through his beloved prince, rather than as a private grab of earth. In the Early Dynastic IIIb world such irrigated ground was reason enough for a pitched encounter.",
+      what: "Helmeted spearmen advance in ranks, a chariot carries the prince, and vultures lift the heads of the slain. Across the surviving fragments the cuneiform says the beloved of Ningirsu triumphed over Umma. The beaten ruler is named Ush. Only seven pieces remain of a slab once carved as a single block, now in the Louvre after recovery at Tello.",
+      consequence: "Ernest de Sarzec found the fragments at ancient Girsu about 1883. Public stone fixed the memory of the encounter even though the rival city was not finished as a power. Later princes would meet the same neighbour again. What this reign added was a picture joined to a long inscription of the god’s verdict.",
     },
     university: {
-      cause: 'The Stele of the Vultures was raised for a war between Eannatum, king of Lagash, and Ush, king of Umma. A museum account says the stone celebrates Eannatum’s victory over that neighbouring state, and that the mound where related work was dug is Telloh, whose ancient name was Girsu. A second account dates the monument to Early Dynastic III, from 2600 to 2350 BCE, and says Ush had crossed onto Lagash territory. A third calls the same span Early Dynastic IIIb and the same years. The quarrel they all describe is Eannatum’s war with Umma.',
-      what: 'Eannatum triumphed, and the stele was the record. Soldiers, fallen enemies, and the vultures that feed on the dead are what the battle face shows, and the king’s name is written by his head. One account calls the work the earliest known war monument and the find-spot Tello, that is Girsu. Another calls it the first monument raised for a military victory and notes that only fragments remain, now in the Louvre. The fighting both recount is his defeat of Ush of Umma.',
-      consequence: 'Lagash made the success permanent by carving and erecting the stele at Girsu. One account separates a historical face from a face on which a god holds a net of naked captives. Another explains the war as a struggle of patron gods, with the kings as their agents, and it names an older conflict of Sumer and Elam that it alone calls the first war on record. That older claim is not repeated. Years offered for the stele also fail to agree, so none is narrated. The shared result is the monument of Eannatum’s victory over Umma.',
+      cause: "Dating the limestone victory stone is a problem of brackets, not of a witnessed day. One placement puts the carving near 2475 and the commission near 2460. Another hangs the same object on a caption of about 2600, simply the start of Early Dynastic III, whose close is 2350. Both sit inside that archaeological shelf. To print 2600 as the morning of the fight would confuse the opening of a period with a regnal season the fragments do not number.",
+      what: "Of roughly 840 original lines, about 350 are complete and 130 partly preserved, written in Sumerian cuneiform that runs from face to face. The prince calls himself ensi and beloved of the warrior god, and he locates the quarrel on Gu-Edin. Art-historical description stresses ordered imperial files trampling a broken enemy, with carrion birds filling the negative space. A military survey of early Sumer identifies the opposing prince as Ush. The Louvre holds the pieces under the numbers AO 16 IO9, AO 50, AO 2246 and AO 2348, registered as CDLI P222399.",
+      consequence: "The monument is the earliest victory stone tied to a named interstate war in Sumer, and it taught later kings how to bind a battlefield to a god’s command. It did not end the water-and-field dispute. Subsequent Lagashite rulers still fought Umma, which shows that monumental rhetoric could outlive the political settlement it pretended to seal. The mound of discovery is Tello, ancient Girsu, in Dhi Qar. That find-spot is the city of erection, not a second battlefield.",
     },
+  },
+  sources: [
+    {
+      url: "https://en.wikipedia.org/wiki/Stele_of_the_Vultures",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/20261104223911/https://www.worldhistory.org/Mesopotamian_Warfare/",
+      publisher: "World History Encyclopedia",
+    },
+  ],
+  story: {
+    cause: "Brave Eannatum left Lagash to face Ush. Ush’s people lived at Umma.",
+    what: "Eannatum’s side won. Artists chipped the tale onto a pillar showing birds.",
+    consequence: "They stood that pillar at Girsu. Children still learn it as the first battle picture.",
+  },
+};
+
+export const eannatum: EraFigure = {
+  id: 'eannatum',
+  name: 'Eannatum',
+  role: 'King of Lagash',
+  country: 'Lagash',
+  allegiance: 'Lagash',
+  note: 'One chronology writes Eanatum. The stele is dated about 2475 BCE, about 2460 BCE, and about 2450 BCE in a single account’s own lines, and a catalogue gives the period as about 2500–2340 BCE. The life uses no one of those years.',
+  story: "Lagash’s ruler beat Umma’s Ush. Stone vultures record that triumph.",
+  bio: {
+    primary: 'Eannatum was king of Lagash. He defeated Ush, king of Umma, and the victory was carved on the Stele of the Vultures.',
+    secondary: 'Eannatum, king of Lagash, defeated Ush, king of Umma. The Stele of the Vultures was set up to celebrate that victory, and its fragments were found at Girsu. One account calls the stone the earliest known war monument. Another calls it the first monument to a military victory and says Ush had entered Lagash land. A museum account names him king and the neighbouring state Umma. The man they share is the king who won and had the stele carved.',
+    university: 'Eannatum was the king of Lagash who defeated Ush of Umma and had the victory cut on the Stele of the Vultures. One account places the work in Early Dynastic IIIb, calls it the earliest known war monument, and says the pieces were found at Tello, ancient Girsu, and are now in the Louvre. Another dates Early Dynastic III to the same broad span, calls the stone the first monument of a military victory, and shows the king leading troops over Umma’s dead. A museum notice says the stele celebrates his victory over the neighbouring state, and that the mound of Telloh was ancient Girsu. Single years given for the carving do not agree, so the life does not choose one. What the pages share is his kingship, the defeat of Ush, and the stele.',
   },
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Stele_of_the_Vultures', publisher: 'Wikipedia' },
@@ -1651,21 +1873,6 @@ export const eannatumUmma: EraEvent = {
   ],
 };
 
-export const eannatum: EraFigure = {
-  id: 'eannatum',
-  name: 'Eannatum',
-  role: 'King of Lagash',
-  country: 'Lagash',
-  allegiance: 'Lagash',
-  note: 'One chronology writes Eanatum. The stele is dated about 2475 BCE, about 2460 BCE, and about 2450 BCE in a single account’s own lines, and a catalogue gives the period as about 2500–2340 BCE. The life uses no one of those years.',
-  bio: {
-    primary: 'Eannatum was king of Lagash. He defeated Ush, king of Umma, and the victory was carved on the Stele of the Vultures.',
-    secondary: 'Eannatum, king of Lagash, defeated Ush, king of Umma. The Stele of the Vultures was set up to celebrate that victory, and its fragments were found at Girsu. One account calls the stone the earliest known war monument. Another calls it the first monument to a military victory and says Ush had entered Lagash land. A museum account names him king and the neighbouring state Umma. The man they share is the king who won and had the stele carved.',
-    university: 'Eannatum was the king of Lagash who defeated Ush of Umma and had the victory cut on the Stele of the Vultures. One account places the work in Early Dynastic IIIb, calls it the earliest known war monument, and says the pieces were found at Tello, ancient Girsu, and are now in the Louvre. Another dates Early Dynastic III to the same broad span, calls the stone the first monument of a military victory, and shows the king leading troops over Umma’s dead. A museum notice says the stele celebrates his victory over the neighbouring state, and that the mound of Telloh was ancient Girsu. Single years given for the carving do not agree, so the life does not choose one. What the pages share is his kingship, the defeat of Ush, and the stele.',
-  },
-  sources: eannatumUmma.sources,
-};
-
 export const megiddoThutmose: EraEvent = {
   id: 'megiddo_thutmose',
   date: '-1479',
@@ -1675,32 +1882,40 @@ export const megiddoThutmose: EraEvent = {
   fronts: ['anatolia_and_levant'],
   countries: ['Egypt', 'Canaan'],
   figures: ['thutmose_iii'],
-  note: 'One account calls this the first battle recorded in reliable detail and says the city was besieged for seven months. It mentions 16 April 1457 BCE, and also 1482 BCE and 1479 BCE. Another page of that account gives 9 May 1457 BCE. The life of the king says the siege lasted eight months and gives no year for the battle. Both say his reign began in 1479. One dates his death to 1426 BCE and the other to 1425 BCE. The year used here is 1479 BCE, the start of the reign both give. The year of the fighting is not stated in the account of the battle.',
+  note: "The Wikipedia battle page dates Megiddo to 16 April 1457 BC, calls it the first battle recorded in relatively reliable detail, and cites modern estimates near 10,800 and 10,700 men plus older casualty figures. Encyclopaedia Britannica dates Thutmose III’s reign to 1479–1426 BC, describes the march by Gaza and Yahmai, the surprise through a mountain defile, and a siege of eight months. The year kept for the event is 1479 BC, the reign’s opening, because the fighting year is not shared.",
   mapNote: 'Megiddo is the town in Israel beside the Carmel ridge, where Thutmose III met an encamped enemy and afterwards took the city.',
   levels: {
     primary: {
-      cause: 'Thutmose III, king of Egypt, led his army against enemies who were camped at Megiddo.',
-      what: 'He surprised them, won the battle, and then besieged the city. The campaign was written down in detail.',
-      consequence: 'Egypt defeated the force at Megiddo and afterwards took the city from those who held it.',
+      cause: "Pharaoh Thutmose III marched from Egypt because Canaanite vassals, headed by Kadesh, had gathered in rebellion at Megiddo.",
+      what: "Choosing a narrow upland track nobody expected, he surprised their camp and broke the coalition on the field.",
+      consequence: "Field victory was not the end. The town itself surrendered only when a long blockade had starved the holdouts.",
     },
     secondary: {
-      cause: 'Thutmose III was king of Egypt when he took the field against a force gathered at Megiddo. One account calls that force a coalition of Canaanite vassals led by the king of Kadesh. The other says the enemy was encamped at Megiddo, northeast of Carmel, and that the king chose a narrow pass over the mountain in order to surprise them. The cause they share is his march on that camp.',
-      what: 'The surprise approach succeeded and the enemy was defeated. Megiddo was then besieged and taken. One account says the siege lasted seven months and that the king of Kadesh escaped. The other says eight months and does not name that escape. One calls this the first battle written up in reliable detail, from annals on a temple wall at Karnak. The other says the first campaign is recorded in some detail on those walls. The shared course is the victory and the taking of the city.',
-      consequence: 'Egypt held the field and the city. One account adds prisoners and spoil taken home, and it offers more than one year for the day of the battle. The other gives no year for the fighting and goes on to later campaigns that are told more briefly. Because the day, the year, and the length of the siege are not printed alike, they are left out. What both leave standing is an Egyptian victory at Megiddo and the capture of the city.',
+      cause: "Walls he later raised at Karnak narrate the opening Levantine season: Gaza first, then Yahmai below the Carmel ridge, then a council of war. Megiddo stood northeast of that ridge, some eighteen miles from present-day Haifa.",
+      what: "Rejecting the obvious approaches, the column filed through a defile. Forces of the prince of the town, with the ruler of Kadesh, were routed before the ramparts. The gamble on that mountain path is what the Karnak text celebrates as the king’s own choice.",
+      consequence: "Rout on the plain still left a fortress. The place was occupied after eight months of blockade, and the southern Levant passed more firmly under Egyptian imperial control. Captives from the fallen town enlarged the pharaoh’s hold on Canaan.",
     },
     university: {
-      cause: 'Thutmose III, king of Egypt, opened a campaign whose first object was an enemy encamped at Megiddo. A battle narrative calls the opponents a coalition of Canaanite vassal states under the king of Kadesh, and it says every detail comes from Egyptian writings, above all the hieroglyphs in the Hall of Annals at Karnak. A life of the king says he marched by way of Gaza to a point south of the Carmel range, held a council, and chose the unexpected route, a narrow defile, so as to surprise the camp northeast of Carmel. The coalition’s membership and the council are not in both. The cause is the decision to strike that camp.',
-      what: 'The unexpected road worked. The enemy was beaten, and Megiddo fell after a siege. The battle narrative says the siege ran seven months, that the king of Kadesh got away, and that this is the first battle preserved in relatively reliable detail. The royal life says the siege ran eight months and that later campaigns are told more briefly. Those lengths do not match. Years printed for the fighting also fail to match, and the life of the king gives none, so no year of the battle is stated. The action both describe is the defeat outside Megiddo and the taking of the city.',
-      consequence: 'The Egyptian army won, and the city was taken. The battle narrative goes on to prisoners, a moat, and a wooden palisade, and it treats the written detail as a landmark in military record-keeping. The life moves on to Phoenician ports and to Kadesh in a later year of the reign, and it does not repeat the palisade or the prisoner count. Those extras stay aside. No shared year for the fighting can be taken from the clash of dates, so the day is not dated. The result they share is Thutmose’s victory at Megiddo and the fall of the city.',
+      cause: "Historians treat the engagement as the earliest battle narrated with relatively trustworthy operational detail. The enemy is described as a rebellious league of Canaanite vassals, and the wider roll sometimes adds Hurrians and Mitanni beside Kadesh and the prince of Megiddo. A calendar date of 16 April 1457 BC is attached to the fighting, while the king’s life is reckoned from 1479 to 1426 BC, so the year of the clash and the year of accession are not the same figure. Donald Redford’s modern estimates put the hosts near 10,800 and 10,700.",
+      what: "The annals dwell on decision: a council, then the least expected route, a narrow defile over the mountain. Surprise worked. Older summations, including Harold Hayden Nelson’s 1913 count, speak of 4,000 killed and 1,000 wounded among the Egyptians, and of 8,300 killed with 3,400 captured among the defenders. John Keegan repeated the defender’s death figure. None of these totals is a contemporary muster roll preserved from the battle itself.",
+      consequence: "Eight months of siege separate the battlefield success from the fall of the town, after which territorial expansion of the Egyptian empire is claimed. The reign’s death-date is given as 1426 BC in the biographical notice, and the low chronology elsewhere ends the same king on 11 March 1425 BC. Megiddo therefore sits inside a long military monarchy whose first Levantine season became the set-piece, while later years carried the war as far as the Euphrates.",
     },
   },
   sources: [
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)', publisher: 'Wikipedia' },
     {
-      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III',
-      publisher: 'Britannica',
+      url: "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)",
+      publisher: "Wikipedia",
+    },
+    {
+      url: "https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III",
+      publisher: "Encyclopaedia Britannica",
     },
   ],
+  story: {
+    cause: "Enemy tents sat waiting outside a strong walled town.",
+    what: "Rushing fighters scattered the camp, then locked the gates.",
+    consequence: "The walled town opened its gates. Its old holders left.",
+  },
 };
 
 export const thutmoseIii: EraFigure = {
@@ -1710,12 +1925,19 @@ export const thutmoseIii: EraFigure = {
   country: 'Egypt',
   allegiance: 'Egypt',
   note: 'Both accounts open his reign in 1479. One dates his death to 1425 BCE and the other to 1426 BCE. The siege of Megiddo is seven months in one account and eight in the other.',
+  story: 'Egypt’s king broke the camp at Megiddo. He then captured the town.',
   bio: {
     primary: 'Thutmose III was king of Egypt. He defeated an enemy camped at Megiddo and afterwards took the city.',
     secondary: 'Thutmose III ruled Egypt and led the army that fought at Megiddo. He surprised the enemy, won, and took the city after a siege. One account calls the campaign the first battle recorded in reliable detail. The other says the first campaign is written in some detail on the temple walls at Karnak, and that Megiddo lies northeast of Carmel. Both say his reign began in 1479. The life they share is that king and that victory.',
     university: 'Thutmose III was the Egyptian king who marched on Megiddo, defeated the enemy there, and took the city after a siege. A battle narrative calls the opponents Canaanite vassals under the king of Kadesh and treats the Karnak annals as an unusually full record. A life of the king says the approach was a narrow mountain defile chosen to surprise a camp northeast of Carmel, and that later campaigns are told more briefly. Both place the start of his reign in 1479. The year of his death is not the same in the two accounts, so it is omitted. The length of the siege is not the same either, so it is omitted. The life is his kingship from 1479 and the Megiddo victory written up at Karnak.',
   },
-  sources: megiddoThutmose.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const urNansheUmmaPlace: EraLine = {
@@ -1727,7 +1949,13 @@ const urNansheUmmaPlace: EraLine = {
   mover: 'Lagash',
   summary: 'Ur-Nanshe of Lagash defeated Umma and captured Pabilgagaltuku, and the victory was written in his inscription.',
   waypoints: [{ name: 'Girsu', lat: 31.5635632, lng: 46.1771150 }],
-  sources: urNansheUmma.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Umma%E2%80%93Lagash_war', publisher: 'Wikipedia' },
+    {
+      url: 'https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/wasa_schrakamp_2015_arcane1.pdf',
+      publisher: 'Brepols',
+    },
+  ],
 };
 
 const eannatumUmmaPlace: EraLine = {
@@ -1739,7 +1967,17 @@ const eannatumUmmaPlace: EraLine = {
   mover: 'Lagash',
   summary: 'Eannatum of Lagash defeated Ush of Umma, and the victory was carved on the Stele of the Vultures at Girsu.',
   waypoints: [{ name: 'Girsu', lat: 31.5635632, lng: 46.1771150 }],
-  sources: eannatumUmma.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Stele_of_the_Vultures', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/20261104223911/https://www.worldhistory.org/Mesopotamian_Warfare/',
+      publisher: 'World History Encyclopedia',
+    },
+    {
+      url: 'https://web.archive.org/web/20260906164545/https://www.britannica.com/place/Lagash',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 const megiddoThutmosePlace: EraLine = {
@@ -1751,7 +1989,13 @@ const megiddoThutmosePlace: EraLine = {
   mover: 'Egypt',
   summary: 'Thutmose III defeated the enemy encamped at Megiddo and afterwards took the city.',
   waypoints: [{ name: 'Megiddo', lat: 32.5786915, lng: 35.1806937 }],
-  sources: megiddoThutmose.sources,
+  sources: [
+    { url: 'https://en.wikipedia.org/wiki/Battle_of_Megiddo_(15th_century_BC)', publisher: 'Wikipedia' },
+    {
+      url: 'https://web.archive.org/web/2020/https://www.britannica.com/biography/Thutmose-III',
+      publisher: 'Britannica',
+    },
+  ],
 };
 
 export const ANTIQUITY_EARLIEST_LINES: EraLine[] = [urNansheUmmaPlace, eannatumUmmaPlace, megiddoThutmosePlace];

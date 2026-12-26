@@ -19,7 +19,7 @@ export function flattenPeriod(period: Pick<EraPeriod, 'episodes'>): FlatEraConte
     for (const line of episode.lines) lines.set(line.id, line);
     for (const figure of episode.figures) figures.set(figure.id, figure);
     for (const link of episode.links) {
-      const key = `${link.lineId}\0${link.eventId}`;
+      const key = `${link.lineId}\0${link.eventId}\0${link.at}`;
       if (linkKeys.has(key)) continue;
       linkKeys.add(key);
       links.push(link);
@@ -44,7 +44,7 @@ export function mergeFlatContent(...parts: FlatEraContent[]): FlatEraContent {
     for (const line of part.lines) lines.set(line.id, line);
     for (const figure of part.figures) figures.set(figure.id, figure);
     for (const link of part.links) {
-      const key = `${link.lineId}\0${link.eventId}`;
+      const key = `${link.lineId}\0${link.eventId}\0${link.at}`;
       if (linkKeys.has(key)) continue;
       linkKeys.add(key);
       links.push(link);

@@ -9,6 +9,7 @@
       "country": "France",
       "allegiance": "France",
       "note": "One account says he was born in Corsica in 1769 and gives his life as 1769 to 1821. Another gives the day of his death as 5 May 1821, and also says May 1821, and does not give a birth year.",
+      "story": "Banishment ended in March 1815. He took his countrymen over the Sambre. Waterloo on the 18th undid him.",
       "bio": {
         "primary": "Napoleon returned from exile in March 1815, led the French across the Sambre, and was defeated at Waterloo on 18 June.",
         "secondary": "Napoleon left Elba and was in Paris in March 1815. He then led the French army across the Sambre at Charleroi, defeated the Prussians at Ligny, and attacked Wellington at Waterloo on 18 June. The Prussian arrival helped to break his army. He died in 1821, in exile on St Helena.",
@@ -100,6 +101,7 @@
       "country": "Britain",
       "allegiance": "Anglo-allied army",
       "note": "One account gives his life as 1769 to 1852.",
+      "story": "He directed the coalition host in the Low Countries. Quatre Bras stayed his on 16 June 1815. Waterloo came on the 18th.",
       "bio": {
         "primary": "The Duke of Wellington commanded the allied army in the Netherlands, held Quatre Bras on 16 June 1815, and fought at Waterloo on 18 June.",
         "secondary": "Wellington’s army met Marshal Ney at the Quatre Bras crossroads on 16 June and held its ground. After the Prussian defeat at Ligny he fell back, and on 18 June he stood near Waterloo until the Prussians arrived and the French were defeated.",
@@ -178,6 +180,7 @@
       "country": "Prussia",
       "allegiance": "Prussia",
       "note": "One account gives his life as 1742 to 1819, and styles him Prince of Wahlstadt.",
+      "story": "Prussia’s commander lost at Ligny on the 16th in 1815. The 18th found him at Waterloo.",
       "bio": {
         "primary": "Field Marshal Blücher commanded the Prussians at Ligny, where they were defeated on 16 June 1815, and he was with them at Waterloo on 18 June.",
         "secondary": "Blücher’s army was beaten at Ligny on 16 June and retreated towards Wavre. On 18 June he and the Prussians reached Waterloo, and their arrival turned the battle against Napoleon.",

@@ -96,7 +96,12 @@
           "topic": "French strength at the frontier",
           "range": "128,000 on two accounts; the encyclopaedia strength line also prints 124,000 to 126,000"
         }
-      ]
+      ],
+      "story": {
+        "cause": "Napoleon came home from exile. He struck while the two camps had not yet joined up.",
+        "what": "French soldiers crossed a river at Charleroi. They placed themselves between Wellington and the Prussians.",
+        "consequence": "The camps were still separated. Next day each camp fought those soldiers alone."
+      }
     },
     {
       "id": "battle_of_ligny",
@@ -172,7 +177,12 @@
           "range": "Prussian losses over 20,000; French losses about half that",
           "single_family": true
         }
-      ]
+      ],
+      "story": {
+        "cause": "Napoleon meant to beat Blücher straight away. He did not want the Prussians meeting Wellington.",
+        "what": "His biggest force beat the Prussians at Ligny. He drove them into flight.",
+        "consequence": "The Prussians fell away from Ligny. On the next day Wellington drew back towards Waterloo."
+      }
     },
     {
       "id": "battle_of_quatre_bras",
@@ -192,69 +202,32 @@
         "duke_of_wellington",
         "napoleon_bonaparte"
       ],
-      "note": "",
+      "note": "The campaign narrative dates 16 June 1815 as the day Marshal Ney, with the French left wing, held Wellington at Quatre Bras while Napoleon defeated Blücher at Ligny, after the French had crossed the Sambre at Charleroi on 15 June. The National Army Museum says that on the same day Wellington beat off a separate French attack on the crossroads at Quatre Bras, that the Prussians lost over 20,000 men at Ligny, and that Wellington then had to retreat or be outflanked. It also records a French corps marching between Ligny and Quatre Bras and striking neither.",
       "levels": {
         "primary": {
-          "cause": "Marshal Ney led the French against the crossroads at Quatre Bras while Napoleon fought the Prussians at Ligny.",
-          "what": "On 16 June 1815 Wellington’s army held the crossroads, and Ney’s attack did not take them.",
-          "consequence": "Wellington still held Quatre Bras when the day ended, and on 17 June his army fell back towards Waterloo."
+          "cause": "The French emperor wanted to strike two enemy armies before they could join. He sent one wing against a road junction while he himself fought the Prussians nearby.",
+          "what": "On 16 June 1815 the attack at that junction was held off. The allied commander kept the crossing until night, even though the Prussian battle the same day went badly.",
+          "consequence": "The crossing was still in allied hands at dusk. Next day that army had to fall back, because a Prussian defeat had left its flank open, and it marched toward the ridge where the campaign would be decided."
         },
         "secondary": {
-          "cause": "Ney commanded the French left. His part on 16 June was the crossroads at Quatre Bras, while Napoleon fought Blücher at Ligny.",
-          "what": "On 16 June 1815 Wellington’s army held Quatre Bras against Ney. D’Erlon’s corps marched between that field and Ligny and fought in neither battle.",
-          "consequence": "The crossroads remained with Wellington that evening. The defeat of the Prussians at Ligny still sent his army back towards Waterloo on 17 June."
+          "cause": "Hostilities opened on 15 June when French troops drove in Prussian outposts and crossed the Sambre at Charleroi, slipping between Wellington’s cantonments to the west and Blücher’s to the east. Napoleon’s hope was to beat each coalition army separately. Marshal Ney took the left wing toward the crossroads of Quatre Bras while the emperor moved against the Prussians at Ligny.",
+          "what": "On 16 June Ney’s wing fought Wellington’s Anglo-allied force at Quatre Bras and did not carry the crossroads. The same afternoon Napoleon defeated Blücher at Ligny. The Prussians lost over 20,000 men there, and French casualties were about half that number. Poor staff work sent an entire French corps marching back and forth between the two fields, so it struck neither.",
+          "consequence": "Wellington still held Quatre Bras at nightfall, yet Ligny forced him to retreat or risk being outflanked. On 17 June Napoleon left Grouchy with the right wing to chase the Prussians and took the reserve after Wellington, who fell back toward Brussels and the village of Waterloo."
         },
         "university": {
-          "cause": "Quatre Bras and Ligny were fought on the same afternoon, and D’Erlon’s corps spent the day between them.",
-          "what": "One account calls Quatre Bras a tactical victory for Wellington. Another says neither army was forced from the field. Both have Ney fail to take the crossroads.",
-          "consequence": "Holding the crossroads did not let Wellington stay. On 17 June he fell back towards the ridge near Waterloo."
+          "cause": "The Hundred Days began when Napoleon left exile in March 1815 and chose the offensive, hoping a quick blow would tear the coalition apart. Two hosts were gathering in the Netherlands: Blücher’s Prussians and Wellington’s mix of British, Dutch, Belgian, Hanoverian, and Brunswick regiments. Together they outnumbered the French. The emperor’s only realistic design was to keep them from uniting. Ney’s wing was the instrument for fixing the duke, while the main body struck the Prussians. Officers leaving the Duchess of Richmond’s ball that night rode straight into this gamble.",
+          "what": "Quatre Bras was a holding fight with strategic bite. Ney pinned the Anglo-allied front while Ligny drove the Prussians into retreat. The unused corps, tramping between the battlefields, is the episode staff colleges still cite: a large body present in the theatre and absent from both combats. That waste helped the Prussian host survive as an army rather than dissolve. A local success at the junction therefore sat inside an operational gain for the attacker, the separation of the two coalition hosts, which is why the day can be read as a French success even though the crossroads was not lost.",
+          "consequence": "The junction bought Wellington a night, not a campaign. Because the Prussians had been beaten, he had to give ground on 17 June or be taken in flank. The retreat toward Waterloo kept him within reach of Blücher, who fell back north rather than due east and stayed in contact. The plan to finish each enemy in turn was already leaking. Grouchy’s detachment to pursue the Prussians would matter on the 18th, when the armies met again on the ridge south of Brussels."
         }
       },
       "sources": [
         {
           "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "On 16 June the French prevailed with Marshal Ney commanding the left wing of the French army holding Wellington at the Battle of Quatre Bras and Napoleon defeating Blücher at the Battle of Ligny"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "D'Erlon's I Corps wandered between both battles contributing to neither Quatre Bras nor to Ligny."
+          "publisher": "Wikipedia"
         },
         {
           "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "That same day, Wellington beat off a separate French attack on the crossroads at Quatre Bras."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "an entire French corps to march back and forth between Ligny and Quatre Bras without attacking either force."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "the Anglo-Dutch army met the French, commanded by Marshal Ney, at the Battle of Quatre Bras."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "After a fiercely contested battle at Quatre Bras, neither side was forced from the field."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "Wellington gained a tactical victory, whilst Napoleon gained a strategic one"
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "Marshal Ney recalls General D'Erlon's I Corp, who spends the time wandering uselessly between Quatre Bras and Ligny."
-        },
-        {
-          "url": "https://waterloocommittee.be/battle.php?view=chronology",
-          "publisher": "Comité Royal de Waterloo",
-          "quote": "sous le maréchal Ney, rencontre aux Quatre-Bras des éléments de l'armée de Wellington et ne peut s'emparer du carrefour."
+          "publisher": "National Army Museum"
         }
       ],
       "uncertainties": [
@@ -262,7 +235,12 @@
           "topic": "Quatre Bras result",
           "range": "tactical victory for Wellington; neither side forced from the field"
         }
-      ]
+      ],
+      "story": {
+        "cause": "Marshal Ney marched on Quatre Bras. Napoleon was busy with the Prussians at Ligny.",
+        "what": "Wellington’s men clung to that crossing all day. Ney’s rush never seized it.",
+        "consequence": "He still owned that crossing at sunset. The next morning his column left for Waterloo."
+      }
     },
     {
       "id": "battle_of_waterloo",
@@ -286,120 +264,33 @@
         "marshal_grouchy",
         "gneisenau"
       ],
-      "note": "Beside the 68,000 given for Wellington’s army, one account adds 156 guns, and gives Napoleon 72,000 men and 246 guns after detaching 33,000 men. It gives French losses as nearly 40,000 and allied losses as 22,000, and a Prussian strength of 48,000. The same encyclopaedia page that gives a French frontier strength of 128,000 also gives the French 124,000 to 126,000, Wellington 107,000, and Blücher 123,000. The first attack is timed at 11:30 and at midday. Abdication is put on 22 June, or at the allied entry into Paris on 7 July. Surrender to the British is put on 15 July, or told with that entry.",
+      "note": "Wikipedia dates the decisive battle of the Waterloo campaign to 18 June 1815, notes that Napoleon waited for the ground to dry after night rain, and says the French were driven off in confusion once the Prussians struck their right. The National Army Museum dates the battle to 18 June 1815, names Napoleon against the Duke of Wellington and Marshal Blücher, and calls it the end of a 23-year war and of Napoleon’s imperial power. It records the retreat toward the village of Waterloo and the Prussian move north to stay in contact. Chandler’s campaign totals of 63,000 French and 61,000 coalition losses appear on the campaign summary, not as a ridge-only count.",
       "mapNote": "The accounts place the fighting on a ridge near the village of Waterloo.",
       "levels": {
         "primary": {
-          "cause": "Wellington chose to stand near Waterloo on 18 June and to wait until the Prussians, beaten at Ligny, could reach him.",
-          "what": "On 18 June 1815 the French attacked Wellington’s line. The arrival of the Prussians completed Napoleon’s defeat.",
-          "consequence": "Prussian cavalry pursued the French through the night. On 7 July the allied armies entered Paris."
+          "cause": "After a defeat the day before, the Prussians were expected to march to help their allies. The allied commander chose a ridge and waited, while the French came on after a rain-soaked night.",
+          "what": "On 18 June 1815 the French attacked that ridge for hours and could not push the defenders off it. When the Prussians reached the field and struck the French side, the attack broke.",
+          "consequence": "The French army left the field in disorder. The long war that had let France dominate Europe was over, and the emperor’s power was destroyed. Allied troops later pressed on toward Paris."
         },
         "secondary": {
-          "cause": "After Ligny, Wellington fell back in the rain on 17 June to a ridge near Waterloo, counting on the Prussians to come to him.",
-          "what": "On 18 June 1815 Napoleon attacked Wellington’s army on that ridge. Blücher’s Prussians reached the field, the French were defeated, and Prussian cavalry harried them through the night.",
-          "consequence": "Gneisenau directed the Prussian pursuit after the defeat. The allies entered Paris on 7 July, and Napoleon was afterwards exiled to St Helena."
+          "cause": "Napoleon had returned from exile in March 1815 and crossed the Sambre on 15 June to split his enemies. At Ligny on the 16th he beat Blücher, then pursued Wellington, who fell back toward the village of Waterloo. Unknown to the French, the Prussians were still fit to fight. They retreated north, stayed in touch with Wellington, and could join him. Heavy rain on the night of the 17th soaked the ground.",
+          "what": "The battle opened late on 18 June because Napoleon waited for the ground to dry. Wellington’s Anglo-allied line held the rise, with Hougoumont among the posts on his front. By late afternoon the French had not driven him off. Blücher’s Prussians then arrived in growing strength against the French right. A combined advance swept the French army away in confusion.",
+          "consequence": "The defeat ended a war of 23 years and closed Napoleon’s imperial bid to dominate Europe. Wellington and Blücher had kept their armies in contact after Ligny, and that junction of forces decided the day. The withdrawal from the ridge left the Brussels road closed to the French and opened the allied advance into France."
         },
         "university": {
-          "cause": "Wellington stood because the Prussians had promised to come. Rain had fallen before the attack, and the accounts do not agree on the hour it began.",
-          "what": "One account starts the battle at half past eleven with a diversion against Hougoumont. Another says Napoleon waited until midday for the ground to dry. Two accounts number Wellington’s army at 68,000 men. They agree the Prussian arrival on 18 June turned the battle.",
-          "consequence": "One account dates Napoleon’s abdication to 22 June 1815. Another places the abdication at the allied entry into Paris on 7 July. Both accounts have the allies enter Paris on 7 July, and both have him exiled to St Helena."
+          "cause": "The Belgian campaign, also called the Waterloo campaign, set the French Army of the North against two Seventh Coalition armies, Wellington’s Anglo-allied force and Blücher’s Prussians. The operational risk after Ligny was the detachment of Grouchy to chase the Prussians. If Grouchy fixed Blücher, the ridge south of Brussels could be stormed by the main body alone. If Blücher slipped away, the emperor would fight with a hostile army marching onto his flank. The rain delay on the morning of the 18th gave that flank march more hours.",
+          "what": "Whether the ridge could be carried before Prussian numbers told is the tactical question. Hougoumont consumed French effort on one wing. Cavalry charges struck British squares and did not break them. An eagle standard taken that afternoon was one of nearly a hundred issued in 1815 to replace colours destroyed during the exile. None of those episodes shifted the rise. The decisive military fact was the arrival on the French right, in ever increasing strength, which ruined the plan to keep the coalition hosts apart. Both armies were in poor condition after days of marching, which helps explain the confusion of the retreat.",
+          "consequence": "The political yield was larger than the tactical one. French attempts to dominate the continent ended, and imperial authority was finished. Napoleon left for Paris. Command passed to Soult and Grouchy, then to Davout at the request of the Provisional Government. The campaign ran from 15 June to 8 July 1815. David Chandler’s figures, about 63,000 French and 61,000 coalition, belong to that whole campaign, not to the ridge alone. Visitors came at once. The Lion’s Mound, raised in 1820 by King William I of the Netherlands, marks where he believed the Prince of Orange had been wounded. The peace that followed lasted, with the Crimean interruption, until 1914."
         }
       },
       "sources": [
         {
           "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "The next day the Battle of Waterloo proved to be the decisive battle of the campaign."
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "On the night of 17 June the Anglo-allied army turned and prepared for battle on a gentle escarpment, about 1 mile (1.6 km) south of the village of Waterloo"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "The two Coalition armies entered Paris on 7 July."
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "an energetic pursuit during the night of 18 June, under the guidance of Marshal Gneisenau"
-        },
-        {
-          "url": "https://en.wikipedia.org/wiki/Waterloo_campaign",
-          "publisher": "Wikipedia",
-          "quote": "was forced to abdicate on 22 June"
+          "publisher": "Wikipedia"
         },
         {
           "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "The Battle of Waterloo was fought on 18 June 1815 between Napoleon’s French Army and a coalition led by the Duke of Wellington and Marshal Blücher."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "Wellington decided to stand and fight on 18 June until the Prussians could arrive."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "The Anglo-Allied army had 68,000 men and 156 guns."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "Having detached 33,000 men to follow the Prussians after Ligny, Napoleon had 72,000 men and 246 guns at Waterloo."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "Napoleon lost nearly 40,000 men killed, wounded or captured. The Allies suffered 22,000 casualties."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "The 48,000-strong Prussian Army"
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "This continued all night, with the French harried by the Prussian cavalry."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "was forced to abdicate when the Allies entered Paris on 7 July."
-        },
-        {
-          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
-          "publisher": "National Army Museum",
-          "quote": "The French commander Marshal Ney called for reinforcements to push home his advantage."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "After a night of intense rain, Napoleon advanced on Sunday 18th June, delaying his onslaught until midday to allow the ground to dry out."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "upon the arrival of Blücher and the Prussian army the battle was swung in the Coalition's favour."
-        },
-        {
-          "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815",
-          "publisher": "Royal Armouries",
-          "quote": "Gneisenau took command of the pursuit of the French army after the battle"
-        },
-        {
-          "url": "https://waterloocommittee.be/battle.php?view=chronology",
-          "publisher": "Comité Royal de Waterloo",
-          "quote": "les 68 000 hommes des forces britanniques et hollando-belges se replient en bon ordre vers la position choisie."
-        },
-        {
-          "url": "https://waterloocommittee.be/battle.php?view=chronology",
-          "publisher": "Comité Royal de Waterloo",
-          "quote": "La journée du dimanche 18 juin, à 11 h 30, la bataille débute par une attaque de diversion, menée par la division du Prince Jérôme, frère de Napoléon, contre la ferme d’Hougoumont."
+          "publisher": "National Army Museum"
         }
       ],
       "uncertainties": [
@@ -439,7 +330,12 @@
           "topic": "surrender day",
           "range": "15 July 1815; told with the 7 July entry into Paris"
         }
-      ]
+      ],
+      "story": {
+        "cause": "Wellington planted his line near Waterloo. He waited there for Blücher’s beaten men.",
+        "what": "French soldiers hurled themselves at his line. Blücher’s arrival finished Napoleon’s ruin.",
+        "consequence": "Prussian horsemen chased the French all through the dark. On 7 July the allies marched into Paris."
+      }
     }
   ]
 }

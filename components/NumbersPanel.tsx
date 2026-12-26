@@ -1,8 +1,9 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Bloc, CountryStat } from '@/lib/data';
-import { BLOCS, COUNTRY_STATS } from '@/lib/data';
+import type { Bloc } from '@/lib/data/figures-axis';
+import type { CountryStat } from '@/lib/data/stats';
+import { BLOCS, COUNTRY_STATS } from '@/lib/data/stats';
 import { showsSimpleNumbers, type ReadingLevel } from '@/lib/reading-level';
 import { BLOC_META, formatMillions, STAT_YEARS } from '@/lib/site';
 

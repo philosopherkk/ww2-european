@@ -72,6 +72,8 @@ import {
   ANTIQUITY_2000_1200_FIGURES,
   ANTIQUITY_2000_1200_LINES,
   ANTIQUITY_2000_1200_LINKS,
+  GAZA_MEGIDDO_THUTMOSE_LINKS,
+  gazaMegiddoThutmose,
 } from '@/lib/eras/fill-antiquity-2000-1200';
 import {
   ANTIQUITY_1200_600_EVENTS,
@@ -91,6 +93,24 @@ import {
   ANTIQUITY_300_1_LINES,
   ANTIQUITY_300_1_LINKS,
 } from '@/lib/eras/fill-antiquity-300-1';
+import {
+  ALEXANDERS_WORLD_EVENTS,
+  ALEXANDERS_WORLD_FIGURES,
+  ALEXANDERS_WORLD_LINES,
+  ALEXANDERS_WORLD_LINKS,
+} from '@/lib/eras/fill-alexanders-world';
+import {
+  ROMES_RISE_EVENTS,
+  ROMES_RISE_FIGURES,
+  ROMES_RISE_LINES,
+  ROMES_RISE_LINKS,
+} from '@/lib/eras/fill-romes-rise';
+import {
+  ROMAN_EMPIRE_EVENTS,
+  ROMAN_EMPIRE_FIGURES,
+  ROMAN_EMPIRE_LINES,
+  ROMAN_EMPIRE_LINKS,
+} from '@/lib/eras/fill-roman-empire';
 import { ANTIQUITY_FIGURES } from '@/lib/eras/people';
 import { aetius, attila, catalaunianPlains451, jerusalem70, titus } from '@/lib/eras/sourced-batch-2';
 import type { EraEpisode, EraEvent } from '@/lib/eras/types';
@@ -104,28 +124,39 @@ const teutoburg: EraEvent = {
   fronts: ['german_lands'],
   countries: ['Roman Empire', 'Germanic tribes'],
   figures: ['arminius', 'publius_varus'],
-  note: 'One account dates the fighting from 8 to 11 September of the year 9 and treats present-day Kalkriese as a possible ground. It spells the Roman commander Quinctilius. The other names the Seventeenth, Eighteenth, and Nineteenth legions and spells him Quintilius. Both say three Roman legions were destroyed in September of the year 9 and that Varus died by his own hand.',
+  note: "Lendering dates the annihilation of legions XVII, XVIII and XIX, and Varus’s suicide, to September of the year 9. The battle heading narrows the days to 8–11 September and calls modern Kalkriese a likely site. Strength brackets of roughly 14,000 to 30,000 a side, and 16,000 to 20,000 Roman dead, are modern estimates, not a surviving muster. The governor’s name is spelled both Quinctilius and Quintilius.",
   levels: {
     primary: {
-      cause: 'In the year 9 Arminius, a Germanic leader, brought tribal allies against the Roman commander Publius Quintilius Varus.',
-      what: 'In September those allies destroyed three Roman legions in the Teutoburg Forest, and Varus died by his own hand.',
-      consequence: 'The Roman army was beaten in that forest, and the command Varus had held there ended with him.',
+      cause: "In September of the year 9, Arminius led Germanic allies against the Roman governor Varus and three marching legions.",
+      what: "Those allies destroyed the Seventeenth, Eighteenth and Nineteenth legions in the Teutoburg Forest, and Varus took his own life.",
+      consequence: "The Roman army in that forest was wiped out, and Germania was not turned into a province of the empire.",
     },
     secondary: {
-      cause: 'During the year 9 Publius Quintilius Varus commanded Roman legionaries among Germanic tribes. Arminius, a leader drawn from those tribes, assembled allies and aimed them at that column rather than at a different Roman force. Both tellings place the collision in the Teutoburg Forest, and both place it in September, before any dispute about which days inside that month saw the fighting.',
-      what: 'The allies broke the three legions and left the Roman side ruined. Their commander then took his own life. A battle narrative names those legions as the Seventeenth, Eighteenth, and Nineteenth, and it says he was forced into that death. A second narrative is content to say that three legions were ambushed and that he committed the act himself. The course both support is the loss of the legions and his death in the forest.',
-      consequence: 'Rome did not absorb the Germanic lands after the defeat. One narrative says Germania stayed outside the empire. The other says the disaster checked the conquest beyond the Rhine, even though later punitive expeditions still crossed that river. The shared result is a Germanic victory in September of the year 9, with Varus dead and his three legions gone.',
+      cause: "Varus thought the country quiet enough for a column to move with its baggage. Arminius, a Cheruscan noble who also held rank among the Roman auxiliaries, had gathered a coalition that later lists connect with the Cherusci, Bructeri, Angrivarii and other tribes. He kept the governor’s trust until the column was strung out in forest, then sprang the ambush he had prepared from inside the Roman order of march.",
+      what: "The fighting lasted more than a single clash. Marsh, trees and a broken column stopped the legions forming the front they trusted. By the end, XVII, XVIII and XIX had been annihilated, along with much of their auxiliary tail. Varus fell on his sword. A handful of soldiers may have reached Roman territory; some survivors were sold. This was the loss of an army, not a border skirmish.",
+      consequence: "Rome abandoned the idea of including Germania in the empire. Punitive marches after the disaster did not reverse that political result. Centuries later the slaughter was recast as a national birth, and the Hermann Monument near Detmold made Arminius a nineteenth-century symbol far larger than the Cheruscan war-leader his contemporaries knew.",
     },
     university: {
-      cause: 'The Roman officer in command was Publius Quintilius Varus, though one narrative spells the middle name Quinctilius. The Germanic leader was Arminius. A battle narrative calls him a nobleman of the Cherusci. A longer battle narrative calls him a chieftain who had served in the Roman auxilia and held Roman citizenship, which is how he could anticipate the column’s habits. Those extras explain his opportunity, yet only the leadership and the Roman command are common to both. The meeting they both describe is his coalition against Varus in the Teutoburg Forest during the year 9.',
-      what: 'September of the year 9 is the shared date. One narrative narrows the fighting to the span from 8 to 11 September and treats modern Kalkriese as a possible site. The other does not print those days. It does print the legion numbers, the Seventeenth, Eighteenth, and Nineteenth, and it says they were annihilated. The longer narrative speaks of an ambush on three legions and of Varus taking his own life once the field collapsed. The shorter one says he was forced to that end. Day-range, place-guess, numeral, and the word forced are therefore the points of difference. What remains is a September destruction of three legions and a commander dead by his own act.',
-      consequence: 'The political fruit of the victory is told in different strengths. One narrative says Germania was never brought into the Roman empire. The other says Augustus’s expansion stopped short, that lands beyond the Rhine stayed independent, and that later generals still campaigned there without moving the frontier. A claim that the battle permanently closed Germany is stronger than both pages will bear, so it is set aside. The result they share is the Germanic success, the death of Varus, and the failure of that particular Roman column in the year 9.',
+      cause: "Roman writers named the defeat the clades Variana. The governor is Quinctilius in the Latinising battle tradition and Quintilius in Lendering’s spelling; the man is the same. Three legions remained to face the tribes after other units had been drawn elsewhere, which is why a rebellion could aim at annihilation rather than at a raid. The deeper background is older than Varus. Late-republican Rome had already met Germanic peoples in the Cimbri and the Teutones, whom Marius broke in 102 and 101 BCE. Teutoburg did not begin contact across the Rhine. It cancelled an annexation Roman command had begun to treat as nearly complete.",
+      what: "No administrative muster survives, so modern ranges do the work of a return. A Germanic coalition is estimated at 18,000 to 30,000, with large shares assigned to Cherusci, Bructeri and Angrivarii. Roman combatants are put near 21,000, or between about 14,000 and just over 22,000, plus an unknown mass of non-combatants. Dead on the Roman side are reckoned at 16,000 to 20,000, which is the army itself; Germanic dead are unrecorded. The days inside September are also soft. A narrow window runs from the 8th to the 11th, while another dating says only that the disaster fell in September of the year 9. Both can be true only if the shorter window is a hypothesis inside the month.",
+      consequence: "Kalkriese in Lower Saxony is the favoured archaeological candidate because Roman military metal has been found there, and the heading still says “likely”, which is the right degree of claim. Tacitus did not leave a surveyed plan that pins the ambush to that ridge. Politically the sequel is firmer than the pin. Germania stayed independent. Nineteenth-century nationalism, especially after Napoleon’s victory over the German states in 1806, loaded the forest with an eternal opposition of Latin and German worlds. Lendering calls that antithesis false as a theory of the whole past, and still calls the ancient defeat important on its own terms. The monument at Detmold commemorates the myth as much as the column Varus lost.",
     },
   },
   sources: [
-    { url: 'https://www.livius.org/articles/battle/teutoburg-forest-9-ce/', publisher: 'Livius' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest', publisher: 'Wikipedia' },
+    {
+      url: "https://www.livius.org/articles/battle/teutoburg-forest-9-ce/",
+      publisher: "Livius.org",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "A guide who knew the woods tricked marching soldiers. Secret friends waited with him.",
+    what: "Those friends wiped out the marching columns. Their chief fell on his sword.",
+    consequence: "The columns never came back. Nobody took that chief’s place there.",
+  },
 };
 
 const adrianople: EraEvent = {
@@ -137,28 +168,39 @@ const adrianople: EraEvent = {
   fronts: ['balkans'],
   countries: ['Roman Empire', 'Germanic tribes'],
   figures: ['valens', 'fritigern'],
-  note: 'One account calls the winners Germanic tribes and places the armies north of Adrianople, near a village now called Büyükdöllük. Another calls the result a Gothic victory and names the province Thracia. Both give 9 August 378, Fritigern, the death of Valens, and the modern name Edirne.',
+  note: "Ammianus, followed by many later writers, called Adrianople a turning point. Lendering keeps 9 August 378, the failed talks, Fritigern, and the death of Valens near Edirne, but treats that verdict as uncertain. Delbrück, Heather, and Williams and Friell disagree on the size of each army and on Roman dead. The thirteen-kilometre placement north of the city is Lendering’s. The peace of 382, and land for the victors, belong to the settlement under Theodosius.",
   levels: {
     primary: {
-      cause: 'On 9 August 378 the East-Roman emperor Valens marched his army against rebels led by Fritigern.',
-      what: 'The armies met near Adrianople, the Romans were defeated, and Valens died in the fighting.',
-      consequence: 'Fritigern’s force won the field, and the emperor who had brought the Roman army was dead.',
+      cause: "Rebels who had crossed the Danube were still armed in Thrace, and the eastern ruler chose battle before further help could arrive.",
+      what: "On 9 August 378 the hosts met near Adrianople. The Roman army was routed, and its commander was killed before night.",
+      consequence: "The victors kept the field. No emperor was left to rally the beaten side, and the Balkan war did not end that day.",
     },
     secondary: {
-      cause: 'Valens ruled the eastern Roman government and took the field in person. Fritigern commanded the rebels drawn up against him. Both narratives date the meeting 9 August 378 and set it near Adrianople, the city both connect with modern Edirne. A village north of the walls is named in only one narrative, so the shared ground is the neighbourhood of that city rather than a single hamlet.',
-      what: 'The Roman army lost. Valens was killed in the course of the defeat. One narrative calls the winners Germanic tribes and lists several peoples inside that coalition. The other calls the same success a Gothic victory and stresses Therving and Greutung fighters. The ethnic label is not identical. The course both describe is a rebel victory near Adrianople on that August day, with the emperor dead.',
-      consequence: 'The eastern field army had failed, and the man who led it did not survive. One narrative treats the day as a turning point that later writers accepted too readily. The other ties the Gothic success to the wider war of the 370s. Those judgements go beyond the shared result. What both leave standing is Fritigern’s victory on 9 August 378 and the death of Valens near Adrianople.',
+      cause: "Fritigern’s column mixed Tervingi with Greutingi, and Alan and Hun horsemen rode beside them. Talks outside the Thracian city collapsed. Valens refused to wait for Richomeres, who was bringing western soldiers, and he committed the men already under his hand.",
+      what: "Contact that August day wrecked the eastern field force a short way from modern Edirne, in the province of Thracia. Imperial order folded. Valens died in the action he had insisted on fighting, and the Gothic-Alan mass remained in possession of the ground.",
+      consequence: "The government that followed him could not buy quiet with another immediate clash. A settlement remembered as the peace of 382 closed the Gothic war begun in 376, placing the victors on Roman soil between the Danube and the Balkan range. The region stayed troubled long after the burial.",
     },
     university: {
-      cause: 'Valens is named as East-Roman emperor, and Fritigern as the leader of the rebels he chose to fight. One narrative fills the rebel army with Tervingi, Greutingi, Alans, and Huns, and it calls them Germanic. The other calls them Gothic rebels, largely Thervings and Greutungs, with non-Gothic Alans besides. The catalogue is richer than the common core. That core is an eastern emperor bringing his own troops against Fritigern’s rebels, and a meeting near Adrianople on 9 August 378.',
-      what: 'Both narratives put modern Edirne at the ancient city, yet they do not describe the same patch of ground. One sets the clash thirteen kilometres north of Adrianople, close to the village now called Büyükdöllük, after talks had failed. The other says the vicinity of Adrianople in the province of Thracia, and it does not name that village. Negotiations, the kilometre count, and the provincial label are therefore one-sided. The engagement both recount is a Roman defeat on 9 August 378 in which Valens died.',
-      consequence: 'The meaning of the victory is where the narratives pull apart. One says the Goths won overwhelmingly and links the battle to troubles that later reached the western empire, a link it marks as uncertain. The other says Germanic tribes defeated a Roman army, that Valens was killed in action, and that his successor had to offer land, while warning that a famous judgement of the day as a turning point need not be right. Land grants and the long western story are not in both. The shared consequence is the rebel success and the death of the emperor who fought at Adrianople.',
+      cause: "Ammianus Marcellinus, a former officer writing up the wars he had lived near, made this afternoon the climax of his history and invited readers to see a hinge in imperial fortune. Jona Lendering keeps the failed parley, the August date, and the emperor’s death, yet argues that the hinge thesis, however often copied across later centuries, is not a necessary reading of the evidence. The opposition was a coalition of Tervingi and Greutingi with Alan and Hun riders, not a single nation already marching toward a predestined doom in the west.",
+      what: "Head-counts published in the modern literature are reconstructions, not rolls from the camp. Hans Delbrück estimated the non-Roman side at 12,000 to 15,000 fighters, while Stephen Williams and Gerard Friell put it near 20,000. Peter Heather has suggested about 15,000 imperial troops, against roughly 30,000 in Williams and Friell. Dead on the imperial side are equally unsettled: Heather’s range of 10,000 to 15,000 stands beside a figure near 20,000, described as about two-thirds of those engaged. No surviving muster confirms any of those totals, so they illustrate the scale of the disaster rather than measure it.",
+      consequence: "Strip away the legend of an instant collapse and a narrower political result remains. An emperor perished with the army he would not delay, the Thracian countryside lay open to the victors, and his successor had to house Germans and their allies on Roman soil. Whether that burial ground began the unravelling of the west is a judgement Ammianus offered and later criticism has deliberately left open. The Gothic war itself continued until a formal peace four years afterwards, which is an awkward timetable for anyone who wants the empire to have fallen on a single afternoon.",
     },
   },
   sources: [
-    { url: 'https://www.livius.org/articles/battle/adrianople/', publisher: 'Livius' },
-    { url: 'https://en.wikipedia.org/wiki/Battle_of_Adrianople', publisher: 'Wikipedia' },
+    {
+      url: "https://www.livius.org/articles/battle/adrianople/",
+      publisher: "Livius.org",
+    },
+    {
+      url: "https://en.wikipedia.org/wiki/Battle_of_Adrianople",
+      publisher: "Wikipedia",
+    },
   ],
+  story: {
+    cause: "An eastern ruler guided his fighters towards angry runaways and their chief.",
+    what: "The hosts clashed by a city. The ruler’s men lost. He perished amid the blows.",
+    consequence: "The runaway chief’s people held the ground. The ruler who fetched those fighters was gone.",
+  },
 };
 
 const episode: EraEpisode = {
@@ -225,9 +267,9 @@ export const ANTIQUITY = {
       title: 'The earliest recorded wars',
       monthLabel: '2600 BCE – 1479 BCE',
       events: [urNansheUmma, eannatumUmma, megiddoThutmose],
-      lines: ANTIQUITY_EARLIEST_LINES,
+      lines: [...ANTIQUITY_EARLIEST_LINES, gazaMegiddoThutmose],
       figures: [urNanshe, eannatum, thutmoseIii],
-      links: ANTIQUITY_EARLIEST_LINKS,
+      links: [...ANTIQUITY_EARLIEST_LINKS, ...GAZA_MEGIDDO_THUTMOSE_LINKS],
     },
     {
       id: 'antiquity-2600-2000',
@@ -273,6 +315,33 @@ export const ANTIQUITY = {
       lines: ANTIQUITY_300_1_LINES,
       figures: ANTIQUITY_300_1_FIGURES,
       links: ANTIQUITY_300_1_LINKS,
+    },
+    {
+      id: 'alexanders-world-fill',
+      title: "Alexander’s world — chapter fill",
+      monthLabel: '334 BCE – 201 BCE',
+      events: ALEXANDERS_WORLD_EVENTS,
+      lines: ALEXANDERS_WORLD_LINES,
+      figures: ALEXANDERS_WORLD_FIGURES,
+      links: ALEXANDERS_WORLD_LINKS,
+    },
+    {
+      id: 'romes-rise-fill',
+      title: "Rome’s rise — chapter fill",
+      monthLabel: '218 BCE – 31 BCE',
+      events: ROMES_RISE_EVENTS,
+      lines: ROMES_RISE_LINES,
+      figures: ROMES_RISE_FIGURES,
+      links: ROMES_RISE_LINKS,
+    },
+    {
+      id: 'roman-empire-fill',
+      title: 'The Roman Empire — chapter fill',
+      monthLabel: '31 BCE – 476',
+      events: ROMAN_EMPIRE_EVENTS,
+      lines: ROMAN_EMPIRE_LINES,
+      figures: ROMAN_EMPIRE_FIGURES,
+      links: ROMAN_EMPIRE_LINKS,
     },
   ] as EraEpisode[],
 };

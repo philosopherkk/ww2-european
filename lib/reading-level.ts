@@ -1,4 +1,5 @@
-import type { FigureBio, Level, LevelText } from '@/lib/data';
+import type { Level, LevelText } from '@/lib/data/events-1938-1940';
+import type { FigureBio } from '@/lib/data/figures-axis';
 
 /** The control the reader picks. Story is optional on each card until a sourced story exists. */
 export type ReadingLevel = 'story' | Level;

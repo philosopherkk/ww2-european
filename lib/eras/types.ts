@@ -55,6 +55,12 @@ export type EraFront =
 
 export type EraDomain = 'land' | 'sea';
 
+/**
+ * Distinguishes actual army/fleet movement from a single battlefield pin or
+ * a two-town uncertainty corridor (e.g. Tours–Poitiers when the exact field is disputed).
+ */
+export type EraRouteKind = 'march' | 'site' | 'corridor';
+
 export interface EraLevelText {
   cause: string;
   what: string;
@@ -96,6 +102,8 @@ export interface EraLine {
   from: string;
   to: string;
   domain: EraDomain;
+  /** Optional visual semantics: 'march' (directional advance), 'corridor' (disputed field between towns), or 'site' (single point). */
+  routeKind?: EraRouteKind;
   mover: string;
   summary: string;
   waypoints: EraWaypoint[];
