@@ -7155,7 +7155,7 @@ export const berezina1812: EraEvent = {
   countries: ['France', 'Russia'],
   figures: ['napoleon_bonaparte', 'oudinot', 'eble', 'wittgenstein'],
   note: 'Wikipedia dates the battle 26–29 November 1812 on the Berezina near Studienka, eight miles north of Borisov, and equates Studienka with Studenka and Studzionka. The Napoleon.org account names the ford at Studianka and prints the Belarusian form Студзёнка. The 1911 article spells the river Beresina, has the bridges finished at Studienka by the afternoon of the 26th, continues the passage on the 27th, and has Wittgenstein attack on both banks on the 28th. It does not print the 29th, Studenka, or a distance. The body uses 26 and 28 November and the spelling Berezina. Tschitschagov and Chichagov are not the same spelling, so that Russian commander is not named. Strengths differ and are omitted. Napoleon and Wittgenstein already have lives. Victor and Claude-Victor Perrin are not the same form, so no life is added for him.',
-  mapNote: 'Studienka, near Borisov on the Berezina, where bridges were built and Napoleon’s army began to cross on 26 November 1812.',
+  mapNote: 'Napoleon’s army came to Borisov, then crossed the Berezina at Studienka, where the bridges were built and the passage began on 26 November 1812.',
   levels: {
     primary: {
       cause: 'Napoleon’s retreating army had to cross the Berezina near Borisov, and the bridges were built at Studienka.',
@@ -9895,14 +9895,17 @@ export const kulm1813Links: EraLink[] = [
 
 export const berezina1812Place: EraLine = {
   id: 'berezina_1812_place',
-  name: 'Studzionka',
+  name: 'Borisov to Studzionka',
   from: '1812-11-26',
   to: '1812-11-28',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'France',
-  summary: 'On 26 November 1812 Napoleon’s army began crossing the Berezina at Studienka, the hamlet now called Studzionka.',
-  waypoints: [{ name: 'Studzionka', lat: 54.3264711, lng: 28.3575778 }],
+  summary: 'Napoleon’s army reached Borisov, then crossed the Berezina at Studienka, now called Studzionka, beginning on 26 November 1812.',
+  waypoints: [
+    { name: 'Borisov', lat: 54.2240665, lng: 28.5117849 },
+    { name: 'Studzionka', lat: 54.3264711, lng: 28.3575778 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Battle_of_Berezina', publisher: 'Wikipedia' },
     { url: 'https://www.napoleon-empire.org/en/battles/berezina.php', publisher: 'Napoleon & Empire' },
@@ -9911,6 +9914,7 @@ export const berezina1812Place: EraLine = {
 
 export const berezina1812Links: EraLink[] = [
   { lineId: 'berezina_1812_place', eventId: 'berezina_1812', at: 0 },
+  { lineId: 'berezina_1812_place', eventId: 'berezina_1812', at: 1 },
 ];
 
 export const magdala1868Place: EraLine = {
