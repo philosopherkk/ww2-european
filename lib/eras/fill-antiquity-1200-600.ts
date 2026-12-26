@@ -2180,7 +2180,7 @@ export const jehu842: EraEvent = {
   countries: ['Israel'],
   figures: [],
   note: 'The Wikipedia record prints the reign as 28 years, c. 841–814 BCE on Thiele’s count and c. 842–815 on Albright’s; the year used here follows the later of the two accessions, and the coup sits beside the expedition against Hazael in 842 at which the Assyrian records name Ya-u-a son of Omri paying tribute.',
-  mapNote: 'Samaria is the capital Jehu’s line ruled from and the city where the record says he was buried; a single point is marked there.',
+  mapNote: 'Jehu drove from Jezreel, where both accounts place the killing of Jehoram, on to Samaria, the capital his line then held; the march is marked between those two towns.',
   levels: {
     primary: {
       cause: 'Jehoram of Israel fell at Ramoth-Gilead, and Jehu, a military commander, was anointed king by a son of the prophets.',
@@ -2859,21 +2859,27 @@ const solomonTemplePlace: EraLine = {
 };
 
 /**
- * Jehu's Samaria (-842), pinned at the northern capital: the seat of the
- * house of Jehu and the burial place the record names. The coordinate reuses
- * the Samaria row already shipped by this chapter.
+ * Jehu's rising (-842), drawn from Jezreel to Samaria: both the Wikipedia
+ * Jehu page and the 1911 Britannica Jehu notice place the killing of Jehoram
+ * at Jezreel and the later hold on the capital at Samaria. Ramoth-Gilead is
+ * named as the seat of war, but its mound is disputed and Nominatim returned
+ * only a church in North Carolina, so that town is not pinned. Jezreel is the
+ * Tel Jezreel peak row; Samaria reuses the chapter's existing mound row.
  */
 const jehu842Place: EraLine = {
   id: 'jehu_842_place',
-  name: 'Samaria',
+  name: 'Jezreel to Samaria',
   from: '-842',
   to: '-842',
   domain: 'land',
-  routeKind: 'site',
+  routeKind: 'march',
   mover: 'Israel',
   summary:
-    'Jehu seized the throne of Israel after the fall of Jehoram at Ramoth-Gilead, and his line ruled from Samaria for four generations.',
-  waypoints: [{ name: 'Samaria', lat: 32.2758129, lng: 35.1952115 }],
+    'Jehu killed Jehoram at Jezreel, then entered Samaria, where his line ruled Israel for four generations.',
+  waypoints: [
+    { name: 'Jezreel', lat: 32.5575861, lng: 35.3281581 },
+    { name: 'Samaria', lat: 32.2758129, lng: 35.1952115 },
+  ],
   sources: [
     { url: 'https://en.wikipedia.org/wiki/Jehu', publisher: 'Wikipedia' },
     {
@@ -3088,6 +3094,7 @@ export const ANTIQUITY_1200_600_LINKS: EraLink[] = [
   { lineId: 'hezekiah_tunnel_place', eventId: 'hezekiah_tunnel', at: 0 },
   { lineId: 'solomon_temple_place', eventId: 'solomon_temple', at: 0 },
   { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 0 },
+  { lineId: 'jehu_842_place', eventId: 'jehu_842', at: 1 },
   { lineId: 'hezekiah_reform_place', eventId: 'hezekiah_reform', at: 0 },
   { lineId: 'harran_609_place', eventId: 'harran_609', at: 0 },
   { lineId: 'damascus_732_place', eventId: 'damascus_732', at: 0 },
