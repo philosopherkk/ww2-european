@@ -461,6 +461,8 @@ import {
   dublinDrogheda1649,
   dublinDrogheda1649Links,
   scarrifholis1650,
+  scarrifholis1650Place,
+  scarrifholis1650Links,
   heberMacmahon,
   charlesCoote,
 } from '@/lib/eras/fill-early-modern';
@@ -1577,9 +1579,9 @@ export const EARLY_MODERN = {
       title: 'Battle of Scarrifholis',
       monthLabel: 'June 1650',
       events: [scarrifholis1650],
-      lines: [],
+      lines: [scarrifholis1650Place],
       figures: [heberMacmahon, charlesCoote],
-      links: [],
+      links: [...scarrifholis1650Links],
     },
   ] as EraEpisode[],
 };

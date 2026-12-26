@@ -9704,7 +9704,7 @@ export const scarrifholis1650: EraEvent = {
   countries: ['Ireland'],
   figures: ['heber_macmahon', 'charles_coote'],
   note: 'Wikipedia dates the battle 21 June 1650 near Letterkenny in County Donegal, names Heber MacMahon, bishop of Clogher, as commander of the Catholic Ulster army, and names Charles Coote for the Commonwealth. The BCW Project spells the ground Scarriffhollis, dates Coote’s approach 21 June 1650, and calls the same commander Bishop MacMahon. Both have him leave a hillside position to fight, and both have the Ulster army break. Strengths and the count of dead are not the same, so none are stated. Wikipedia places the hill two miles west of Letterkenny. The BCW Project says near Letterkenny and does not give that distance.',
-  mapNote: 'On 21 June 1650 Charles Coote defeated Heber MacMahon’s Ulster army near Letterkenny, after MacMahon came down from the hill to fight.',
+  mapNote: 'MacMahon’s Ulster army occupied Lifford, then camped near Letterkenny, where on 21 June 1650 Charles Coote defeated it after MacMahon came down from the hill.',
   story: {
     cause: 'The Ulster army held a hill near Letterkenny.',
     what: 'On 21 June 1650 MacMahon led it down. Coote was waiting.',
@@ -9732,6 +9732,27 @@ export const scarrifholis1650: EraEvent = {
     { url: 'https://bcw-project.org.uk/military/third-civil-war/cromwell-in-ireland/scariffhollis', publisher: 'BCW Project' },
   ],
 };
+
+export const scarrifholis1650Place: EraLine = {
+  id: 'scarrifholis_1650_place',
+  name: 'Lifford to Letterkenny',
+  from: '1650-06-02',
+  to: '1650-06-21',
+  domain: 'land',
+  routeKind: 'march',
+  mover: 'Irish Confederates',
+  summary: 'In June 1650 MacMahon’s Ulster army occupied Lifford, then camped near Letterkenny, where Charles Coote defeated it on 21 June.',
+  waypoints: [
+    { name: 'Lifford', lat: 54.8326995, lng: -7.4834739 },
+    { name: 'Letterkenny', lat: 54.9501424, lng: -7.7364180 },
+  ],
+  sources: scarrifholis1650.sources,
+};
+
+export const scarrifholis1650Links: EraLink[] = [
+  { lineId: 'scarrifholis_1650_place', eventId: 'scarrifholis_1650', at: 0 },
+  { lineId: 'scarrifholis_1650_place', eventId: 'scarrifholis_1650', at: 1 },
+];
 
 
 export const heberMacmahon: EraFigure = {
